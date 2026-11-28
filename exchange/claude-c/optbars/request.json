@@ -1,1 +1,85 @@
-{"purpose": "blackbox factory v1, part 3: SPY raw daily", "jobs": [{"id": "SPYDAILY", "asset": "stock", "symbols": ["SPY"], "timeframe": "1Day", "start": "2016-01-01", "end": "2026-11-27T21:00:00Z"}]}
+{
+ "purpose": "blackbox factory v3 stocks, part A: raw daily",
+ "jobs": [
+  {
+   "id": "DAILY:QQQ",
+   "asset": "stock",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Day",
+   "start": "2016-01-01",
+   "end": "2026-11-27T21:00:00Z"
+  },
+  {
+   "id": "DAILY:AAPL",
+   "asset": "stock",
+   "symbols": [
+    "AAPL"
+   ],
+   "timeframe": "1Day",
+   "start": "2016-01-01",
+   "end": "2026-11-27T21:00:00Z"
+  },
+  {
+   "id": "DAILY:MSFT",
+   "asset": "stock",
+   "symbols": [
+    "MSFT"
+   ],
+   "timeframe": "1Day",
+   "start": "2016-01-01",
+   "end": "2026-11-27T21:00:00Z"
+  },
+  {
+   "id": "DAILY:GOOGL",
+   "asset": "stock",
+   "symbols": [
+    "GOOGL"
+   ],
+   "timeframe": "1Day",
+   "start": "2016-01-01",
+   "end": "2026-11-27T21:00:00Z"
+  },
+  {
+   "id": "DAILY:AMZN",
+   "asset": "stock",
+   "symbols": [
+    "AMZN"
+   ],
+   "timeframe": "1Day",
+   "start": "2016-01-01",
+   "end": "2026-11-27T21:00:00Z"
+  },
+  {
+   "id": "DAILY:META",
+   "asset": "stock",
+   "symbols": [
+    "META"
+   ],
+   "timeframe": "1Day",
+   "start": "2016-01-01",
+   "end": "2026-11-27T21:00:00Z"
+  },
+  {
+   "id": "DAILY:NVDA",
+   "asset": "stock",
+   "symbols": [
+    "NVDA"
+   ],
+   "timeframe": "1Day",
+   "start": "2016-01-01",
+   "end": "2026-11-27T21:00:00Z"
+  },
+  {
+   "id": "DAILY:TSLA",
+   "asset": "stock",
+   "symbols": [
+    "TSLA"
+   ],
+   "timeframe": "1Day",
+   "start": "2016-01-01",
+   "end": "2026-11-27T21:00:00Z"
+  }
+ ]
+}
