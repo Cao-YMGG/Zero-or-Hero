@@ -1,9 +1,9 @@
 {
- "started": "2026-11-28T21:04:13+00:00",
- "finished": "2026-11-28T21:05:49+00:00",
- "jobs": 160,
- "OK": 160,
+ "started": "2026-11-28T22:07:34+00:00",
+ "finished": "2026-11-28T22:08:14+00:00",
+ "jobs": 67,
+ "OK": 67,
  "ERR": 0,
- "missingSymbols": 21,
+ "missingSymbols": 0,
  "truncated": 0
 }
