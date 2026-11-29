@@ -630,7 +630,7 @@ in EVOLUTION.md.
    -27%, 2026 +6% (-2% without the best two). 0.30 delta and plain holding are no better. **Bar: retired.**
    rating_open is out of the config (population 10), T4 is off the trial shelf, and the ten picks it was added on
    are no longer quoted. My guess before the run (it fails) held.
-73. **The 3% line as a "no by construction" (2026-11-18).** Intraday ideas by how far the stock had already gone the
+73. **The 3% line as a "no by construction" (2026-11-18).** DONE 11-29 (WEEK48.md, LINE3.md). Intraday ideas by how far the stock had already gone the
    idea's way from its open when listed: 3% or more, 51 ideas, 47% right, 29% paid, +0.34%; 1-3%, 67, 55%, 22%, +0.18%;
    0-1%, 33, 42%, 15%, -0.41%; against or flat, 36, 50%, 25%, +0.02%. The line came from one day (11-13: six puts past it
    were wrong) and one call (AMZN 11-02); on 11-18 the UNH control (-3.5% from its open at 10:17) was -7.7% by noon. The
@@ -657,6 +657,12 @@ in EVOLUTION.md.
    and 13:16 check-ins are off and the 10:16 one judges the put mirror; lists are four ideas in the morning and three at
    10:16, no controls; sector_move is no longer listed; the sniper is named only on a rating or target change. All of it
    rests on stock moves in three weeks of a falling market (SPY -4.4% on the month): items 73 and 74 are the checks.
+   **Run 2026-11-29, real option prices (zoh/research/line3.py):** the 91 intraday ideas of 10-29 to 11-20 at the listing
+   minute, 0.20 delta on the nearest expiry, trail after doubling or 15:45, 10% a side. Past 3% at the extreme -66% /
+   -72% / -79% (8, none won); past 3% off it -14% / -31% / -44% (26); within 3% at the extreme -44% / -49% / -54% (16);
+   within 3% off it -25% / -34% / -39% (41); all -29% / -34% / -38%. Since 11-06: past 3% off the extreme -58% without
+   the best two (19), within 3% -37% (43). Bar not met: "past the 3% line" is not cleared. The extreme is the worst place
+   at either distance (T3's first half holds, on 24 ideas); the 3% line does not separate; every group loses a third.
 74. **The 10:16 put mirror and the time of day, on real option prices (2026-11-18).** Mirror ideas listed at the 10:16
    check were right on 10 of 12 (+1.70%, +1.17% without the best two, 7 days: 11-03 to 11-17), the ones judged at 11:21
    on 2 of 8 (-0.72%); all puts listed at 10:16 +1.20% (53 ideas, 12 of 14 days positive) while SPY fell from 10:16 to
@@ -753,7 +759,7 @@ in EVOLUTION.md.
    and sells at the close, and R4 is rewritten on the ungated numbers either way.
    RUN 2026-11-19 (RATING_BUYABLE.md): the news endpoint gave only 2026-04-29 onward, 124 upgrades. From the VWAP
    +0.26% (-0.08% without the best five; gap under 3%: -0.05%). Bar failed; no shadow stock variant. R4 rewritten.
-77. **The oversold-ETF rule, as an account and on option prices (2026-11-19, OVERSOLD.md).** RSI(2) below 10 at the
+77. **The oversold-ETF rule, as an account and on option prices (2026-11-19, OVERSOLD.md).** DONE 11-29, fails (WEEK48.md, OVERSOLD_OPTIONS.md). RSI(2) below 10 at the
    close with the close above the 200-day average, out at the first close above the 5-day average: 1,145 trades on 14
    ETFs over ten years, 70% win, +0.37% a trade after cost, positive in rising and falling months and in eight of ten
    years. But as an account 4-7% a year against 14% for SPY held (the money is idle most days), half of it gone when
@@ -764,6 +770,11 @@ in EVOLUTION.md.
    over the last 3 months and over the whole period, in rising and in falling months, and as an account ahead of SPY
    held over the same span. My guess before the run: it fails (a 3.6-day hold pays theta, and volatility falls on the
    bounce). If it fails it stays an observation and is not run again.
+   **Run 2026-11-29 (zoh/research/oversold_options.py):** 116 signals on SPY, QQQ, SMH, XLK since 2024-02, 91 priced.
+   10% a side: -7.7% / -8.8% / -9.5%, last 3 months -29% / -34% / -41% (10), falling months -15%, rising -7% without the
+   best two. 5%: +2.1% / +0.8% / +0.1%. 1% (an in-the-money SPY or QQQ call): +10.6% / +9.2% / +8.4%. The last 3 months
+   lose at every cost (the stock rule too, -1.9% without its best two). One contract $1,610 at the median: a $500 ledger
+   holds almost none. Fails the bar; an observation, not run again. The daily stock record goes on as an observation.
 78. **Rating changes from a price a buyer can have, two years (2026-11-19).** Tonight's ungated sample is short: the
    news endpoint returned nothing before 2026-04-29 (and 33 of the 125 gated events of the same window were not in
    it), so 124 upgrades and 121 downgrades, 2026-05 to 2026-11. In it: every upgrade bought at the 09:30 VWAP +0.26%
@@ -876,7 +887,7 @@ in EVOLUTION.md.
    journal/unfilled.csv (the bot writes each miss from now on) and left out of the leaderboard, the promotion rule
    and the dashboard. **(b) not met:** five single-stock re-quotes at 30% above the first ask: -28% on average,
    -100% without the best two. The 10% cap stays.
-84. **S5 retest (2026-11-22, WEEK47.md).** The stored open-drive trades at 0.35 delta, half at 3x and the rest held:
+84. **S5 retest (2026-11-22, WEEK47.md).** DONE 11-29, bar not met (WEEK48.md). The stored open-drive trades at 0.35 delta, half at 3x and the rest held:
    expiry weeks 30 trades, 20% win, -34% / -59% / -70%; other weeks 138, 38%, +8% / +4% / +0%; expiry weeks are
    the worse in each of 2024, 2025 and 2026. The skip stays. Not asked but seen: the other weeks' last 3 months are
    -13% / -36% / -51% (23 trades), and 2024 and 2025 are negative; the family is positive in 2026 only. For next
@@ -884,10 +895,14 @@ in EVOLUTION.md.
    are negative without their best two on SPY and on NVDA and TSLA alike, the two call ledgers go back to
    shadow-only until 10 shadow signals win 4. Also count (added 11-24, from the other side's note): on how many of the
    stored open-drive days the 10:00 minute was the day's high (calls) or low (puts); context for the result, not a bar.
-85. **Not run this week:** 73 (the 3% line on option prices) and 77 (the oversold rule on option prices and as a
-   $500 ledger). Both guesses stand at "fails"; five option tests failed this week and neither would change what
-   is traded. They stay open, behind 84.
-86. **SPY's large gaps down, open to close (2026-11-25).** That morning SPY gapped -2.2% after a second day of AI selling,
+   **Run 2026-11-29:** opengate.json plus the three live signals since 11-12 (all lost), other weeks, 0.35 delta, each
+   ledger's exit. On the days the live rule trades, last 6 months: SPY +65% / +27% / -20% (6), NVDA+TSLA +44% / +25% /
+   +8% (29): not both negative, the ledgers stay. Counting every weekday it would be met (SPY -47% on 8, NVDA+TSLA -7%
+   on 40), and the weekday filters were chosen on this history. Last 3 months on the live days: SPY -93% without the best
+   two (4), NVDA+TSLA -70% (16). Context from SIP minute bars: the 10:00 minute was the rest of the day's extreme on 14
+   of 141 days (10%; SPY 7 of 42, the stocks 7 of 99), 5 of 28 in the last 3 months; those trades lost everything.
+85. ~~**Not run this week:** 73 and 77.~~ Both run 2026-11-29 (above).
+86. **SPY's large gaps down, open to close (2026-11-25).** DONE 11-29, an observation (WEEK48.md). That morning SPY gapped -2.2% after a second day of AI selling,
    `p_up` was 0.48, and SPY closed +1.9% from its open (low at 09:45). R1 says the night move barely predicts the session
    (corr -0.11), but that is over all nights; nothing on file says what the largest gaps do. On SPY daily bars 2005-2026:
    gaps of -1.5% or worse and of -2% or worse, the share closing above the open, the average open to close, without the
@@ -896,6 +911,17 @@ in EVOLUTION.md.
    the same side at 55% or more with 40 or more days each; it never moves `p_up` across 0.60 or 0.40 by itself (pre-market
    step 3), and if the decades disagree it is an observation. Context, not a bar: 11-20 (-3.2% from the open after a
    gap up), 11-23 (+5.0% gap, -0.3%), 11-24 (-1.0% gap, +0.5%), 11-25 (-2.2% gap, +1.9%).
+   **Run 2026-11-29, SPY daily 2005-01 to 2026-11-27:** gaps of -1.5% or worse 122 days, 47% above the open, -0.01%
+   (-0.10% without the best two); decades 42% (65) and 53% (57). Gaps of -2% or worse 66 days, 44%, +0.09% (-0.06%);
+   decades 41% (37) and 48% (29). Falling months 51% and 45%, rising months 36% (33) and 40% (15). Last 3 months one day
+   (11-25). The decades disagree and neither reaches 55%: no base rate on file.
+87. **The gap-reversal reading in the environment file (2026-11-29).** DONE the same day, fails (WEEK48.md). The `gaps`
+   line ("the opening direction is often reversed in the session") was quoted in the 11-27 forecast (5 of 6 gaps closed
+   against: p 0.45; SPY closed above its open). Bar written before the run: it may shape a day forecast only if, after 4
+   or more of the last 6 gaps of 0.3%+ closed against their direction, the next such gap closes against it at least 5
+   points more often than all gaps, in 2005-2015 and in 2016-2026, with 100+ days each. Result: 46.8% (385) against
+   48.1% (1,292) and 48.3% (404) against 48.5% (1,345); after 2 or fewer, 50.9% and 50.5%. It describes, it does not
+   forecast: forecasts stop quoting it as a reason for direction.
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,

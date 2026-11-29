@@ -151,3 +151,8 @@ each part, one line each: the date, what happened, what it suggested, where it s
   trail sold its META call at 2.46 at 12:24 after a 4.22 peak; META closed +6.0% from its open and the call was worth
   about 12 at 15:45. One trade: the trail exits were tested on 2.7 years (SUNDAY_TESTS 8: tighter or later arming was
   worse on META); nothing to change from it. SUNDAY_TESTS 86 counts what SPY's large gaps down did over twenty years.
+- 2026-11-29 (weekly review, WEEK48.md): SPY's gaps of -1.5% or worse closed above their open 47% of the time over 2005-2026
+  (122 days; 42% in the first decade, 53% in the second), so 11-25's fill was the less common outcome, not a pattern. The
+  oversold-ETF rule's small edge reaches an in-the-money SPY or QQQ call only when the quote is cheap (+5.9% without the best
+  two at 1% a side, negative at 10%), and the last 3 months lost on the stock too. On the stored open-drive days the 10:00
+  minute was the rest of the day's extreme on 10% of days (18% in the last 3 months), and those trades went to zero.

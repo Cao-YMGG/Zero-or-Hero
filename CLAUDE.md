@@ -158,7 +158,9 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
 - **T3. Not at the extreme; priced past 3%.** Ideas listed within 0.25% of the day's extreme paid 14-20% (43 ideas)
   against 23-33% off it (144): no idea and no pick at the day's extreme. A pre-market catalyst counts as priced once
   the stock is >= 3% from its open by the check-in (one case, AMZN 11-02), though ideas already 3% their way paid 29%
-  (51 ideas), no worse than the rest. Test: SUNDAY_TESTS 73.
+  (51 ideas), no worse than the rest. On option prices (SUNDAY_TESTS 73, 2026-11-29; 91 ideas, 0.20 delta, 10% a side)
+  the extreme was the worst place at either distance (-79% and -54% without the best two, 24 ideas), the 3% line did
+  not separate (-44% against -39%), and every group lost about a third.
 - **T5. The pick bar: the tape must already agree** (the stock moving the pick's way from its open or since the
   headline), and a pick says what is still to come (news not yet out, a level not yet reached), not what the stock has
   done. From two option trades and the 17 picks above.
@@ -204,6 +206,8 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
   because the gap is unknown at night and moves the day's base rate most (11-27: written for +0.5% to +0.8%, it opened
   +1.3%); the morning reads the bucket and revises only for news. `--summary` sets the first written word against the
   last one before the open, so the revisions are scored too.
+- The environment's `gaps` line (opening direction often reversed) failed its test on twenty years (SUNDAY_TESTS 87): after
+  4 of 6 gaps reversed, the next was reversed 47-48% of the time, as after any gap. It is never a reason for direction.
 - The environment readings and base rates are context, not rules: a base rate goes into the reasons with its sample and
   with how much it moves when "days like today" is drawn differently (on 2026-11-26 two reasonable definitions gave 42%
   and 57% up a week later). A day's direction stays near 0.50 unless the evidence is one-sided (pre-market step 3).
@@ -253,7 +257,8 @@ before): 07:57, 12:10 (the midday exchange file) and 16:35, plus the 10:26 hand-
   the morning predictions right/wrong, real fills vs the broker, one lesson. Push it to main; the
   Notify workflow posts it to Discord (owner, 2026-11-02: "you have to check after the close too").
   Also run `python -m zoh.research.oversold --today` and push journal/oversold.csv: the oversold-ETF rule's shadow
-  record (stock, no orders; on trial since 2026-11-19, OVERSOLD.md, SUNDAY_TESTS 77).
+  record (stock, no orders; an observation since 2026-11-29: on option prices it lost over the last 3 months at every
+  cost and one contract costs about $1,600, SUNDAY_TESTS 77).
   Then the forecasts (section above): `python -m zoh.research.environment --today` (push journal/environment/),
   `python -m zoh.research.forecasts --score` (push scores.csv), and the next trading day's forecast; on Fridays the
   next week's, on a month's last trading day the next month's. The check carries the environment line, the day's scores and
