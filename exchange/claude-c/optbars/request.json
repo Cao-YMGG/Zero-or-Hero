@@ -1,16 +1,7 @@
 {
- "purpose": "claude-c: daily call grids for three late-2026 expiries (research)",
+ "purpose": "claude-c: one afternoon of 1-minute call bars, ORCL 2026-11-20 grid (research)",
  "jobs": [
-  {"id": "grid:AVGO:2026-10-30", "timeframe": "1Day", "start": "2026-10-20", "end": "2026-10-30",
-   "symbols": ["AVGO261030C00320000", "AVGO261030C00322500", "AVGO261030C00325000", "AVGO261030C00327500",
-               "AVGO261030C00330000", "AVGO261030C00332500", "AVGO261030C00335000", "AVGO261030C00337500",
-               "AVGO261030C00340000"]},
-  {"id": "grid:ORCL:2026-11-20", "timeframe": "1Day", "start": "2026-10-20", "end": "2026-11-20",
-   "symbols": ["ORCL261120C00125000", "ORCL261120C00130000", "ORCL261120C00135000", "ORCL261120C00140000",
-               "ORCL261120C00145000", "ORCL261120C00150000"]},
-  {"id": "grid:GOOGL:2026-11-20", "timeframe": "1Day", "start": "2026-10-20", "end": "2026-11-20",
-   "symbols": ["GOOGL261120C00325000", "GOOGL261120C00327500", "GOOGL261120C00330000", "GOOGL261120C00332500",
-               "GOOGL261120C00335000", "GOOGL261120C00337500", "GOOGL261120C00340000", "GOOGL261120C00342500",
-               "GOOGL261120C00345000"]}
+  {"id": "grid1m:ORCL:2026-11-20:2026-10-28", "timeframe": "1Min", "start": "2026-10-28T17:30:00Z", "end": "2026-10-28T20:00:00Z",
+   "symbols": ["ORCL261120C00130000", "ORCL261120C00135000", "ORCL261120C00140000", "ORCL261120C00145000"]}
  ]
 }
