@@ -65,6 +65,17 @@ def main(cfg_path, out_dir):
                 pages += 1
                 if code != 200:
                     counts["errors"] += 1
+                    err = str(body.get("error"))
+                    bad = err.split("invalid symbol:", 1)[1].split('"')[0].split("\\")[0].strip() if "invalid symbol:" in err else None
+                    # 2026-11-30 run 46502453689: one invalid name (e.g. "AET_DELISTED") failed its whole batch of 100,
+                    # 138 batches, AAPL/AMZN/NVDA among the lost. Drop the named symbol and redo the batch from page 1.
+                    if code == 400 and pages == 1 and bad and bad in chunk:
+                        chunk = [s for s in chunk if s != bad]
+                        errf.write(json.dumps({"adj": adj, "dropped": bad, "http": code}) + "\n")
+                        token, pages = None, 0
+                        if chunk:
+                            continue
+                        break
                     errf.write(json.dumps({"adj": adj, "first": chunk[0], "http": code, "error": body.get("error")}) + "\n")
                     break
                 for sym, bs in (body.get("bars") or {}).items():
