@@ -1,0 +1,47 @@
+name: claude-c arena option bars (branch c/optbars only)
+
+# claude-c's research fetch: a plain strike grid of daily option bars. Runs only on its own branch c/optbars.
+# The bars go to a workflow artifact (too large for git); only summary.json and errors.jsonl are committed.
+on:
+  push:
+    branches: ["c/optbars"]
+    paths: ["exchange/claude-c/optbars/request-arena.json", "exchange/claude-c/optbars/fetch_arena.py",
+            ".github/workflows/c-optbars-arena.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: c-optbars
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
+      APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch arena option bars
+        run: python exchange/claude-c/optbars/fetch_arena.py exchange/claude-c/optbars/request-arena.json exchange/claude-c/optbars/out-arena
+      - name: Upload bars as an artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: arena-option-bars
+          path: exchange/claude-c/optbars/out-arena/
+          retention-days: 30
+      - name: Commit the summary to c/optbars
+        if: always()
+        run: |
+          git config user.name "claude-c-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exchange/claude-c/optbars/out-arena/summary.json exchange/claude-c/optbars/out-arena/errors.jsonl || true
+          git diff --cached --quiet && exit 0
+          git commit -m "c/optbars: arena summary $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase origin c/optbars && git push origin HEAD:c/optbars && break; sleep 5; done
