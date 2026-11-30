@@ -312,6 +312,16 @@ class ReportedRecentlyTest(unittest.TestCase):
         self.assertFalse(reported_recently("MSFT", date(2026, 10, 22), cal, 3))  # reports later
         self.assertFalse(reported_recently("AAPL", date(2026, 10, 22), cal, 3))
 
+    def test_holidays_are_not_sessions(self):
+        from zoh.strategy import is_session, reported_recently, reports_soon
+        self.assertFalse(is_session(date(2026, 11, 26)))                     # Thanksgiving
+        self.assertTrue(is_session(date(2026, 11, 27)))                      # the half day is a session
+        cal = {"2026-11-27": ["WMT"], "2026-11-25": ["KO"]}
+        self.assertTrue(reports_soon("WMT", date(2026, 11, 25), cal))        # the day before, across the holiday
+        self.assertFalse(reports_soon("WMT", date(2026, 11, 24), cal))
+        self.assertTrue(reported_recently("KO", date(2026, 11, 27), cal, 1))  # one session after, not two
+        self.assertFalse(reported_recently("KO", date(2026, 11, 30), cal, 1))
+
 
 class ReportsSoonTest(unittest.TestCase):
     """Carried news picks are sold before the underlying's report (INTC 2026-10-26)."""

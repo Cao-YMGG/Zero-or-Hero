@@ -179,8 +179,10 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
 - Read journal/news/LATEST.md first (Benzinga via Alpaca, refreshed 08:40 ET and every 30 minutes in the session;
   rating changes listed first; since 2026-11-23 the upgrades and downgrades of about 100 other large caps are in it
   too, after Cantor's upgrade of TXN went unread that morning), then web search. The Alpaca news endpoint takes any
-  symbol. **Its times are UTC**: a headline stamped 13:30-21:00 came out in yesterday's session and is in yesterday's
-  close (11-18: AVGO's $1B Anthropic line read as "last night", posted 15:01 ET).
+  symbol. **The raw endpoint's times are UTC; LATEST.md already prints them in ET** (zoh/news.py converts): do not
+  convert the file's times again (11-30: the GS upgrade at 06:32 ET was written as 01:32). A headline from yesterday's
+  13:30-21:00 UTC came out in yesterday's session and is in yesterday's close (11-18: AVGO's $1B Anthropic line read
+  as "last night", posted 15:01 ET).
 - Read every headline on the candidate from the last 24 hours, not only the most visible, and again at the 08:30
   re-read: the whole news file for its symbol, not its top lines.
 - A mega cap moving >= 2% pre-market with no visible headline is a question, not a non-event: search its own news and
@@ -219,16 +221,17 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
 
 ## Cadence
 Three wakes of the long conversation on a weekday since 2026-11-21 (owner: "tidy up the scheduled tasks"; seven
-before): 07:57, 12:10 (the midday exchange file) and 16:35, plus the 10:26 hand-over while the fresh-session trial runs.
+before): 07:57, 12:10 (the midday exchange file) and 16:35, plus the 10:26 hand-over of the fresh session's check-in.
 - Weekdays 07:57 ET: the pre-market round, one wake (before, 07:40 and again at 08:30): research first; after 08:30
   start the bot and re-read the live pre-market numbers (on 08:30 release days read the print before the SPY call);
   then the bias (procedure below) and the morning exchange file. It stays before 08:00 because the routine fired 41
   minutes late twice in October (owner, 2026-11-02). Read last night's forecast for today first; when the night's news
   or the 08:30 data change it, add the revised claims (`revises`) before 09:30 and keep the originals.
 - Weekdays ~10:16 ET: the intraday check-in, the only one of the day:
-  - During the fresh-session trial (from 2026-11-23, five sessions; journal/research/FRESH_SESSION_TRIAL.md) a new
-    session with no memory does this check from the files alone at 10:16 and hands its file over in its reply; the
-    long conversation checks and pushes it at 10:26, or does the check itself if nothing usable came.
+  - A new session with no memory does this check from the files alone at 10:16 and hands its file over in its reply;
+    the long conversation checks and pushes it at 10:26, or does the check itself if nothing usable came (a five-session
+    trial from 2026-11-23, kept on 2026-11-30: on time each day, no rule broken, twice it read news the long
+    conversation had missed; journal/research/FRESH_SESSION_TRIAL.md).
   - Scan big intraday movers (Webull MIN_5 / DAY_1 rankings and snapshots, read-only) and the news since the open.
     Never touch the pre-market file after 09:30.
   - At most one pick, appended to `journal/bias/intraday/<today>.json` (schema in journal/bias/README.md) and pushed to
