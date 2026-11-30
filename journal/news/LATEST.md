@@ -1,9 +1,13 @@
-# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 07:58 ET)
+# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 11-30 09:31 | TSLA | target up | CLSA Raises Tesla Price Target to $520 |
+| 11-30 08:03 | TXN | upgrade | Texas Instruments Receives Price Target Upgrade |
+| 11-30 08:02 | MS | downgrade | Morgan Stanley Downgrades Progressive to Underweight |
+| 11-30 08:02 | SHOP | upgrade | DZ Bank Upgrades Shopify to Buy From Hold |
 | 11-30 07:32 | RBLX | upgrade | DA Davidson Upgrades Roblox to Buy |
 | 11-30 06:32 | GS | upgrade | UBS Upgrades Goldman Sachs to Buy |
 | 11-30 06:32 | BAC | initiate | Rothschild & Co Redburn Initiates Coverage of Bank of America |
@@ -15,6 +19,15 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 11-29 09:01 | JNJ | upgrade | Erste Group Upgrades Johnson & Johnson to Buy Rating |
 | 11-28 21:01 | VST | rating | TD Cowen Maintains Buy Rating on Vistra Corp. and Adjusts Price Target |
 | 11-27 19:01 | CRM | rating | J.P. Morgan Maintains Buy Rating on Salesforce |
+| 11-30 09:31 | COIN |  | Hilbert Group Reports Impact of Deribit Outage on Investment Strategy |
+| 11-30 09:31 | MSFT |  | TierPoint Earns Microsoft Azure Expert Managed Services Provider Designation |
+| 11-30 09:31 | MSFT |  | Densitas Launches radVox® Assist for Dragon Copilot on Microsoft Marketplace |
+| 11-30 09:31 | CRM |  | WhiteBridge Launches 'WhiteBridge for Salesforce' Integration |
+| 11-30 09:31 | NVDA |  | NVIDIA Expands National Security and Export Control Compliance Programs |
+| 11-30 09:31 | COST |  | Caputo Flour Launches Signature "00" Baking Flour at Costco Locations in Texas |
+| 11-30 08:01 | GS |  | The Goldman Sachs Group, Inc. Discloses Major Holdings in Adtran Holdings, Inc. |
+| 11-30 08:01 | NVDA |  | Corsair Gaming and NVIDIA Collaborate on Enterprise XR and AI Infrastructure |
+| 11-30 08:01 | MSFT |  | Microsoft Threat Intelligence Reports on AI-Powered Hacking Framework |
 | 11-30 07:32 | TSLA |  | Norway Wealth Fund to Vote Against Elon Musk's Compensation Package |
 | 11-30 07:32 | HD |  | Stifel Adjusts Price Target on Home Depot to $320 From $322 |
 | 11-30 07:31 | GEV |  | Morgan Stanley Adds GE Vernova to High-Conviction Buy List |
