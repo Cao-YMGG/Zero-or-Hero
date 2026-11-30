@@ -19,7 +19,7 @@
   "size": "Open to close under 1%, the same days by gap: 36%, 61%, 71%, 61%, 47%; near the 200-day 32%, 75%, 69%, 67%, 78%. Shaded down a few points for the 10:00 ISM and JOLTS: 0.33, 0.56, 0.64, 0.56, 0.43.",
   "level": "Close above today's 732.92: 0.52.",
   "range": "80% range for Tuesday's close 715-751: one day at 31% volatility is about 1.95%, times 1.28 either side.",
-  "wrong_if": "A one-sided morning: an ISM print far from 55 with yields moving 10bp or more before the open is not possible (it comes at 10:00), so the morning revision can only use the night's news and futures; a gap past 1% either way with Asia and futures one-sided sends a revision before 09:30."
+  "wrong_if": "A one-sided night (futures and Asia 1% or more the same way, with yields agreeing) sends a revision before 09:30. The 10:00 ISM and JOLTS can move the day after the open; the size claims are shaded for that, the direction claims are not."
  },
  "overnight": "Nothing directional is held tonight. The only open position is the hero sniper shadow (GS 870 call, 12-04), a paper sample. The environment gives no one-sided reading: above the 200-day by 0.2% with the month still down and volatility twice its average.",
  "scoring": "At the 12-01 evening round: the bucket that happened, the level and the range; the rest void.",
