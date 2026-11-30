@@ -1,138 +1,866 @@
-{"adj": "raw", "first": "0029900E0", "http": 400, "error": "{\"message\":\"invalid symbol: 0029900E0\"}\n"}
-{"adj": "raw", "first": "269ESC083", "http": 400, "error": "{\"message\":\"invalid symbol: 269ESC083\"}\n"}
-{"adj": "raw", "first": "570NON350", "http": 400, "error": "{\"message\":\"invalid symbol: 570NON350\"}\n"}
-{"adj": "raw", "first": "929CNT020", "http": 400, "error": "{\"message\":\"invalid symbol: 929CNT020\"}\n"}
-{"adj": "raw", "first": "ACYS", "http": 400, "error": "{\"message\":\"invalid symbol: AET_DELISTED\"}\n"}
-{"adj": "raw", "first": "AFB", "http": 400, "error": "{\"message\":\"invalid symbol: AFSI_DELISTED\"}\n"}
-{"adj": "raw", "first": "ALB", "http": 400, "error": "{\"message\":\"invalid symbol: ALZH_DELISTED\"}\n"}
-{"adj": "raw", "first": "AMCR", "http": 400, "error": "{\"message\":\"invalid symbol: ANCB_DELISTED\"}\n"}
-{"adj": "raw", "first": "APTI", "http": 400, "error": "{\"message\":\"invalid symbol: ARII_DELISTED\"}\n"}
-{"adj": "raw", "first": "AVGW", "http": 400, "error": "{\"message\":\"invalid symbol: B002455\"}\n"}
-{"adj": "raw", "first": "B042000", "http": 400, "error": "{\"message\":\"invalid symbol: B042000\"}\n"}
-{"adj": "raw", "first": "BPRE", "http": 400, "error": "{\"message\":\"invalid symbol: BRAC_DELISTED\"}\n"}
-{"adj": "raw", "first": "BTX", "http": 400, "error": "{\"message\":\"invalid symbol: BWMCU_DELISTED\"}\n"}
-{"adj": "raw", "first": "BZM", "http": 400, "error": "{\"message\":\"invalid symbol: C016626\"}\n"}
-{"adj": "raw", "first": "CATX", "http": 400, "error": "{\"message\":\"invalid symbol: CA_DELISTED\"}\n"}
-{"adj": "raw", "first": "CCOR", "http": 400, "error": "{\"message\":\"invalid symbol: CCT_DELISTED\"}\n"}
-{"adj": "raw", "first": "CHR", "http": 400, "error": "{\"message\":\"invalid symbol: CIC_DELISTED\"}\n"}
-{"adj": "raw", "first": "CLM", "http": 400, "error": "{\"message\":\"invalid symbol: CNAC_DELISTED\"}\n"}
-{"adj": "raw", "first": "CNK", "http": 400, "error": "{\"message\":\"invalid symbol: COL_DELISTED\"}\n"}
-{"adj": "raw", "first": "CSRE", "http": 400, "error": "{\"message\":\"invalid symbol: CTACU_DELISTED\"}\n"}
-{"adj": "raw", "first": "CVNY", "http": 400, "error": "{\"message\":\"invalid symbol: D012219\"}\n"}
-{"adj": "raw", "first": "DAVEW", "http": 400, "error": "{\"message\":\"invalid symbol: DDMXU_DELISTED\"}\n"}
-{"adj": "raw", "first": "DLAG", "http": 400, "error": "{\"message\":\"invalid symbol: DOTA_DELISTED\"}\n"}
-{"adj": "raw", "first": "DTW", "http": 400, "error": "{\"message\":\"invalid symbol: DWCH_DELISTED\"}\n"}
-{"adj": "raw", "first": "DZZ", "http": 400, "error": "{\"message\":\"invalid symbol: E018385\"}\n"}
-{"adj": "raw", "first": "EEIQ", "http": 400, "error": "{\"message\":\"invalid symbol: EGN_DELISTED\"}\n"}
-{"adj": "raw", "first": "EWL", "http": 400, "error": "{\"message\":\"invalid symbol: F011876\"}\n"}
-{"adj": "raw", "first": "FRA", "http": 400, "error": "{\"message\":\"invalid symbol: FSAC_DELISTED\"}\n"}
-{"adj": "raw", "first": "FTF", "http": 400, "error": "{\"message\":\"invalid symbol: FTVA_DELISTED\"}\n"}
-{"adj": "raw", "first": "FXA", "http": 400, "error": "{\"message\":\"invalid symbol: G05RGT025\"}\n"}
-{"adj": "raw", "first": "GJT", "http": 400, "error": "{\"message\":\"invalid symbol: GLF_DELISTED\"}\n"}
-{"adj": "raw", "first": "GQRE", "http": 400, "error": "{\"message\":\"invalid symbol: GRSH_DELISTED\"}\n"}
-{"adj": "raw", "first": "GSUS", "http": 400, "error": "{\"message\":\"invalid symbol: H011806\"}\n"}
-{"adj": "raw", "first": "H57CVR021", "http": 400, "error": "{\"message\":\"invalid symbol: H57CVR021\"}\n"}
-{"adj": "raw", "first": "HWMV", "http": 400, "error": "{\"message\":\"invalid symbol: HYAC_DELISTED\"}\n"}
-{"adj": "raw", "first": "ICMO", "http": 400, "error": "{\"message\":\"invalid symbol: IEMD_DELISTED\"}\n"}
-{"adj": "raw", "first": "IGCB", "http": 400, "error": "{\"message\":\"invalid symbol: IHYV_DELISTED\"}\n"}
-{"adj": "raw", "first": "IMRX", "http": 400, "error": "{\"message\":\"invalid symbol: INDU_DELISTED\"}\n"}
-{"adj": "raw", "first": "IVF", "http": 400, "error": "{\"message\":\"invalid symbol: J010799\"}\n"}
-{"adj": "raw", "first": "JTPY", "http": 400, "error": "{\"message\":\"invalid symbol: K002679\"}\n"}
-{"adj": "raw", "first": "KELYB", "http": 400, "error": "{\"message\":\"invalid symbol: KERX_DELISTED\"}\n"}
-{"adj": "raw", "first": "KNX", "http": 400, "error": "{\"message\":\"invalid symbol: KS_DELISTED\"}\n"}
-{"adj": "raw", "first": "KYE", "http": 400, "error": "{\"message\":\"invalid symbol: L0164E108\"}\n"}
-{"adj": "raw", "first": "LDRI", "http": 400, "error": "{\"message\":\"invalid symbol: LHO_DELISTED\"}\n"}
-{"adj": "raw", "first": "LOTWW", "http": 400, "error": "{\"message\":\"invalid symbol: LPNT_DELISTED\"}\n"}
-{"adj": "raw", "first": "LUD", "http": 400, "error": "{\"message\":\"invalid symbol: M26CNT069\"}\n"}
-{"adj": "raw", "first": "MIR", "http": 400, "error": "{\"message\":\"invalid symbol: MITL_DELISTED\"}\n"}
-{"adj": "raw", "first": "MXDU", "http": 400, "error": "{\"message\":\"invalid symbol: MZOR_DELISTED\"}\n"}
-{"adj": "raw", "first": "NAZ", "http": 400, "error": "{\"message\":\"invalid symbol: NBD_DELISTED\"}\n"}
-{"adj": "raw", "first": "NUCLW", "http": 400, "error": "{\"message\":\"invalid symbol: NWY_DELISTED\"}\n"}
-{"adj": "raw", "first": "NXDT", "http": 400, "error": "{\"message\":\"invalid symbol: OCLR_DELISTED\"}\n"}
-{"adj": "raw", "first": "OMED", "http": 400, "error": "{\"message\":\"invalid symbol: ONS_DELISTED\"}\n"}
-{"adj": "raw", "first": "ORCS", "http": 400, "error": "{\"message\":\"invalid symbol: ORIG_DELISTED\"}\n"}
-{"adj": "raw", "first": "OXM", "http": 400, "error": "{\"message\":\"invalid symbol: P027445\"}\n"}
-{"adj": "raw", "first": "PBCS", "http": 400, "error": "{\"message\":\"invalid symbol: PBSK_DELISTED\"}\n"}
-{"adj": "raw", "first": "PGRO", "http": 400, "error": "{\"message\":\"invalid symbol: PKD_DELISTED\"}\n"}
-{"adj": "raw", "first": "QVML", "http": 400, "error": "{\"message\":\"invalid symbol: QXGG_DELISTED\"}\n"}
-{"adj": "raw", "first": "RDAGU", "http": 400, "error": "{\"message\":\"invalid symbol: REEM_DELISTED\"}\n"}
-{"adj": "raw", "first": "RVSN", "http": 400, "error": "{\"message\":\"invalid symbol: S019582\"}\n"}
-{"adj": "raw", "first": "SECU", "http": 400, "error": "{\"message\":\"invalid symbol: SEP_DELISTED\"}\n"}
-{"adj": "raw", "first": "SNPD", "http": 400, "error": "{\"message\":\"invalid symbol: SODA_DELISTED\"}\n"}
-{"adj": "raw", "first": "SUPX", "http": 400, "error": "{\"message\":\"invalid symbol: T017605\"}\n"}
-{"adj": "raw", "first": "TMUSR", "http": 400, "error": "{\"message\":\"invalid symbol: TPGH_DELISTED\"}\n"}
-{"adj": "raw", "first": "TWLO", "http": 400, "error": "{\"message\":\"invalid symbol: TWLVU_DELISTED\"}\n"}
-{"adj": "raw", "first": "UTHR", "http": 400, "error": "{\"message\":\"invalid symbol: V004167\"}\n"}
-{"adj": "raw", "first": "VCR", "http": 400, "error": "{\"message\":\"invalid symbol: VEAC_DELISTED\"}\n"}
-{"adj": "raw", "first": "VOSOU", "http": 400, "error": "{\"message\":\"invalid symbol: VRRM_DELISTED\"}\n"}
-{"adj": "raw", "first": "VTWO", "http": 400, "error": "{\"message\":\"invalid symbol: W004759\"}\n"}
-{"adj": "raw", "first": "XVPT", "http": 400, "error": "{\"message\":\"invalid symbol: Y11RGT027\"}\n"}
-{"adj": "all", "first": "0029900E0", "http": 400, "error": "{\"message\":\"invalid symbol: 0029900E0\"}\n"}
-{"adj": "all", "first": "269ESC083", "http": 400, "error": "{\"message\":\"invalid symbol: 269ESC083\"}\n"}
-{"adj": "all", "first": "570NON350", "http": 400, "error": "{\"message\":\"invalid symbol: 570NON350\"}\n"}
-{"adj": "all", "first": "929CNT020", "http": 400, "error": "{\"message\":\"invalid symbol: 929CNT020\"}\n"}
-{"adj": "all", "first": "ACYS", "http": 400, "error": "{\"message\":\"invalid symbol: AET_DELISTED\"}\n"}
-{"adj": "all", "first": "AFB", "http": 400, "error": "{\"message\":\"invalid symbol: AFSI_DELISTED\"}\n"}
-{"adj": "all", "first": "ALB", "http": 400, "error": "{\"message\":\"invalid symbol: ALZH_DELISTED\"}\n"}
-{"adj": "all", "first": "AMCR", "http": 400, "error": "{\"message\":\"invalid symbol: ANCB_DELISTED\"}\n"}
-{"adj": "all", "first": "APTI", "http": 400, "error": "{\"message\":\"invalid symbol: ARII_DELISTED\"}\n"}
-{"adj": "all", "first": "AVGW", "http": 400, "error": "{\"message\":\"invalid symbol: B002455\"}\n"}
-{"adj": "all", "first": "B042000", "http": 400, "error": "{\"message\":\"invalid symbol: B042000\"}\n"}
-{"adj": "all", "first": "BPRE", "http": 400, "error": "{\"message\":\"invalid symbol: BRAC_DELISTED\"}\n"}
-{"adj": "all", "first": "BTX", "http": 400, "error": "{\"message\":\"invalid symbol: BWMCU_DELISTED\"}\n"}
-{"adj": "all", "first": "BZM", "http": 400, "error": "{\"message\":\"invalid symbol: C016626\"}\n"}
-{"adj": "all", "first": "CATX", "http": 400, "error": "{\"message\":\"invalid symbol: CA_DELISTED\"}\n"}
-{"adj": "all", "first": "CCOR", "http": 400, "error": "{\"message\":\"invalid symbol: CCT_DELISTED\"}\n"}
-{"adj": "all", "first": "CHR", "http": 400, "error": "{\"message\":\"invalid symbol: CIC_DELISTED\"}\n"}
-{"adj": "all", "first": "CLM", "http": 400, "error": "{\"message\":\"invalid symbol: CNAC_DELISTED\"}\n"}
-{"adj": "all", "first": "CNK", "http": 400, "error": "{\"message\":\"invalid symbol: COL_DELISTED\"}\n"}
-{"adj": "all", "first": "CSRE", "http": 400, "error": "{\"message\":\"invalid symbol: CTACU_DELISTED\"}\n"}
-{"adj": "all", "first": "CVNY", "http": 400, "error": "{\"message\":\"invalid symbol: D012219\"}\n"}
-{"adj": "all", "first": "DAVEW", "http": 400, "error": "{\"message\":\"invalid symbol: DDMXU_DELISTED\"}\n"}
-{"adj": "all", "first": "DLAG", "http": 400, "error": "{\"message\":\"invalid symbol: DOTA_DELISTED\"}\n"}
-{"adj": "all", "first": "DTW", "http": 400, "error": "{\"message\":\"invalid symbol: DWCH_DELISTED\"}\n"}
-{"adj": "all", "first": "DZZ", "http": 400, "error": "{\"message\":\"invalid symbol: E018385\"}\n"}
-{"adj": "all", "first": "EEIQ", "http": 400, "error": "{\"message\":\"invalid symbol: EGN_DELISTED\"}\n"}
-{"adj": "all", "first": "EWL", "http": 400, "error": "{\"message\":\"invalid symbol: F011876\"}\n"}
-{"adj": "all", "first": "FRA", "http": 400, "error": "{\"message\":\"invalid symbol: FSAC_DELISTED\"}\n"}
-{"adj": "all", "first": "FTF", "http": 400, "error": "{\"message\":\"invalid symbol: FTVA_DELISTED\"}\n"}
-{"adj": "all", "first": "FXA", "http": 400, "error": "{\"message\":\"invalid symbol: G05RGT025\"}\n"}
-{"adj": "all", "first": "GJT", "http": 400, "error": "{\"message\":\"invalid symbol: GLF_DELISTED\"}\n"}
-{"adj": "all", "first": "GQRE", "http": 400, "error": "{\"message\":\"invalid symbol: GRSH_DELISTED\"}\n"}
-{"adj": "all", "first": "GSUS", "http": 400, "error": "{\"message\":\"invalid symbol: H011806\"}\n"}
-{"adj": "all", "first": "H57CVR021", "http": 400, "error": "{\"message\":\"invalid symbol: H57CVR021\"}\n"}
-{"adj": "all", "first": "HWMV", "http": 400, "error": "{\"message\":\"invalid symbol: HYAC_DELISTED\"}\n"}
-{"adj": "all", "first": "ICMO", "http": 400, "error": "{\"message\":\"invalid symbol: IEMD_DELISTED\"}\n"}
-{"adj": "all", "first": "IGCB", "http": 400, "error": "{\"message\":\"invalid symbol: IHYV_DELISTED\"}\n"}
-{"adj": "all", "first": "IMRX", "http": 400, "error": "{\"message\":\"invalid symbol: INDU_DELISTED\"}\n"}
-{"adj": "all", "first": "IVF", "http": 400, "error": "{\"message\":\"invalid symbol: J010799\"}\n"}
-{"adj": "all", "first": "JTPY", "http": 400, "error": "{\"message\":\"invalid symbol: K002679\"}\n"}
-{"adj": "all", "first": "KELYB", "http": 400, "error": "{\"message\":\"invalid symbol: KERX_DELISTED\"}\n"}
-{"adj": "all", "first": "KNX", "http": 400, "error": "{\"message\":\"invalid symbol: KS_DELISTED\"}\n"}
-{"adj": "all", "first": "KYE", "http": 400, "error": "{\"message\":\"invalid symbol: L0164E108\"}\n"}
-{"adj": "all", "first": "LDRI", "http": 400, "error": "{\"message\":\"invalid symbol: LHO_DELISTED\"}\n"}
-{"adj": "all", "first": "LOTWW", "http": 400, "error": "{\"message\":\"invalid symbol: LPNT_DELISTED\"}\n"}
-{"adj": "all", "first": "LUD", "http": 400, "error": "{\"message\":\"invalid symbol: M26CNT069\"}\n"}
-{"adj": "all", "first": "MIR", "http": 400, "error": "{\"message\":\"invalid symbol: MITL_DELISTED\"}\n"}
-{"adj": "all", "first": "MXDU", "http": 400, "error": "{\"message\":\"invalid symbol: MZOR_DELISTED\"}\n"}
-{"adj": "all", "first": "NAZ", "http": 400, "error": "{\"message\":\"invalid symbol: NBD_DELISTED\"}\n"}
-{"adj": "all", "first": "NUCLW", "http": 400, "error": "{\"message\":\"invalid symbol: NWY_DELISTED\"}\n"}
-{"adj": "all", "first": "NXDT", "http": 400, "error": "{\"message\":\"invalid symbol: OCLR_DELISTED\"}\n"}
-{"adj": "all", "first": "OMED", "http": 400, "error": "{\"message\":\"invalid symbol: ONS_DELISTED\"}\n"}
-{"adj": "all", "first": "ORCS", "http": 400, "error": "{\"message\":\"invalid symbol: ORIG_DELISTED\"}\n"}
-{"adj": "all", "first": "OXM", "http": 400, "error": "{\"message\":\"invalid symbol: P027445\"}\n"}
-{"adj": "all", "first": "PBCS", "http": 400, "error": "{\"message\":\"invalid symbol: PBSK_DELISTED\"}\n"}
-{"adj": "all", "first": "PGRO", "http": 400, "error": "{\"message\":\"invalid symbol: PKD_DELISTED\"}\n"}
-{"adj": "all", "first": "QVML", "http": 400, "error": "{\"message\":\"invalid symbol: QXGG_DELISTED\"}\n"}
-{"adj": "all", "first": "RDAGU", "http": 400, "error": "{\"message\":\"invalid symbol: REEM_DELISTED\"}\n"}
-{"adj": "all", "first": "RVSN", "http": 400, "error": "{\"message\":\"invalid symbol: S019582\"}\n"}
-{"adj": "all", "first": "SECU", "http": 400, "error": "{\"message\":\"invalid symbol: SEP_DELISTED\"}\n"}
-{"adj": "all", "first": "SNPD", "http": 400, "error": "{\"message\":\"invalid symbol: SODA_DELISTED\"}\n"}
-{"adj": "all", "first": "SUPX", "http": 400, "error": "{\"message\":\"invalid symbol: T017605\"}\n"}
-{"adj": "all", "first": "TMUSR", "http": 400, "error": "{\"message\":\"invalid symbol: TPGH_DELISTED\"}\n"}
-{"adj": "all", "first": "TWLO", "http": 400, "error": "{\"message\":\"invalid symbol: TWLVU_DELISTED\"}\n"}
-{"adj": "all", "first": "UTHR", "http": 400, "error": "{\"message\":\"invalid symbol: V004167\"}\n"}
-{"adj": "all", "first": "VCR", "http": 400, "error": "{\"message\":\"invalid symbol: VEAC_DELISTED\"}\n"}
-{"adj": "all", "first": "VOSOU", "http": 400, "error": "{\"message\":\"invalid symbol: VRRM_DELISTED\"}\n"}
-{"adj": "all", "first": "VTWO", "http": 400, "error": "{\"message\":\"invalid symbol: W004759\"}\n"}
-{"adj": "all", "first": "XVPT", "http": 400, "error": "{\"message\":\"invalid symbol: Y11RGT027\"}\n"}
+{"adj": "raw", "dropped": "0029900E0", "http": 400}
+{"adj": "raw", "dropped": "003CVR016", "http": 400}
+{"adj": "raw", "dropped": "003RGT016", "http": 400}
+{"adj": "raw", "dropped": "003RGT114", "http": 400}
+{"adj": "raw", "dropped": "004CVR049", "http": 400}
+{"adj": "raw", "dropped": "004ESC018", "http": 400}
+{"adj": "raw", "dropped": "007975113", "http": 400}
+{"adj": "raw", "dropped": "007CVR038", "http": 400}
+{"adj": "raw", "dropped": "008CNT040", "http": 400}
+{"adj": "raw", "dropped": "008CVR011", "http": 400}
+{"adj": "raw", "dropped": "009CVR036", "http": 400}
+{"adj": "raw", "dropped": "009CVR044", "http": 400}
+{"adj": "raw", "dropped": "009RGT010", "http": 400}
+{"adj": "raw", "dropped": "013CVR022", "http": 400}
+{"adj": "raw", "dropped": "015CON019", "http": 400}
+{"adj": "raw", "dropped": "016CVR029", "http": 400}
+{"adj": "raw", "dropped": "021993365", "http": 400}
+{"adj": "raw", "dropped": "021CVR014", "http": 400}
+{"adj": "raw", "dropped": "025CNT015", "http": 400}
+{"adj": "raw", "dropped": "029CNT011", "http": 400}
+{"adj": "raw", "dropped": "029CNT029", "http": 400}
+{"adj": "raw", "dropped": "03211Q127", "http": 400}
+{"adj": "raw", "dropped": "032CVR011", "http": 400}
+{"adj": "raw", "dropped": "032CVR029", "http": 400}
+{"adj": "raw", "dropped": "034993139", "http": 400}
+{"adj": "raw", "dropped": "037CVR016", "http": 400}
+{"adj": "raw", "dropped": "038CVR015", "http": 400}
+{"adj": "raw", "dropped": "038CVR031", "http": 400}
+{"adj": "raw", "dropped": "039CVR014", "http": 400}
+{"adj": "raw", "dropped": "044991602", "http": 400}
+{"adj": "raw", "dropped": "044CNT012", "http": 400}
+{"adj": "raw", "dropped": "046CVR015", "http": 400}
+{"adj": "raw", "dropped": "049CVR012", "http": 400}
+{"adj": "raw", "dropped": "055CNT018", "http": 400}
+{"adj": "raw", "dropped": "067BAS012", "http": 400}
+{"adj": "raw", "dropped": "067RGT019", "http": 400}
+{"adj": "raw", "dropped": "072RGT012", "http": 400}
+{"adj": "raw", "dropped": "087CNT010", "http": 400}
+{"adj": "raw", "dropped": "09175M705", "http": 400}
+{"adj": "raw", "dropped": "09175M861", "http": 400}
+{"adj": "raw", "dropped": "09175M887", "http": 400}
+{"adj": "raw", "dropped": "092992072", "http": 400}
+{"adj": "raw", "dropped": "092BAS0A1", "http": 400}
+{"adj": "raw", "dropped": "092CVR018", "http": 400}
+{"adj": "raw", "dropped": "092ESC045", "http": 400}
+{"adj": "raw", "dropped": "092ONE085", "http": 400}
+{"adj": "raw", "dropped": "092RGT115", "http": 400}
+{"adj": "raw", "dropped": "092RGT117", "http": 400}
+{"adj": "raw", "dropped": "092RGT118", "http": 400}
+{"adj": "raw", "dropped": "096CVR030", "http": 400}
+{"adj": "raw", "dropped": "096CVR048", "http": 400}
+{"adj": "raw", "dropped": "096ESC017", "http": 400}
+{"adj": "raw", "dropped": "097ESC016", "http": 400}
+{"adj": "raw", "dropped": "097ESC024", "http": 400}
+{"adj": "raw", "dropped": "097ESC032", "http": 400}
+{"adj": "raw", "dropped": "097ESC040", "http": 400}
+{"adj": "raw", "dropped": "097ESC057", "http": 400}
+{"adj": "raw", "dropped": "097ESC065", "http": 400}
+{"adj": "raw", "dropped": "097ESC073", "http": 400}
+{"adj": "raw", "dropped": "107CNT016", "http": 400}
+{"adj": "raw", "dropped": "123456782", "http": 400}
+{"adj": "raw", "dropped": "12738K109", "http": 400}
+{"adj": "raw", "dropped": "127992311", "http": 400}
+{"adj": "raw", "dropped": "141CVR019", "http": 400}
+{"adj": "raw", "dropped": "152CVR015", "http": 400}
+{"adj": "raw", "dropped": "15942R133", "http": 400}
+{"adj": "raw", "dropped": "15942R141", "http": 400}
+{"adj": "raw", "dropped": "162CVR021", "http": 400}
+{"adj": "raw", "dropped": "168RGT017", "http": 400}
+{"adj": "raw", "dropped": "169ESC019", "http": 400}
+{"adj": "raw", "dropped": "172CVR011", "http": 400}
+{"adj": "raw", "dropped": "18506U302", "http": 400}
+{"adj": "raw", "dropped": "185CNT011", "http": 400}
+{"adj": "raw", "dropped": "192CNT012", "http": 400}
+{"adj": "raw", "dropped": "192CVR017", "http": 400}
+{"adj": "raw", "dropped": "192CVR025", "http": 400}
+{"adj": "raw", "dropped": "206CVR011", "http": 400}
+{"adj": "raw", "dropped": "207944117", "http": 400}
+{"adj": "raw", "dropped": "207RGT036", "http": 400}
+{"adj": "raw", "dropped": "219RGT065", "http": 400}
+{"adj": "raw", "dropped": "219RGT073", "http": 400}
+{"adj": "raw", "dropped": "22112H119", "http": 400}
+{"adj": "raw", "dropped": "231992017", "http": 400}
+{"adj": "raw", "dropped": "231RGT140", "http": 400}
+{"adj": "raw", "dropped": "23248B208", "http": 400}
+{"adj": "raw", "dropped": "232CSH031", "http": 400}
+{"adj": "raw", "dropped": "232CVR019", "http": 400}
+{"adj": "raw", "dropped": "232RGT019", "http": 400}
+{"adj": "raw", "dropped": "233ESC011", "http": 400}
+{"adj": "raw", "dropped": "243CVR016", "http": 400}
+{"adj": "raw", "dropped": "250ZER279", "http": 400}
+{"adj": "raw", "dropped": "254ESC015", "http": 400}
+{"adj": "raw", "dropped": "256992421", "http": 400}
+{"adj": "raw", "dropped": "256DIV014", "http": 400}
+{"adj": "raw", "dropped": "262CNT033", "http": 400}
+{"adj": "raw", "dropped": "266990670", "http": 400}
+{"adj": "raw", "dropped": "266CVR018", "http": 400}
+{"adj": "raw", "dropped": "26885b100", "http": 400}
+{"adj": "raw", "dropped": "268ESC050", "http": 400}
+{"adj": "raw", "dropped": "269ESC067", "http": 400}
+{"adj": "raw", "dropped": "269ESC083", "http": 400}
+{"adj": "raw", "dropped": "282CVR018", "http": 400}
+{"adj": "raw", "dropped": "286992540", "http": 400}
+{"adj": "raw", "dropped": "286CVR022", "http": 400}
+{"adj": "raw", "dropped": "292505104", "http": 400}
+{"adj": "raw", "dropped": "292CNT029", "http": 400}
+{"adj": "raw", "dropped": "292CNT037", "http": 400}
+{"adj": "raw", "dropped": "292RGT016", "http": 400}
+{"adj": "raw", "dropped": "292RGT024", "http": 400}
+{"adj": "raw", "dropped": "292RGT032", "http": 400}
+{"adj": "raw", "dropped": "292RGT040", "http": 400}
+{"adj": "raw", "dropped": "292STK019", "http": 400}
+{"adj": "raw", "dropped": "294ESC017", "http": 400}
+{"adj": "raw", "dropped": "294UNT019", "http": 400}
+{"adj": "raw", "dropped": "296CVR012", "http": 400}
+{"adj": "raw", "dropped": "296CVR020", "http": 400}
+{"adj": "raw", "dropped": "30151e814", "http": 400}
+{"adj": "raw", "dropped": "301ESC059", "http": 400}
+{"adj": "raw", "dropped": "301ESC067", "http": 400}
+{"adj": "raw", "dropped": "301ESC091", "http": 400}
+{"adj": "raw", "dropped": "301ESC0A8", "http": 400}
+{"adj": "raw", "dropped": "301ESC0C4", "http": 400}
+{"adj": "raw", "dropped": "301ESC0D2", "http": 400}
+{"adj": "raw", "dropped": "301ESC0F7", "http": 400}
+{"adj": "raw", "dropped": "301ESC0H3", "http": 400}
+{"adj": "raw", "dropped": "301ESC0I1", "http": 400}
+{"adj": "raw", "dropped": "303CVR013", "http": 400}
+{"adj": "raw", "dropped": "339CVR011", "http": 400}
+{"adj": "raw", "dropped": "339ESC014", "http": 400}
+{"adj": "raw", "dropped": "339ESC022", "http": 400}
+{"adj": "raw", "dropped": "339RGT029", "http": 400}
+{"adj": "raw", "dropped": "344CSH028", "http": 400}
+{"adj": "raw", "dropped": "358CVR025", "http": 400}
+{"adj": "raw", "dropped": "358RGT017", "http": 400}
+{"adj": "raw", "dropped": "359CNT011", "http": 400}
+{"adj": "raw", "dropped": "361CVR012", "http": 400}
+{"adj": "raw", "dropped": "368CVR015", "http": 400}
+{"adj": "raw", "dropped": "371CVR010", "http": 400}
+{"adj": "raw", "dropped": "382ESC010", "http": 400}
+{"adj": "raw", "dropped": "384CNT051", "http": 400}
+{"adj": "raw", "dropped": "384CNT069", "http": 400}
+{"adj": "raw", "dropped": "384CVR015", "http": 400}
+{"adj": "raw", "dropped": "399RGT018", "http": 400}
+{"adj": "raw", "dropped": "399RGT026", "http": 400}
+{"adj": "raw", "dropped": "42968f108", "http": 400}
+{"adj": "raw", "dropped": "429RGT053", "http": 400}
+{"adj": "raw", "dropped": "431CVR018", "http": 400}
+{"adj": "raw", "dropped": "436CVR021", "http": 400}
+{"adj": "raw", "dropped": "438CVR029", "http": 400}
+{"adj": "raw", "dropped": "449CVR018", "http": 400}
+{"adj": "raw", "dropped": "451CVR013", "http": 400}
+{"adj": "raw", "dropped": "451CVR021", "http": 400}
+{"adj": "raw", "dropped": "451CVR039", "http": 400}
+{"adj": "raw", "dropped": "452CVR012", "http": 400}
+{"adj": "raw", "dropped": "453NSP056", "http": 400}
+{"adj": "raw", "dropped": "457CVR017", "http": 400}
+{"adj": "raw", "dropped": "457CVR025", "http": 400}
+{"adj": "raw", "dropped": "457ESC044", "http": 400}
+{"adj": "raw", "dropped": "457ESC051", "http": 400}
+{"adj": "raw", "dropped": "457RGT025", "http": 400}
+{"adj": "raw", "dropped": "461ESC048", "http": 400}
+{"adj": "raw", "dropped": "464ESC037", "http": 400}
+{"adj": "raw", "dropped": "464ESC045", "http": 400}
+{"adj": "raw", "dropped": "464ESC052", "http": 400}
+{"adj": "raw", "dropped": "464ESC0D5", "http": 400}
+{"adj": "raw", "dropped": "464ESC0E3", "http": 400}
+{"adj": "raw", "dropped": "464ESC0F0", "http": 400}
+{"adj": "raw", "dropped": "464ESC0G8", "http": 400}
+{"adj": "raw", "dropped": "465CVR017", "http": 400}
+{"adj": "raw", "dropped": "466ESC0B7", "http": 400}
+{"adj": "raw", "dropped": "466ESC0C5", "http": 400}
+{"adj": "raw", "dropped": "47010C847", "http": 400}
+{"adj": "raw", "dropped": "470CNT015", "http": 400}
+{"adj": "raw", "dropped": "471CVR019", "http": 400}
+{"adj": "raw", "dropped": "471ESC020", "http": 400}
+{"adj": "raw", "dropped": "478ESC015", "http": 400}
+{"adj": "raw", "dropped": "478ESC031", "http": 400}
+{"adj": "raw", "dropped": "478ESC056", "http": 400}
+{"adj": "raw", "dropped": "478ESC080", "http": 400}
+{"adj": "raw", "dropped": "481CVR017", "http": 400}
+{"adj": "raw", "dropped": "482CNT011", "http": 400}
+{"adj": "raw", "dropped": "482CVR024", "http": 400}
+{"adj": "raw", "dropped": "492991690", "http": 400}
+{"adj": "raw", "dropped": "493CVR013", "http": 400}
+{"adj": "raw", "dropped": "494ESC015", "http": 400}
+{"adj": "raw", "dropped": "497CVR019", "http": 400}
+{"adj": "raw", "dropped": "497CVR027", "http": 400}
+{"adj": "raw", "dropped": "501CVR013", "http": 400}
+{"adj": "raw", "dropped": "501RGT013", "http": 400}
+{"adj": "raw", "dropped": "515CVR017", "http": 400}
+{"adj": "raw", "dropped": "521RGT027", "http": 400}
+{"adj": "raw", "dropped": "526991286", "http": 400}
+{"adj": "raw", "dropped": "5326esc96", "http": 400}
+{"adj": "raw", "dropped": "532CNT011", "http": 400}
+{"adj": "raw", "dropped": "532CNT029", "http": 400}
+{"adj": "raw", "dropped": "536ESC023", "http": 400}
+{"adj": "raw", "dropped": "549ESC028", "http": 400}
+{"adj": "raw", "dropped": "550CVR021", "http": 400}
+{"adj": "raw", "dropped": "559CVR022", "http": 400}
+{"adj": "raw", "dropped": "568990915", "http": 400}
+{"adj": "raw", "dropped": "570NON350", "http": 400}
+{"adj": "raw", "dropped": "590CVR015", "http": 400}
+{"adj": "raw", "dropped": "592CVR013", "http": 400}
+{"adj": "raw", "dropped": "604CVR027", "http": 400}
+{"adj": "raw", "dropped": "604CVR035", "http": 400}
+{"adj": "raw", "dropped": "609CVR022", "http": 400}
+{"adj": "raw", "dropped": "609CVR048", "http": 400}
+{"adj": "raw", "dropped": "611NSP014", "http": 400}
+{"adj": "raw", "dropped": "617990783", "http": 400}
+{"adj": "raw", "dropped": "617990809", "http": 400}
+{"adj": "raw", "dropped": "640CVR031", "http": 400}
+{"adj": "raw", "dropped": "641CVR030", "http": 400}
+{"adj": "raw", "dropped": "641ESC017", "http": 400}
+{"adj": "raw", "dropped": "67012E104", "http": 400}
+{"adj": "raw", "dropped": "67021W202", "http": 400}
+{"adj": "raw", "dropped": "67058h102", "http": 400}
+{"adj": "raw", "dropped": "67092M406", "http": 400}
+{"adj": "raw", "dropped": "67623C117", "http": 400}
+{"adj": "raw", "dropped": "682CVR055", "http": 400}
+{"adj": "raw", "dropped": "684CVR012", "http": 400}
+{"adj": "raw", "dropped": "685CVR011", "http": 400}
+{"adj": "raw", "dropped": "692CVR020", "http": 400}
+{"adj": "raw", "dropped": "693ESC030", "http": 400}
+{"adj": "raw", "dropped": "699CVR015", "http": 400}
+{"adj": "raw", "dropped": "699CVR031", "http": 400}
+{"adj": "raw", "dropped": "701081408", "http": 400}
+{"adj": "raw", "dropped": "702CVR028", "http": 400}
+{"adj": "raw", "dropped": "714RGT024", "http": 400}
+{"adj": "raw", "dropped": "715ESC018", "http": 400}
+{"adj": "raw", "dropped": "720CVR034", "http": 400}
+{"adj": "raw", "dropped": "723ESC018", "http": 400}
+{"adj": "raw", "dropped": "723ESC026", "http": 400}
+{"adj": "raw", "dropped": "723ESC034", "http": 400}
+{"adj": "raw", "dropped": "723ESC042", "http": 400}
+{"adj": "raw", "dropped": "723ESC059", "http": 400}
+{"adj": "raw", "dropped": "723ESC067", "http": 400}
+{"adj": "raw", "dropped": "737CVR019", "http": 400}
+{"adj": "raw", "dropped": "744CSH024", "http": 400}
+{"adj": "raw", "dropped": "745RGT035", "http": 400}
+{"adj": "raw", "dropped": "747CNT053", "http": 400}
+{"adj": "raw", "dropped": "747CVR033", "http": 400}
+{"adj": "raw", "dropped": "747ESC069", "http": 400}
+{"adj": "raw", "dropped": "747ESC077", "http": 400}
+{"adj": "raw", "dropped": "750CVR011", "http": 400}
+{"adj": "raw", "dropped": "750CVR029", "http": 400}
+{"adj": "raw", "dropped": "750RGT011", "http": 400}
+{"adj": "raw", "dropped": "759CVR012", "http": 400}
+{"adj": "raw", "dropped": "76010Y111", "http": 400}
+{"adj": "raw", "dropped": "76010Y129", "http": 400}
+{"adj": "raw", "dropped": "760CVR019", "http": 400}
+{"adj": "raw", "dropped": "761CVR042", "http": 400}
+{"adj": "raw", "dropped": "767CVR020", "http": 400}
+{"adj": "raw", "dropped": "768BAS071", "http": 400}
+{"adj": "raw", "dropped": "768RGT011", "http": 400}
+{"adj": "raw", "dropped": "768RGT045", "http": 400}
+{"adj": "raw", "dropped": "781RGT022", "http": 400}
+{"adj": "raw", "dropped": "785RGT111", "http": 400}
+{"adj": "raw", "dropped": "786CVR019", "http": 400}
+{"adj": "raw", "dropped": "804CVR017", "http": 400}
+{"adj": "raw", "dropped": "808CNT018", "http": 400}
+{"adj": "raw", "dropped": "810CVR019", "http": 400}
+{"adj": "raw", "dropped": "812CNT012", "http": 400}
+{"adj": "raw", "dropped": "816212112", "http": 400}
+{"adj": "raw", "dropped": "816CVR021", "http": 400}
+{"adj": "raw", "dropped": "817CVR038", "http": 400}
+{"adj": "raw", "dropped": "825CSH034", "http": 400}
+{"adj": "raw", "dropped": "825CVR012", "http": 400}
+{"adj": "raw", "dropped": "825MIX038", "http": 400}
+{"adj": "raw", "dropped": "825STK031", "http": 400}
+{"adj": "raw", "dropped": "829ESC029", "http": 400}
+{"adj": "raw", "dropped": "829ESC037", "http": 400}
+{"adj": "raw", "dropped": "829RGT026", "http": 400}
+{"adj": "raw", "dropped": "830CSH029", "http": 400}
+{"adj": "raw", "dropped": "830MIX023", "http": 400}
+{"adj": "raw", "dropped": "835CVR028", "http": 400}
+{"adj": "raw", "dropped": "847CVR016", "http": 400}
+{"adj": "raw", "dropped": "855919106", "http": 400}
+{"adj": "raw", "dropped": "858CVR038", "http": 400}
+{"adj": "raw", "dropped": "866CNT017", "http": 400}
+{"adj": "raw", "dropped": "866SUB038", "http": 400}
+{"adj": "raw", "dropped": "868CVR010", "http": 400}
+{"adj": "raw", "dropped": "870RGT016", "http": 400}
+{"adj": "raw", "dropped": "878CVR018", "http": 400}
+{"adj": "raw", "dropped": "87978U116", "http": 400}
+{"adj": "raw", "dropped": "883CVR045", "http": 400}
+{"adj": "raw", "dropped": "883CVR052", "http": 400}
+{"adj": "raw", "dropped": "886CSH022", "http": 400}
+{"adj": "raw", "dropped": "890CSH018", "http": 400}
+{"adj": "raw", "dropped": "890STK015", "http": 400}
+{"adj": "raw", "dropped": "893CVR019", "http": 400}
+{"adj": "raw", "dropped": "894CVR018", "http": 400}
+{"adj": "raw", "dropped": "900CVR010", "http": 400}
+{"adj": "raw", "dropped": "91914N301", "http": 400}
+{"adj": "raw", "dropped": "92556PCAL", "http": 400}
+{"adj": "raw", "dropped": "925CVR011", "http": 400}
+{"adj": "raw", "dropped": "926CVR010", "http": 400}
+{"adj": "raw", "dropped": "92859L102", "http": 400}
+{"adj": "raw", "dropped": "92859L110", "http": 400}
+{"adj": "raw", "dropped": "928CVR018", "http": 400}
+{"adj": "raw", "dropped": "929CNT012", "http": 400}
+{"adj": "raw", "dropped": "929CNT020", "http": 400}
+{"adj": "raw", "dropped": "929ESC010", "http": 400}
+{"adj": "raw", "dropped": "931CVR013", "http": 400}
+{"adj": "raw", "dropped": "968CSH023", "http": 400}
+{"adj": "raw", "dropped": "977ESC029", "http": 400}
+{"adj": "raw", "dropped": "984CVR019", "http": 400}
+{"adj": "raw", "dropped": "988CVR015", "http": 400}
+{"adj": "raw", "dropped": "989CVR022", "http": 400}
+{"adj": "raw", "dropped": "989WTS037", "http": 400}
+{"adj": "raw", "dropped": "ABCD_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "AET_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "AFSI_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "AHPAU_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "AHPA_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "ALZH_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "ANCB_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "ARII_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "B002455", "http": 400}
+{"adj": "raw", "dropped": "B009988_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "B042000", "http": 400}
+{"adj": "raw", "dropped": "B042019", "http": 400}
+{"adj": "raw", "dropped": "BRAC_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "BWMCU_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "C016626", "http": 400}
+{"adj": "raw", "dropped": "C032597", "http": 400}
+{"adj": "raw", "dropped": "CALL_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "CA_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "CCT_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "CIC_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "CNAC_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "COL_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "CORI_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "CTACU_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "D012219", "http": 400}
+{"adj": "raw", "dropped": "DDMXU_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "DOTA_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "DWCH_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "DYNC_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "E018385", "http": 400}
+{"adj": "raw", "dropped": "EDTX_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "EGN_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "F011876", "http": 400}
+{"adj": "raw", "dropped": "F017956", "http": 400}
+{"adj": "raw", "dropped": "F022618", "http": 400}
+{"adj": "raw", "dropped": "F023180", "http": 400}
+{"adj": "raw", "dropped": "F023181", "http": 400}
+{"adj": "raw", "dropped": "FSAC_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "FTVA_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "G05RGT025", "http": 400}
+{"adj": "raw", "dropped": "G2007L139", "http": 400}
+{"adj": "raw", "dropped": "G2007L147", "http": 400}
+{"adj": "raw", "dropped": "G2007L154", "http": 400}
+{"adj": "raw", "dropped": "G2071T109", "http": 400}
+{"adj": "raw", "dropped": "G29CVR019", "http": 400}
+{"adj": "raw", "dropped": "G57990478", "http": 400}
+{"adj": "raw", "dropped": "G59123425", "http": 400}
+{"adj": "raw", "dropped": "G63RGT024", "http": 400}
+{"adj": "raw", "dropped": "G7TZER014", "http": 400}
+{"adj": "raw", "dropped": "G8651P110", "http": 400}
+{"adj": "raw", "dropped": "G88CVR017", "http": 400}
+{"adj": "raw", "dropped": "GLF_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "GRSH_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "H011806", "http": 400}
+{"adj": "raw", "dropped": "H015802", "http": 400}
+{"adj": "raw", "dropped": "H024400", "http": 400}
+{"adj": "raw", "dropped": "H025983", "http": 400}
+{"adj": "raw", "dropped": "H037108", "http": 400}
+{"adj": "raw", "dropped": "H040527", "http": 400}
+{"adj": "raw", "dropped": "H33990013", "http": 400}
+{"adj": "raw", "dropped": "H57CVR013", "http": 400}
+{"adj": "raw", "dropped": "H57CVR021", "http": 400}
+{"adj": "raw", "dropped": "H5835A117", "http": 400}
+{"adj": "raw", "dropped": "HYAC_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "IBDH_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "IEMD_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "IEMV_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "IHYV_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "IMFC_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "INDU_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "J010799", "http": 400}
+{"adj": "raw", "dropped": "K002679", "http": 400}
+{"adj": "raw", "dropped": "K442505", "http": 400}
+{"adj": "raw", "dropped": "KERX_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "KMG_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "KS_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "KTWO_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "L0164E108", "http": 400}
+{"adj": "raw", "dropped": "LCAHU_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "LCA_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "LDF_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "LHO_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "LPNT_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "M26CNT069", "http": 400}
+{"adj": "raw", "dropped": "M26ZER070", "http": 400}
+{"adj": "raw", "dropped": "M53RGT011", "http": 400}
+{"adj": "raw", "dropped": "M97ZER066", "http": 400}
+{"adj": "raw", "dropped": "MITL_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "MZOR_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "N014776_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "N07990059", "http": 400}
+{"adj": "raw", "dropped": "N51CVR012", "http": 400}
+{"adj": "raw", "dropped": "N70ESC012", "http": 400}
+{"adj": "raw", "dropped": "NAP_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "NBD_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "NWY_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "OCLR_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "ONS_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "OPP-C", "http": 400}
+{"adj": "raw", "dropped": "ORIG_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "P027445", "http": 400}
+{"adj": "raw", "dropped": "PBSK_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "PKD_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "QXGG_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "R002986", "http": 400}
+{"adj": "raw", "dropped": "R004277", "http": 400}
+{"adj": "raw", "dropped": "REEM_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "S019582", "http": 400}
+{"adj": "raw", "dropped": "SEP_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "SODA_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "SONC_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "T017605", "http": 400}
+{"adj": "raw", "dropped": "T021735", "http": 400}
+{"adj": "raw", "dropped": "TPGH_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "TWLVU_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "V004167", "http": 400}
+{"adj": "raw", "dropped": "V005840", "http": 400}
+{"adj": "raw", "dropped": "V010203", "http": 400}
+{"adj": "raw", "dropped": "V010462", "http": 400}
+{"adj": "raw", "dropped": "VEAC_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "VRRM_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "W004759", "http": 400}
+{"adj": "raw", "dropped": "W009902_DELISTED", "http": 400}
+{"adj": "raw", "dropped": "Y11RGT027", "http": 400}
+{"adj": "all", "dropped": "0029900E0", "http": 400}
+{"adj": "all", "dropped": "003CVR016", "http": 400}
+{"adj": "all", "dropped": "003RGT016", "http": 400}
+{"adj": "all", "dropped": "003RGT114", "http": 400}
+{"adj": "all", "dropped": "004CVR049", "http": 400}
+{"adj": "all", "dropped": "004ESC018", "http": 400}
+{"adj": "all", "dropped": "007975113", "http": 400}
+{"adj": "all", "dropped": "007CVR038", "http": 400}
+{"adj": "all", "dropped": "008CNT040", "http": 400}
+{"adj": "all", "dropped": "008CVR011", "http": 400}
+{"adj": "all", "dropped": "009CVR036", "http": 400}
+{"adj": "all", "dropped": "009CVR044", "http": 400}
+{"adj": "all", "dropped": "009RGT010", "http": 400}
+{"adj": "all", "dropped": "013CVR022", "http": 400}
+{"adj": "all", "dropped": "015CON019", "http": 400}
+{"adj": "all", "dropped": "016CVR029", "http": 400}
+{"adj": "all", "dropped": "021993365", "http": 400}
+{"adj": "all", "dropped": "021CVR014", "http": 400}
+{"adj": "all", "dropped": "025CNT015", "http": 400}
+{"adj": "all", "dropped": "029CNT011", "http": 400}
+{"adj": "all", "dropped": "029CNT029", "http": 400}
+{"adj": "all", "dropped": "03211Q127", "http": 400}
+{"adj": "all", "dropped": "032CVR011", "http": 400}
+{"adj": "all", "dropped": "032CVR029", "http": 400}
+{"adj": "all", "dropped": "034993139", "http": 400}
+{"adj": "all", "dropped": "037CVR016", "http": 400}
+{"adj": "all", "dropped": "038CVR015", "http": 400}
+{"adj": "all", "dropped": "038CVR031", "http": 400}
+{"adj": "all", "dropped": "039CVR014", "http": 400}
+{"adj": "all", "dropped": "044991602", "http": 400}
+{"adj": "all", "dropped": "044CNT012", "http": 400}
+{"adj": "all", "dropped": "046CVR015", "http": 400}
+{"adj": "all", "dropped": "049CVR012", "http": 400}
+{"adj": "all", "dropped": "055CNT018", "http": 400}
+{"adj": "all", "dropped": "067BAS012", "http": 400}
+{"adj": "all", "dropped": "067RGT019", "http": 400}
+{"adj": "all", "dropped": "072RGT012", "http": 400}
+{"adj": "all", "dropped": "087CNT010", "http": 400}
+{"adj": "all", "dropped": "09175M705", "http": 400}
+{"adj": "all", "dropped": "09175M861", "http": 400}
+{"adj": "all", "dropped": "09175M887", "http": 400}
+{"adj": "all", "dropped": "092992072", "http": 400}
+{"adj": "all", "dropped": "092BAS0A1", "http": 400}
+{"adj": "all", "dropped": "092CVR018", "http": 400}
+{"adj": "all", "dropped": "092ESC045", "http": 400}
+{"adj": "all", "dropped": "092ONE085", "http": 400}
+{"adj": "all", "dropped": "092RGT115", "http": 400}
+{"adj": "all", "dropped": "092RGT117", "http": 400}
+{"adj": "all", "dropped": "092RGT118", "http": 400}
+{"adj": "all", "dropped": "096CVR030", "http": 400}
+{"adj": "all", "dropped": "096CVR048", "http": 400}
+{"adj": "all", "dropped": "096ESC017", "http": 400}
+{"adj": "all", "dropped": "097ESC016", "http": 400}
+{"adj": "all", "dropped": "097ESC024", "http": 400}
+{"adj": "all", "dropped": "097ESC032", "http": 400}
+{"adj": "all", "dropped": "097ESC040", "http": 400}
+{"adj": "all", "dropped": "097ESC057", "http": 400}
+{"adj": "all", "dropped": "097ESC065", "http": 400}
+{"adj": "all", "dropped": "097ESC073", "http": 400}
+{"adj": "all", "dropped": "107CNT016", "http": 400}
+{"adj": "all", "dropped": "123456782", "http": 400}
+{"adj": "all", "dropped": "12738K109", "http": 400}
+{"adj": "all", "dropped": "127992311", "http": 400}
+{"adj": "all", "dropped": "141CVR019", "http": 400}
+{"adj": "all", "dropped": "152CVR015", "http": 400}
+{"adj": "all", "dropped": "15942R133", "http": 400}
+{"adj": "all", "dropped": "15942R141", "http": 400}
+{"adj": "all", "dropped": "162CVR021", "http": 400}
+{"adj": "all", "dropped": "168RGT017", "http": 400}
+{"adj": "all", "dropped": "169ESC019", "http": 400}
+{"adj": "all", "dropped": "172CVR011", "http": 400}
+{"adj": "all", "dropped": "18506U302", "http": 400}
+{"adj": "all", "dropped": "185CNT011", "http": 400}
+{"adj": "all", "dropped": "192CNT012", "http": 400}
+{"adj": "all", "dropped": "192CVR017", "http": 400}
+{"adj": "all", "dropped": "192CVR025", "http": 400}
+{"adj": "all", "dropped": "206CVR011", "http": 400}
+{"adj": "all", "dropped": "207944117", "http": 400}
+{"adj": "all", "dropped": "207RGT036", "http": 400}
+{"adj": "all", "dropped": "219RGT065", "http": 400}
+{"adj": "all", "dropped": "219RGT073", "http": 400}
+{"adj": "all", "dropped": "22112H119", "http": 400}
+{"adj": "all", "dropped": "231992017", "http": 400}
+{"adj": "all", "dropped": "231RGT140", "http": 400}
+{"adj": "all", "dropped": "23248B208", "http": 400}
+{"adj": "all", "dropped": "232CSH031", "http": 400}
+{"adj": "all", "dropped": "232CVR019", "http": 400}
+{"adj": "all", "dropped": "232RGT019", "http": 400}
+{"adj": "all", "dropped": "233ESC011", "http": 400}
+{"adj": "all", "dropped": "243CVR016", "http": 400}
+{"adj": "all", "dropped": "250ZER279", "http": 400}
+{"adj": "all", "dropped": "254ESC015", "http": 400}
+{"adj": "all", "dropped": "256992421", "http": 400}
+{"adj": "all", "dropped": "256DIV014", "http": 400}
+{"adj": "all", "dropped": "262CNT033", "http": 400}
+{"adj": "all", "dropped": "266990670", "http": 400}
+{"adj": "all", "dropped": "266CVR018", "http": 400}
+{"adj": "all", "dropped": "26885b100", "http": 400}
+{"adj": "all", "dropped": "268ESC050", "http": 400}
+{"adj": "all", "dropped": "269ESC067", "http": 400}
+{"adj": "all", "dropped": "269ESC083", "http": 400}
+{"adj": "all", "dropped": "282CVR018", "http": 400}
+{"adj": "all", "dropped": "286992540", "http": 400}
+{"adj": "all", "dropped": "286CVR022", "http": 400}
+{"adj": "all", "dropped": "292505104", "http": 400}
+{"adj": "all", "dropped": "292CNT029", "http": 400}
+{"adj": "all", "dropped": "292CNT037", "http": 400}
+{"adj": "all", "dropped": "292RGT016", "http": 400}
+{"adj": "all", "dropped": "292RGT024", "http": 400}
+{"adj": "all", "dropped": "292RGT032", "http": 400}
+{"adj": "all", "dropped": "292RGT040", "http": 400}
+{"adj": "all", "dropped": "292STK019", "http": 400}
+{"adj": "all", "dropped": "294ESC017", "http": 400}
+{"adj": "all", "dropped": "294UNT019", "http": 400}
+{"adj": "all", "dropped": "296CVR012", "http": 400}
+{"adj": "all", "dropped": "296CVR020", "http": 400}
+{"adj": "all", "dropped": "30151e814", "http": 400}
+{"adj": "all", "dropped": "301ESC059", "http": 400}
+{"adj": "all", "dropped": "301ESC067", "http": 400}
+{"adj": "all", "dropped": "301ESC091", "http": 400}
+{"adj": "all", "dropped": "301ESC0A8", "http": 400}
+{"adj": "all", "dropped": "301ESC0C4", "http": 400}
+{"adj": "all", "dropped": "301ESC0D2", "http": 400}
+{"adj": "all", "dropped": "301ESC0F7", "http": 400}
+{"adj": "all", "dropped": "301ESC0H3", "http": 400}
+{"adj": "all", "dropped": "301ESC0I1", "http": 400}
+{"adj": "all", "dropped": "303CVR013", "http": 400}
+{"adj": "all", "dropped": "339CVR011", "http": 400}
+{"adj": "all", "dropped": "339ESC014", "http": 400}
+{"adj": "all", "dropped": "339ESC022", "http": 400}
+{"adj": "all", "dropped": "339RGT029", "http": 400}
+{"adj": "all", "dropped": "344CSH028", "http": 400}
+{"adj": "all", "dropped": "358CVR025", "http": 400}
+{"adj": "all", "dropped": "358RGT017", "http": 400}
+{"adj": "all", "dropped": "359CNT011", "http": 400}
+{"adj": "all", "dropped": "361CVR012", "http": 400}
+{"adj": "all", "dropped": "368CVR015", "http": 400}
+{"adj": "all", "dropped": "371CVR010", "http": 400}
+{"adj": "all", "dropped": "382ESC010", "http": 400}
+{"adj": "all", "dropped": "384CNT051", "http": 400}
+{"adj": "all", "dropped": "384CNT069", "http": 400}
+{"adj": "all", "dropped": "384CVR015", "http": 400}
+{"adj": "all", "dropped": "399RGT018", "http": 400}
+{"adj": "all", "dropped": "399RGT026", "http": 400}
+{"adj": "all", "dropped": "42968f108", "http": 400}
+{"adj": "all", "dropped": "429RGT053", "http": 400}
+{"adj": "all", "dropped": "431CVR018", "http": 400}
+{"adj": "all", "dropped": "436CVR021", "http": 400}
+{"adj": "all", "dropped": "438CVR029", "http": 400}
+{"adj": "all", "dropped": "449CVR018", "http": 400}
+{"adj": "all", "dropped": "451CVR013", "http": 400}
+{"adj": "all", "dropped": "451CVR021", "http": 400}
+{"adj": "all", "dropped": "451CVR039", "http": 400}
+{"adj": "all", "dropped": "452CVR012", "http": 400}
+{"adj": "all", "dropped": "453NSP056", "http": 400}
+{"adj": "all", "dropped": "457CVR017", "http": 400}
+{"adj": "all", "dropped": "457CVR025", "http": 400}
+{"adj": "all", "dropped": "457ESC044", "http": 400}
+{"adj": "all", "dropped": "457ESC051", "http": 400}
+{"adj": "all", "dropped": "457RGT025", "http": 400}
+{"adj": "all", "dropped": "461ESC048", "http": 400}
+{"adj": "all", "dropped": "464ESC037", "http": 400}
+{"adj": "all", "dropped": "464ESC045", "http": 400}
+{"adj": "all", "dropped": "464ESC052", "http": 400}
+{"adj": "all", "dropped": "464ESC0D5", "http": 400}
+{"adj": "all", "dropped": "464ESC0E3", "http": 400}
+{"adj": "all", "dropped": "464ESC0F0", "http": 400}
+{"adj": "all", "dropped": "464ESC0G8", "http": 400}
+{"adj": "all", "dropped": "465CVR017", "http": 400}
+{"adj": "all", "dropped": "466ESC0B7", "http": 400}
+{"adj": "all", "dropped": "466ESC0C5", "http": 400}
+{"adj": "all", "dropped": "47010C847", "http": 400}
+{"adj": "all", "dropped": "470CNT015", "http": 400}
+{"adj": "all", "dropped": "471CVR019", "http": 400}
+{"adj": "all", "dropped": "471ESC020", "http": 400}
+{"adj": "all", "dropped": "478ESC015", "http": 400}
+{"adj": "all", "dropped": "478ESC031", "http": 400}
+{"adj": "all", "dropped": "478ESC056", "http": 400}
+{"adj": "all", "dropped": "478ESC080", "http": 400}
+{"adj": "all", "dropped": "481CVR017", "http": 400}
+{"adj": "all", "dropped": "482CNT011", "http": 400}
+{"adj": "all", "dropped": "482CVR024", "http": 400}
+{"adj": "all", "dropped": "492991690", "http": 400}
+{"adj": "all", "dropped": "493CVR013", "http": 400}
+{"adj": "all", "dropped": "494ESC015", "http": 400}
+{"adj": "all", "dropped": "497CVR019", "http": 400}
+{"adj": "all", "dropped": "497CVR027", "http": 400}
+{"adj": "all", "dropped": "501CVR013", "http": 400}
+{"adj": "all", "dropped": "501RGT013", "http": 400}
+{"adj": "all", "dropped": "515CVR017", "http": 400}
+{"adj": "all", "dropped": "521RGT027", "http": 400}
+{"adj": "all", "dropped": "526991286", "http": 400}
+{"adj": "all", "dropped": "5326esc96", "http": 400}
+{"adj": "all", "dropped": "532CNT011", "http": 400}
+{"adj": "all", "dropped": "532CNT029", "http": 400}
+{"adj": "all", "dropped": "536ESC023", "http": 400}
+{"adj": "all", "dropped": "549ESC028", "http": 400}
+{"adj": "all", "dropped": "550CVR021", "http": 400}
+{"adj": "all", "dropped": "559CVR022", "http": 400}
+{"adj": "all", "dropped": "568990915", "http": 400}
+{"adj": "all", "dropped": "570NON350", "http": 400}
+{"adj": "all", "dropped": "590CVR015", "http": 400}
+{"adj": "all", "dropped": "592CVR013", "http": 400}
+{"adj": "all", "dropped": "604CVR027", "http": 400}
+{"adj": "all", "dropped": "604CVR035", "http": 400}
+{"adj": "all", "dropped": "609CVR022", "http": 400}
+{"adj": "all", "dropped": "609CVR048", "http": 400}
+{"adj": "all", "dropped": "611NSP014", "http": 400}
+{"adj": "all", "dropped": "617990783", "http": 400}
+{"adj": "all", "dropped": "617990809", "http": 400}
+{"adj": "all", "dropped": "640CVR031", "http": 400}
+{"adj": "all", "dropped": "641CVR030", "http": 400}
+{"adj": "all", "dropped": "641ESC017", "http": 400}
+{"adj": "all", "dropped": "67012E104", "http": 400}
+{"adj": "all", "dropped": "67021W202", "http": 400}
+{"adj": "all", "dropped": "67058h102", "http": 400}
+{"adj": "all", "dropped": "67092M406", "http": 400}
+{"adj": "all", "dropped": "67623C117", "http": 400}
+{"adj": "all", "dropped": "682CVR055", "http": 400}
+{"adj": "all", "dropped": "684CVR012", "http": 400}
+{"adj": "all", "dropped": "685CVR011", "http": 400}
+{"adj": "all", "dropped": "692CVR020", "http": 400}
+{"adj": "all", "dropped": "693ESC030", "http": 400}
+{"adj": "all", "dropped": "699CVR015", "http": 400}
+{"adj": "all", "dropped": "699CVR031", "http": 400}
+{"adj": "all", "dropped": "701081408", "http": 400}
+{"adj": "all", "dropped": "702CVR028", "http": 400}
+{"adj": "all", "dropped": "714RGT024", "http": 400}
+{"adj": "all", "dropped": "715ESC018", "http": 400}
+{"adj": "all", "dropped": "720CVR034", "http": 400}
+{"adj": "all", "dropped": "723ESC018", "http": 400}
+{"adj": "all", "dropped": "723ESC026", "http": 400}
+{"adj": "all", "dropped": "723ESC034", "http": 400}
+{"adj": "all", "dropped": "723ESC042", "http": 400}
+{"adj": "all", "dropped": "723ESC059", "http": 400}
+{"adj": "all", "dropped": "723ESC067", "http": 400}
+{"adj": "all", "dropped": "737CVR019", "http": 400}
+{"adj": "all", "dropped": "744CSH024", "http": 400}
+{"adj": "all", "dropped": "745RGT035", "http": 400}
+{"adj": "all", "dropped": "747CNT053", "http": 400}
+{"adj": "all", "dropped": "747CVR033", "http": 400}
+{"adj": "all", "dropped": "747ESC069", "http": 400}
+{"adj": "all", "dropped": "747ESC077", "http": 400}
+{"adj": "all", "dropped": "750CVR011", "http": 400}
+{"adj": "all", "dropped": "750CVR029", "http": 400}
+{"adj": "all", "dropped": "750RGT011", "http": 400}
+{"adj": "all", "dropped": "759CVR012", "http": 400}
+{"adj": "all", "dropped": "76010Y111", "http": 400}
+{"adj": "all", "dropped": "76010Y129", "http": 400}
+{"adj": "all", "dropped": "760CVR019", "http": 400}
+{"adj": "all", "dropped": "761CVR042", "http": 400}
+{"adj": "all", "dropped": "767CVR020", "http": 400}
+{"adj": "all", "dropped": "768BAS071", "http": 400}
+{"adj": "all", "dropped": "768RGT011", "http": 400}
+{"adj": "all", "dropped": "768RGT045", "http": 400}
+{"adj": "all", "dropped": "781RGT022", "http": 400}
+{"adj": "all", "dropped": "785RGT111", "http": 400}
+{"adj": "all", "dropped": "786CVR019", "http": 400}
+{"adj": "all", "dropped": "804CVR017", "http": 400}
+{"adj": "all", "dropped": "808CNT018", "http": 400}
+{"adj": "all", "dropped": "810CVR019", "http": 400}
+{"adj": "all", "dropped": "812CNT012", "http": 400}
+{"adj": "all", "dropped": "816212112", "http": 400}
+{"adj": "all", "dropped": "816CVR021", "http": 400}
+{"adj": "all", "dropped": "817CVR038", "http": 400}
+{"adj": "all", "dropped": "825CSH034", "http": 400}
+{"adj": "all", "dropped": "825CVR012", "http": 400}
+{"adj": "all", "dropped": "825MIX038", "http": 400}
+{"adj": "all", "dropped": "825STK031", "http": 400}
+{"adj": "all", "dropped": "829ESC029", "http": 400}
+{"adj": "all", "dropped": "829ESC037", "http": 400}
+{"adj": "all", "dropped": "829RGT026", "http": 400}
+{"adj": "all", "dropped": "830CSH029", "http": 400}
+{"adj": "all", "dropped": "830MIX023", "http": 400}
+{"adj": "all", "dropped": "835CVR028", "http": 400}
+{"adj": "all", "dropped": "847CVR016", "http": 400}
+{"adj": "all", "dropped": "855919106", "http": 400}
+{"adj": "all", "dropped": "858CVR038", "http": 400}
+{"adj": "all", "dropped": "866CNT017", "http": 400}
+{"adj": "all", "dropped": "866SUB038", "http": 400}
+{"adj": "all", "dropped": "868CVR010", "http": 400}
+{"adj": "all", "dropped": "870RGT016", "http": 400}
+{"adj": "all", "dropped": "878CVR018", "http": 400}
+{"adj": "all", "dropped": "87978U116", "http": 400}
+{"adj": "all", "dropped": "883CVR045", "http": 400}
+{"adj": "all", "dropped": "883CVR052", "http": 400}
+{"adj": "all", "dropped": "886CSH022", "http": 400}
+{"adj": "all", "dropped": "890CSH018", "http": 400}
+{"adj": "all", "dropped": "890STK015", "http": 400}
+{"adj": "all", "dropped": "893CVR019", "http": 400}
+{"adj": "all", "dropped": "894CVR018", "http": 400}
+{"adj": "all", "dropped": "900CVR010", "http": 400}
+{"adj": "all", "dropped": "91914N301", "http": 400}
+{"adj": "all", "dropped": "92556PCAL", "http": 400}
+{"adj": "all", "dropped": "925CVR011", "http": 400}
+{"adj": "all", "dropped": "926CVR010", "http": 400}
+{"adj": "all", "dropped": "92859L102", "http": 400}
+{"adj": "all", "dropped": "92859L110", "http": 400}
+{"adj": "all", "dropped": "928CVR018", "http": 400}
+{"adj": "all", "dropped": "929CNT012", "http": 400}
+{"adj": "all", "dropped": "929CNT020", "http": 400}
+{"adj": "all", "dropped": "929ESC010", "http": 400}
+{"adj": "all", "dropped": "931CVR013", "http": 400}
+{"adj": "all", "dropped": "968CSH023", "http": 400}
+{"adj": "all", "dropped": "977ESC029", "http": 400}
+{"adj": "all", "dropped": "984CVR019", "http": 400}
+{"adj": "all", "dropped": "988CVR015", "http": 400}
+{"adj": "all", "dropped": "989CVR022", "http": 400}
+{"adj": "all", "dropped": "989WTS037", "http": 400}
+{"adj": "all", "dropped": "ABCD_DELISTED", "http": 400}
+{"adj": "all", "dropped": "AET_DELISTED", "http": 400}
+{"adj": "all", "dropped": "AFSI_DELISTED", "http": 400}
+{"adj": "all", "dropped": "AHPAU_DELISTED", "http": 400}
+{"adj": "all", "dropped": "AHPA_DELISTED", "http": 400}
+{"adj": "all", "dropped": "ALZH_DELISTED", "http": 400}
+{"adj": "all", "dropped": "ANCB_DELISTED", "http": 400}
+{"adj": "all", "dropped": "ARII_DELISTED", "http": 400}
+{"adj": "all", "dropped": "B002455", "http": 400}
+{"adj": "all", "dropped": "B009988_DELISTED", "http": 400}
+{"adj": "all", "dropped": "B042000", "http": 400}
+{"adj": "all", "dropped": "B042019", "http": 400}
+{"adj": "all", "dropped": "BRAC_DELISTED", "http": 400}
+{"adj": "all", "dropped": "BWMCU_DELISTED", "http": 400}
+{"adj": "all", "dropped": "C016626", "http": 400}
+{"adj": "all", "dropped": "C032597", "http": 400}
+{"adj": "all", "dropped": "CALL_DELISTED", "http": 400}
+{"adj": "all", "dropped": "CA_DELISTED", "http": 400}
+{"adj": "all", "dropped": "CCT_DELISTED", "http": 400}
+{"adj": "all", "dropped": "CIC_DELISTED", "http": 400}
+{"adj": "all", "dropped": "CNAC_DELISTED", "http": 400}
+{"adj": "all", "dropped": "COL_DELISTED", "http": 400}
+{"adj": "all", "dropped": "CORI_DELISTED", "http": 400}
+{"adj": "all", "dropped": "CTACU_DELISTED", "http": 400}
+{"adj": "all", "dropped": "D012219", "http": 400}
+{"adj": "all", "dropped": "DDMXU_DELISTED", "http": 400}
+{"adj": "all", "dropped": "DOTA_DELISTED", "http": 400}
+{"adj": "all", "dropped": "DWCH_DELISTED", "http": 400}
+{"adj": "all", "dropped": "DYNC_DELISTED", "http": 400}
+{"adj": "all", "dropped": "E018385", "http": 400}
+{"adj": "all", "dropped": "EDTX_DELISTED", "http": 400}
+{"adj": "all", "dropped": "EGN_DELISTED", "http": 400}
+{"adj": "all", "dropped": "F011876", "http": 400}
+{"adj": "all", "dropped": "F017956", "http": 400}
+{"adj": "all", "dropped": "F022618", "http": 400}
+{"adj": "all", "dropped": "F023180", "http": 400}
+{"adj": "all", "dropped": "F023181", "http": 400}
+{"adj": "all", "dropped": "FSAC_DELISTED", "http": 400}
+{"adj": "all", "dropped": "FTVA_DELISTED", "http": 400}
+{"adj": "all", "dropped": "G05RGT025", "http": 400}
+{"adj": "all", "dropped": "G2007L139", "http": 400}
+{"adj": "all", "dropped": "G2007L147", "http": 400}
+{"adj": "all", "dropped": "G2007L154", "http": 400}
+{"adj": "all", "dropped": "G2071T109", "http": 400}
+{"adj": "all", "dropped": "G29CVR019", "http": 400}
+{"adj": "all", "dropped": "G57990478", "http": 400}
+{"adj": "all", "dropped": "G59123425", "http": 400}
+{"adj": "all", "dropped": "G63RGT024", "http": 400}
+{"adj": "all", "dropped": "G7TZER014", "http": 400}
+{"adj": "all", "dropped": "G8651P110", "http": 400}
+{"adj": "all", "dropped": "G88CVR017", "http": 400}
+{"adj": "all", "dropped": "GLF_DELISTED", "http": 400}
+{"adj": "all", "dropped": "GRSH_DELISTED", "http": 400}
+{"adj": "all", "dropped": "H011806", "http": 400}
+{"adj": "all", "dropped": "H015802", "http": 400}
+{"adj": "all", "dropped": "H024400", "http": 400}
+{"adj": "all", "dropped": "H025983", "http": 400}
+{"adj": "all", "dropped": "H037108", "http": 400}
+{"adj": "all", "dropped": "H040527", "http": 400}
+{"adj": "all", "dropped": "H33990013", "http": 400}
+{"adj": "all", "dropped": "H57CVR013", "http": 400}
+{"adj": "all", "dropped": "H57CVR021", "http": 400}
+{"adj": "all", "dropped": "H5835A117", "http": 400}
+{"adj": "all", "dropped": "HYAC_DELISTED", "http": 400}
+{"adj": "all", "dropped": "IBDH_DELISTED", "http": 400}
+{"adj": "all", "dropped": "IEMD_DELISTED", "http": 400}
+{"adj": "all", "dropped": "IEMV_DELISTED", "http": 400}
+{"adj": "all", "dropped": "IHYV_DELISTED", "http": 400}
+{"adj": "all", "dropped": "IMFC_DELISTED", "http": 400}
+{"adj": "all", "dropped": "INDU_DELISTED", "http": 400}
+{"adj": "all", "dropped": "J010799", "http": 400}
+{"adj": "all", "dropped": "K002679", "http": 400}
+{"adj": "all", "dropped": "K442505", "http": 400}
+{"adj": "all", "dropped": "KERX_DELISTED", "http": 400}
+{"adj": "all", "dropped": "KMG_DELISTED", "http": 400}
+{"adj": "all", "dropped": "KS_DELISTED", "http": 400}
+{"adj": "all", "dropped": "KTWO_DELISTED", "http": 400}
+{"adj": "all", "dropped": "L0164E108", "http": 400}
+{"adj": "all", "dropped": "LCAHU_DELISTED", "http": 400}
+{"adj": "all", "dropped": "LCA_DELISTED", "http": 400}
+{"adj": "all", "dropped": "LDF_DELISTED", "http": 400}
+{"adj": "all", "dropped": "LHO_DELISTED", "http": 400}
+{"adj": "all", "dropped": "LPNT_DELISTED", "http": 400}
+{"adj": "all", "dropped": "M26CNT069", "http": 400}
+{"adj": "all", "dropped": "M26ZER070", "http": 400}
+{"adj": "all", "dropped": "M53RGT011", "http": 400}
+{"adj": "all", "dropped": "M97ZER066", "http": 400}
+{"adj": "all", "dropped": "MITL_DELISTED", "http": 400}
+{"adj": "all", "dropped": "MZOR_DELISTED", "http": 400}
+{"adj": "all", "dropped": "N014776_DELISTED", "http": 400}
+{"adj": "all", "dropped": "N07990059", "http": 400}
+{"adj": "all", "dropped": "N51CVR012", "http": 400}
+{"adj": "all", "dropped": "N70ESC012", "http": 400}
+{"adj": "all", "dropped": "NAP_DELISTED", "http": 400}
+{"adj": "all", "dropped": "NBD_DELISTED", "http": 400}
+{"adj": "all", "dropped": "NWY_DELISTED", "http": 400}
+{"adj": "all", "dropped": "OCLR_DELISTED", "http": 400}
+{"adj": "all", "dropped": "ONS_DELISTED", "http": 400}
+{"adj": "all", "dropped": "OPP-C", "http": 400}
+{"adj": "all", "dropped": "ORIG_DELISTED", "http": 400}
+{"adj": "all", "dropped": "P027445", "http": 400}
+{"adj": "all", "dropped": "PBSK_DELISTED", "http": 400}
+{"adj": "all", "dropped": "PKD_DELISTED", "http": 400}
+{"adj": "all", "dropped": "QXGG_DELISTED", "http": 400}
+{"adj": "all", "dropped": "R002986", "http": 400}
+{"adj": "all", "dropped": "R004277", "http": 400}
+{"adj": "all", "dropped": "REEM_DELISTED", "http": 400}
+{"adj": "all", "dropped": "S019582", "http": 400}
+{"adj": "all", "dropped": "SEP_DELISTED", "http": 400}
+{"adj": "all", "dropped": "SODA_DELISTED", "http": 400}
+{"adj": "all", "dropped": "SONC_DELISTED", "http": 400}
+{"adj": "all", "dropped": "T017605", "http": 400}
+{"adj": "all", "dropped": "T021735", "http": 400}
+{"adj": "all", "dropped": "TPGH_DELISTED", "http": 400}
+{"adj": "all", "dropped": "TWLVU_DELISTED", "http": 400}
+{"adj": "all", "dropped": "V004167", "http": 400}
+{"adj": "all", "dropped": "V005840", "http": 400}
+{"adj": "all", "dropped": "V010203", "http": 400}
+{"adj": "all", "dropped": "V010462", "http": 400}
+{"adj": "all", "dropped": "VEAC_DELISTED", "http": 400}
+{"adj": "all", "dropped": "VRRM_DELISTED", "http": 400}
+{"adj": "all", "dropped": "W004759", "http": 400}
+{"adj": "all", "dropped": "W009902_DELISTED", "http": 400}
+{"adj": "all", "dropped": "Y11RGT027", "http": 400}
