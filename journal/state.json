@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "done": false,
+  "done": true,
   "variants": {
     "claude_bias": {},
     "meta_follow2": {},
@@ -18,9 +18,10 @@
         "entry_price": 1.78,
         "peak": 1.78,
         "qty": 2,
-        "last": 0.63,
-        "last_time": "2026-11-30T15:16:44-05:00"
-      }
+        "last": 0.66,
+        "last_time": "2026-11-30T15:45:03-05:00"
+      },
+      "hold": true
     },
     "catalyst_intraday": {},
     "catalyst_intraday_hero": {},
@@ -29,16 +30,7 @@
     "stock_open_drive": {
       "attempts": 1,
       "entered": true,
-      "shadow": {
-        "contract": "NVDA261130C00150000",
-        "direction": "call",
-        "entry_time": "2026-11-30T10:01:22-05:00",
-        "entry_price": 0.98,
-        "peak": 2.44,
-        "qty": 1,
-        "last": 0.84,
-        "last_time": "2026-11-30T15:16:44-05:00"
-      }
+      "closed": true
     }
   },
   "generation": 1,

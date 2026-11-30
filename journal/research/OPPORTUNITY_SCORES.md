@@ -1,36 +1,36 @@
 # Opportunity scores
 
-273 rows, 221 ideas after dropping later mentions of the same stock and direction on the same day, 2026-10-29 to 2026-11-27 (19 sessions). Moves are the stock from the listed time to the close, signed the idea's way. `right` = closed the right side of the entry; `paid` = moved at least +1% the idea's way, about what a same-day 0.35-delta option needs (OPENGATE.md); `avg vs SPY` = the move minus what SPY did over the same minutes, signed the same way, so a put on a day everything fell gets no credit for the tape; `beat SPY` = share with that number above zero. A type earns attention at 20 ideas with `paid` and `avg vs SPY` both above the all-ideas line, and without its best idea. Rebuilt by `python -m zoh.research.opportunities`.
+275 rows, 223 ideas after dropping later mentions of the same stock and direction on the same day, 2026-10-29 to 2026-11-30 (20 sessions). Moves are the stock from the listed time to the close, signed the idea's way. `right` = closed the right side of the entry; `paid` = moved at least +1% the idea's way, about what a same-day 0.35-delta option needs (OPENGATE.md); `avg vs SPY` = the move minus what SPY did over the same minutes, signed the same way, so a put on a day everything fell gets no credit for the tape; `beat SPY` = share with that number above zero. A type earns attention at 20 ideas with `paid` and `avg vs SPY` both above the all-ideas line, and without its best idea. Rebuilt by `python -m zoh.research.opportunities`.
 
 ## All ideas
 
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
-| all ideas | 221 | 51% | 25% | -0.03% | -0.06% | +0.04% | 49% |
+| all ideas | 223 | 51% | 25% | -0.02% | -0.06% | +0.04% | 49% |
 
 ## By source
 
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
-| premarket | 104 | 52% | 30% | +0.04% | -0.03% | +0.13% | 53% |
+| premarket | 105 | 52% | 30% | +0.05% | -0.02% | +0.13% | 53% |
 | intraday | 97 | 47% | 20% | -0.11% | -0.19% | -0.07% | 42% |
-| sniper | 14 | 57% | 36% | +0.07% | -0.20% | +0.26% | 64% |
+| sniper | 15 | 60% | 33% | +0.10% | -0.15% | +0.24% | 67% |
 | review | 6 | 67% | 17% | -0.15% | -0.40% | -0.21% | 50% |
 
 ## By direction
 
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
-| call | 128 | 47% | 23% | -0.27% | -0.33% | +0.05% | 48% |
+| call | 130 | 48% | 23% | -0.25% | -0.31% | +0.05% | 49% |
 | put | 93 | 56% | 28% | +0.31% | +0.22% | +0.04% | 49% |
 
 ## By action (picked or only listed)
 
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
-| none | 195 | 50% | 26% | -0.01% | -0.05% | +0.04% | 47% |
+| none | 196 | 51% | 26% | -0.00% | -0.05% | +0.04% | 47% |
 | real | 13 | 54% | 23% | -0.22% | -0.44% | +0.12% | 62% |
-| shadow | 12 | 50% | 17% | -0.13% | -0.46% | -0.09% | 58% |
+| shadow | 13 | 54% | 15% | -0.08% | -0.37% | -0.08% | 62% |
 | bot | 1 | 100% | 0% | +0.10% | - | +0.76% | 100% |
 
 ## By conviction (what I thought when I listed it; stated since 2026-11-13)
@@ -39,8 +39,8 @@
 |---|---|---|---|---|---|---|---|
 | not stated | 150 | 52% | 26% | +0.04% | -0.01% | +0.04% | 47% |
 | no | 27 | 52% | 30% | -0.07% | -0.31% | +0.03% | 52% |
-| yes | 25 | 52% | 20% | -0.18% | -0.33% | +0.02% | 60% |
-| maybe | 19 | 37% | 21% | -0.33% | -0.80% | +0.13% | 47% |
+| yes | 26 | 54% | 19% | -0.15% | -0.29% | +0.02% | 62% |
+| maybe | 20 | 40% | 20% | -0.27% | -0.71% | +0.14% | 50% |
 
 ## By distance from the day's best price when listed (since 2026-11-17)
 
@@ -48,8 +48,8 @@ How far the stock was from its session high (a call) or low (a put) before the l
 
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
-| at the day's extreme (under 0.25%) | 55 | 44% | 13% | -0.45% | -0.54% | -0.52% | 38% |
-| 0.25% to 1% from it | 90 | 59% | 34% | +0.50% | +0.41% | +0.49% | 57% |
+| at the day's extreme (under 0.25%) | 56 | 45% | 12% | -0.43% | -0.52% | -0.51% | 39% |
+| 0.25% to 1% from it | 91 | 59% | 34% | +0.50% | +0.42% | +0.49% | 57% |
 | 1% or more from it | 76 | 46% | 24% | -0.35% | -0.45% | -0.08% | 47% |
 
 ## After the market (since 2026-11-18, all rows)
@@ -58,17 +58,17 @@ The move with beta times SPY's move over the same minutes taken out (60-day beta
 
 | group | ideas | positive after the market | avg after the market | w/o best | avg raw move |
 |---|---|---|---|---|---|
-| all ideas | 221 | 48% | -0.01% | -0.04% | -0.03% |
-| picked (sniper or intraday pick) | 25 | 68% | +0.48% | +0.35% | -0.18% |
-| listed, not picked | 196 | 46% | -0.07% | -0.10% | -0.01% |
-| call | 128 | 49% | +0.22% | +0.17% | -0.27% |
+| all ideas | 223 | 48% | -0.01% | -0.04% | -0.02% |
+| picked (sniper or intraday pick) | 26 | 69% | +0.46% | +0.34% | -0.15% |
+| listed, not picked | 197 | 46% | -0.07% | -0.10% | -0.00% |
+| call | 130 | 49% | +0.22% | +0.17% | -0.25% |
 | put | 93 | 47% | -0.32% | -0.39% | +0.31% |
 | conviction no | 27 | 52% | +0.55% | +0.34% | -0.07% |
-| conviction yes | 25 | 68% | +0.48% | +0.35% | -0.18% |
-| conviction maybe | 19 | 26% | -0.12% | -0.40% | -0.33% |
+| conviction yes | 26 | 69% | +0.46% | +0.34% | -0.15% |
+| conviction maybe | 20 | 25% | -0.12% | -0.38% | -0.27% |
 | company_news | 57 | 54% | +0.17% | +0.06% | -0.42% |
 | sector_move | 23 | 26% | -0.45% | -0.58% | -0.51% |
-| analyst | 21 | 62% | +0.59% | +0.48% | +0.86% |
+| analyst | 22 | 59% | +0.56% | +0.45% | +0.86% |
 | sector_intraday | 21 | 38% | -0.44% | -0.55% | +0.72% |
 | relative_weakness | 17 | 53% | +0.11% | -0.26% | -0.14% |
 | peer_readthrough | 11 | 64% | +0.63% | +0.21% | +1.36% |
@@ -81,6 +81,7 @@ The move with beta times SPY's move over the same minutes taken out (60-day beta
 | relative_strength | 6 | 50% | +0.31% | -0.14% | +0.80% |
 | ma_acquirer | 3 | 100% | +1.34% | +0.60% | +2.47% |
 | news_heating | 3 | 0% | -0.96% | -1.42% | -0.64% |
+| sniper | 3 | 100% | +0.28% | +0.11% | +0.27% |
 
 ## The 13:16 would-be picks (the comeback bar)
 
@@ -96,7 +97,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 |---|---|---|---|---|---|---|---|
 | company_news | 57 | 53% | 28% | -0.42% | -0.56% | -0.15% | 53% |
 | sector_move | 23 | 43% | 9% | -0.51% | -0.61% | -0.19% | 26% |
-| analyst | 21 | 62% | 33% | +0.86% | +0.53% | +0.83% | 67% |
+| analyst | 22 | 64% | 32% | +0.86% | +0.55% | +0.81% | 68% |
 | sector_intraday | 21 | 57% | 33% | +0.72% | +0.35% | +0.27% | 52% |
 | relative_weakness | 17 | 41% | 18% | -0.14% | -0.53% | -0.14% | 41% |
 | peer_readthrough | 11 | 45% | 45% | +1.36% | +0.75% | +1.09% | 64% |
@@ -109,23 +110,23 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 | relative_strength | 6 | 83% | 50% | +0.80% | +0.62% | +0.40% | 50% |
 | ma_acquirer | 3 | 67% | 33% | +2.47% | +0.29% | +2.17% | 67% |
 | news_heating | 3 | 0% | 0% | -0.64% | -0.92% | +0.08% | 67% |
-| other types (fewer than 3 ideas each) | 11 | 27% | 18% | -0.64% | -0.96% | -0.54% | 45% |
+| sniper | 3 | 67% | 0% | +0.27% | -0.07% | -0.75% | 67% |
+| other types (fewer than 3 ideas each) | 9 | 22% | 22% | -0.81% | -1.23% | -0.42% | 44% |
 
 ## By type, last 10 sessions
 
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
-| company_news | 31 | 52% | 29% | -0.51% | -0.77% | -0.22% | 55% |
-| analyst | 13 | 46% | 31% | +0.41% | +0.13% | +0.66% | 62% |
+| company_news | 23 | 43% | 26% | -1.03% | -1.28% | -0.64% | 48% |
 | sector_intraday | 12 | 50% | 25% | +0.53% | -0.16% | +0.06% | 42% |
-| relative_weakness | 11 | 45% | 18% | +0.19% | -0.39% | +0.10% | 36% |
-| sector_move | 8 | 50% | 0% | -0.72% | -0.87% | -0.62% | 12% |
-| sympathy | 8 | 62% | 25% | -0.54% | -0.95% | -0.14% | 50% |
-| peer_readthrough | 3 | 33% | 33% | -0.03% | -1.56% | +0.16% | 67% |
-| sell_the_news | 3 | 33% | 0% | -3.86% | -6.17% | -3.52% | 33% |
+| analyst | 11 | 36% | 18% | +0.10% | -0.24% | +0.45% | 64% |
+| relative_weakness | 10 | 40% | 10% | +0.11% | -0.55% | -0.05% | 30% |
+| sector_move | 5 | 40% | 0% | -0.98% | -1.29% | -0.79% | 20% |
+| sympathy | 4 | 50% | 0% | -1.87% | -2.63% | -0.77% | 50% |
 | gapdown_rebound | 3 | 0% | 0% | -1.29% | -1.71% | -0.99% | 0% |
 | relative_strength | 3 | 100% | 100% | +1.51% | +1.40% | +1.57% | 100% |
-| other types (fewer than 3 ideas each) | 4 | 75% | 0% | +0.54% | +0.40% | -0.31% | 50% |
+| sniper | 3 | 67% | 0% | +0.27% | -0.07% | -0.75% | 67% |
+| other types (fewer than 3 ideas each) | 5 | 60% | 20% | -1.31% | -2.40% | -1.24% | 60% |
 
 ## Why the wrong ones were wrong
 
