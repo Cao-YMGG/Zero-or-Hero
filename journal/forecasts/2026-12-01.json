@@ -1,0 +1,173 @@
+{
+ "target_date": "2026-12-01",
+ "written": "2026-11-30T16:58:00-05:00",
+ "by": "long-session",
+ "note": "Next-trading-day forecast for Tuesday 12-01, by opening gap (if_gap): only the bucket that happens is scored, the others are void. The morning reads the bucket and revises only for news. The December month forecast (month_2026-12-31.json) was written on 11-26, before its window, and stands; the week to 12-04 (week_2026-12-04.json) too.",
+ "environment": {
+  "as_of": "2026-11-30 close (journal/environment/2026-11-30.json)",
+  "label": "SPY 732.92 closed back above its 200-day average (+0.2%) for the first time since the pullback began, -4.7% on the month; realized volatility 31% (20 days) against 15% over a year, 10 of the last 20 sessions moved 1% or more; AI names still move together (0.86 against 0.57 before); 46% of large caps above their 20-day average. Lines crossed today: SPY above its 200-day; defensives no longer ahead of tech over the week.",
+  "near": "22 days in 7 episodes since 2004 sat this close to today: six sessions later SPY was up on 44% of them, 24 sessions later on 33%. Seven episodes: context only."
+ },
+ "movement": {
+  "seen": "Today the month's order turned for a session: staples -1.5%, WMT -2.2%, HD -1.9%, health -0.7%, financials -0.6% from the open, while disk and optical +3% to +4% (STX, WDC, CIEN, LITE), GOOGL +6.0% and NVDA +3.6% after a -2.1% gap. SPY itself moved +0.15% open to close. Third session of four that the chips lead.",
+  "turn_if": "By the 12-04 close (as written 11-26): SMH above its 11-25 low 393.88 (now 449.22) and above its 10-day average, XLP and XLV lagging SPY over the week. Two of three hold tonight; the week's file scores them.",
+  "watch": "Tuesday: ISM manufacturing and JOLTS at 10:00 (ISM 55.0 expected, 55.5 prior; prices paid 75.2 prior), S&P Global PMI 09:45, Bowman before the House, Huang's closed-door House interview; MRVL and CRDO report after the close. Thursday Huang before the Senate Banking Committee; Friday the November jobs report (90k expected). FedWatch prices a hike on 12-09 (about 99%, Benzinga, not checked)."
+ },
+ "forecast": {
+  "expected_gap": "Unknown: Asia's third rebound day is in today's price; the ISM comes after the open. Hence the buckets.",
+  "by_gap": "SPY close above its open, 2004-2026 daily bars with 20-day volatility of 22% or more the evening before (786 days), against two narrower draws (SPY within 3% of its 200-day, 192 days; one-month return negative, 505 days). Gap under -1%: 44%, 58% (19), 47% -> 0.47. Gap -1% to -0.3%: 52%, 41% (44), 55% -> 0.50. Within 0.3%: 51%, 56% (55), 50% -> 0.52. +0.3% to +1%: 52%, 55% (51), 53% -> 0.53. +1% or more: 62%, 48% (23), 64% -> 0.57. The draws move each bucket 5-15 points; none carries a call (pre-market step 3). Tuesdays alone (158 days) read lower in every bucket, but weekday splits are noise and are not used.",
+  "size": "Open to close under 1%, the same days by gap: 36%, 61%, 71%, 61%, 47%; near the 200-day 32%, 75%, 69%, 67%, 78%. Shaded down a few points for the 10:00 ISM and JOLTS: 0.33, 0.56, 0.64, 0.56, 0.43.",
+  "level": "Close above today's 732.92: 0.52.",
+  "range": "80% range for Tuesday's close 715-751: one day at 31% volatility is about 1.95%, times 1.28 either side.",
+  "wrong_if": "A one-sided morning: an ISM print far from 55 with yields moving 10bp or more before the open is not possible (it comes at 10:00), so the morning revision can only use the night's news and futures; a gap past 1% either way with Asia and futures one-sided sends a revision before 09:30."
+ },
+ "overnight": "Nothing directional is held tonight. The only open position is the hero sniper shadow (GS 870 call, 12-04), a paper sample. The environment gives no one-sided reading: above the 200-day by 0.2% with the month still down and volatility twice its average.",
+ "scoring": "At the 12-01 evening round: the bucket that happened, the level and the range; the rest void.",
+ "zh": "周二（12-01）：标普今天收回到 200 日均线上方（只高 0.2%），一个月还跌 4.7%，波动仍是平时的两倍。按开盘跳空分档：低开超过 1% 收在开盘价上方 0.47；低开 0.3%-1% 0.50；平开 0.52；高开 0.3%-1% 0.53；高开超过 1% 0.57。开到收在 1% 以内：大幅低开 0.33、平开 0.64、大幅高开 0.43（10:00 有制造业 ISM 和职位空缺数据）。收在今天 732.92 上方 0.52；收盘 80% 区间 715-751。都接近一半一半，不下注，不留方向单过夜。",
+ "claims": [
+  {
+   "id": "oc_up_gap_dn_big",
+   "horizon": "day",
+   "p": 0.47,
+   "kind": "close_above_open",
+   "date": "2026-12-01",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_dn",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "close_above_open",
+   "date": "2026-12-01",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_flat",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "close_above_open",
+   "date": "2026-12-01",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-01",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up_big",
+   "horizon": "day",
+   "p": 0.57,
+   "kind": "close_above_open",
+   "date": "2026-12-01",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn_big",
+   "horizon": "day",
+   "p": 0.33,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-01",
+   "pct": 1.0,
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn",
+   "horizon": "day",
+   "p": 0.56,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-01",
+   "pct": 1.0,
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "quiet_gap_flat",
+   "horizon": "day",
+   "p": 0.64,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-01",
+   "pct": 1.0,
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "quiet_gap_up",
+   "horizon": "day",
+   "p": 0.56,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-01",
+   "pct": 1.0,
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "quiet_gap_up_big",
+   "horizon": "day",
+   "p": 0.43,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-01",
+   "pct": 1.0,
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "above_prev",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "close_above",
+   "date": "2026-12-01",
+   "level": 732.92,
+   "written": "2026-11-30T16:58:00-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "day",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-01",
+   "low": 715.0,
+   "high": 751.0,
+   "written": "2026-11-30T16:58:00-05:00"
+  }
+ ]
+}
