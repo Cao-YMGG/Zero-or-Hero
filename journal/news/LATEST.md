@@ -1,9 +1,10 @@
-# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 11:02 ET)
+# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 11:32 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 11-30 11:02 | LLY | rating | UBS Adjusts Eli Lilly Price Target to $1,720 |
 | 11-30 09:31 | TSLA | target up | CLSA Raises Tesla Price Target to $520 |
 | 11-30 08:03 | TXN | upgrade | Texas Instruments Receives Price Target Upgrade |
 | 11-30 08:02 | MS | downgrade | Morgan Stanley Downgrades Progressive to Underweight |
@@ -19,6 +20,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 11-29 09:01 | JNJ | upgrade | Erste Group Upgrades Johnson & Johnson to Buy Rating |
 | 11-28 21:01 | VST | rating | TD Cowen Maintains Buy Rating on Vistra Corp. and Adjusts Price Target |
 | 11-27 19:01 | CRM | rating | J.P. Morgan Maintains Buy Rating on Salesforce |
+| 11-30 11:31 | ARM |  | Arm Holdings plc to Invest in Nuvacore and Establish CPU Technology Partnership |
+| 11-30 11:31 | ASML |  | ASML Reports Transactions Under Share Buyback Program |
+| 11-30 11:02 | LLY |  | Eli Lilly Successfully Challenges SkinnyRx Advertising Claims |
+| 11-30 11:02 | CVX |  | Chevron Commences Drilling Exploration Well Offshore Namibia |
 | 11-30 11:01 | AAPL |  | Apple Partners with Global News Publishers for Siri AI |
 | 11-30 11:01 | AAPL |  | Apple Launches New (RED) Collection for World AIDS Day |
 | 11-30 11:01 | JPM |  | JPMorgan Chase Files Notification of Major Holdings in Bodycote Plc |

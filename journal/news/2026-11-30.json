@@ -1,7 +1,57 @@
 {
- "as_of": "2026-11-30T11:02-05:00",
+ "as_of": "2026-11-30T11:32-05:00",
  "since": "2026-11-27T16:00-05:00",
  "headlines": [
+  {
+   "time": "11-30 11:31",
+   "symbols": [
+    "ARM"
+   ],
+   "rating": "",
+   "headline": "Arm Holdings plc to Invest in Nuvacore and Establish CPU Technology Partnership",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006155162/arm-plans-to-join-more-than-200-million-nuvacore-funding"
+  },
+  {
+   "time": "11-30 11:31",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "ASML Reports Transactions Under Share Buyback Program",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411858/0/en/asml-reports-transactions-under-its-current-share-buyback-program.html"
+  },
+  {
+   "time": "11-30 11:02",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "rating",
+   "headline": "UBS Adjusts Eli Lilly Price Target to $1,720",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-eli-lilly-price-target-to-1-720-from-1-625-maintains-buy-rating-ce7851dede8bf421"
+  },
+  {
+   "time": "11-30 11:02",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly Successfully Challenges SkinnyRx Advertising Claims",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412099/0/en/in-national-advertising-division-challenge-skinnyrx-voluntarily-discontinues-claims-for-compounded-tirzepatide.html"
+  },
+  {
+   "time": "11-30 11:02",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron Commences Drilling Exploration Well Offshore Namibia",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/chevron-commences-drilling-exploration-well-offshore-namibia-ce7851dede88f32d"
+  },
   {
    "time": "11-30 11:01",
    "symbols": [
