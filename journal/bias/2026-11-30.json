@@ -1,0 +1,93 @@
+{
+ "date": "2026-11-30",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.53,
+ "summary": "No SPY bet: a +0.31% gap at 08:30 on a Korean chip rally and a memory rebound, with Nvidia's CEO before Congress on Tuesday and Thursday; the gap sits on the line between Friday's flat bucket (0.52) and the +0.3% to +1% bucket (0.54), so 0.53; nothing this morning moves it.",
+ "reasons": [
+  "Pre-market (Webull, 08:30 ET): SPY 730.56 (+0.31% from Friday's 728.32), QQQ +0.57%, SMH +1.45%, IGV +0.58%, IWM +0.19%; XLP -0.29%, XLV -0.17%, XLF -0.17%, XLE +0.92%; TLT +0.33%, USO +1.84%, UUP +0.37%, GLD -0.45%, VIXY -1.35%. Stocks: MU +4.2%, SNDK +6.6%, STX +7.9%, WDC +6.3%, LITE +3.9%, AVGO +2.1%, AMD +2.5%, TSLA +3.6%, GOOGL +1.5%, AMZN +1.3%, META +0.8%, NVDA -2.3%, MSFT +0.0%, AAPL -0.2%, GS +1.6%, WMT -0.2%.",
+  "Why: Korea's KOSPI +5.05% on a larger market-stabilization fund (SK Hynix +8.9% after a buyback, Samsung +4.5%); SanDisk raised its long-term targets on Sunday (SNDK +8% on top of Friday's +16%); Morgan Stanley added AVGO, STX and GEV to its high-conviction list and removed WMT (Benzinga). Overnight S&P futures were +0.8% and Nasdaq 100 +1.4% at 02:14 ET (Benzinga), less by now. TSLA: a WSJ report (11-29) that SpaceX and Tesla near an all-stock merger, and CLSA upgrades to Outperform (PT $520). NVDA is the one big name down: Blackwell chips found in a Shanghai server (Gigabyte says from a 2025 Malaysian shipment), an SEC accounting inquiry, and Huang's closed-door House interview Tuesday and public Senate Banking hearing Thursday 12-03.",
+  "Rates and money: 10-year 4.93%, 2-year 4.72% (Benzinga 05:31 ET; not cross-checked), TLT up a little this morning; FedWatch prices a December hike at about 99% (Benzinga; the other side read 98.9%). Fed blackout since 11-28, meeting 12-08/09. No 08:30 data today: Chicago PMI 09:45 (55.1 expected, 55.3 prior), Dallas Fed 10:30, 3- and 6-month bill auctions 11:30.",
+  "Day forecast (journal/forecasts/2026-11-30.json, written Friday with gap buckets): the gap is +0.31%, on the line between the flat bucket (close above open 0.52) and +0.3% to +1% (0.54; high-volatility Mondays with that gap 70% of 30, all high-volatility days 52%, near the 200-day 54%); it slid from +0.50% at 08:00, so the open decides which one is scored. Nothing in the night's news is one-sided enough to revise it, so the file stays as written. Lights at the 11-27 close: stretched (SMH 15.8% under its 20-day high while SPY is not down 1.5% on the week) and breadth. R6: stretched has lift for big days either way within five sessions (55-60% against 23-27%, 15 runs since 2020), not for direction; it moves nothing here.",
+  "Sniper: GS call, class upgrade. UBS upgrades Goldman Sachs to Buy (Benzinga via Alpaca, 01:32 ET). GS +1.8% pre-market (827.49 against 812.87), under T7's ~3% for a heavy catalyst; median target $1,000 (Webull), well above the price; banks neutral; reports mid-January (outside R3); no other GS headline in the last 24 hours that cuts against it. R4: the class has no edge after 09:32; named for catalyst_open's shadow record only (S2). Not picked: TSLA (CLSA upgrade, but +3.9% and the move is the merger report, past T7's line), PG (TD Cowen upgrade, flat pre-market, a smaller house), RBLX (DA Davidson, not a mega cap).",
+  "Idea (T6): AVGO call, maybe. Added to Morgan Stanley's high-conviction list, reports 12-09 (inside ten trading days: R3's pre-earnings drift window, not the report window), chips bid with Korea. Nothing else listed: STX, SNDK and WDC gap 7-9% (past 3%, T3), GEV's list add sits in a power theme with two turn flags.",
+  "Report window (R3): MRVL reports Tuesday 12-01 after the close (today is the day before: no MRVL entry), CRM Wednesday 12-02, AVGO 12-09, ORCL 12-14. Our variants' names (SPY, NVDA, TSLA, META) do not report this week.",
+  "Theme states at the 11-27 close: consumer heating (REL_STRONG, AT_HIGH, BREADTH_UP); chips, power and optical neutral (REL_WEAK, BREADTH); software and energy neutral (BREADTH); internet, banks, health neutral; industrials neutral (RATIO_HIGH, PERIPH_UP). No theme is turning (S3 does not apply). Described, not forecast (R6).",
+  "Variants today (Monday, not an expiry week): spy_open_drive (SPY 0.5% above its open at 10:00, ledger $238) and spy_open_drive_put (0.5% below); nvda_gapdown_put if NVDA opens 1% or more below Friday's 150.49 and is 0.1% under its open at 10:00 (NVDA -2.3% pre-market; ledger $691); stock_open_drive (NVDA/TSLA +0.8% at 10:00) is paused after five losses, shadow only; meta_follow2 (META 2% above its open after 30 minutes); catalyst_open shadows GS."
+ ],
+ "events": [
+  "09:45 Chicago PMI; 10:30 Dallas Fed manufacturing; 11:30 3- and 6-month bill auctions",
+  "Tuesday 12-01: ISM manufacturing, JOLTS (10:00), Bowman before the House; Huang's closed-door House interview; MRVL and CRDO after the close",
+  "Thursday 12-03: Huang before the Senate Banking Committee; Friday 12-04: November jobs report (90k expected), U Mich"
+ ],
+ "inputs": {
+  "spy_premarket_pct": 0.31,
+  "qqq_premarket_pct": 0.57,
+  "es_futures_pct": null,
+  "vix": 23.8,
+  "vixy_premarket_pct": -1.35,
+  "wti_pct": null,
+  "uso_premarket_pct": 1.84,
+  "us10y": 4.93,
+  "us10y_change_bp": null,
+  "us2y_change_bp": null,
+  "tlt_premarket_pct": 0.33,
+  "dxy_pct": null,
+  "uup_premarket_pct": 0.37,
+  "overnight": "KOSPI +5.05% on a stabilization fund; S&P futures +0.8%, Nasdaq 100 +1.4% at 02:14 ET (Benzinga). VIX is Friday's close (23.8, from the other side's file). Yields from Benzinga's 05:31 ET note, not cross-checked; no Webull futures subscription."
+ },
+ "rotation": {
+  "heating": [
+   "consumer (theme state heating: WMT/COST/HD at highs)",
+   "staples (XLP +6.7% 1m, +3.1% 1w)",
+   "health (XLV +3.8% 1w)"
+  ],
+  "cooling": [
+   "chips (SMH -22% 1m)",
+   "software (IGV -13% 1m)",
+   "energy (XLE -10% 1m)",
+   "memory, optical, disk (the month's biggest losers)"
+  ],
+  "note": "The month's order is unchanged at the 11-27 close, but this morning's pre-market runs the other way: memory, disk and optical +5-9%, staples and WMT flat to down. R6: describes, does not forecast.",
+  "theme_state": {
+   "consumer": "heating (REL_STRONG, AT_HIGH, BREADTH_UP)",
+   "chips": "neutral (REL_WEAK, BREADTH)",
+   "software": "neutral (BREADTH)",
+   "internet": "neutral",
+   "banks": "neutral",
+   "energy": "neutral (BREADTH)",
+   "health": "neutral",
+   "industrials": "neutral (RATIO_HIGH, PERIPH_UP)",
+   "power": "neutral (REL_WEAK, BREADTH; PERIPH_UP)",
+   "optical": "neutral (REL_WEAK, BREADTH; PERIPH_UP)",
+   "lights": "stretched and breadth lit at the 11-27 close"
+  }
+ },
+ "sniper": {
+  "symbol": "GS",
+  "direction": "call",
+  "class": "upgrade",
+  "confidence": 0.2,
+  "catalyst": "UBS upgrades Goldman Sachs to Buy (Benzinga via Alpaca, 01:32 ET). GS 825.95 at 08:30 (+1.6% pre-market), median target $1,000, banks neutral, reports mid-January (outside R3). R4: no edge after 09:32; named for catalyst_open's shadow record only. Nearest expiry Friday 12-04.",
+  "wrong_if": "GS is below its open at 10:00."
+ },
+ "opportunities": [
+  {
+   "type": "analyst",
+   "symbol": "AVGO",
+   "direction": "call",
+   "time": "10:00",
+   "why": "Morgan Stanley adds Broadcom to its high-conviction buy list (Benzinga 02:31 ET); reports 12-09, inside the ten-day pre-earnings drift window (R3) and outside the report window; chips bid with Korea's rally.",
+   "why_zh": "摩根士丹利把博通加进「最看好」名单；博通 12-09 发财报，现在正好在财报前十个交易日里（通常会先涨一段，但不碰财报前后那几天）；韩国芯片股大涨，芯片整体在反弹。",
+   "conviction": "maybe",
+   "action": "none"
+  }
+ ],
+ "zh": {
+  "summary": "今天不下注。韩国股市涨 5%、存储芯片大涨，盘前标普 +0.3%、芯片 ETF +1.4%；英伟达是唯一明显下跌的大票（-2.3%），它的 CEO 周二、周四要去国会。周五晚上按跳空分档写好的数：平开 0.52、高开 0.3%-1% 是 0.54，现在正好卡在两档中间，写 0.53；早上的消息没有一边倒，不改。",
+  "sniper": "高盛看涨，只记影子。瑞银把高盛上调到「买入」，盘前 +1.6%，分析师目标价中位数 1000，现价约 826。信心 0.2：评级变化到 9:32 已经反映在价格里。10:00 在开盘价下方就算错。",
+  "heating": "大型零售、必需消费、医疗（这一个月）",
+  "cooling": "芯片、软件、能源，存储和光模块跌得最多（这一个月）；但今天盘前正好反过来：存储、硬盘、光模块涨 5%-9%"
+ },
+ "generated_at": "2026-11-30T08:30:41-05:00"
+}
