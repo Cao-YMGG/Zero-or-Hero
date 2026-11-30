@@ -29,6 +29,9 @@ Webull order/instruction/account tool. All trading goes through Alpaca paper onl
 - `zoh/research/environment.py` (since 2026-11-26): the market environment in seven readings each evening
   (journal/environment/<date>.json; it describes, it is never a rule). `zoh/research/forecasts.py`: the day, week and
   month forecasts in journal/forecasts/, each with checkable `claims`, scored into journal/forecasts/scores.csv.
+- `zoh/replay.py` (since 2026-11-30, journal/research/REPLAY.md): the black-box replay. The live loop runs whole days
+  against a fake broker on a simulated clock in a sandbox; tests/test_replay.py holds the scenarios and the recorded days
+  (journal/replay/<day>.json.gz). Run it before any change to the bot, the strategy, the ledgers or the config reaches main.
 - `journal/`: written by GitHub Actions — `trades.csv`, `equity.csv`, `REVIEW.md`,
   `BACKTEST.md`, `state.json`. Do not hand-edit trade history.
 - API keys live only in GitHub Secrets; this container usually has none, so anything that
