@@ -1,0 +1,29 @@
+{
+ "assets": 15025,
+ "requests": 1258,
+ "errors": 138,
+ "symbolsWithBars": {
+  "raw": 7144,
+  "all": 7144
+ },
+ "bars": {
+  "raw": 5180335,
+  "all": 5180335
+ },
+ "started": "2026-11-30T20:06:21+00:00",
+ "finished": "2026-11-30T20:21:32+00:00",
+ "purpose": "claude-c: daily bars for all US-listed equities incl. inactive (research, market data only)",
+ "start": "2023-01-01T00:00:00Z",
+ "end": "2026-11-28T00:00:00Z",
+ "exchanges": [
+  "NYSE",
+  "NASDAQ",
+  "AMEX",
+  "ARCA",
+  "BATS"
+ ],
+ "adjustments": [
+  "raw",
+  "all"
+ ]
+}
