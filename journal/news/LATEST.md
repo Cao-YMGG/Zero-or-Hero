@@ -1,4 +1,4 @@
-# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 14:46 ET)
+# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 15:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -20,6 +20,8 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 11-29 09:01 | JNJ | upgrade | Erste Group Upgrades Johnson & Johnson to Buy Rating |
 | 11-28 21:01 | VST | rating | TD Cowen Maintains Buy Rating on Vistra Corp. and Adjusts Price Target |
 | 11-27 19:01 | CRM | rating | J.P. Morgan Maintains Buy Rating on Salesforce |
+| 11-30 15:01 | GS |  | Goldman Sachs Releases Survey on European High-Net-Worth Investor Interest in Alternative Investments |
+| 11-30 15:01 | JPM |  | JPMorgan Chase Bank Acts as Administrative Agent for Sherwin-Williams Credit Agreement |
 | 11-30 14:02 | JPM |  | JPMorgan Deploys $10 Billion Into UK Defense Firms |
 | 11-30 14:01 | COST |  | BTIG Adjusts Price Target on Costco Wholesale to $1,275 From $1,125 |
 | 11-30 14:01 | NFLX |  | Netflix Co-CEO Ted Sarandos to Participate in the UBS Global TMT Conference |
