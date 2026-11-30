@@ -66,12 +66,28 @@ def same_day_expiry(symbol, weekday):
     return weekday == 4
 
 
+# NYSE full-day closures (nyse.com holiday calendar). Weekdays alone counted 2026-11-26 (Thanksgiving) as the
+# day after 11-25, so a report on Friday 11-27 would not have been seen from the Wednesday before it (the other
+# Claude found the same slip in its own expiry clock on 2026-11-27).
+NYSE_HOLIDAYS = {
+    "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03",
+    "2026-09-07", "2026-11-26", "2026-12-25",
+    "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05",
+    "2027-09-06", "2027-11-25", "2027-12-24",
+}
+
+
+def is_session(day):
+    """A weekday that is not an NYSE holiday (half days count as sessions)."""
+    return day.weekday() < 5 and day.isoformat() not in NYSE_HOLIDAYS
+
+
 def reports_soon(symbol, day, earnings):
-    """True if `symbol` reports on `day` or the next weekday (config/earnings.json). A carried
+    """True if `symbol` reports on `day` or the next trading day (config/earnings.json). A carried
     news pick must not be held into the print: reaction days averaged -1.6% (RUNUP.md), and on
     2026-10-26 the INTC intraday pick's nearest expiry (10-30) came after its 10-29 report."""
     nxt = day + timedelta(days=1)
-    while nxt.weekday() >= 5:
+    while not is_session(nxt):
         nxt += timedelta(days=1)
     for date_text, symbols in (earnings or {}).items():
         if symbol in symbols and datetime.fromisoformat(date_text).date() in (day, nxt):
@@ -80,7 +96,7 @@ def reports_soon(symbol, day, earnings):
 
 
 def reported_recently(symbol, day, earnings, days):
-    """True if `symbol` reported within the last `days` trading days (weekdays) up to `day`.
+    """True if `symbol` reported within the last `days` trading days (NYSE sessions) up to `day`.
     Post-earnings opening bounces looked like leaders and failed: NFLX 2026-10-21/22 for
     leader_follow, -88% and -55%."""
     for date_text, symbols in (earnings or {}).items():
@@ -89,9 +105,8 @@ def reported_recently(symbol, day, earnings, days):
         report = datetime.fromisoformat(date_text).date()
         if report > day:
             continue
-        weekdays = sum(1 for i in range((day - report).days)
-                       if (report + timedelta(days=i + 1)).weekday() < 5)
-        if weekdays <= days:
+        sessions = sum(1 for i in range((day - report).days) if is_session(report + timedelta(days=i + 1)))
+        if sessions <= days:
             return True
     return False
 
