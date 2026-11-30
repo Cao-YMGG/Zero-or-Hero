@@ -1,4 +1,4 @@
-# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 13:45 ET)
+# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -20,6 +20,11 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 11-29 09:01 | JNJ | upgrade | Erste Group Upgrades Johnson & Johnson to Buy Rating |
 | 11-28 21:01 | VST | rating | TD Cowen Maintains Buy Rating on Vistra Corp. and Adjusts Price Target |
 | 11-27 19:01 | CRM | rating | J.P. Morgan Maintains Buy Rating on Salesforce |
+| 11-30 14:02 | JPM |  | JPMorgan Deploys $10 Billion Into UK Defense Firms |
+| 11-30 14:01 | COST |  | BTIG Adjusts Price Target on Costco Wholesale to $1,275 From $1,125 |
+| 11-30 14:01 | NFLX |  | Netflix Co-CEO Ted Sarandos to Participate in the UBS Global TMT Conference |
+| 11-30 14:01 | AVGO |  | Morgan Stanley Names Broadcom as Top Semiconductor Pick |
+| 11-30 14:01 | NVDA |  | NVIDIA Announces Massive AI Infrastructure Buildout in Israel |
 | 11-30 11:31 | ARM |  | Arm Holdings plc to Invest in Nuvacore and Establish CPU Technology Partnership |
 | 11-30 11:31 | ASML |  | ASML Reports Transactions Under Share Buyback Program |
 | 11-30 11:02 | LLY |  | Eli Lilly Successfully Challenges SkinnyRx Advertising Claims |
