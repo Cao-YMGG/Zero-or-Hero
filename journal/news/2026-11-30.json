@@ -1,0 +1,536 @@
+{
+ "as_of": "2026-11-30T07:58-05:00",
+ "since": "2026-11-27T16:00-05:00",
+ "headlines": [
+  {
+   "time": "11-30 07:32",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Norway Wealth Fund to Vote Against Elon Musk's Compensation Package",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/tesla-ceo-elon-musk-s-compensation-package-to-see-opposition-vote-by-norway-wealth-fund-ce7851dedc8df621"
+  },
+  {
+   "time": "11-30 07:32",
+   "symbols": [
+    "HD"
+   ],
+   "rating": "",
+   "headline": "Stifel Adjusts Price Target on Home Depot to $320 From $322",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/stifel-adjusts-price-target-on-home-depot-to-320-from-322-ce7851dedd80f124"
+  },
+  {
+   "time": "11-30 07:32",
+   "symbols": [
+    "RBLX"
+   ],
+   "rating": "upgrade",
+   "headline": "DA Davidson Upgrades Roblox to Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/da-davidson-upgrades-roblox-to-buy-from-neutral-from-buy-ce7851dedc8df32d"
+  },
+  {
+   "time": "11-30 07:31",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Adds GE Vernova to High-Conviction Buy List",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson"
+  },
+  {
+   "time": "11-30 07:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Brand Engagement Network's Cataneo MYDAS Platform Available on Oracle Cloud Marketplace",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/brand-engagement-networks-cataneo-mydas-platform-now-available-on-oracle-cloud-marketplace-302952325.html"
+  },
+  {
+   "time": "11-30 07:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Participates in Powerfleet Debt Refinancing",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/powerfleet-closes-330-million-refinancing-extending-maturities-to-2031-302952110.html"
+  },
+  {
+   "time": "11-30 07:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Removes Walmart from List",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006139199/global-research-highlights-morgan-stanley-us-equity-correction-has-ended"
+  },
+  {
+   "time": "11-30 07:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006134000/nvidia-and-amd-join-forces-to-back-uk-quantum-computing"
+  },
+  {
+   "time": "11-30 07:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Adds Broadcom to High-Conviction Buy List",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson"
+  },
+  {
+   "time": "11-30 07:01",
+   "symbols": [
+    "STX"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Adds Seagate Technology to High-Conviction Buy List",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson"
+  },
+  {
+   "time": "11-30 06:32",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "BNP Paribas Adjusts Price Target on Exxon Mobil",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-exxon-mobil-to-165-from-160-ce7851dedd80f72c"
+  },
+  {
+   "time": "11-30 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "upgrade",
+   "headline": "UBS Upgrades Goldman Sachs to Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ubs-upgrades-goldman-sachs-to-buy-price-target-is-1-010-ce7851dedd81f322"
+  },
+  {
+   "time": "11-30 06:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "initiate",
+   "headline": "Rothschild & Co Redburn Initiates Coverage of Bank of America",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rothschild-co-redburn-initiates-bank-of-america-at-neutral-with-54-price-target-ce7851dedd80f726"
+  },
+  {
+   "time": "11-30 06:32",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Wells Fargo Adjusts Price Target on Salesforce",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-salesforce-to-215-from-250-ce7851dedd80f222"
+  },
+  {
+   "time": "11-30 06:32",
+   "symbols": [
+    "VZ"
+   ],
+   "rating": "downgrade",
+   "headline": "Arete Downgrades Verizon Communications to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/arete-downgrades-verizon-communications-to-neutral-price-target-is-50-ce7851dedd81f026"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "BNP Paribas Adjusts Price Target on Chevron",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-chevron-to-240-from-224-ce7851dedd80f721"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Woodside Energy Completes Asset Swap With Chevron",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/woodside-energy-completes-asset-swap-with-chevron-ce7851deda80fe24"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Bank Participates in Financing for La Alegr\u00eda Solar Project",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261130hs07927/copenhagen-infrastructure-partners-reaches-financial-close-on-la-alegra-solar-mexicos-largest-solar-and-battery-cluster"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "initiate",
+   "headline": "Rothschild & Co Redburn Initiates Coverage of JPMorgan Chase",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rothschild-co-redburn-initiates-jpmorgan-at-buy-with-390-price-target-ce7851dedd81f021"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA CEO Jensen Huang Scheduled to Testify Before Senate Banking Committee",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/th/news/post/1006127780/nvidia-hearings-payroll-data-what-to-watch-this-week-wsj"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Sereact, MS Direct, and BESTSECRET Launch NVIDIA-Powered Robotics for Fashion Returns",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411665/0/en/sereact-ms-direct-and-bestsecret-start-live-operations-of-nvidia-powered-dual-arm-returns-handling-program-for-fashion.html"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Unveils AWS Quick AI-Powered Productivity Suite",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/amazon-unveils-ai-powered-word-processor-spreadsheet-apps-to-challenge-microsoft-e3ff1421b1585dceb1f1ec6a9177b160"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Genomics Ltd. Integrates Mystra Platform with AWS Quick",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006129451/genomics-ltd-s-mystra-platform-set-to-connect-to-aws"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Commits to Simplifying Illegal Content Reporting for EU Users",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/eu-says-meta-agreed-to-make-it-easier-to-flag-suspected-illegal-content-ce7851dedc8bf32d"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Amazon Unveils Productivity Apps to Compete with Microsoft Office",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/amazon-unveils-ai-powered-word-processor-spreadsheet-apps-to-challenge-microsoft-e3ff1421b1585dceb1f1ec6a9177b160"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "PG"
+   ],
+   "rating": "upgrade",
+   "headline": "TD Cowen Upgrades Procter & Gamble to Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/td-cowen-upgrades-procter-gamble-to-buy-price-target-is-193-ce7851dedd81f426"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "T"
+   ],
+   "rating": "downgrade",
+   "headline": "Arete Downgrades AT&T to Sell",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/arete-downgrades-at-t-to-sell-price-target-is-19-ce7851dedd81f12d"
+  },
+  {
+   "time": "11-30 06:31",
+   "symbols": [
+    "C"
+   ],
+   "rating": "upgrade",
+   "headline": "Citi Upgrades Sanofi Stock Recommendation",
+   "source": "fiscal.ai",
+   "url": "https://www.abcbourse.com/marches/sanofi-releve-a-acheter-par-citi-l-objectif-porte-a-120-euros_706825"
+  },
+  {
+   "time": "11-29 21:02",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "SanDisk Issues Strong Long-Term Forward Guidance",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/AYA-US?chain_id=Name1K9-3FXPhg.1lgpbjg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FAYA-US%22%7D"
+  },
+  {
+   "time": "11-29 21:01",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Issues Statement on AI and Encryption Security",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/2026/coinbase-says-ai-has-not-yet-defeated-encryption/"
+  },
+  {
+   "time": "11-29 21:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Opens New Office in Kampala, Uganda",
+   "source": "fiscal.ai",
+   "url": "https://panafricanvisions.com/2026/11/visa-deepens-investment-in-uganda-with-new-kampala-office/"
+  },
+  {
+   "time": "11-29 21:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Developing Private Club for Ultra-Wealthy Clients",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/"
+  },
+  {
+   "time": "11-29 09:03",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Verdera Energy Corp. Enters Amendment Agreement with EnCore Energy Corp.",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/EU-US?chain_id=Name1K9-3FXPhg.1lgnms0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FSTUD-CA%22%7D"
+  },
+  {
+   "time": "11-29 09:01",
+   "symbols": [
+    "JNJ"
+   ],
+   "rating": "upgrade",
+   "headline": "Erste Group Upgrades Johnson & Johnson to Buy Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/JNJ-US?chain_id=Name1K9-3FXPhg.1lgo1dg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FRHHBY-US%22%7D"
+  },
+  {
+   "time": "11-28 21:02",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "Rocket Lab Successfully Launches Second Hypersonic Test Mission for Defense Innovation Unit",
+   "source": "fiscal.ai",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=26084511"
+  },
+  {
+   "time": "11-28 21:01",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "rating",
+   "headline": "TD Cowen Maintains Buy Rating on Vistra Corp. and Adjusts Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/post/74931356/td-cowen-maintains-vistra-energy-vstus-with-buy-rating-cuts"
+  },
+  {
+   "time": "11-28 21:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Protests and Legal Action Against Meta in India",
+   "source": "fiscal.ai",
+   "url": "https://www.sheppnews.com.au/world/india-police-disperse-censorship-demo-at-meta-offices/"
+  },
+  {
+   "time": "11-28 09:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Launches CA-1 in London",
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fsa-har-insynspersonerna-handlat-infor-black-week-2026-11-28"
+  },
+  {
+   "time": "11-28 09:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Executive Chris Nicholas to Visit India Amid Flipkart Leadership Transition",
+   "source": "fiscal.ai",
+   "url": "https://ucapital.com/en/news/breaking/17854387"
+  },
+  {
+   "time": "11-28 09:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Chile's Antitrust Authority Seeks Fine Against Apple",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/chiles-fne-seeks-over-$80-mln-fine-against-apple-for-ios-abuse-1036806751"
+  },
+  {
+   "time": "11-28 09:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Workers Launch Global 'Make Amazon Pay' Strikes",
+   "source": "fiscal.ai",
+   "url": "https://www.utusan.com.my/terkini/2026/11/pekerja-amazon-di-20-negara-lancar-mogok-protes/"
+  },
+  {
+   "time": "11-27 22:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron Implements 'Plateau' Production Strategy in US Shale Basins",
+   "source": "fiscal.ai",
+   "url": "https://energynow.ca/2026/08/us-oil-growth-faces-headwinds-as-shale-producers-cut-spending/"
+  },
+  {
+   "time": "11-27 22:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon and Globalstar File Opposition to License Transfer Challenge",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/response-by-globalstar-inc-amazon-com-inc-in-26-134-3f9b2ef147cb51e1b09733d1c163af88"
+  },
+  {
+   "time": "11-27 22:01",
+   "symbols": [
+    "HD"
+   ],
+   "rating": "",
+   "headline": "Executive VP Teresa Roseborough Sells $1 Million in Home Depot Stock",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006022594/have-home-depot-insiders-been-selling-stock"
+  },
+  {
+   "time": "11-27 20:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Announces New Spanish Comedy Series 'O Aristocrata Decadente'",
+   "source": "fiscal.ai",
+   "url": "https://gente.ig.com.br/colunas/franklin-valverde/2026-11-27/oaristocratadecadente.html"
+  },
+  {
+   "time": "11-27 20:01",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Carahsoft Technology Corp. Awarded $413.8 Million Contract for Salesforce Products and Services",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/contracts-for-nov-27-2026-e40502c07d095a3586568e40f6288637"
+  },
+  {
+   "time": "11-27 20:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Anthropic's Expansion in Enterprise AI Challenges Microsoft's Market Position",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/microsoft-copilot-holds-ground-against-claude"
+  },
+  {
+   "time": "11-27 20:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Reports Suggest Apple Exploring Ceramic Components for 2027 iPhone",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/apple-may-consider-ceramic-design-for-20th-anniversary-iphone-1036806444"
+  },
+  {
+   "time": "11-27 20:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Blocks AI Shopping Agents from Its Platform",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/ai-shopping-agents-are-having-a-moment-but-amazon-and-a-growing-number-of-sites-797242a1e1cc57d9b4086f1febb2da9b"
+  },
+  {
+   "time": "11-27 19:01",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "rating",
+   "headline": "J.P. Morgan Maintains Buy Rating on Salesforce",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006014871/jp-morgan-maintains-salesforce-crmus-with-buy-rating-announces-target"
+  },
+  {
+   "time": "11-27 19:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Files Major Holdings Notification for Evotec SE",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-evotec-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036805435"
+  },
+  {
+   "time": "11-27 16:31",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Federal Court Rules Robinhood Must Face Class-Action Lawsuit Over Event Contracts",
+   "source": "fiscal.ai",
+   "url": "https://dailycallernewsfoundation.org/2026/11/27/robinhood-dragged-to-court-for-sports-betting/"
+  },
+  {
+   "time": "11-27 16:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "OpenAI Files Counterclaims Against Apple in Trade Secret Dispute",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/openai-countersues-apple-for-stealing-trade-secrets-0d87ce11b27055aa8258a54eec95e532"
+  }
+ ]
+}
