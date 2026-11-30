@@ -1,4 +1,4 @@
-# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 10:32 ET)
+# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 11:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -19,6 +19,11 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 11-29 09:01 | JNJ | upgrade | Erste Group Upgrades Johnson & Johnson to Buy Rating |
 | 11-28 21:01 | VST | rating | TD Cowen Maintains Buy Rating on Vistra Corp. and Adjusts Price Target |
 | 11-27 19:01 | CRM | rating | J.P. Morgan Maintains Buy Rating on Salesforce |
+| 11-30 11:01 | AAPL |  | Apple Partners with Global News Publishers for Siri AI |
+| 11-30 11:01 | AAPL |  | Apple Launches New (RED) Collection for World AIDS Day |
+| 11-30 11:01 | JPM |  | JPMorgan Chase Files Notification of Major Holdings in Bodycote Plc |
+| 11-30 11:01 | AMZN |  | eGain integrates AI Knowledge Hub with Amazon Bedrock and Amazon Quick |
+| 11-30 11:01 | NVDA |  | Serve Robotics Expands Collaboration with NVIDIA |
 | 11-30 09:31 | COIN |  | Hilbert Group Reports Impact of Deribit Outage on Investment Strategy |
 | 11-30 09:31 | MSFT |  | TierPoint Earns Microsoft Azure Expert Managed Services Provider Designation |
 | 11-30 09:31 | MSFT |  | Densitas Launches radVox® Assist for Dragon Copilot on Microsoft Marketplace |

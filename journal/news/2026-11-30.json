@@ -1,7 +1,57 @@
 {
- "as_of": "2026-11-30T10:32-05:00",
+ "as_of": "2026-11-30T11:02-05:00",
  "since": "2026-11-27T16:00-05:00",
  "headlines": [
+  {
+   "time": "11-30 11:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Partners with Global News Publishers for Siri AI",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful-fdf04d1f26355b63a06bf4de40250729"
+  },
+  {
+   "time": "11-30 11:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Launches New (RED) Collection for World AIDS Day",
+   "source": "fiscal.ai",
+   "url": "https://www.streetinsider.com/news.php?id=27411192&classic=1"
+  },
+  {
+   "time": "11-30 11:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Files Notification of Major Holdings in Bodycote Plc",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70256762-bodycote-plc-holding-s-in-company-008.htm"
+  },
+  {
+   "time": "11-30 11:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "eGain integrates AI Knowledge Hub with Amazon Bedrock and Amazon Quick",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411800/0/en/egain-brings-trusted-knowledge-to-amazon-quick-and-amazon-bedrock.html"
+  },
+  {
+   "time": "11-30 11:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Serve Robotics Expands Collaboration with NVIDIA",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411879/0/en/serve-robotics-advances-physical-ai-services-with-nvidia.html"
+  },
   {
    "time": "11-30 09:31",
    "symbols": [
