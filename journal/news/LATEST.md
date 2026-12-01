@@ -1,4 +1,4 @@
-# Headlines since 2026-11-30 16:00 ET (as of 2026-12-01 13:45 ET)
+# Headlines since 2026-11-30 16:00 ET (as of 2026-12-01 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -10,6 +10,14 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-01 06:32 | META | upgrade | Scotiabank Upgrades Meta Platforms to Sector Outperform |
 | 12-01 06:31 | PLTR | initiate | Bernstein Initiates Coverage of Palantir Technologies with Outperform Rating |
 | 12-01 03:02 | GE | target up | Intermonte Raises Target Price for Gefran |
+| 12-01 14:02 | META |  | Meta Announces Upcoming Launch of Social Event App 'IRL' |
+| 12-01 14:02 | META |  | Meta and Mercedes-Benz Announce Strategic Partnership for AI Glasses Integration |
+| 12-01 14:02 | XOM |  | ExxonMobil Seeking Expansion Deal With Iraq |
+| 12-01 14:01 | RKLB |  | Rocket Lab Expands Strategic Partnership with Synspective |
+| 12-01 14:01 | GS |  | CIRO Sanctions Goldman Sachs Canada Inc. |
+| 12-01 14:01 | AMD |  | Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet |
+| 12-01 14:01 | AAPL |  | Apple Launches (RED) Donation Campaign for World AIDS Day |
+| 12-01 14:01 | AMZN |  | Amazon Unveils New AI-Powered Bugfinder Service |
 | 12-01 11:02 | MSFT |  | Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central |
 | 12-01 11:02 | TSLA |  | Tesla November 2026 Vehicle Registrations Show Mixed Results in Europe |
 | 12-01 11:01 | CRM |  | Salesforce Launches Missionforce Foundry Platform for Government AI |

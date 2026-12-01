@@ -1,7 +1,87 @@
 {
- "as_of": "2026-12-01T13:45-05:00",
+ "as_of": "2026-12-01T14:16-05:00",
  "since": "2026-11-30T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-01 14:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Announces Upcoming Launch of Social Event App 'IRL'",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/metas-next-social-app-irl-is-designed-to-get-people-offline-ba3a0a97f49c59fab29253d8973cf780"
+  },
+  {
+   "time": "12-01 14:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta and Mercedes-Benz Announce Strategic Partnership for AI Glasses Integration",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/META-US?chain_id=Name1K9-3FXPhg.1lgtro0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FNVDY-US%2Fcommunity%22%7D"
+  },
+  {
+   "time": "12-01 14:02",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "ExxonMobil Seeking Expansion Deal With Iraq",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/exxonmobil-seeking-expansion-deal-with-iraq-ce7851dfd18bff21"
+  },
+  {
+   "time": "12-01 14:01",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "Rocket Lab Expands Strategic Partnership with Synspective",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/th/news/post/1006007918/rocket-lab-successfully-launches-synspective-s-14th-strix-satellite-on"
+  },
+  {
+   "time": "12-01 14:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "CIRO Sanctions Goldman Sachs Canada Inc.",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/news-releases/decision-notice-ciro-sanctions-goldman-sachs-canada-inc--866108247.html"
+  },
+  {
+   "time": "12-01 14:01",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/dow-jones/202612016199/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet"
+  },
+  {
+   "time": "12-01 14:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Launches (RED) Donation Campaign for World AIDS Day",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261201dc09380/red-marks-20-years-in-the-fight-against-aids-on-world-aids-day-the-end-starts-now"
+  },
+  {
+   "time": "12-01 14:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Unveils New AI-Powered Bugfinder Service",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/02/business/foreign-business/amazon-unveils-software-bugfinder-service/2481430"
+  },
   {
    "time": "12-01 11:02",
    "symbols": [
