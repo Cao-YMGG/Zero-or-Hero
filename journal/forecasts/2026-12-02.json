@@ -1,0 +1,184 @@
+{
+ "target_date": "2026-12-02",
+ "written": "2026-12-01T16:39:00-05:00",
+ "by": "long-session",
+ "note": "Next-trading-day forecast for Wednesday 12-02, by opening gap (if_gap): only the bucket that happens is scored, the others are void. The morning reads the bucket and revises only for news. The week to 12-04 (week_2026-12-04.json) and December (month_2026-12-31.json) were written before their windows and stand.",
+ "environment": {
+  "as_of": "2026-12-01 close (journal/environment/2026-12-01.json)",
+  "label": "SPY 739.05, +1.0% above its 200-day average (second close above it), -2.2% on the month, -5.1% from its one-year high; realized volatility 32% over 20 days against 15% over a year, 10 of the last 20 sessions moved 1% or more; AI names move together (0.87 against 0.59 before); 56% of large caps above their 20-day average; stocks up while long bonds fall (TLT -1.6% today, oil +4.4%).",
+  "near": "31 days in 11 episodes since 2004 sat this close to today: six sessions later SPY was up on 45% of them (80% between -3.8% and +3.7%), 24 sessions later on 38%. Eleven episodes: context only."
+ },
+ "movement": {
+  "seen": "The second session running against the month's order: chips +1.8%, memory and disk +1.5% to +3.4%, AMZN +3.3%, software +1.4% from the open, while staples -0.7%, health -1.4%, WMT -1.5%. SPY +0.47% open to close after a +0.35% gap, holding above its 200-day. Under it: the 10-year near 5% and oil at $86 after an ISM above estimates, with a December hike priced near 95%.",
+  "turn_if": "As written 11-26 for the 12-04 close: SMH above its 11-25 low 393.88 (now 467.13) and above its 10-day average, XLP and XLV lagging SPY over the week. All three hold tonight; the week's file scores them on Friday. What would undo it: yields up another leg (TLT under 79) with chips giving back the two days.",
+  "watch": "Wednesday: ADP employment 08:15 (80k expected, 86k prior), EIA crude 10:30; MRVL's reaction (revenue a hair under, guidance above, Lumentum deal; lower after hours); CRM reports after the close; Nvidia's general counsel interviewed by the House. Thursday: Huang before the Senate Banking Committee, TSLA annual meeting; Friday: November jobs. Fed 12-08/09."
+ },
+ "forecast": {
+  "expected_gap": "Unknown: MRVL's reaction and the ADP print come before the open. Hence the buckets.",
+  "by_gap": "SPY close above its open, 2004-2026 daily bars with 20-day volatility of 22% or more the evening before (840 days), against two narrower draws (SPY within 3% of its 200-day, 215 days; one-month return negative, 537 days). Gap under -1%: 44%, 60% (20), 48% -> 0.47. Gap -1% to -0.3%: 52%, 43% (49), 55% -> 0.50. Within 0.3%: 49%, 55% (62), 46% -> 0.50. +0.3% to +1%: 52%, 55% (58), 52% -> 0.53. +1% or more: 60%, 50% (26), 62% -> 0.57. The draws move each bucket 5-15 points; none carries a call (pre-market step 3).",
+  "size": "Open to close under 1%, the same days by gap: 35%, 62%, 70%, 61%, 48%; near the 200-day 30%, 78%, 69%, 64%, 81%; month down 28%, 53%, 67%, 52%, 41%. Shaded down a few points for the 08:15 ADP and the rate tape: 0.32, 0.55, 0.62, 0.56, 0.45. The volatility arithmetic (vol_model) says 0.48 for every gap: lower than these base rates on small gaps, as on the last two days (both quiet).",
+  "level": "Close above today's 739.05: 0.52.",
+  "range": "80% range for Wednesday's close 720-758: one day at 32% volatility is about 2.0%, times 1.28 either side.",
+  "wrong_if": "A one-sided night (futures and Asia 1% or more the same way, with yields agreeing) sends a revision before 09:30. A chip sell-off on MRVL's guidance or yields through 5% could make the day larger than the size claims allow."
+ },
+ "overnight": "Nothing directional is held tonight on purpose. The open positions are the sniper shadows (META 660 call expiring 12-02, GS 870 call 12-04), paper samples. The environment gives no one-sided reading: above the 200-day by 1.0%, the month still down, volatility twice its average, bonds selling off.",
+ "scoring": "At the 12-02 evening round: the bucket that happened, the level and the range; the rest void.",
+ "vol_model": {
+  "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-01 as a normal spread (not a claim; set beside the size claims, CLAUDE.md Forecasts)",
+  "p_quiet_under_1pct": 0.48,
+  "p_above_prev_by_gap": {
+   "-1.0": 0.26,
+   "-0.5": 0.37,
+   "0.0": 0.5,
+   "+0.5": 0.63,
+   "+1.0": 0.74
+  }
+ },
+ "claims": [
+  {
+   "id": "oc_up_gap_dn_big",
+   "horizon": "day",
+   "p": 0.47,
+   "kind": "close_above_open",
+   "date": "2026-12-02",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_dn",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "close_above_open",
+   "date": "2026-12-02",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_flat",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "close_above_open",
+   "date": "2026-12-02",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-02",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up_big",
+   "horizon": "day",
+   "p": 0.57,
+   "kind": "close_above_open",
+   "date": "2026-12-02",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn_big",
+   "horizon": "day",
+   "p": 0.32,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-02",
+   "pct": 1.0,
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn",
+   "horizon": "day",
+   "p": 0.55,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-02",
+   "pct": 1.0,
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "quiet_gap_flat",
+   "horizon": "day",
+   "p": 0.62,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-02",
+   "pct": 1.0,
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "quiet_gap_up",
+   "horizon": "day",
+   "p": 0.56,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-02",
+   "pct": 1.0,
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "quiet_gap_up_big",
+   "horizon": "day",
+   "p": 0.45,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-02",
+   "pct": 1.0,
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "above_prev",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "close_above",
+   "date": "2026-12-02",
+   "level": 739.05,
+   "written": "2026-12-01T16:39:00-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "day",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-02",
+   "low": 720.0,
+   "high": 758.0,
+   "written": "2026-12-01T16:39:00-05:00"
+  }
+ ],
+ "zh": "周三（12-02）：标普今天收 739.05，连续第二天在 200 日均线上方（高 1.0%），一个月还跌 2.2%，波动仍是平时的两倍，长端利率和油价在涨。按开盘跳空分档：低开超过 1% 收在开盘价上方 0.47；低开 0.3%-1% 0.50；平开 0.50；高开 0.3%-1% 0.53；高开超过 1% 0.57。开到收在 1% 以内：大幅低开 0.32、平开 0.62、大幅高开 0.45（08:15 有 ADP 就业，Marvell 盘后先跌）。收在今天 739.05 上方 0.52；收盘 80% 区间 720-758。都接近一半一半，不下注，不留方向单过夜。"
+}
