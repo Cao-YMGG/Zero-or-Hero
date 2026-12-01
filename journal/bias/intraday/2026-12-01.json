@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-01",
+ "picks": [],
+ "check_1016": {
+  "time": "10:16",
+  "pick": null,
+  "note": "No pick, one idea. Scan by Alpaca IEX snapshots of 129 large caps and 11 ETFs at 10:16 (140 of 141 with a bar today; no Webull in this session). The index is flat from the open: SPY gap +0.47% / -0.22% from the open, QQQ +0.52% / -0.04%, IWM +0.24% / -0.58%; SMH gives back part of its +2.25% gap (-0.60%), XLE -0.58%, XLV -0.65%, TLT -0.57%, IGV +0.49%. Biggest movers down are the pre-market chip winners fading: WDC -4.12% (gap +3.30%, 0.06% above its low), STX -3.62%, CIEN -2.72%, MU -2.42%, KLAC -2.32%, ASML -2.19%, and ORCL -2.70% (gap +1.20%); the Alpaca feed has no headline on any of them since 09:00 ET, all sit within 0.5% of their lows (T3), and a fading gap is not a short (R2): no put idea without a cause of its own. NVDA is flat from its open (+3.12% gap) while Huang's House interview runs. Biggest movers up: SNAP +5.11% (0.26% under its high, no headline), APP +4.14% (0.38% under its high, no headline), PLTR +3.58%, PINS +3.08%, RBLX +2.88%: relative strength, the first two at the extreme. PLTR has Stifel's Buy and Bernstein's Outperform initiations before the open and a Surf Air OperatorOS expansion at 09:31; past 3% from its open with no in-session news of real weight, so by the leader line it goes into opportunities, not picks. META +1.53% on the morning's Scotiabank upgrade (the sniper). In-session headlines (Alpaca feed and LATEST.md as of 10:02): Goldman's $5 dividend, Vistra-Enphase battery partnership, Visa closing BioCatch, small partnerships: none a cause still unfolding with the tape behind it. No ISM or JOLTS reading taken. Nothing clears the bar.",
+  "note_zh": "不选股。开盘前大涨的存储和芯片股（西部数据、希捷、美光等）开盘后回落 2%-4%，但没有新消息，而且都贴着当天最低点，不追空。涨得最多的 Snap、AppLovin 也没有消息、贴着最高点；Palantir 早上有两家券商开始覆盖并给买入，开盘后又涨了 3.6%，只列为观察想法。",
+  "by": "fresh-session"
+ },
+ "opportunities": [
+  {"type": "analyst", "symbol": "PLTR", "direction": "call", "time": "10:16", "action": "none", "conviction": "maybe",
+   "why": "Day's leader with fresh coverage: Stifel Buy and Bernstein Outperform initiations before the open, a Surf Air OperatorOS expansion at 09:31; +3.58% from its open (gap +1.43%) while SPY is -0.22% and IGV +0.49%, 0.8% under its high, last report 11-02 (outside R3). Past 3% from the open with no in-session news of weight, so an idea, not a pick.",
+   "why_zh": "Palantir 早上有两家券商开始覆盖并给买入评级，开盘后又涨了 3.6%，大盘却在跌；离当天最高点还有约 0.8%。已经涨了 3% 以上、开盘后没有分量够的新消息，所以只观察不选。"}
+ ]
+}
