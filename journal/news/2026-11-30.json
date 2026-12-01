@@ -1,7 +1,77 @@
 {
- "as_of": "2026-11-30T15:16-05:00",
+ "as_of": "2026-11-30T22:09-05:00",
  "since": "2026-11-27T16:00-05:00",
  "headlines": [
+  {
+   "time": "11-30 22:01",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Plans January Launch of Weekend Trading for Stocks",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006172153/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and"
+  },
+  {
+   "time": "11-30 20:01",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "UnitedHealth Group Announces New Women's Health Strategy",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/interviews/accelerating-whats-possible-the-intersection-of-science-innovation-and-f9a2250650ef5b7e96ef3557238964ce"
+  },
+  {
+   "time": "11-30 19:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Announces Strategic Restructuring and New Film Leadership",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/netflix-taps-seasoned-wbd-execs-for-new-film-label-d7966ebe6ae55149851683ae49d13875"
+  },
+  {
+   "time": "11-30 18:01",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Global, Inc. Appoints Saqib Baig as Chief Accounting Officer",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/coinbase-global-inc-8-k-item-5-02-b269bd4eb9815efcb99d5a994e90e0b7"
+  },
+  {
+   "time": "11-30 16:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly Updates Prescribing Information for GLP-1 Medications",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261130ny08389/parker-waichman-llp-comments-on-new-naion-vision-loss-warnings-added-to-mounjaro-zepbound-and-trulicity"
+  },
+  {
+   "time": "11-30 16:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Teamsters Organize Rallies at Amazon Facilities on Cyber Monday",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261130ph08575/amazon-teamsters-take-action-on-cyber-monday"
+  },
+  {
+   "time": "11-30 16:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "AnywhereNow Launches Tendfor 3.21 for Microsoft Teams",
+   "source": "fiscal.ai",
+   "url": "https://directorsclub.news/2026/11/30/anywherenow-advances-ai-to-human-customer-service-with-tendfor-3-21/"
+  },
   {
    "time": "11-30 15:01",
    "symbols": [

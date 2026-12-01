@@ -1,4 +1,4 @@
-# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 15:16 ET)
+# Headlines since 2026-11-27 16:00 ET (as of 2026-11-30 22:09 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -20,6 +20,13 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 11-29 09:01 | JNJ | upgrade | Erste Group Upgrades Johnson & Johnson to Buy Rating |
 | 11-28 21:01 | VST | rating | TD Cowen Maintains Buy Rating on Vistra Corp. and Adjusts Price Target |
 | 11-27 19:01 | CRM | rating | J.P. Morgan Maintains Buy Rating on Salesforce |
+| 11-30 22:01 | HOOD |  | Robinhood Plans January Launch of Weekend Trading for Stocks |
+| 11-30 20:01 | UNH |  | UnitedHealth Group Announces New Women's Health Strategy |
+| 11-30 19:01 | NFLX |  | Netflix Announces Strategic Restructuring and New Film Leadership |
+| 11-30 18:01 | COIN |  | Coinbase Global, Inc. Appoints Saqib Baig as Chief Accounting Officer |
+| 11-30 16:31 | LLY |  | Eli Lilly Updates Prescribing Information for GLP-1 Medications |
+| 11-30 16:31 | AMZN |  | Teamsters Organize Rallies at Amazon Facilities on Cyber Monday |
+| 11-30 16:31 | MSFT |  | AnywhereNow Launches Tendfor 3.21 for Microsoft Teams |
 | 11-30 15:01 | GS |  | Goldman Sachs Releases Survey on European High-Net-Worth Investor Interest in Alternative Investments |
 | 11-30 15:01 | JPM |  | JPMorgan Chase Bank Acts as Administrative Agent for Sherwin-Williams Credit Agreement |
 | 11-30 14:02 | JPM |  | JPMorgan Deploys $10 Billion Into UK Defense Firms |
