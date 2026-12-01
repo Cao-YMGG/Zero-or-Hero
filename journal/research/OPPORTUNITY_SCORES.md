@@ -65,7 +65,7 @@ The move with beta times SPY's move over the same minutes taken out (60-day beta
 | put | 93 | 47% | -0.32% | -0.39% | +0.31% |
 | conviction no | 27 | 52% | +0.55% | +0.34% | -0.07% |
 | conviction yes | 26 | 69% | +0.46% | +0.34% | -0.15% |
-| conviction maybe | 20 | 25% | -0.12% | -0.38% | -0.34% |
+| conviction maybe | 20 | 25% | -0.12% | -0.38% | -0.33% |
 | company_news | 57 | 54% | +0.17% | +0.06% | -0.42% |
 | sector_move | 23 | 26% | -0.45% | -0.58% | -0.51% |
 | analyst | 22 | 59% | +0.56% | +0.45% | +0.80% |
@@ -126,7 +126,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 | gapdown_rebound | 3 | 0% | 0% | -1.29% | -1.71% | -0.99% | 0% |
 | relative_strength | 3 | 100% | 100% | +1.51% | +1.40% | +1.57% | 100% |
 | sniper | 3 | 67% | 0% | +0.25% | -0.10% | -0.64% | 67% |
-| other types (fewer than 3 ideas each) | 5 | 60% | 20% | -1.31% | -2.39% | -1.24% | 60% |
+| other types (fewer than 3 ideas each) | 5 | 60% | 20% | -1.31% | -2.40% | -1.24% | 60% |
 
 ## Why the wrong ones were wrong
 
