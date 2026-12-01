@@ -1,4 +1,4 @@
-# Headlines since 2026-11-30 16:00 ET (as of 2026-12-01 10:32 ET)
+# Headlines since 2026-11-30 16:00 ET (as of 2026-12-01 11:03 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -9,6 +9,12 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-01 06:32 | META | upgrade | Scotiabank Upgrades Meta Platforms to Sector Outperform |
 | 12-01 06:31 | PLTR | initiate | Bernstein Initiates Coverage of Palantir Technologies with Outperform Rating |
 | 12-01 03:02 | GE | target up | Intermonte Raises Target Price for Gefran |
+| 12-01 11:01 | CRM |  | Salesforce Launches Missionforce Foundry Platform for Government AI |
+| 12-01 11:01 | PLTR |  | Palantir Signs Five-Year Enterprise Partnership with Italy's FIS |
+| 12-01 11:01 | BAC |  | Bank of America Announces $15 Million Commitment to (RED) |
+| 12-01 11:01 | WMT |  | Walmart Canada Launches Holiday Fundraising Campaign for Children's Miracle Network |
+| 12-01 11:01 | LLY |  | Lilly's Foundayo® Approved in Canada for Weight Loss |
+| 12-01 11:01 | INTC |  | GIGAIPC Launches New Industrial Computing Solutions Powered by Intel Core Ultra Series 3 |
 | 12-01 09:32 | GS |  | Goldman Sachs Announces $5 Dividend Per Share |
 | 12-01 09:32 | VST |  | Enphase Energy and Vistra Partner to Expand Whole-Home Battery Access in Texas |
 | 12-01 09:31 | AMZN |  | iVisa Partners with Amazon to Offer Travel Document Services |

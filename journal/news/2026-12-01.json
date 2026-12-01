@@ -1,7 +1,67 @@
 {
- "as_of": "2026-12-01T10:32-05:00",
+ "as_of": "2026-12-01T11:03-05:00",
  "since": "2026-11-30T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-01 11:01",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Launches Missionforce Foundry Platform for Government AI",
+   "source": "fiscal.ai",
+   "url": "https://finviz.com/news/428549/salesforce-launches-missionforce-foundry-for-government-ai-development-and-expands-nvidia-collaboration"
+  },
+  {
+   "time": "12-01 11:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Signs Five-Year Enterprise Partnership with Italy's FIS",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/palantir-expands-european-footprint-with-five-year-deal-at-italy-s-fis-ce7851dfde8cf420"
+  },
+  {
+   "time": "12-01 11:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Announces $15 Million Commitment to (RED)",
+   "source": "fiscal.ai",
+   "url": "https://investingnews.com/bank-of-america-announces-15-million-commitment-to-bringing-total-partnership-to-50-million/"
+  },
+  {
+   "time": "12-01 11:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Canada Launches Holiday Fundraising Campaign for Children's Miracle Network",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413114/0/en/walmart-canada-launches-annual-spark-a-miracle-campaign-for-children-s-miracle-network.html"
+  },
+  {
+   "time": "12-01 11:01",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Lilly's Foundayo\u00ae Approved in Canada for Weight Loss",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/news-releases/lilly-s-foundayo-r-orforglipron-approved-as-canada-s-first-and-only-once-daily-glp-1-pill-for-weight-loss-819355194.html"
+  },
+  {
+   "time": "12-01 11:01",
+   "symbols": [
+    "INTC"
+   ],
+   "rating": "",
+   "headline": "GIGAIPC Launches New Industrial Computing Solutions Powered by Intel Core Ultra Series 3",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/gigaipc-introduces-new-industrial-computing-products-powered-by-intel-core-ultra-series-3-processors-302953906.html"
+  },
   {
    "time": "12-01 09:32",
    "symbols": [
