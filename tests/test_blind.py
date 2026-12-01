@@ -45,3 +45,15 @@ class Scoring(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Batches(unittest.TestCase):
+    def test_no_two_days_in_a_batch_are_closer_than_the_spacing(self):
+        all_days = [f"d{i:03d}" for i in range(64)]
+        days = all_days[::2]                                   # 32 days, every other session
+        groups = blind.batches(days, all_days, spacing=21, per=3)
+        self.assertEqual(sorted(d for g in groups for d in g), sorted(days))
+        for g in groups:
+            self.assertLessEqual(len(g), 3)
+            pos = sorted(all_days.index(d) for d in g)
+            self.assertTrue(all(b - a >= 21 for a, b in zip(pos, pos[1:])))

@@ -6,7 +6,9 @@ from the previous 16:00 to 08:30 for the mega caps and the index, the scheduled 
 The date is not in it: sessions are numbered -20 to -1, month names and years are masked in headlines, and the
 packet's id is a hash. The answer key (date, open, close) is written separately and is never shown to the forecaster.
 
-Days are drawn after 2026-06-30, after the model's training data ends, so a forecaster cannot know how they went.
+Days are drawn from 2026-07-01 to 2026-09-30: after the model's training data ends, so a forecaster cannot know how
+they went, and before the first day CLAUDE.md records an outcome for. A batch holds at most three days, 21 sessions or
+more apart, so no packet's history shows another packet's answer.
 
 The forecaster (a fresh session or subagent with no memory and no tools) answers per packet: p_up (SPY closes above its
 open), p_quiet (|open-to-close| under 1%), p_above_prev (closes above the previous close). The scorer sets its Brier
@@ -31,6 +33,11 @@ ETFS = ["SPY", "QQQ", "IWM", "SMH", "IGV", "XLF", "XLE", "XLV", "XLP", "XLY", "T
 STOCKS = ["NVDA", "AAPL", "MSFT", "AMZN", "META", "GOOGL", "TSLA", "AVGO", "MU", "JPM", "WMT", "LLY"]
 NEWS = STOCKS + ["SPY", "QQQ"]
 FIRST = date(2026, 7, 1)
+# CLAUDE.md, which every forecaster in this repository reads, records outcomes of days from 2026-10-07 on; the first
+# run (2026-11-30) drew November days and a forecaster recognised 11-20 from it. Days stop before October.
+LAST = date(2026, 9, 30)
+SPACING = 21      # sessions between two days in one batch: a packet's 20-session history must not hold another's day
+PER_BATCH = 3
 MONTHS = ("January|February|March|April|May|June|July|August|September|October|November|December|"
           "Jan\\.?|Feb\\.?|Mar\\.?|Apr\\.?|Jun\\.?|Jul\\.?|Aug\\.?|Sept?\\.?|Oct\\.?|Nov\\.?|Dec\\.?")
 DATE_RE = re.compile(rf"\b(?:{MONTHS})\s*\d{{0,2}}(?:st|nd|rd|th)?,?\s*(?:20\d\d)?\b|\b20\d\d\b|\b\d{{1,2}}/\d{{1,2}}(?:/\d{{2,4}})?\b")
@@ -63,11 +70,25 @@ def _utc(day, hh, mm):
     return datetime.combine(day, time(hh, mm), ET).astimezone(timezone.utc)
 
 
-def make(api, n, out, seed=7, first=FIRST, last=None):
+def batches(days, all_days, spacing=SPACING, per=PER_BATCH):
+    """Group days so that no two in one batch are fewer than `spacing` sessions apart (the first run put a day and
+    the day after it in one file, and the later packet's history showed the earlier one's outcome)."""
+    pos = {d: all_days.index(d) for d in days}
+    out = []
+    for d in sorted(days):
+        for b in out:
+            if len(b) < per and all(abs(pos[d] - pos[x]) >= spacing for x in b):
+                b.append(d)
+                break
+        else:
+            out.append([d])
+    return out
+
+
+def make(api, n, out, seed=7, first=FIRST, last=LAST):
     from .alpaca import DATA_URL
     out = Path(out)
     (out / "packets").mkdir(parents=True, exist_ok=True)
-    last = last or (datetime.now(ET).date() - timedelta(days=2))
     syms = ETFS + STOCKS
     start = datetime.combine(first - timedelta(days=45), time(), ET)
     end = datetime.combine(last + timedelta(days=1), time(), ET)
@@ -140,16 +161,22 @@ def make(api, n, out, seed=7, first=FIRST, last=None):
         key[p] = {"date": d, "prev_close": raw[prev]["c"], "open": raw[d]["o"], "close": raw[d]["c"],
                   "gap_0830": premarket.get("SPY")}
     (out / "key.json").write_text(json.dumps(key, indent=1) + "\n")
-    rng.shuffle(packets)          # the order in the prompt must not hint at the calendar
-    (out / "prompt.md").write_text(prompt(packets))
-    for j in range(0, len(packets), 10):
-        (out / f"prompt_{j // 10 + 1}.md").write_text(prompt(packets[j:j + 10]))
+    # One file per batch of at most three packets spaced 21 sessions apart; a reader's single file read is cut off
+    # near 25,000 tokens (the first run's ten-packet files ran past it).
+    by_day = {key[p["id"]]["date"]: p for p in packets}
+    groups = batches(list(by_day), spy_days)
+    for j, g in enumerate(groups, 1):
+        chunk = [by_day[d] for d in g]
+        rng.shuffle(chunk)        # the order in the prompt must not hint at the calendar
+        (out / f"prompt_{j}.md").write_text(prompt(chunk))
+    (out / "batches.json").write_text(json.dumps([[by_day[d]["id"] for d in g] for g in groups]) + "\n")
     return out
 
 
 INSTRUCTIONS = """You are making the pre-market call for US trading days, one packet per day. The dates are hidden on
 purpose and the days are after your training data ends: you cannot know how they went, so do not guess a date.
-Use only the packets below. Do not use any tool, file, repository or web search.
+Use only the packets below. Do not use any tool, file, repository or web search. The days in this file are at
+least a month apart: no packet shows how another packet's day went.
 
 Each packet has: the weekday; scheduled releases (CPI, FOMC, NFP...); SPY's previous close; the last 20 sessions of
 daily bars (SPY, QQQ, IWM: 20 sessions as [open, high, low, close]; the other funds' last 10 closes; the single
@@ -248,7 +275,8 @@ def main():
     if args.cmd == "make":
         from .alpaca import Alpaca
         out = make(Alpaca(), args.n, args.out, args.seed)
-        print(f"wrote {out}/packets, prompt.md ({len((out / 'prompt.md').read_text())} chars), key.json")
+        files = sorted(out.glob("prompt_*.md"))
+        print(f"wrote {out}/packets, {len(files)} prompt files (largest {max(f.stat().st_size for f in files)} chars), key.json")
     else:
         text = Path(args.answers).read_text()
         arr = json.loads(text[text.index("["):text.rindex("]") + 1])
