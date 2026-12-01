@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-01T14:46-05:00",
+ "as_of": "2026-12-01T15:16-05:00",
  "since": "2026-11-30T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-01 15:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Pakistan Telecommunication Authority Requests Netflix to Block Indian Content",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.lk/category/international/"
+  },
+  {
+   "time": "12-01 15:01",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron CEO Provides Market Outlook and Updates on Long-Term Supply Agreements",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/micron-ceo-still-sees-memory-crunch-lasting-through-2028-ce7851dfd18af527"
+  },
+  {
+   "time": "12-01 15:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "OptiSigns Collaborates with Amazon for New Signage Display",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/optisigns-and-amazon-signage-announce-hardware-and-software-partnership-302954333.html"
+  },
+  {
+   "time": "12-01 15:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "J.P. Morgan Asset Management Launches AI-Powered 'Insights IQ' Tool",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-debuts-insights-iq-an-ai-powered-tool-for-financial-advisors-302953537.html"
+  },
   {
    "time": "12-01 14:02",
    "symbols": [

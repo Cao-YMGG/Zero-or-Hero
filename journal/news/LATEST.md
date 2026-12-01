@@ -1,4 +1,4 @@
-# Headlines since 2026-11-30 16:00 ET (as of 2026-12-01 14:46 ET)
+# Headlines since 2026-11-30 16:00 ET (as of 2026-12-01 15:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -10,6 +10,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-01 06:32 | META | upgrade | Scotiabank Upgrades Meta Platforms to Sector Outperform |
 | 12-01 06:31 | PLTR | initiate | Bernstein Initiates Coverage of Palantir Technologies with Outperform Rating |
 | 12-01 03:02 | GE | target up | Intermonte Raises Target Price for Gefran |
+| 12-01 15:01 | NFLX |  | Pakistan Telecommunication Authority Requests Netflix to Block Indian Content |
+| 12-01 15:01 | MU |  | Micron CEO Provides Market Outlook and Updates on Long-Term Supply Agreements |
+| 12-01 15:01 | AMZN |  | OptiSigns Collaborates with Amazon for New Signage Display |
+| 12-01 15:01 | JPM |  | J.P. Morgan Asset Management Launches AI-Powered 'Insights IQ' Tool |
 | 12-01 14:02 | META |  | Meta Announces Upcoming Launch of Social Event App 'IRL' |
 | 12-01 14:02 | META |  | Meta and Mercedes-Benz Announce Strategic Partnership for AI Glasses Integration |
 | 12-01 14:02 | XOM |  | ExxonMobil Seeking Expansion Deal With Iraq |
