@@ -13,8 +13,8 @@
         "entry_price": 1.78,
         "peak": 2.57,
         "qty": 2,
-        "last": 2.31,
-        "last_time": "2026-12-01T12:45:13-05:00"
+        "last": 2.18,
+        "last_time": "2026-12-01T13:15:27-05:00"
       }
     },
     "claude_bias": {},
@@ -33,10 +33,10 @@
         "direction": "call",
         "entry_time": "2026-12-01T09:32:00-05:00",
         "entry_price": 0.86,
-        "peak": 3.43,
+        "peak": 3.45,
         "qty": 4,
-        "last": 3.39,
-        "last_time": "2026-12-01T12:45:13-05:00"
+        "last": 2.96,
+        "last_time": "2026-12-01T13:15:27-05:00"
       }
     },
     "catalyst_intraday": {},
