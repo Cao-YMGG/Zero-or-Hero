@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "done": false,
+  "done": true,
   "variants": {
     "catalyst_open_hero@2026-11-30": {
       "entered": true,
@@ -13,9 +13,10 @@
         "entry_price": 1.78,
         "peak": 3.01,
         "qty": 2,
-        "last": 2.59,
-        "last_time": "2026-12-01T15:16:45-05:00"
-      }
+        "last": 2.22,
+        "last_time": "2026-12-01T15:45:09-05:00"
+      },
+      "hold": true
     },
     "claude_bias": {},
     "meta_follow2": {},
@@ -35,9 +36,10 @@
         "entry_price": 0.86,
         "peak": 3.45,
         "qty": 4,
-        "last": 2.7,
-        "last_time": "2026-12-01T15:16:45-05:00"
-      }
+        "last": 2.3,
+        "last_time": "2026-12-01T15:45:09-05:00"
+      },
+      "hold": true
     },
     "catalyst_intraday": {},
     "catalyst_intraday_hero": {},
