@@ -1,0 +1,406 @@
+{
+ "as_of": "2026-12-01T07:58-05:00",
+ "since": "2026-11-30T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-01 07:32",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Announces $13 Billion Convertible Senior Notes Offering",
+   "source": "fiscal.ai",
+   "url": "https://stockhouse.com/news/newswire/2026/12/01/amazon-plans-13-0-billion-convertible-notes-offering-due-2030"
+  },
+  {
+   "time": "12-01 07:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase CFO to Participate in Goldman Sachs Financial Services Conference",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/professional-services/cryptocurrency"
+  },
+  {
+   "time": "12-01 07:32",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Supermicro Expands Data Center Building Block Solutions Portfolio",
+   "source": "fiscal.ai",
+   "url": "https://finviz.com/news/428254/supermicro-begins-high-volume-production-and-delivery-of-expanded-ai-data-centre-infrastructure-portfolio"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "CAT"
+   ],
+   "rating": "",
+   "headline": "Caterpillar Adopts NVIDIA AI Models for Autonomous Construction Machinery",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006269989"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix-Produced Series 'Blind Sherlock' Wins Rose d'Or Award",
+   "source": "fiscal.ai",
+   "url": "https://markets.businessinsider.com/news/stocks/winners-of-the-65th-rose-d-or-awards-announced-1036811555"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Italian Court Orders Removal of Scene from Netflix Film",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/01/entertainment-lifestyle/show-times/italy-fines-netflix-over-joke-about-michelangelos-david-genitals/2480934"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "GE Vernova Completes Simulated Grid Flexibility Test with NVIDIA DSX",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412677/0/en/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research.html"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "Rocket Lab Expands Partnership with Varda Space Industries for Space Manufacturing Missions",
+   "source": "fiscal.ai",
+   "url": "https://stockanalysis.com/private/varda-space-industries/"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "INTC"
+   ],
+   "rating": "",
+   "headline": "HPE Launches Fault-Tolerant Systems Powered by Intel Xeon 6 Processors",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/hpe-announces-mission-critical-systems-with-analytics-and-enhanced-data-protection"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "GE Aerospace to Deliver Additional F404-IN20 Engines to India",
+   "source": "fiscal.ai",
+   "url": "https://www.airtimes.my/2026/12/01/tentera-udara-india-bakal-terima-5-lagi-enjin-tejas-mk-1a-sebelum-akhir-tahun/"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Discloses Major Holding in LANXESS Aktiengesellschaft",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-lanxess-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036812130"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Launches Voluntary Investor Voting Program",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/jpmorganchase-launches-voluntary-investor-voting-program-0706c5695ef050c1bfb4c5baa9f810be"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Biolojic Design Announces Multi-Target Collaboration with Lilly",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412738/0/en/biolojic-design-announces-multi-target-collaboration-with-lilly-to-discover-and-develop-multibody-therapeutics-using-biolojic-s-ai-driven-design-platform.html"
+  },
+  {
+   "time": "12-01 07:31",
+   "symbols": [
+    "ZS"
+   ],
+   "rating": "downgrade",
+   "headline": "Analyst Rustam Kanga Downgrades Zscaler to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/post/1006264817/citizens-jmp-downgrades-zscaler-zsus-to-hold-rating"
+  },
+  {
+   "time": "12-01 07:01",
+   "symbols": [
+    "TSM"
+   ],
+   "rating": "",
+   "headline": "TSMC Joins NVIDIA in $500 Billion U.S. AI Infrastructure Expansion",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/flash/1006263225/nvidia-partners-plan-to-produce-up-to-500-billion-in"
+  },
+  {
+   "time": "12-01 06:32",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "Exxon Mobil and QatarEnergy's Golden Pass LNG Train 2 Delayed to Q1 2027",
+   "source": "fiscal.ai",
+   "url": "https://uk.marketscreener.com/news/exxon-mobil-qatarenergy-s-golden-pass-lng-train-2-seen-delayed-to-q1-2027-ce7851dfda8ef52d"
+  },
+  {
+   "time": "12-01 06:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "upgrade",
+   "headline": "Scotiabank Upgrades Meta Platforms to Sector Outperform",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/scotiabank-upgrades-meta-platforms-to-sector-outperform-from-sector-perform-price-target-is-750-ce7851dfdd8af52d"
+  },
+  {
+   "time": "12-01 06:32",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Truist Securities Adjusts Price Target on Salesforce to $275 From $300",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/truist-securities-adjusts-price-target-on-salesforce-to-275-from-300-keeps-buy-rating-ce7851dfda8ff32c"
+  },
+  {
+   "time": "12-01 06:32",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "PwC and AWS Announce Three-Year Strategic AI Collaboration",
+   "source": "fiscal.ai",
+   "url": "https://cioinfluence.com/machine-learning/pwc-to-establish-new-intelligent-cloud-group-with-aws-through-expanded-three-year-collaboration/"
+  },
+  {
+   "time": "12-01 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Announces New Infrastructure and Software for AI Agents",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html"
+  },
+  {
+   "time": "12-01 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Launches Space Computing Platform with SpaceX",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412679/0/en/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex.html"
+  },
+  {
+   "time": "12-01 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Unveils Nemotron 4 Open Model Family",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html"
+  },
+  {
+   "time": "12-01 06:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "initiate",
+   "headline": "Bernstein Initiates Coverage of Palantir Technologies with Outperform Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bernstein-initiates-palantir-technologies-at-outperform-with-274-price-target-ce7851dfdd8af221"
+  },
+  {
+   "time": "12-01 06:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "Jefferies Adjusts Price Target on JPMorgan Chase",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-jpmorgan-chase-to-360-from-365-ce7851dfda81ff2c"
+  },
+  {
+   "time": "12-01 06:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Updates Legal Complaint Against OpenAI",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/news/apple-si-scalda-la-battaglia-legale-con-openai-la-mela-accusa-la-madre-di-chatgpt-di-furto-di-segreti-202612011043421658"
+  },
+  {
+   "time": "12-01 06:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Persistent Systems and Microsoft Launch Forward Deployed Engineering Program for Enterprise AI",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/persistent-launches-forward-deployed-engineering-program-integrated-with-microsoft-foundry-to-accelerate-enterprise-agentic-ai-adoption-302953789.html"
+  },
+  {
+   "time": "12-01 06:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Collaborates with NVIDIA to Integrate Oracle AI Agent Memory with OpenShell",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html"
+  },
+  {
+   "time": "12-01 06:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Launches Visa Marketing 360 (VM360) Platform in Asia Pacific",
+   "source": "fiscal.ai",
+   "url": "https://www.kipost.net/news/articleViewAmp.html?idxno=343786"
+  },
+  {
+   "time": "12-01 06:31",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "SEAMEO and Chevron Partner to Boost STEM Education and Regional Health Initiatives",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/apac/news-releases/seameo-and-chevron-partner-to-boost-stem-education-and-regional-health-initiatives-302953766.html"
+  },
+  {
+   "time": "12-01 06:01",
+   "symbols": [
+    "STX"
+   ],
+   "rating": "",
+   "headline": "Seagate Releases Inaugural State of Data Value Report",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/seagates-inaugural-2026-state-of-data-valuetm-report-reveals-a-costly-gap-9819fd3fac0d5ed79244044135188d6c"
+  },
+  {
+   "time": "12-01 04:02",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costain Selected for Thames Water's \u00a34 Billion Infrastructure Framework",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/costain-selected-for-thames-water-s-gbp4-billion-infrastructure-framework-ce7851deda8ef626"
+  },
+  {
+   "time": "12-01 03:02",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "target up",
+   "headline": "Intermonte Raises Target Price for Gefran",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-gefran-intermonte-alza-target-price-202611301620024833"
+  },
+  {
+   "time": "11-30 22:01",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Plans January Launch of Weekend Trading for Stocks",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006172153/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and"
+  },
+  {
+   "time": "11-30 20:01",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "UnitedHealth Group Announces New Women's Health Strategy",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/interviews/accelerating-whats-possible-the-intersection-of-science-innovation-and-f9a2250650ef5b7e96ef3557238964ce"
+  },
+  {
+   "time": "11-30 19:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Announces Strategic Restructuring and New Film Leadership",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/netflix-taps-seasoned-wbd-execs-for-new-film-label-d7966ebe6ae55149851683ae49d13875"
+  },
+  {
+   "time": "11-30 18:01",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Global, Inc. Appoints Saqib Baig as Chief Accounting Officer",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/coinbase-global-inc-8-k-item-5-02-b269bd4eb9815efcb99d5a994e90e0b7"
+  },
+  {
+   "time": "11-30 16:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly Updates Prescribing Information for GLP-1 Medications",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261130ny08389/parker-waichman-llp-comments-on-new-naion-vision-loss-warnings-added-to-mounjaro-zepbound-and-trulicity"
+  },
+  {
+   "time": "11-30 16:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Teamsters Organize Rallies at Amazon Facilities on Cyber Monday",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261130ph08575/amazon-teamsters-take-action-on-cyber-monday"
+  },
+  {
+   "time": "11-30 16:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "AnywhereNow Launches Tendfor 3.21 for Microsoft Teams",
+   "source": "fiscal.ai",
+   "url": "https://directorsclub.news/2026/11/30/anywherenow-advances-ai-to-human-customer-service-with-tendfor-3-21/"
+  }
+ ]
+}
