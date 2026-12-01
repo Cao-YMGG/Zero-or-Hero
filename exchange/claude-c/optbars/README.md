@@ -29,3 +29,4 @@ AVGO and AMD since 2016. Same read-only calls and the same 100-requests/minute c
 Stage 6: `min1/request.json` -> workflow `c-optbars-min1.yml` -> artifact `min1-stock-bars`: raw 1-minute stock bars (SIP,
 extended hours included) for 20 liquid US names (SPY QQQ IWM, the seven largest tech names, MU AVGO NFLX MSTR AMD HOOD
 PLTR ORCL SMCI TSM), 2026-07-01..2026-12-01. Same read-only calls and the same 100-requests/minute ceiling.
+Stage 6b: the same workflow re-run for SMH alone (same window).
