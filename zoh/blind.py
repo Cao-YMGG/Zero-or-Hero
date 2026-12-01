@@ -17,6 +17,7 @@ table used by the evening forecasts), and against our own live morning p_up on t
 
     python -m zoh.blind make --n 30 --out DIR [--seed 7]     # packets, prompt.md, key.json (needs Alpaca keys)
     python -m zoh.blind score DIR answers.json               # writes DIR/score.md
+    python -m zoh.blind vol                                  # tonight's volatility arithmetic (the size baseline)
 """
 import argparse
 import hashlib
@@ -47,6 +48,21 @@ DATE_RE = re.compile(rf"\b(?:{MONTHS})\s*\d{{0,2}}(?:st|nd|rd|th)?,?\s*(?:20\d\d
 BUCKETS = [(-99, -1.0), (-1.0, -0.3), (-0.3, 0.3), (0.3, 1.0), (1.0, 99)]
 BASE = {"p_up": [0.47, 0.50, 0.52, 0.53, 0.57], "p_quiet": [0.35, 0.56, 0.66, 0.58, 0.45],
         "p_above_prev": [0.18, 0.32, 0.50, 0.69, 0.88]}
+
+
+def vol_model(packet, gap):
+    """A second mechanical baseline that reads only the packet's numbers: SPY's open-to-close moves of the last 20
+    sessions give a spread (sd, percent); the day's open-to-close move is taken as normal around zero with that sd.
+    p_quiet = P(|move| < 1%), p_above_prev = P(move > -gap), p_up = 0.50. A forecaster that does not beat it has only
+    done this arithmetic (first clean run, 2026-11-30: 28 of 30 summer days were quiet)."""
+    import math
+    rows = [r for r in (packet.get("daily") or {}).get("SPY") or [] if r]
+    moves = [(r[3] / r[0] - 1) * 100 for r in rows if r[0]]
+    if len(moves) < 5:
+        return {"p_up": 0.5, "p_quiet": 0.5, "p_above_prev": 0.5}
+    sd = max(0.2, (sum(m * m for m in moves) / len(moves)) ** 0.5)
+    cdf = lambda x: 0.5 * (1 + math.erf(x / math.sqrt(2)))
+    return {"p_up": 0.5, "p_quiet": round(2 * cdf(1 / sd) - 1, 3), "p_above_prev": round(cdf((gap or 0) / sd), 3)}
 
 
 def mask(text):
@@ -223,19 +239,26 @@ def score(out, answers):
             continue
         o = outcomes(k)
         base = baseline(k["gap_0830"] if k.get("gap_0830") is not None else 0.0)
-        rows.append({"id": p, "date": k["date"], "gap": k.get("gap_0830"), "o": o, "a": ans[p], "base": base,
+        pk = out / "packets" / f"{p}.json"
+        vol = vol_model(json.loads(pk.read_text()), k.get("gap_0830")) if pk.exists() else None
+        rows.append({"id": p, "date": k["date"], "gap": k.get("gap_0830"), "o": o, "a": ans[p], "base": base, "vol": vol,
                      "live": live_p_up(k["date"]), "move": round((k["close"] / k["open"] - 1) * 100, 2)})
     lines = [f"# Blind test of the morning judgment ({len(rows)} days answered of {len(key)})", "",
              "Brier score per claim (lower is better; always 0.50 scores 0.250). Baseline: the gap-bucket table alone.",
-             "", "| claim | forecaster | gap baseline | always 0.50 | days |", "|---|---|---|---|---|"]
+             "Volatility model: SPY's last 20 open-to-close moves as a normal spread (arithmetic on the packet only).",
+             "", "| claim | forecaster | gap baseline | volatility model | always 0.50 | days |",
+             "|---|---|---|---|---|---|"]
     res = {}
     for c in ("p_up", "p_quiet", "p_above_prev"):
         f = [(float(r["a"][c]) - r["o"][c]) ** 2 for r in rows if isinstance(r["a"].get(c), (int, float))]
         b = [(r["base"][c] - r["o"][c]) ** 2 for r in rows]
         h = [(0.5 - r["o"][c]) ** 2 for r in rows]
-        res[c] = {"forecaster": sum(f) / len(f) if f else None, "baseline": sum(b) / len(b) if b else None, "n": len(f)}
-        lines.append(f"| {c} | {res[c]['forecaster']:.3f} | {res[c]['baseline']:.3f} | {sum(h) / len(h):.3f} | {len(f)} |"
-                     if f else f"| {c} | - | - | - | 0 |")
+        v = [(r["vol"][c] - r["o"][c]) ** 2 for r in rows if r.get("vol")]
+        res[c] = {"forecaster": sum(f) / len(f) if f else None, "baseline": sum(b) / len(b) if b else None,
+                  "vol_model": sum(v) / len(v) if v else None, "n": len(f)}
+        vm = f"{res[c]['vol_model']:.3f}" if v else "-"
+        lines.append(f"| {c} | {res[c]['forecaster']:.3f} | {res[c]['baseline']:.3f} | {vm} | {sum(h) / len(h):.3f} | {len(f)} |"
+                     if f else f"| {c} | - | - | - | - | 0 |")
     live = [r for r in rows if r["live"] is not None]
     if live:
         lb = sum((r["live"] - r["o"]["p_up"]) ** 2 for r in live) / len(live)
@@ -268,10 +291,21 @@ def main():
     m.add_argument("--n", type=int, default=30)
     m.add_argument("--out", required=True)
     m.add_argument("--seed", type=int, default=7)
+    sub.add_parser("vol", help="tonight's volatility arithmetic for the evening forecast's size claims")
     s = sub.add_parser("score")
     s.add_argument("out")
     s.add_argument("answers")
     args = ap.parse_args()
+    if args.cmd == "vol":
+        from .alpaca import Alpaca
+        end = datetime.now(ET) - timedelta(minutes=20)
+        bars = Alpaca().stock_bars("SPY", end - timedelta(days=40), end, "1Day", feed="sip")[-20:]
+        packet = {"daily": {"SPY": [[b["o"], b["h"], b["l"], b["c"]] for b in bars]}}
+        through = bars[-1]["t"][:10] if bars else "?"
+        for g in (-1.0, -0.5, 0.0, 0.5, 1.0):
+            v = vol_model(packet, g)
+            print(f"through {through}, gap {g:+.1f}%: p_quiet {v['p_quiet']:.2f}, p_above_prev {v['p_above_prev']:.2f}")
+        return
     if args.cmd == "make":
         from .alpaca import Alpaca
         out = make(Alpaca(), args.n, args.out, args.seed)
