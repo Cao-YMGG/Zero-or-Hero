@@ -1,0 +1,212 @@
+[
+ {
+  "id": "6910b222",
+  "p_up": 0.5,
+  "p_quiet": 0.72,
+  "p_above_prev": 0.72,
+  "why": "broad gap up ~0.5%, mixed"
+ },
+ {
+  "id": "80954956",
+  "p_up": 0.5,
+  "p_quiet": 0.74,
+  "p_above_prev": 0.2,
+  "why": "risk-off gap down ~0.6%"
+ },
+ {
+  "id": "c10918bb",
+  "p_up": 0.49,
+  "p_quiet": 0.68,
+  "p_above_prev": 0.36,
+  "why": "small gap down, yields up"
+ },
+ {
+  "id": "91483f3e",
+  "p_up": 0.51,
+  "p_quiet": 0.63,
+  "p_above_prev": 0.66,
+  "why": "NFP day, +0.42% gap, mixed"
+ },
+ {
+  "id": "5196b3d1",
+  "p_up": 0.48,
+  "p_quiet": 0.62,
+  "p_above_prev": 0.67,
+  "why": "breakout after two up days, +0.47% gap"
+ },
+ {
+  "id": "f058b109",
+  "p_up": 0.5,
+  "p_quiet": 0.77,
+  "p_above_prev": 0.4,
+  "why": "very calm, NFP, -0.21% gap"
+ },
+ {
+  "id": "07a92a73",
+  "p_up": 0.5,
+  "p_quiet": 0.66,
+  "p_above_prev": 0.65,
+  "why": "payrolls, +0.42% gap"
+ },
+ {
+  "id": "a2725e04",
+  "p_up": 0.5,
+  "p_quiet": 0.68,
+  "p_above_prev": 0.46,
+  "why": "rotation, flat"
+ },
+ {
+  "id": "86264f63",
+  "p_up": 0.5,
+  "p_quiet": 0.78,
+  "p_above_prev": 0.65,
+  "why": "Fed day, +0.34% gap"
+ },
+ {
+  "id": "88583ece",
+  "p_up": 0.5,
+  "p_quiet": 0.67,
+  "p_above_prev": 0.48,
+  "why": "flat at new high after a run"
+ },
+ {
+  "id": "f635f18c",
+  "p_up": 0.5,
+  "p_quiet": 0.62,
+  "p_above_prev": 0.6,
+  "why": "+0.33% gap split chips vs software"
+ },
+ {
+  "id": "5585e071",
+  "p_up": 0.48,
+  "p_quiet": 0.72,
+  "p_above_prev": 0.74,
+  "why": "+0.64% broad gap, calm"
+ },
+ {
+  "id": "d5d2576b",
+  "p_up": 0.5,
+  "p_quiet": 0.74,
+  "p_above_prev": 0.5,
+  "why": "flat, mixed"
+ },
+ {
+  "id": "f442df29",
+  "p_up": 0.5,
+  "p_quiet": 0.76,
+  "p_above_prev": 0.52,
+  "why": "sideways near highs, +0.15%"
+ },
+ {
+  "id": "1f6fd892",
+  "p_up": 0.5,
+  "p_quiet": 0.82,
+  "p_above_prev": 0.52,
+  "why": "low vol, +0.13%"
+ },
+ {
+  "id": "1302f8f4",
+  "p_up": 0.5,
+  "p_quiet": 0.68,
+  "p_above_prev": 0.68,
+  "why": "CPI, +0.46%"
+ },
+ {
+  "id": "1d2ce3c2",
+  "p_up": 0.5,
+  "p_quiet": 0.72,
+  "p_above_prev": 0.66,
+  "why": "CPI, +0.37%"
+ },
+ {
+  "id": "7ac6ab46",
+  "p_up": 0.52,
+  "p_quiet": 0.74,
+  "p_above_prev": 0.27,
+  "why": "-0.58% gap, calm"
+ },
+ {
+  "id": "db7e3edd",
+  "p_up": 0.5,
+  "p_quiet": 0.76,
+  "p_above_prev": 0.46,
+  "why": "flat, slow drift down"
+ },
+ {
+  "id": "0b03a779",
+  "p_up": 0.5,
+  "p_quiet": 0.62,
+  "p_above_prev": 0.74,
+  "why": "+0.8% relief gap"
+ },
+ {
+  "id": "f73fe803",
+  "p_up": 0.5,
+  "p_quiet": 0.75,
+  "p_above_prev": 0.65,
+  "why": "+0.4% gap, yields up"
+ },
+ {
+  "id": "7868e125",
+  "p_up": 0.48,
+  "p_quiet": 0.52,
+  "p_above_prev": 0.47,
+  "why": "FOMC, flat, chip selloff"
+ },
+ {
+  "id": "20b39c80",
+  "p_up": 0.51,
+  "p_quiet": 0.78,
+  "p_above_prev": 0.54,
+  "why": "Friday, top of range, +0.12%"
+ },
+ {
+  "id": "67a1ec74",
+  "p_up": 0.52,
+  "p_quiet": 0.76,
+  "p_above_prev": 0.52,
+  "why": "uptrend, flat"
+ },
+ {
+  "id": "933dc9c3",
+  "p_up": 0.49,
+  "p_quiet": 0.76,
+  "p_above_prev": 0.4,
+  "why": "-0.3% gap, chips weak, calm"
+ },
+ {
+  "id": "fd70e7ff",
+  "p_up": 0.5,
+  "p_quiet": 0.77,
+  "p_above_prev": 0.43,
+  "why": "-0.2% gap, week of drift down"
+ },
+ {
+  "id": "360c3762",
+  "p_up": 0.5,
+  "p_quiet": 0.74,
+  "p_above_prev": 0.4,
+  "why": "-0.3% gap, NVDA results, cross-asset swing"
+ },
+ {
+  "id": "e13de092",
+  "p_up": 0.5,
+  "p_quiet": 0.7,
+  "p_above_prev": 0.62,
+  "why": "rebound gap +0.43% after a -1% day"
+ },
+ {
+  "id": "a73bb193",
+  "p_up": 0.5,
+  "p_quiet": 0.7,
+  "p_above_prev": 0.31,
+  "why": "chip rotation, -0.46% gap"
+ },
+ {
+  "id": "920ec117",
+  "p_up": 0.5,
+  "p_quiet": 0.76,
+  "p_above_prev": 0.63,
+  "why": "+0.37% gap, calm"
+ }
+]

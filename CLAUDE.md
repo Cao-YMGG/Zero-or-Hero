@@ -32,6 +32,10 @@ Webull order/instruction/account tool. All trading goes through Alpaca paper onl
 - `zoh/replay.py` (since 2026-11-30, journal/research/REPLAY.md): the black-box replay. The live loop runs whole days
   against a fake broker on a simulated clock in a sandbox; tests/test_replay.py holds the scenarios and the recorded days
   (journal/replay/<day>.json.gz). Run it before any change to the bot, the strategy, the ledgers or the config reaches main.
+- `zoh/blind.py` (since 2026-11-30, journal/research/BLIND.md): the blind test of the morning judgment. Past days
+  (July to September 2026 only: CLAUDE.md records later outcomes) as packets with the date hidden, one fresh subagent per
+  file of at most three days 21 sessions apart, scored against the gap table and a volatility arithmetic. First run (30
+  days): no skill on direction (0.251 against 0.250), worse than the arithmetic on the size of the day (0.103 against 0.073).
 - `journal/`: written by GitHub Actions — `trades.csv`, `equity.csv`, `REVIEW.md`,
   `BACKTEST.md`, `state.json`. Do not hand-edit trade history.
 - API keys live only in GitHub Secrets; this container usually has none, so anything that
@@ -216,6 +220,9 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
 - The environment readings and base rates are context, not rules: a base rate goes into the reasons with its sample and
   with how much it moves when "days like today" is drawn differently (on 2026-11-26 two reasonable definitions gave 42%
   and 57% up a week later). A day's direction stays near 0.50 unless the evidence is one-sided (pre-market step 3).
+- The size claims sit beside the volatility arithmetic (zoh.blind.vol_model: SPY's last 20 open-to-close moves as a normal
+  spread): in the blind run judgment was worse than it (0.103 against 0.073 on 30 days). Each evening file carries its
+  numbers in a `vol_model` line; after 40 scored days the Sunday review says which one to keep.
 - Scored every evening (`--score`); the Sunday review reports each horizon's Brier score against 0.25 (always 0.50) and how
   often the 80% ranges held. A horizon that has not beaten 0.25 after 40 scored claims is said to have no skill, plainly.
 - No orders from forecasts yet. A forecast ledger comes later and starts in shadow: an instrument that fits the horizon (no
