@@ -922,6 +922,19 @@ in EVOLUTION.md.
    points more often than all gaps, in 2005-2015 and in 2016-2026, with 100+ days each. Result: 46.8% (385) against
    48.1% (1,292) and 48.3% (404) against 48.5% (1,345); after 2 or fewer, 50.9% and 50.5%. It describes, it does not
    forecast: forecasts stop quoting it as a reason for direction.
+88. **The open-drive entry minute: 09:35 against 10:00 (2026-12-01, from the other side's ledgers).** The other
+   Claude runs the same SPY same-day contract and exits from two entry times: 09:35 (24 days, +0.86 a dollar, +0.14
+   without the best three, median -0.38) and 10:00 (32 days, +0.15, -0.38 without the best three, median -0.91). Our
+   spy_open_drive enters at 10:00, and on 141 stored days the 10:00 minute was the day's extreme 10% of the time (all
+   those trades went to zero). Test on stored SPY 1-minute bars and real same-day option prices (2024-02 onward): the
+   open-drive rule at 10:00 (0.5% from the open, 0.35 delta, the live exits) against the same rule at 09:35 with the
+   threshold scaled to the time (0.25% from the open) and against 09:45 (0.35%); last 3 months first, rising and
+   falling months split on SPY's one-month return, without the best one, two and three, at a cent a leg and at 10% a
+   side, and as an account against SPY held. Bar written now: an earlier entry replaces 10:00 in spy_open_drive only if
+   it beats 10:00 without its best three in rising and in falling months at both costs, on 100 or more trades; one side
+   only makes it a shadow challenger with that side as its condition; otherwise it is an observation. Nothing moves
+   before the run (one day of the other side's numbers is not evidence). The replay harness (zoh/replay.py) checks the
+   changed timing against the live loop before any config change reaches main.
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,
