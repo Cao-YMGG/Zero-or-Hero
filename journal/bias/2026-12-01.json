@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-01",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.53,
+ "summary": "No SPY bet: a +0.42% gap at 08:30 on a chip rally (NVDA +3.3% on a report that the White House is serious about a stake, a SpaceX orbital-computing deal and a $500B U.S. build-out with TSMC), against yields up about 6bp, oil +2.7% and a December hike priced near 95%; the gap sits in the +0.3% to +1% bucket of last night's forecast (0.53) and the night's news is not one-sided, so 0.53 stands.",
+ "reasons": [
+  "Pre-market (Webull, 08:30 ET, against Monday's close): SPY 735.99 (+0.42%), QQQ +0.64%, SMH +2.26%, IWM +0.49%, IGV -0.05%; XLP -0.44%, XLV -0.33%, XLF +0.24%, XLE +1.35%; TLT -0.98%, USO +2.48%, UUP -0.07%, GLD +0.74%, VIXY -2.71%. Futures (Webull, 10 minutes delayed, about 08:20): ES +0.44%, NQ +0.53%, 10-year note -0.45%, 2-year note -0.10%, WTI +2.7% to $84.66. The gap slid from +0.56% at 08:00. Stocks: NVDA +3.3%, MRVL +3.8% (reports tonight), AMD +3.1%, AVGO +2.4%, TSM +2.3%, MU +2.1%, INTC +2.0%, LITE +4.2%, STX +3.2%, ORCL +1.5%, GS +1.4%, XOM +1.6%, META +0.4%, TSLA +0.7%, GOOGL -0.1%, AAPL -0.5%, MSFT -0.5%, AMZN -1.0% ($13B convertible notes), WMT -0.5%, COST -0.4%, CRM -0.5% (Truist cut its target to $275 ahead of Wednesday's report).",
+  "Why the chips: NVDA was +0.5% at 05:33 ET (Benzinga) and climbed on Semafor's 'Trump serious about Nvidia stake' (05:36 ET), the SpaceX Kyber Galaxy orbital-computing platform, Nemotron 4 and a U.S. manufacturing expansion with TSMC joining a $500B U.S. AI build-out (07:01-07:31 ET). Against it: Huang's closed-door House interview starts at 09:00 today (export controls, the Megaspeed records; Reuters says $13.3B of restricted-chip contracts were booked), the general counsel's on Wednesday and the public Senate Banking hearing Thursday; chip rental prices reported down 30-40% (The Information via Benzinga). Asia mostly higher (Nikkei, Taiwan up; China and Hong Kong down), Europe mostly higher (Benzinga).",
+  "Rates and money: 10-year 4.97%, 2-year 4.77% at 05:33 ET (Benzinga), up about 4-6bp since Monday morning, and the note futures say still rising at 08:20; FedWatch prices a December hike at 94.6%. Oil +2.7%. Rising yields and oil are the usual headwinds and they are not priced out of the futures. No 08:30 data: S&P manufacturing PMI 09:45, ISM manufacturing and JOLTS 10:00, Bowman before the House 10:00.",
+  "Day forecast (journal/forecasts/2026-12-01.json, written last night with gap buckets): the gap is +0.42%, inside +0.3% to +1% (close above open 0.53; open-to-close under 1% 0.56; the volatility arithmetic gives 0.48 for under 1%). Chips for, yields and oil against: not one-sided, so no revision is added and 0.53 stands. Lights at the 11-30 close: stretched and breadth (R6: big days either way, not direction).",
+  "Sniper: META call, class upgrade. Scotiabank upgrades Meta Platforms to Sector Outperform (Benzinga via Alpaca, 06:32 ET). META 635.99 at 08:30 (+0.4% pre-market), under T7's lines for either a heavy or a weak catalyst; median target $850 (Webull), far above the price; internet theme neutral (BREADTH_UP), not turning (S3 does not apply); reported 10-21, next report in late January (outside R3). Read all META headlines of the last 24 hours: Citizens reiterated Outperform Monday, Nebius notes Meta exploring selling spare AI capacity (Benzinga 07:39 ET), nothing else that cuts against it. R4: the class has no edge after 09:32; named for catalyst_open's shadow record only (S2). Not picked: PLTR (Bernstein initiates at Outperform: an initiation, not a change), ZS (downgrade to Neutral while CrowdStrike is buying it), CRM (target cut, and it reports Wednesday: R3).",
+  "Ideas (T6): none listed. NVDA's news is real but the stock is +3.3% before an interview that starts at 09:00 (priced in and event risk: the two causes behind 22% and 24% of the wrong ideas so far); MU, LITE, STX and MRVL ride the same chip tape with no news of their own this morning or a report tonight (R3); AMZN's convertible is a put cause, but this is not a put day (T6: no morning put idea unless it is a put day).",
+  "Report window (R3): MRVL and CRDO report tonight (today is the day of the report: no entry), CRM Wednesday 12-02, AVGO 12-09 (Webull), ORCL 12-14 (Webull). Pre-earnings drift candidates (inside ten trading days, outside the window): AVGO, ORCL. Our variants' names (SPY, NVDA, TSLA, META) do not report this week; TSLA's annual meeting is Thursday.",
+  "Theme states at the 11-30 close (python -m zoh.research.themes --today): all neutral; chips heat REL_STRONG with a BREADTH turn flag; optical REL_STRONG, PERIPH_UP with BREADTH; internet and consumer BREADTH_UP; industrials RATIO_HIGH; banks RATIO_LOW; energy REL_WEAK; power and software BREADTH. No theme is turning. Described, not forecast (R6).",
+  "Variants today (Tuesday, not an expiry week; monthly expiry is 12-18): spy_open_drive (SPY 0.5% above its open at 10:00, ledger $238) and spy_open_drive_put (0.5% below, $500); nvda_gapdown_put needs NVDA to open 1% or more below Monday's 152.55 (it is +3.3%: no); stock_open_drive is paused after five losses, shadow only; meta_follow2 (META 2% above its open after 30 minutes); catalyst_open shadows the META sniper."
+ ],
+ "events": [
+  "09:00 Huang's closed-door House interview (Foreign Affairs and the China committee); 09:45 S&P manufacturing PMI; 10:00 ISM manufacturing, JOLTS (October), Bowman before the House",
+  "After the close: MRVL, CRDO, OKTA, MDB; Wednesday 12-02: CRM reports, Nvidia's general counsel interviewed",
+  "Thursday 12-03: Huang before the Senate Banking Committee, TSLA annual meeting; Friday 12-04: November jobs report; Fed meeting 12-08/09"
+ ],
+ "inputs": {
+  "spy_premarket_pct": 0.42,
+  "qqq_premarket_pct": 0.64,
+  "es_futures_pct": 0.44,
+  "vix": null,
+  "vixy_premarket_pct": -2.71,
+  "wti_pct": 2.74,
+  "uso_premarket_pct": 2.48,
+  "us10y": 4.97,
+  "us10y_change_bp": 5,
+  "us2y_change_bp": 5,
+  "tlt_premarket_pct": -0.98,
+  "dxy_pct": -0.19,
+  "uup_premarket_pct": -0.07,
+  "overnight": "Futures +0.2% at 05:33 ET (Benzinga) and +0.6% at 07:50, +0.44% at 08:20 (Webull, 10 minutes delayed): the rise came with NVDA's 05:36-07:31 ET headlines. Yields from Benzinga's 05:33 ET note (10-year 4.97%, 2-year 4.766%); the bp changes are estimated from the note futures (10-year -0.45%, 2-year -0.10%) and are approximate. DXY from Benzinga (-0.19%). VIX not read this morning."
+ },
+ "rotation": {
+  "heating": [
+   "consumer (BREADTH_UP; WMT/COST near highs, though both soft this morning)",
+   "staples and health over the month (XLP, XLV)"
+  ],
+  "cooling": [
+   "chips (SMH about -20% from its 20-day high: the stretched light)",
+   "software (IGV)",
+   "energy (REL_WEAK)"
+  ],
+  "note": "The month's order is unchanged at the 11-30 close, and the second morning running pre-market goes the other way: chips, memory, disk and optical +2-4%, staples and health down. R6: describes, does not forecast.",
+  "theme_state": {
+   "chips": "neutral (heat REL_STRONG; turn BREADTH)",
+   "optical": "neutral (heat REL_STRONG, PERIPH_UP; turn BREADTH)",
+   "internet": "neutral (heat BREADTH_UP)",
+   "consumer": "neutral (heat BREADTH_UP)",
+   "industrials": "neutral (heat RATIO_HIGH)",
+   "banks": "neutral (turn RATIO_LOW)",
+   "energy": "neutral (turn REL_WEAK)",
+   "power": "neutral (turn BREADTH)",
+   "software": "neutral (turn BREADTH)",
+   "health": "neutral",
+   "lights": "stretched and breadth lit at the 11-30 close"
+  }
+ },
+ "sniper": {
+  "symbol": "META",
+  "direction": "call",
+  "class": "upgrade",
+  "confidence": 0.2,
+  "catalyst": "Scotiabank upgrades Meta Platforms to Sector Outperform (Benzinga via Alpaca, 06:32 ET). META 635.99 at 08:30 (+0.4% pre-market), median target $850 (Webull), internet theme neutral, next report late January (outside R3). R4: no edge after 09:32; named for catalyst_open's shadow record only (S2). Nearest expiry Friday 12-04 unless a nearer one is listed.",
+  "wrong_if": "META is below its open at 10:00."
+ },
+ "opportunities": [],
+ "zh": {
+  "summary": "今天不下注。8:30 盘前标普 +0.42%，芯片 ETF +2.3%：英伟达 +3.3%（有报道说白宫认真考虑入股，还和 SpaceX 做太空算力、和台积电一起在美国建厂）；但美债收益率涨了约 0.05 个百分点、油价 +2.7%、12 月加息概率约 95%。昨晚按跳空分档写好的数：高开 0.3%-1% 这档是 0.53；消息一边好一边坏，不改。",
+  "sniper": "Meta 看涨，只记影子。丰业银行（Scotiabank）把 Meta 上调到「跑赢行业」，盘前 +0.4%，分析师目标价中位数 850，现价约 636。信心 0.2：评级变化到 9:32 已经反映在价格里。10:00 在开盘价下方就算错。",
+  "heating": "大型零售、必需消费、医疗（这一个月）",
+  "cooling": "芯片、软件、能源（这一个月）；但连续第二天盘前反过来：芯片、存储、硬盘、光模块涨 2%-4%，必需消费和医疗跌"
+ },
+ "generated_at": "2026-12-01T08:31:44-05:00"
+}
