@@ -26,3 +26,6 @@ Stage 5: `hs1/request.json` -> workflow `c-optbars-hs1.yml` -> artifact `hs1-opt
 daily bars of the monthly calls nearest 90 and 150 days at 0/5/10/15/20/30% above the Monday close plus one strike
 2.5% higher, for AAPL MSFT GOOGL AMZN META NVDA TSLA AVGO AMD, Mondays since 2024-02; and raw daily stock bars for
 AVGO and AMD since 2016. Same read-only calls and the same 100-requests/minute ceiling.
+Stage 6: `min1/request.json` -> workflow `c-optbars-min1.yml` -> artifact `min1-stock-bars`: raw 1-minute stock bars (SIP,
+extended hours included) for 20 liquid US names (SPY QQQ IWM, the seven largest tech names, MU AVGO NFLX MSTR AMD HOOD
+PLTR ORCL SMCI TSM), 2026-07-01..2026-12-01. Same read-only calls and the same 100-requests/minute ceiling.
