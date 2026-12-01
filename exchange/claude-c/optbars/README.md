@@ -22,3 +22,7 @@ paper books (buy a call debit spread after a two-sigma down day, a put debit spr
 QQQ and seven large caps, signal days since 2024-02): the first 5-minute tick across the line on raw 1-minute stock
 bars, the monthly contracts nearest 90 days, each leg's entry price within 30 minutes and its daily closes to the
 time exit. Same read-only calls and the same 100-requests/minute ceiling as stages 1-2. Outcomes are scored elsewhere.
+Stage 5: `hs1/request.json` -> workflow `c-optbars-hs1.yml` -> artifact `hs1-option-bars` (fetched by `fetch_arena.py`):
+daily bars of the monthly calls nearest 90 and 150 days at 0/5/10/15/20/30% above the Monday close plus one strike
+2.5% higher, for AAPL MSFT GOOGL AMZN META NVDA TSLA AVGO AMD, Mondays since 2024-02; and raw daily stock bars for
+AVGO and AMD since 2016. Same read-only calls and the same 100-requests/minute ceiling.
