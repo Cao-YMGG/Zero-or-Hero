@@ -1,7 +1,87 @@
 {
- "as_of": "2026-12-01T07:58-05:00",
+ "as_of": "2026-12-01T10:02-05:00",
  "since": "2026-11-30T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-01 09:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Announces $5 Dividend Per Share",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/GS-US?chain_id=Name1K9-3FXPhg.1lgt6l0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FWFC-US%2Fcommunity%22%7D"
+  },
+  {
+   "time": "12-01 09:32",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "Enphase Energy and Vistra Partner to Expand Whole-Home Battery Access in Texas",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412827/20176/en/enphase-energy-and-vistra-partner-to-expand-whole-home-battery-access-in-texas.html"
+  },
+  {
+   "time": "12-01 09:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "iVisa Partners with Amazon to Offer Travel Document Services",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413001/0/en/ivisa-collaborates-with-amazon-to-bring-visas-and-travel-documents-to-amazon-s-online-store.html"
+  },
+  {
+   "time": "12-01 09:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Surf Air Mobility Expands OperatorOS Agreement Powered by Palantir",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/surf-air-mobility-signs-operatoros-contract-with-quikcharter-0fde189aed5a50e7b40fe0ee80ec6f1a"
+  },
+  {
+   "time": "12-01 09:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Completes Acquisition of BioCatch",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition"
+  },
+  {
+   "time": "12-01 09:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Launches Kotomi Harry Potter-Inspired Collection",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412936/0/en/wow-stuff-introduces-fresh-new-blind-box-collectibles-with-kotomi.html"
+  },
+  {
+   "time": "12-01 09:03",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "Victory Square Technologies Reports Q3 2026 Financial Results",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/victory-square-technologies-reports-90-2-million-in-revenue-through-nine-months-of-2026--including-37-2-million-in-q3--302953477.html"
+  },
+  {
+   "time": "12-01 08:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "initiate",
+   "headline": "Stifel Initiates Coverage of Palantir Technologies with Buy Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006265110/stifel-initiates-palantir-technologies-at-buy-with-205-price-target"
+  },
   {
    "time": "12-01 07:32",
    "symbols": [

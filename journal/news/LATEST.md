@@ -1,13 +1,21 @@
-# Headlines since 2026-11-30 16:00 ET (as of 2026-12-01 07:58 ET)
+# Headlines since 2026-11-30 16:00 ET (as of 2026-12-01 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-01 08:01 | PLTR | initiate | Stifel Initiates Coverage of Palantir Technologies with Buy Rating |
 | 12-01 07:31 | ZS | downgrade | Analyst Rustam Kanga Downgrades Zscaler to Neutral |
 | 12-01 06:32 | META | upgrade | Scotiabank Upgrades Meta Platforms to Sector Outperform |
 | 12-01 06:31 | PLTR | initiate | Bernstein Initiates Coverage of Palantir Technologies with Outperform Rating |
 | 12-01 03:02 | GE | target up | Intermonte Raises Target Price for Gefran |
+| 12-01 09:32 | GS |  | Goldman Sachs Announces $5 Dividend Per Share |
+| 12-01 09:32 | VST |  | Enphase Energy and Vistra Partner to Expand Whole-Home Battery Access in Texas |
+| 12-01 09:31 | AMZN |  | iVisa Partners with Amazon to Offer Travel Document Services |
+| 12-01 09:31 | PLTR |  | Surf Air Mobility Expands OperatorOS Agreement Powered by Palantir |
+| 12-01 09:31 | V |  | Visa Completes Acquisition of BioCatch |
+| 12-01 09:31 | WMT |  | Walmart Launches Kotomi Harry Potter-Inspired Collection |
+| 12-01 09:03 | VST |  | Victory Square Technologies Reports Q3 2026 Financial Results |
 | 12-01 07:32 | AMZN |  | Amazon Announces $13 Billion Convertible Senior Notes Offering |
 | 12-01 07:32 | COIN |  | Coinbase CFO to Participate in Goldman Sachs Financial Services Conference |
 | 12-01 07:32 | SMCI |  | Supermicro Expands Data Center Building Block Solutions Portfolio |
