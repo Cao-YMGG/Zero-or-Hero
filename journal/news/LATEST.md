@@ -1,14 +1,17 @@
-# Headlines since 2026-11-30 16:00 ET (as of 2026-12-01 11:03 ET)
+# Headlines since 2026-11-30 16:00 ET (as of 2026-12-01 11:33 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-01 11:02 | MS | downgrade | Morgan Stanley Downgrades Zillow Group to Underweight |
 | 12-01 08:01 | PLTR | initiate | Stifel Initiates Coverage of Palantir Technologies with Buy Rating |
 | 12-01 07:31 | ZS | downgrade | Analyst Rustam Kanga Downgrades Zscaler to Neutral |
 | 12-01 06:32 | META | upgrade | Scotiabank Upgrades Meta Platforms to Sector Outperform |
 | 12-01 06:31 | PLTR | initiate | Bernstein Initiates Coverage of Palantir Technologies with Outperform Rating |
 | 12-01 03:02 | GE | target up | Intermonte Raises Target Price for Gefran |
+| 12-01 11:02 | MSFT |  | Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central |
+| 12-01 11:02 | TSLA |  | Tesla November 2026 Vehicle Registrations Show Mixed Results in Europe |
 | 12-01 11:01 | CRM |  | Salesforce Launches Missionforce Foundry Platform for Government AI |
 | 12-01 11:01 | PLTR |  | Palantir Signs Five-Year Enterprise Partnership with Italy's FIS |
 | 12-01 11:01 | BAC |  | Bank of America Announces $15 Million Commitment to (RED) |

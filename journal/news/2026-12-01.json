@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-01T11:03-05:00",
+ "as_of": "2026-12-01T11:33-05:00",
  "since": "2026-11-30T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-01 11:02",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/MSFT-US?chain_id=Name1K9-3FXPhg.1lgrhtg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FSMCZ-US%22%7D"
+  },
+  {
+   "time": "12-01 11:02",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla November 2026 Vehicle Registrations Show Mixed Results in Europe",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/tesla-november-registrations-increase-in-france-sweden-denmark-fall-in-norway-ce7851dfda8df221"
+  },
+  {
+   "time": "12-01 11:02",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "downgrade",
+   "headline": "Morgan Stanley Downgrades Zillow Group to Underweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-zillow-to-underweight-from-equalweight-adjusts-price-target-to-26-from--ce7851dfdf8ef72d"
+  },
   {
    "time": "12-01 11:01",
    "symbols": [
