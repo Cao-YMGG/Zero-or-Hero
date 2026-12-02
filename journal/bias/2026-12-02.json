@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-02",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.5,
+ "summary": "No SPY bet: a +0.15% gap at 08:30 with the two-day chip rally turning (SMH -1.6%, NVDA -1.3% after DOJ subpoenas in the smuggling probe and a 12-hour House grilling, MRVL -6% on its report) and defensives, energy and banks bid; the gap sits in last night's flat bucket (0.50) and the night is split by sector, not one-sided, so 0.50 stands.",
+ "reasons": [
+  "Pre-market (Webull, 08:30 ET, against Tuesday's close): SPY 740.16 (+0.15%), QQQ -0.42%, SMH -1.64%, IWM +0.06%, IGV -0.66%; XLP +0.86%, XLV +1.13%, XLF +0.53%, XLE +1.13%; TLT +0.26%, USO +0.96%, UUP +0.07%, GLD +1.02%, VIXY +0.23%. Futures (Webull, 10 minutes delayed, about 07:50): ES +0.07%, NQ -0.52%, 10-year note flat, WTI +1.6% to $87.77, gold +1.1%. Stocks: MRVL -6.4% (reported), CRDO about -10% (reported), INTC -3.0%, AMD -2.4%, MU -2.1%, TSM -1.4%, NVDA -1.3%, ORCL -1.2%, AVGO -1.0%, TSLA -0.8%, GOOGL -0.2%; AMGN +1.5%, LLY +1.2%, UNH +1.1%, GILD +1.2%, XOM +1.3%, JPM +0.9%, COST +0.8%, WMT +0.8%, AAPL +0.8%, CRM +0.7% (reports tonight), MSFT +0.5%, AMZN +0.5%, META +0.4%.",
+  "Why the chips: the DOJ subpoenaed NVIDIA officials in the chip smuggling probe (Benzinga via Alpaca, 06:32 ET); after nearly 12 hours of closed-door questioning the House Foreign Affairs chair called Huang's answers 'willful blindness' (Benzinga 01:28 ET); Rep. Khanna says Huang testified that the Vice President called NVIDIA's board about his reinstatement. MRVL: revenue a hair under, guidance above, Summit Insights downgrade to Hold (06:32 ET); CRDO fell on its report. Benzinga (07:21 ET) puts SMH and SOXX 3-4% lower at that hour; it has since halved. The general counsel is interviewed today, Huang before the Senate Banking Committee Thursday.",
+  "Rates and money: 10-year 5.06%, 2-year 4.84% at 05:01 ET (Benzinga, not cross-checked), the 10-year above 5% after Tuesday's sell-off; the note futures were flat overnight. FedWatch prices a December hike at 100% (Benzinga). Q3 GDP revised to 4.3% annualized; Congress passed the permitting reform bill. Oil higher again (Brent about $95, WTI $87.8). ADP employment at 08:15 (75-80k expected): the print was not found in the news feed by 08:30 and is not in this estimate. EIA crude 10:30; Salesforce and Snowflake report after the close.",
+  "Day forecast (journal/forecasts/2026-12-02.json, written last night with gap buckets): the gap is +0.15%, inside the flat bucket (close above open 0.50; open-to-close under 1% 0.62; the volatility arithmetic gives 0.48 for under 1%). The night split by sector (Dow futures up, Nasdaq down, yields flat) rather than one way, so no revision is added and 0.50 stands. No drop lights at the 12-01 close.",
+  "Sniper: AMGN call, class upgrade. Wells Fargo upgrades Amgen to Overweight and raises its target to $550 (Benzinga via Alpaca, 06:32 ET; Webull headline 07:29 ET). AMGN 473.52 at 08:30 (+1.5% pre-market), under T7's ~3% for a heavy catalyst. Against it: the price is already above the median target ($441, Webull; range $230-550), which leaves less room (reading habit), and health care is neutral with a RATIO_LOW turn flag. Reported 11-03 (outside R3). The other AMGN headlines of the last two weeks are target raises and a CICC initiation at $550, none against it. R4: no edge after 09:32; named for catalyst_open's shadow record only (S2); nearest expiry Friday 12-04. Not picked: GILD (Wells Fargo downgrade, a put, and this is not a put day: S4), MRVL (Summit downgrade on its reaction day: R3), PSX (Goldman upgrade, not a mega cap).",
+  "Ideas (T6): none listed. The chip sell-off is the reaction day for MRVL and CRDO (R3) and a fading gap is not a short (R2); the defensives' bounce has no news of its own; AMZN's re:Invent items (the Ergo open model, OpenAI on Bedrock) are company news already in a +0.5% pre-market move.",
+  "Report window (R3): MRVL and CRDO reported last night (today is the reaction day), CRM and SNOW tonight, AVGO 12-09, ORCL 12-14. Pre-earnings drift candidates (inside ten trading days, outside the window): AVGO, ORCL.",
+  "Theme states at the 12-01 close (python -m zoh.research.themes --today): optical heating (REL_STRONG, AT_HIGH, BREADTH_UP, RATIO_HIGH, PERIPH_UP); chips neutral (turn BREADTH); internet neutral (BREADTH_UP, PERIPH_UP); industrials neutral (BREADTH_UP, RATIO_HIGH); health neutral (turn RATIO_LOW); power and software neutral (turn BREADTH); banks, energy, consumer neutral. No theme is turning. Described, not forecast (R6).",
+  "Variants today (Wednesday, not an expiry week; monthly expiry 12-18): spy_open_drive (SPY 0.5% above its open at 10:00, ledger $238) and spy_open_drive_put (0.5% below, $500); nvda_gapdown_put if NVDA opens 1% or more below Tuesday's 156.67 (it is -1.3% at 08:30) and is 0.1% under its open at 10:00 (ledger $691); stock_open_drive (NVDA or TSLA +0.8% from the open at 10:00; NVDA has a same-day expiry on Wednesdays) is no longer paused (the 11-30 shadow win ended the losing streak) but trades shadow only today: S1 needs SMH below its 20-day average, and SMH closed 467.13 against 464.79; meta_follow2 (META 2% above its open after 30 minutes); catalyst_open shadows the AMGN sniper; the META 660 call (expires today) and the GS 870 call (12-04) are carried shadows."
+ ],
+ "events": [
+  "08:15 ADP employment (75-80k expected); 10:30 EIA crude inventories; NVIDIA's general counsel interviewed by the House",
+  "After the close: CRM, SNOW; Thursday 12-03: Huang before the Senate Banking Committee, TSLA annual meeting; Friday 12-04: November jobs report; Fed meeting 12-08/09"
+ ],
+ "inputs": {
+  "spy_premarket_pct": 0.15,
+  "qqq_premarket_pct": -0.42,
+  "es_futures_pct": 0.07,
+  "vix": 19.3,
+  "vixy_premarket_pct": 0.23,
+  "wti_pct": 1.57,
+  "uso_premarket_pct": 0.96,
+  "us10y": 5.06,
+  "us10y_change_bp": 0,
+  "us2y_change_bp": 0,
+  "tlt_premarket_pct": 0.26,
+  "dxy_pct": null,
+  "uup_premarket_pct": 0.07,
+  "overnight": "ES +0.07%, NQ -0.52% at about 07:50 (Webull, 10 minutes delayed); Benzinga had S&P futures -0.21% and Nasdaq 100 -0.82% at 05:01 ET and -0.28% / -0.76% at 01:06 ET: the night was weakest early and has narrowed. Yields from Benzinga's 05:01 ET note; the bp changes are from the flat note futures (10-year -0.03%, 2-year -0.03%) and are approximate. VIX is Tuesday's close (19.3) from the other side's close file. DXY not read."
+ },
+ "rotation": {
+  "heating": [
+   "optical (theme state heating: REL_STRONG, AT_HIGH)",
+   "staples and health over the month (XLP, XLV), and bid again this morning"
+  ],
+  "cooling": [
+   "chips (SMH 9.9% under its 20-day closing high; -1.6% this morning)",
+   "software (IGV)"
+  ],
+  "note": "After two sessions against the month's order (chips up, defensives down), this morning goes back to it: chips and memory -1% to -3%, staples, health, energy and banks +0.5% to +1.2%. R6: describes, does not forecast.",
+  "theme_state": {
+   "optical": "heating (REL_STRONG, AT_HIGH, BREADTH_UP, RATIO_HIGH, PERIPH_UP)",
+   "chips": "neutral (turn BREADTH)",
+   "internet": "neutral (heat BREADTH_UP, PERIPH_UP)",
+   "industrials": "neutral (heat BREADTH_UP, RATIO_HIGH)",
+   "health": "neutral (turn RATIO_LOW)",
+   "power": "neutral (turn BREADTH)",
+   "software": "neutral (turn BREADTH)",
+   "banks": "neutral",
+   "energy": "neutral",
+   "consumer": "neutral",
+   "lights": "none lit at the 12-01 close"
+  }
+ },
+ "sniper": {
+  "symbol": "AMGN",
+  "direction": "call",
+  "class": "upgrade",
+  "confidence": 0.2,
+  "catalyst": "Wells Fargo upgrades Amgen to Overweight, target $550 (Benzinga via Alpaca, 06:32 ET). AMGN 473.52 at 08:30 (+1.5% pre-market); already above the median target $441 (Webull), health neutral, reported 11-03 (outside R3). R4: no edge after 09:32; named for catalyst_open's shadow record only (S2). Nearest expiry Friday 12-04.",
+  "wrong_if": "AMGN is below its open at 10:00."
+ },
+ "opportunities": [],
+ "zh": {
+  "summary": "今天不下注。8:30 盘前标普 +0.15%，基本平开；连涨两天的芯片今天反过来跌（芯片 ETF −1.6%，英伟达 −1.3%：美国司法部传唤了英伟达的人，众议院问了 12 个小时；Marvell 财报后 −6%），必需消费、医疗、能源、银行在涨。昨晚按跳空分档写好的数：平开这档 0.50；消息是板块之间一涨一跌，不是一边倒，不改。",
+  "sniper": "安进（AMGN）看涨，只记影子。富国银行把安进上调到「增持」，目标价 550，盘前 +1.5%。不利的一面：现价已经高过分析师目标价中位数（441），医疗这组中性。信心 0.2：评级变化到 9:32 已经反映在价格里。10:00 在开盘价下方就算错。",
+  "heating": "光模块（主题状态「升温」）；必需消费和医疗（这一个月，今天盘前又在涨）",
+  "cooling": "芯片（离 20 日高点约 −10%，今早 −1.6%）、软件"
+ },
+ "generated_at": "2026-12-02T08:31:32-05:00"
+}
