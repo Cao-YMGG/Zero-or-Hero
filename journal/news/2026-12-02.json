@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-02T11:02-05:00",
+ "as_of": "2026-12-02T11:33-05:00",
  "since": "2026-12-01T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-02 11:02",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Unveils Trainium3SR AI Inference Chip",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/AMZN-US/news?chain_id=Name1K9-3FXPhg.1lfsf00&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fhant%2Fstock%2F01081-HK%2Fcompany%22%7D"
+  },
+  {
+   "time": "12-02 11:02",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/spacex-tesla-jv-delays-delivery-of-chipmaking-machine-from-asml-to-2027-ce7851dcdf8cf325"
+  },
+  {
+   "time": "12-02 11:02",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Commits \u00a31.34 Million to Apprenticeship Levy Funding in England",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/subject/funding"
+  },
   {
    "time": "12-02 11:01",
    "symbols": [
@@ -21,6 +51,16 @@
    "headline": "AMD CTO Discusses Supply Chain and 2027 Outlook",
    "source": "fiscal.ai",
    "url": "https://www.moomoo.com/news/post/1006439638/memory-shortage-to-persist-until-2030-amd-says-it-has"
+  },
+  {
+   "time": "12-02 11:01",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "United Health Foundation Announces $500,000 Contribution to Georgia Healthcare Workforce Initiatives",
+   "source": "fiscal.ai",
+   "url": "https://middlegeorgiaceo.com/news/2026/12/unitedhealth-group-expands-commitment-continue-build-georgias-healthcare-workforce/"
   },
   {
    "time": "12-02 11:01",

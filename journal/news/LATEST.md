@@ -1,4 +1,4 @@
-# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 11:02 ET)
+# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 11:33 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,8 +11,12 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-02 06:32 | GILD | downgrade | Wells Fargo Downgrades Gilead Sciences to Equalweight |
 | 12-02 06:31 | MS | upgrade | Morgan Stanley upgrades Buzzi to overweight |
 | 12-01 16:32 | MS | upgrade | Morgan Stanley Upgrades Compass to Overweight |
+| 12-02 11:02 | AMZN |  | Amazon Unveils Trainium3SR AI Inference Chip |
+| 12-02 11:02 | TSLA |  | SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery |
+| 12-02 11:02 | PLTR |  | Palantir Commits £1.34 Million to Apprenticeship Levy Funding in England |
 | 12-02 11:01 | LITE |  | Market Reaction to Marvell Technology Earnings Highlights Lumentum Acquisition Concerns |
 | 12-02 11:01 | AMD |  | AMD CTO Discusses Supply Chain and 2027 Outlook |
+| 12-02 11:01 | UNH |  | United Health Foundation Announces $500,000 Contribution to Georgia Healthcare Workforce Initiatives |
 | 12-02 11:01 | LLY |  | FDA Approves Illumina's TruSight Oncology Comprehensive Kit for Retevmo |
 | 12-02 11:01 | MSFT |  | Lunit Showcases FMS Integration with Microsoft Dragon Copilot |
 | 12-02 10:32 | ASML |  | SpaceX-Tesla Joint Venture Delays ASML Chipmaking Machine Delivery |
