@@ -1,4 +1,4 @@
-# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 14:46 ET)
+# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 15:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,6 +11,13 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-02 06:32 | GILD | downgrade | Wells Fargo Downgrades Gilead Sciences to Equalweight |
 | 12-02 06:31 | MS | upgrade | Morgan Stanley upgrades Buzzi to overweight |
 | 12-01 16:32 | MS | upgrade | Morgan Stanley Upgrades Compass to Overweight |
+| 12-02 15:02 | AMZN |  | Amazon Implements Workforce Reductions |
+| 12-02 15:02 | AMZN |  | Amazon Web Services and OpenAI Expand Strategic Partnership |
+| 12-02 15:01 | META |  | Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture |
+| 12-02 15:01 | SNDK |  | SanDisk Shares Decline Amid First Monthly Drop in NAND Flash Contract Prices in Nearly Two Years |
+| 12-02 15:01 | UNH |  | UnitedHealth Group Announces $3.5 Million Investment in Georgia Healthcare Workforce |
+| 12-02 15:01 | MSFT |  | Lunit FMS Now Available on Microsoft Marketplace |
+| 12-02 15:01 | NVDA |  | ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety |
 | 12-02 14:02 | META |  | Meta Deepens Instagram Integration in Facebook Dating and Adds AI Assistant Features |
 | 12-02 14:02 | CRDO |  | Credo Technology Group Holding Ltd to Present at Barclays 2026 Global Technology Conference |
 | 12-02 14:01 | SNDK |  | Rosenblatt Analyst Issues Positive Note on SanDisk |

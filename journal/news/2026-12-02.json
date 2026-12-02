@@ -1,7 +1,77 @@
 {
- "as_of": "2026-12-02T14:46-05:00",
+ "as_of": "2026-12-02T15:16-05:00",
  "since": "2026-12-01T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-02 15:02",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Implements Workforce Reductions",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/03/business/foreign-business/amazon-cuts-more-jobs-as-it-hosts-weeklong-show/2482325"
+  },
+  {
+   "time": "12-02 15:02",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Web Services and OpenAI Expand Strategic Partnership",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/AMZN-US/news?chain_id=Name1K9-3FXPhg.1lfsf00&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fhant%2Fstock%2F01081-HK%2Fcompany%22%7D"
+  },
+  {
+   "time": "12-02 15:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-nearing-deal-to-rent-ai-chips-from-google-blackstone-venture-ce7851dcd189f52d"
+  },
+  {
+   "time": "12-02 15:01",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "SanDisk Shares Decline Amid First Monthly Drop in NAND Flash Contract Prices in Nearly Two Years",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006426112/unusual-options-activity-sandisk-down-5-9-premarket-the-most"
+  },
+  {
+   "time": "12-02 15:01",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "UnitedHealth Group Announces $3.5 Million Investment in Georgia Healthcare Workforce",
+   "source": "fiscal.ai",
+   "url": "https://savannahceo.com/news/2026/12/unitedhealth-group-expands-commitment-continue-build-georgias-healthcare-workforce/"
+  },
+  {
+   "time": "12-02 15:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Lunit FMS Now Available on Microsoft Marketplace",
+   "source": "fiscal.ai",
+   "url": "https://en.prnasia.com/releases/global/lunit-fms-now-available-in-the-microsoft-marketplace-558987.shtml"
+  },
+  {
+   "time": "12-02 15:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413857/0/en/alice-collaborates-with-nvidia-to-release-seven-open-evaluation-datasets-for-frontier-safety.html"
+  },
   {
    "time": "12-02 14:02",
    "symbols": [
