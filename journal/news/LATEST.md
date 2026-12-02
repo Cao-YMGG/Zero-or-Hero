@@ -1,4 +1,4 @@
-# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 12:03 ET)
+# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 12:33 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,6 +11,7 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-02 06:32 | GILD | downgrade | Wells Fargo Downgrades Gilead Sciences to Equalweight |
 | 12-02 06:31 | MS | upgrade | Morgan Stanley upgrades Buzzi to overweight |
 | 12-01 16:32 | MS | upgrade | Morgan Stanley Upgrades Compass to Overweight |
+| 12-02 12:31 | COST |  | Costain Group PLC CEO Exercises and Retains Share Options |
 | 12-02 11:02 | AMZN |  | Amazon Unveils Trainium3SR AI Inference Chip |
 | 12-02 11:02 | TSLA |  | SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery |
 | 12-02 11:02 | PLTR |  | Palantir Commits £1.34 Million to Apprenticeship Levy Funding in England |
