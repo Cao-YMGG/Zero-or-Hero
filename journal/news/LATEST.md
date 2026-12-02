@@ -1,4 +1,4 @@
-# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 07:58 ET)
+# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,6 +11,18 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-02 06:32 | GILD | downgrade | Wells Fargo Downgrades Gilead Sciences to Equalweight |
 | 12-02 06:31 | MS | upgrade | Morgan Stanley upgrades Buzzi to overweight |
 | 12-01 16:32 | MS | upgrade | Morgan Stanley Upgrades Compass to Overweight |
+| 12-02 09:32 | TSLA |  | Tesla Reports Decline in China-Made EV Sales for November |
+| 12-02 09:32 | GS |  | Goldman Sachs Raises $6.2 Billion for Global Equity Fund |
+| 12-02 09:31 | SNDK |  | Tradr Launches New Leveraged ETF Tracking SanDisk |
+| 12-02 09:31 | BAC |  | Bank of America Enhances CashPro Digital Banking Platform |
+| 12-02 09:31 | ORCL |  | Baylor College of Medicine Adopts Oracle Health Data Intelligence |
+| 12-02 09:31 | ORCL |  | OneLine Health Achieves Oracle Validated Expertise for EHR Integration |
+| 12-02 09:31 | AMZN |  | Check Point Software Integrates Security Solutions with Amazon Bedrock AgentCore |
+| 12-02 09:31 | NFLX |  | Cayton Children's Museum Honors Netflix Executive at Playmakers Gala |
+| 12-02 09:31 | MSFT |  | AU10TIX Expands Microsoft Entra Integration |
+| 12-02 09:31 | AVGO |  | IFI CLAIMS Patent Services Reports Decline in Broadcom Patent Holdings |
+| 12-02 09:31 | COST |  | unlabel LAB Launches R Essence in Costco Stores |
+| 12-02 08:01 | BAC |  | Eikon Therapeutics to Participate in KOL Event Hosted by Bank of America |
 | 12-02 07:32 | GS |  | Goldman Sachs Adjusts Okta Price Target |
 | 12-02 07:32 | GS |  | Goldman Sachs Adjusts Vonovia SE Price Target |
 | 12-02 07:31 | GEV |  | GE Vernova Named a Newcomer in IFI CLAIMS 2026 S&P 100 Patent Ranking |

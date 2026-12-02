@@ -1,7 +1,127 @@
 {
- "as_of": "2026-12-02T07:58-05:00",
+ "as_of": "2026-12-02T10:02-05:00",
  "since": "2026-12-01T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-02 09:32",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Reports Decline in China-Made EV Sales for November",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/tesla-s-china-made-ev-sales-decline-in-november-ce7851dcdc8cf523"
+  },
+  {
+   "time": "12-02 09:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Raises $6.2 Billion for Global Equity Fund",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-fund-raises-6-2-billion-for-global-equity-fund-with-investments-in-anthropic-others-ce7851dcdc8ff524"
+  },
+  {
+   "time": "12-02 09:31",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "Tradr Launches New Leveraged ETF Tracking SanDisk",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html"
+  },
+  {
+   "time": "12-02 09:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Enhances CashPro Digital Banking Platform",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/banking/2026/bank-of-america-adds-self-service-account-management-features-to-cashpro/"
+  },
+  {
+   "time": "12-02 09:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Baylor College of Medicine Adopts Oracle Health Data Intelligence",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/baylor-college-of-medicine-signs-up-for-oracle-health-data-intelligence-aiming-to-accelerate-research-302955502.html"
+  },
+  {
+   "time": "12-02 09:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "OneLine Health Achieves Oracle Validated Expertise for EHR Integration",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/957536389/oneline-health-achieves-oracle-validated-expertise-for-oracle-health-foundation-ehr-integration"
+  },
+  {
+   "time": "12-02 09:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Check Point Software Integrates Security Solutions with Amazon Bedrock AgentCore",
+   "source": "fiscal.ai",
+   "url": "https://cioinfluence.com/security/check-point-announces-integration-with-amazon-bedrock-agentcore/"
+  },
+  {
+   "time": "12-02 09:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Cayton Children's Museum Honors Netflix Executive at Playmakers Gala",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/cayton-childrens-museum-raises-over-460-000-at-playmakers-gala-honoring-leaders-from-netflix-allen-matkins-and-pnc-bank-302954919.html"
+  },
+  {
+   "time": "12-02 09:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "AU10TIX Expands Microsoft Entra Integration",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/au10tix-expands-microsoft-entra-integration-to-workforce-onboarding-and-step-up-verification-302954973.html"
+  },
+  {
+   "time": "12-02 09:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "IFI CLAIMS Patent Services Reports Decline in Broadcom Patent Holdings",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html"
+  },
+  {
+   "time": "12-02 09:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "unlabel LAB Launches R Essence in Costco Stores",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/unlabel-lab-launches-r-essence-in-costco-stores-across-the-us-302954754.html"
+  },
+  {
+   "time": "12-02 08:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Eikon Therapeutics to Participate in KOL Event Hosted by Bank of America",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/9888316/eikon-therapeutics-to-participate-in-kol-event-on-the-current-non-small-cell-lung-cancer-therapeutic-landscape-hosted-by-bank-of-america"
+  },
   {
    "time": "12-02 07:32",
    "symbols": [
