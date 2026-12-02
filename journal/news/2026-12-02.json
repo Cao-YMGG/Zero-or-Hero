@@ -1,7 +1,117 @@
 {
- "as_of": "2026-12-02T13:45-05:00",
+ "as_of": "2026-12-02T14:16-05:00",
  "since": "2026-12-01T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-02 14:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Deepens Instagram Integration in Facebook Dating and Adds AI Assistant Features",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-platforms-deepens-instagram-link-in-facebook-dating-adds-ai-dating-assistant-features-ce7851dcde81f126"
+  },
+  {
+   "time": "12-02 14:02",
+   "symbols": [
+    "CRDO"
+   ],
+   "rating": "",
+   "headline": "Credo Technology Group Holding Ltd to Present at Barclays 2026 Global Technology Conference",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/press-releases/9100138/credo-to-present-at-barclays-2026-global-technology-conference"
+  },
+  {
+   "time": "12-02 14:01",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "Rosenblatt Analyst Issues Positive Note on SanDisk",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/20261202152/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally"
+  },
+  {
+   "time": "12-02 14:01",
+   "symbols": [
+    "LITE"
+   ],
+   "rating": "",
+   "headline": "BofA Securities Highlights Dilution and Integration Risks in Marvell's Planned Acquisition of Lumentum",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006454847/marvell-s-lumentum-acquisition-adds-dilution-integration-risks-bofa-says"
+  },
+  {
+   "time": "12-02 14:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Resolves Global Intellectual Property Dispute with DivX, LLC",
+   "source": "fiscal.ai",
+   "url": "https://noticias.dino.com.br/netflix-firma-acordo-de-conciliacao-com-a-divx/"
+  },
+  {
+   "time": "12-02 14:01",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Virtune Completes Quarterly Rebalancing of Coinbase 50 Index ETP",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413765/0/en/virtune-ab-publ-virtune-has-completed-the-rebalancing-for-december-2026-of-its-virtune-coinbase-50-index-etp.html"
+  },
+  {
+   "time": "12-02 14:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Evaluates Energy Investments in Mexico for Data Center Operations",
+   "source": "fiscal.ai",
+   "url": "https://www.rigzone.com/news/wire/microsoft_explores_mexico_for_energy_to_power_data_centers-02-dec-2026-185223-article/"
+  },
+  {
+   "time": "12-02 14:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Tatari Integrates Amazon Sales Measurement for TV Advertisers",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414091/0/en/tatari-closes-amazon-measurement-gap-for-tv-advertisers-with-new-sales-reporting.html"
+  },
+  {
+   "time": "12-02 14:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "PointFive Signs Business Plan Agreement with AWS",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/pointfive-signs-business-plan-agreement-with-aws-to-bring-ai-and-cloud-cost-management-solutions-to-global-enterprises-302955640.html"
+  },
+  {
+   "time": "12-02 14:01",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "Vistra's TXU Energy Expands Free EV Charging Program",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006441987/vistra-s-txu-energy-expands-free-ev-charging-plan-to"
+  },
+  {
+   "time": "12-02 14:01",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Technology Named a Top 25 Patent Holder in IFI S&P 100 Ranking",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html"
+  },
   {
    "time": "12-02 12:31",
    "symbols": [

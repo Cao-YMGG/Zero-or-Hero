@@ -1,4 +1,4 @@
-# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 13:45 ET)
+# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,6 +11,17 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-02 06:32 | GILD | downgrade | Wells Fargo Downgrades Gilead Sciences to Equalweight |
 | 12-02 06:31 | MS | upgrade | Morgan Stanley upgrades Buzzi to overweight |
 | 12-01 16:32 | MS | upgrade | Morgan Stanley Upgrades Compass to Overweight |
+| 12-02 14:02 | META |  | Meta Deepens Instagram Integration in Facebook Dating and Adds AI Assistant Features |
+| 12-02 14:02 | CRDO |  | Credo Technology Group Holding Ltd to Present at Barclays 2026 Global Technology Conference |
+| 12-02 14:01 | SNDK |  | Rosenblatt Analyst Issues Positive Note on SanDisk |
+| 12-02 14:01 | LITE |  | BofA Securities Highlights Dilution and Integration Risks in Marvell's Planned Acquisition of Lumentum |
+| 12-02 14:01 | NFLX |  | Netflix Resolves Global Intellectual Property Dispute with DivX, LLC |
+| 12-02 14:01 | COIN |  | Virtune Completes Quarterly Rebalancing of Coinbase 50 Index ETP |
+| 12-02 14:01 | MSFT |  | Microsoft Evaluates Energy Investments in Mexico for Data Center Operations |
+| 12-02 14:01 | AMZN |  | Tatari Integrates Amazon Sales Measurement for TV Advertisers |
+| 12-02 14:01 | AMZN |  | PointFive Signs Business Plan Agreement with AWS |
+| 12-02 14:01 | VST |  | Vistra's TXU Energy Expands Free EV Charging Program |
+| 12-02 14:01 | MU |  | Micron Technology Named a Top 25 Patent Holder in IFI S&P 100 Ranking |
 | 12-02 12:31 | COST |  | Costain Group PLC CEO Exercises and Retains Share Options |
 | 12-02 11:02 | AMZN |  | Amazon Unveils Trainium3SR AI Inference Chip |
 | 12-02 11:02 | TSLA |  | SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery |
