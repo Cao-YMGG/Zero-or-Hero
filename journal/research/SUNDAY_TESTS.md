@@ -935,6 +935,17 @@ in EVOLUTION.md.
    only makes it a shadow challenger with that side as its condition; otherwise it is an observation. Nothing moves
    before the run (one day of the other side's numbers is not evidence). The replay harness (zoh/replay.py) checks the
    changed timing against the live loop before any config change reaches main.
+89. **Carrying a sniper contract into its expiry day (2026-12-02).** catalyst_open_hero bought META's 12-02 660C on
+   the 12-01 upgrade at $0.86; it was $2.30 at 15:45 (2.7x, peak $3.45) and was carried as the catalyst variants are;
+   META opened lower and the contract expired worthless (-$344 on four). The October test that let catalyst variants
+   carry (Item 7: strict upgrades carried +12% against -13% sold at 15:45, 66 trades) was negative without its best two
+   (-16%), and it did not split by days left to expiry. Test on the stored upgrade events and real option prices: sold
+   at 15:45 on the entry day against carried, split by whether the contract expires the next session, two to four
+   sessions out, or later, and by whether it stood at 2x or more at 15:45; last 3 months first, without the best one and
+   two, at 10% a side. Bar written now: a carry exception (sell at 15:45 when the contract expires the next session, or
+   when it is at 2x) goes into the catalyst variants only if selling beats carrying in that slice without the best two in
+   rising and in falling months, on 30 or more trades; otherwise the carry stays as it is. Shadow-only variants, so
+   nothing here touches real money; one day is not evidence.
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,
