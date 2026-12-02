@@ -1,4 +1,4 @@
-# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 10:32 ET)
+# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 11:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,6 +11,11 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-02 06:32 | GILD | downgrade | Wells Fargo Downgrades Gilead Sciences to Equalweight |
 | 12-02 06:31 | MS | upgrade | Morgan Stanley upgrades Buzzi to overweight |
 | 12-01 16:32 | MS | upgrade | Morgan Stanley Upgrades Compass to Overweight |
+| 12-02 11:01 | LITE |  | Market Reaction to Marvell Technology Earnings Highlights Lumentum Acquisition Concerns |
+| 12-02 11:01 | AMD |  | AMD CTO Discusses Supply Chain and 2027 Outlook |
+| 12-02 11:01 | LLY |  | FDA Approves Illumina's TruSight Oncology Comprehensive Kit for Retevmo |
+| 12-02 11:01 | MSFT |  | Lunit Showcases FMS Integration with Microsoft Dragon Copilot |
+| 12-02 10:32 | ASML |  | SpaceX-Tesla Joint Venture Delays ASML Chipmaking Machine Delivery |
 | 12-02 09:32 | TSLA |  | Tesla Reports Decline in China-Made EV Sales for November |
 | 12-02 09:32 | GS |  | Goldman Sachs Raises $6.2 Billion for Global Equity Fund |
 | 12-02 09:31 | SNDK |  | Tradr Launches New Leveraged ETF Tracking SanDisk |

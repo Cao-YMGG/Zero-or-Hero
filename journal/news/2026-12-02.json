@@ -1,7 +1,57 @@
 {
- "as_of": "2026-12-02T10:32-05:00",
+ "as_of": "2026-12-02T11:02-05:00",
  "since": "2026-12-01T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-02 11:01",
+   "symbols": [
+    "LITE"
+   ],
+   "rating": "",
+   "headline": "Market Reaction to Marvell Technology Earnings Highlights Lumentum Acquisition Concerns",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006426116/unusual-options-activity-marvell-technology-down-6-6-premarket-the"
+  },
+  {
+   "time": "12-02 11:01",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "AMD CTO Discusses Supply Chain and 2027 Outlook",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006439638/memory-shortage-to-persist-until-2030-amd-says-it-has"
+  },
+  {
+   "time": "12-02 11:01",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "FDA Approves Illumina's TruSight Oncology Comprehensive Kit for Retevmo",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/illumina-gets-fda-approval-of-kit-for-eli-lilly-treatment-ce7851dcde89f520"
+  },
+  {
+   "time": "12-02 11:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Lunit Showcases FMS Integration with Microsoft Dragon Copilot",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/lunit-fms-now-available-in-the-microsoft-marketplace-302955168.html"
+  },
+  {
+   "time": "12-02 10:32",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "SpaceX-Tesla Joint Venture Delays ASML Chipmaking Machine Delivery",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/spacex-tesla-jv-delays-delivery-of-chipmaking-machine-from-asml-to-2027-ce7851dcdf8cf325"
+  },
   {
    "time": "12-02 09:32",
    "symbols": [
