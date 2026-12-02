@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-02",
+ "picks": [],
+ "check_1016": {
+  "time": "10:17",
+  "pick": null,
+  "note": "No pick, one idea. Scan by Alpaca IEX snapshots of 130 large caps and 11 ETFs at 10:17 (140 of 141 with a bar today; no Webull in this session). The index is flat: SPY gap -0.16% / +0.15% from the open, QQQ -0.68% / -0.04%, IWM +0.34%; health leads (XLV +1.17%), banks (XLF +0.91%) and energy (XLE +0.50%) up, SMH -0.84% from its open (gap -1.93%, 0.02% above its low), IGV -0.17%. Biggest mover is MRNA +6.89% from a flat open (1.8% under its high): its only headline is pre-market (first dose of its combined COVID-flu vaccine, 06:31 ET), none since 09:30, so by the leader line it goes into opportunities, not picks. MDB -6.54% (gap -11.88%) is its earnings reaction day (R3), at its low. Memory and optical names bounce from their gap-downs (LITE +3.89%, STX +3.38%, MU +2.64%, WDC +2.66%, MRVL +2.92% on its reaction day, R3) with no in-session news: relative strength, not a cause. Health leaders AMGN +2.25% (the sniper, 0.12% under its high) and LLY +1.99% (0.14%) sit at the day's extreme (T3); TMO +2.91% and DASH +3.40% (0.16% under its high) have no headline. On the downside AMAT -2.82%, GOOGL -2.13%, TEAM -2.07%, NFLX -2.05%, NOW -1.77% are all within 0.1% of their lows with no in-session headline (T3; no put without a cause of its own). In-session headlines (Alpaca feed since 09:30 ET and LATEST.md as of 10:02): MDB target changes after its report, a recap of PANW's fiscal Q1 (PANW +1.89%, with Burry's short disclosed before the open), TSLA's lower November China sales (TSLA +0.69%), small partnerships: none a cause still unfolding with the tape behind it. EIA crude at 10:30 not yet out. Nothing clears the bar.",
+  "note_zh": "不选股。涨得最多的 Moderna（+6.9%）只有开盘前一条消息（新冠和流感二合一疫苗首次接种），开盘后没有新消息，只列为观察想法。跌得最多的 MongoDB 是财报后第一天，按规定不碰；存储和光模块股从低开反弹，也没有新消息。",
+  "by": "fresh-session"
+ },
+ "opportunities": [
+  {"type": "company_news", "symbol": "MRNA", "direction": "call", "time": "10:17", "action": "none", "conviction": "maybe",
+   "why": "Day's biggest large-cap mover: +6.89% from a flat open (gap -0.02%) while SPY is +0.15%, in the day's strongest sector (XLV +1.17%), 1.8% under its high. Cause: its combined COVID-19 and flu vaccine was given for the first time (Benzinga via Alpaca, 06:31 ET); no headline since 09:30. Past 3% from the open with no in-session news, so an idea, not a pick.",
+   "why_zh": "Moderna 今天涨了近 7%，是大盘股里涨得最多的；消息是它的新冠加流感二合一疫苗第一次给人接种（开盘前出的）。医疗股今天整体领涨。开盘后没有新消息、已经涨了 3% 以上，所以只观察不选。"}
+ ]
+}
