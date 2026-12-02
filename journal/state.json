@@ -13,8 +13,8 @@
         "entry_price": 1.78,
         "peak": 4.54,
         "qty": 2,
-        "last": 2.26,
-        "last_time": "2026-12-02T14:16:02-05:00"
+        "last": 2.09,
+        "last_time": "2026-12-02T14:46:31-05:00"
       }
     },
     "catalyst_open_hero@2026-12-01": {
@@ -28,8 +28,8 @@
         "entry_price": 0.86,
         "peak": 3.45,
         "qty": 4,
-        "last": 0.01,
-        "last_time": "2026-12-02T14:16:02-05:00"
+        "last": 0,
+        "last_time": "2026-12-02T14:46:31-05:00"
       }
     },
     "claude_bias": {},
@@ -43,8 +43,8 @@
         "entry_price": 0.63,
         "peak": 0.63,
         "qty": 1,
-        "last": 0.04,
-        "last_time": "2026-12-02T14:16:02-05:00"
+        "last": 0.01,
+        "last_time": "2026-12-02T14:46:31-05:00"
       }
     },
     "nvda_gapdown_put": {
@@ -57,8 +57,8 @@
         "entry_price": 0.93,
         "peak": 1.26,
         "qty": 1,
-        "last": 0.01,
-        "last_time": "2026-12-02T14:16:02-05:00"
+        "last": 0.05,
+        "last_time": "2026-12-02T14:46:31-05:00"
       },
       "real": {
         "contract": "NVDA261202P00149000",
@@ -82,7 +82,7 @@
         "peak": 1.28,
         "qty": 5,
         "last": 0.13,
-        "last_time": "2026-12-02T14:16:02-05:00"
+        "last_time": "2026-12-02T14:46:31-05:00"
       }
     },
     "catalyst_intraday": {},
