@@ -1,7 +1,97 @@
 {
- "as_of": "2026-12-02T06:42-05:00",
+ "as_of": "2026-12-02T07:58-05:00",
  "since": "2026-12-01T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-02 07:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Okta Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-okta-to-220-from-203-ce7851dcdd8df523"
+  },
+  {
+   "time": "12-02 07:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Vonovia SE Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/vonovia-se-aktie-goldman-sachs-group-inc-vergibt-neutral-1036816577"
+  },
+  {
+   "time": "12-02 07:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "upgrade",
+   "headline": "Goldman Sachs Upgrades Phillips 66 to Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-phillips-66-to-buy-from-neutral-price-target-is-305-ce7851dcda8ff224"
+  },
+  {
+   "time": "12-02 07:31",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "GE Vernova Named a Newcomer in IFI CLAIMS 2026 S&P 100 Patent Ranking",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html"
+  },
+  {
+   "time": "12-02 07:31",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "GE Vernova Identified as Beneficiary of Bipartisan American Affordability and Jobs Act of 2026",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/post/1006412477/bipartisan-energy-bill-has-many-winners-wsj"
+  },
+  {
+   "time": "12-02 07:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "downgrade",
+   "headline": "JPMorgan Chase Downgrades Moog Inc. to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/moog-inc-jpmorgan-chase-senkt-seine-meinung-und-wechselt-zu-neutral-ce7851dcdd8cf42c"
+  },
+  {
+   "time": "12-02 07:31",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Data Center Power Partnership",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006423037/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and"
+  },
+  {
+   "time": "12-02 07:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Lilly Presents New Hematology Data at 2026 ASH Annual Meeting",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/health-latest-news/biotechnology-list/"
+  },
+  {
+   "time": "12-02 07:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "barq and Visa Expand Collaboration to Advance Digital Payments in Saudi Arabia",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70284811-barq-company-barq-and-visa-expand-their-collaboration-to-advance-digital-payments-in-saudi-arabia-200.htm"
+  },
   {
    "time": "12-02 06:32",
    "symbols": [

@@ -1,14 +1,23 @@
-# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 06:42 ET)
+# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 07:58 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-02 07:32 | GS | upgrade | Goldman Sachs Upgrades Phillips 66 to Buy |
+| 12-02 07:31 | JPM | downgrade | JPMorgan Chase Downgrades Moog Inc. to Neutral |
 | 12-02 06:32 | MRVL | downgrade | Summit Insights Downgrades Marvell Technology to Hold |
 | 12-02 06:32 | AMGN | upgrade | Wells Fargo Upgrades Amgen to Overweight |
 | 12-02 06:32 | GILD | downgrade | Wells Fargo Downgrades Gilead Sciences to Equalweight |
 | 12-02 06:31 | MS | upgrade | Morgan Stanley upgrades Buzzi to overweight |
 | 12-01 16:32 | MS | upgrade | Morgan Stanley Upgrades Compass to Overweight |
+| 12-02 07:32 | GS |  | Goldman Sachs Adjusts Okta Price Target |
+| 12-02 07:32 | GS |  | Goldman Sachs Adjusts Vonovia SE Price Target |
+| 12-02 07:31 | GEV |  | GE Vernova Named a Newcomer in IFI CLAIMS 2026 S&P 100 Patent Ranking |
+| 12-02 07:31 | GEV |  | GE Vernova Identified as Beneficiary of Bipartisan American Affordability and Jobs Act of 2026 |
+| 12-02 07:31 | VST |  | Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Data Center Power Partnership |
+| 12-02 07:31 | LLY |  | Lilly Presents New Hematology Data at 2026 ASH Annual Meeting |
+| 12-02 07:31 | V |  | barq and Visa Expand Collaboration to Advance Digital Payments in Saudi Arabia |
 | 12-02 06:32 | NVDA |  | NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe |
 | 12-02 06:32 | NVDA |  | SEW.AI and NVIDIA Announce Strategic Partnership for Vertical Agentic AI |
 | 12-02 06:32 | META |  | India Sets December 31 Deadline for WhatsApp SIM-Binding Compliance |
