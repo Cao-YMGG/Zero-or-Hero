@@ -1,7 +1,197 @@
 {
- "as_of": "2026-12-02T06:18-05:00",
+ "as_of": "2026-12-02T06:42-05:00",
  "since": "2026-12-01T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-02 06:32",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-officials-subpoenaed-by-us-justice-department-for-help-in-chip-smuggling-investigations-ce7851dcdb81ff21"
+  },
+  {
+   "time": "12-02 06:32",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "SEW.AI and NVIDIA Announce Strategic Partnership for Vertical Agentic AI",
+   "source": "fiscal.ai",
+   "url": "https://natlawreview.com/press-releases/sewai-and-nvidia-enter-strategic-partnership-accelerate-vertical-agentic-ai"
+  },
+  {
+   "time": "12-02 06:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "India Sets December 31 Deadline for WhatsApp SIM-Binding Compliance",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/india-gives-whatsapp-dec-31-deadline-to-comply-with-sim-binding-rules-ce7851dcdd89f525"
+  },
+  {
+   "time": "12-02 06:32",
+   "symbols": [
+    "MRVL"
+   ],
+   "rating": "downgrade",
+   "headline": "Summit Insights Downgrades Marvell Technology to Hold",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/summit-insights-downgrades-marvell-technology-to-hold-from-buy-ce7851dcda8af32d"
+  },
+  {
+   "time": "12-02 06:32",
+   "symbols": [
+    "AMGN"
+   ],
+   "rating": "upgrade",
+   "headline": "Wells Fargo Upgrades Amgen to Overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-upgrades-amgen-to-overweight-from-equalweight-price-target-is-550-ce7851dcda8ff622"
+  },
+  {
+   "time": "12-02 06:32",
+   "symbols": [
+    "GILD"
+   ],
+   "rating": "downgrade",
+   "headline": "Wells Fargo Downgrades Gilead Sciences to Equalweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-gilead-sciences-to-equalweight-from-overweight-price-target-is-190-ce7851dcdd88f720"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-wins-appeal-against-502-million-patent-fee-in-optis-dispute-ce7851dcda81f520"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Explores Enabling Hardware Purchases Through AI Agents",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-explores-enabling-hardware-purchases-through-ai-chats-ce7851dcdb80f52d"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Launches Dedicated Anime Hub",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/netflix-rolls-out-dedicated-home-of-anime-hub-worldwide"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "SanDisk Included in S&P 100 Index",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly's Japanese Unit Warns of Supply Limits for Mounjaro Used for Weight Loss",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/LLY-US?chain_id=Name1K9-3FXPhg.1lgvr10&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FLLY-US%2Fcommunity%22%7D"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Allegiant Travel Selects Amazon Leo for In-Flight Wi-Fi",
+   "source": "fiscal.ai",
+   "url": "https://mlq.ai/news/allegiant-picks-amazon-leo-for-free-wi-fi-on-nearly-200-jets-from-2028/"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "AWS and Mitsubishi UFJ Financial Group (MUFG) Expand Strategic Partnership",
+   "source": "fiscal.ai",
+   "url": "https://money.udn.com/money/story/12987/9915902"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Kommunitas Migrates to Robinhood Chain",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413695/0/en/kommunitas-moves-to-robinhood-chain-to-power-its-next-generation.html"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "AMD and HPE Expand AI Infrastructure Collaboration",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413693/0/en/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers.html"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Analyst Releases 2027 European Banking Industry Outlook",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/jp-morgan-chase-co-gibt-deutsche-bank-aktie-overweight-1036816047"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Celonis Announces Strategic Partnership with Oracle for Cloud Infrastructure",
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations-de27ac06ccc45a9d9a06dbe13d2552fe"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "GE Aerospace Renews and Expands TrueChoice Agreement with ITP Aero",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/flash/1006391462/ge-aerospace-renews-and-expands-truechoice-agreement-with-itp-aero"
+  },
+  {
+   "time": "12-02 06:31",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "upgrade",
+   "headline": "Morgan Stanley upgrades Buzzi to overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/news/buzzi-promossa-da-morgan-stanley-ecco-quanto-vale-il-fattore-germania-202612021119293973"
+  },
   {
    "time": "12-01 22:01",
    "symbols": [

@@ -1,10 +1,29 @@
-# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 06:18 ET)
+# Headlines since 2026-12-01 16:00 ET (as of 2026-12-02 06:42 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-02 06:32 | MRVL | downgrade | Summit Insights Downgrades Marvell Technology to Hold |
+| 12-02 06:32 | AMGN | upgrade | Wells Fargo Upgrades Amgen to Overweight |
+| 12-02 06:32 | GILD | downgrade | Wells Fargo Downgrades Gilead Sciences to Equalweight |
+| 12-02 06:31 | MS | upgrade | Morgan Stanley upgrades Buzzi to overweight |
 | 12-01 16:32 | MS | upgrade | Morgan Stanley Upgrades Compass to Overweight |
+| 12-02 06:32 | NVDA |  | NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe |
+| 12-02 06:32 | NVDA |  | SEW.AI and NVIDIA Announce Strategic Partnership for Vertical Agentic AI |
+| 12-02 06:32 | META |  | India Sets December 31 Deadline for WhatsApp SIM-Binding Compliance |
+| 12-02 06:31 | AAPL |  | Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute |
+| 12-02 06:31 | AAPL |  | Apple Explores Enabling Hardware Purchases Through AI Agents |
+| 12-02 06:31 | NFLX |  | Netflix Launches Dedicated Anime Hub |
+| 12-02 06:31 | SNDK |  | SanDisk Included in S&P 100 Index |
+| 12-02 06:31 | LLY |  | Eli Lilly's Japanese Unit Warns of Supply Limits for Mounjaro Used for Weight Loss |
+| 12-02 06:31 | AMZN |  | Allegiant Travel Selects Amazon Leo for In-Flight Wi-Fi |
+| 12-02 06:31 | AMZN |  | AWS and Mitsubishi UFJ Financial Group (MUFG) Expand Strategic Partnership |
+| 12-02 06:31 | HOOD |  | Kommunitas Migrates to Robinhood Chain |
+| 12-02 06:31 | AMD |  | AMD and HPE Expand AI Infrastructure Collaboration |
+| 12-02 06:31 | JPM |  | JPMorgan Chase Analyst Releases 2027 European Banking Industry Outlook |
+| 12-02 06:31 | ORCL |  | Celonis Announces Strategic Partnership with Oracle for Cloud Infrastructure |
+| 12-02 06:31 | GE |  | GE Aerospace Renews and Expands TrueChoice Agreement with ITP Aero |
 | 12-01 22:01 | NFLX |  | Netflix Ordered to Pay Damages in Italy Over '6 Underground' Scene |
 | 12-01 22:01 | NFLX |  | Netflix Faces Regulatory and Labor Pressure Over Cross-Border Content |
 | 12-01 20:01 | MSFT |  | Microsoft Confirms Financial Impact and SLA Credits for November Outlook Outage |
