@@ -79,7 +79,7 @@ The move with beta times SPY's move over the same minutes taken out (60-day beta
 | sell_the_news | 6 | 50% | -1.38% | -1.88% | -1.64% |
 | earnings_reaction | 6 | 67% | +0.23% | -0.17% | +1.72% |
 | relative_strength | 6 | 50% | +0.31% | -0.14% | +0.80% |
-| sniper | 4 | 100% | +0.62% | +0.28% | +0.73% |
+| sniper | 4 | 100% | +0.62% | +0.28% | +0.72% |
 | ma_acquirer | 3 | 100% | +1.34% | +0.60% | +2.47% |
 | news_heating | 3 | 0% | -0.96% | -1.42% | -0.64% |
 
@@ -108,7 +108,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 | sell_the_news | 6 | 50% | 17% | -1.64% | -2.87% | -1.67% | 50% |
 | earnings_reaction | 6 | 83% | 33% | +1.72% | +0.92% | +1.18% | 67% |
 | relative_strength | 6 | 83% | 50% | +0.80% | +0.62% | +0.40% | 50% |
-| sniper | 4 | 75% | 25% | +0.73% | +0.25% | -0.06% | 75% |
+| sniper | 4 | 75% | 25% | +0.72% | +0.25% | -0.06% | 75% |
 | ma_acquirer | 3 | 67% | 33% | +2.47% | +0.29% | +2.17% | 67% |
 | news_heating | 3 | 0% | 0% | -0.64% | -0.92% | +0.08% | 67% |
 | other types (fewer than 3 ideas each) | 9 | 22% | 22% | -0.81% | -1.23% | -0.42% | 44% |
@@ -120,8 +120,8 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 | company_news | 16 | 31% | 19% | -1.19% | -1.38% | -0.61% | 38% |
 | sector_intraday | 12 | 50% | 25% | +0.53% | -0.16% | +0.06% | 42% |
 | analyst | 11 | 27% | 18% | -0.11% | -0.41% | +0.24% | 55% |
-| relative_weakness | 5 | 20% | 20% | +0.21% | -1.24% | +0.28% | 40% |
-| sniper | 4 | 75% | 25% | +0.73% | +0.25% | -0.06% | 75% |
+| relative_weakness | 5 | 20% | 20% | +0.21% | -1.25% | +0.28% | 40% |
+| sniper | 4 | 75% | 25% | +0.72% | +0.25% | -0.06% | 75% |
 | gapdown_rebound | 3 | 0% | 0% | -1.29% | -1.71% | -0.99% | 0% |
 | sector_move | 3 | 33% | 0% | -1.20% | -1.92% | -0.63% | 33% |
 | relative_strength | 3 | 100% | 100% | +1.51% | +1.40% | +1.57% | 100% |
