@@ -1,4 +1,4 @@
-# Headlines since 2026-12-02 16:00 ET (as of 2026-12-03 11:02 ET)
+# Headlines since 2026-12-02 16:00 ET (as of 2026-12-03 11:33 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -16,6 +16,7 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-03 06:01 | STX | downgrade | Goldman Sachs Downgrades Seagate Technology to Neutral From Buy |
 | 12-02 22:01 | TGT | downgrade | Roth Capital Downgrades Target to Sell |
 | 12-02 16:31 | AVGO | target down | Mizuho Lowers Broadcom Price Target to $475 |
+| 12-03 11:31 | CVX |  | Carvolix Successfully Raises €20 Million in Private Placement |
 | 12-03 11:01 | GS |  | Goldman Sachs Leads $700 Million Credit Facility for AlphaSense |
 | 12-03 11:01 | V |  | Visa and Everli Announce Partnership for Marketplace Payments |
 | 12-03 11:01 | BAC |  | Bank of America CDR (CAD Hedged) Declares Dividend |
