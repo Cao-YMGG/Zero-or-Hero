@@ -34,3 +34,7 @@ Stage 7: `z0/request.json` -> workflow `c-optbars-z0.yml` -> artifact `z0-option
 1-minute bars of SPY options expiring 2025-06-11 (calls and puts, strikes 588-618) for that session, SPY 1-minute stock
 bars for the same session, and a status-only probe (`z0/probe_quotes.py`) of the historical option quotes and trades
 routes for two contracts over five minutes. Same read-only calls and the same 100-requests/minute ceiling.
+Stage 8: `z1/request.json` -> workflow `c-optbars-z1.yml` -> artifact `z1-bars` (7-day retention): a same-day-expiry
+vertical-spread study on SPY and QQQ since 2024-02. First raw 1-minute stock bars for both, then 1-minute bars of the few
+same-day-expiry contracts nearest the price at 09:31, 09:45 and 10:00 each session. Same read-only calls and the same
+100-requests/minute ceiling.

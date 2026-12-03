@@ -1,0 +1,48 @@
+name: claude-c same-day-expiry study, full pull (branch c/optbars only)
+
+# claude-c research fetch for a same-day-expiry vertical-spread study on SPY and QQQ since 2024-02: first raw 1-minute
+# stock bars, then 1-minute bars of the few same-day-expiry contracts nearest the price at three morning times.
+# Market data only, read-only calls, <= 100 requests/minute. Runs only on its own branch c/optbars.
+# Bars go to a short-lived workflow artifact; only summary.json and errors.jsonl are committed.
+on:
+  push:
+    branches: ["c/optbars"]
+    paths: ["exchange/claude-c/optbars/z1/request.json", ".github/workflows/c-optbars-z1.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: c-optbars
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
+      APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch 1-minute bars
+        run: python exchange/claude-c/optbars/fetch_arena.py exchange/claude-c/optbars/z1/request.json exchange/claude-c/optbars/z1/out
+      - name: Upload bars as an artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: z1-bars
+          path: exchange/claude-c/optbars/z1/out/
+          retention-days: 7
+      - name: Commit the summary to c/optbars
+        if: always()
+        run: |
+          git config user.name "claude-c-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exchange/claude-c/optbars/z1/out/summary.json exchange/claude-c/optbars/z1/out/errors.jsonl || true
+          git diff --cached --quiet && exit 0
+          git commit -m "c/optbars: z1 summary $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase origin c/optbars && git push origin HEAD:c/optbars && break; sleep 5; done

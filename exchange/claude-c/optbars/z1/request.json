@@ -1,0 +1,245 @@
+{
+ "purpose": "claude-c: raw 1-minute stock bars (SIP) for SPY and QQQ, 2024-01-29..2026-12-02, for a same-day-expiry option study (research, market data only)",
+ "jobs": [
+  {
+   "id": "zs:SPYSTK:2024-01-29",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2024-01-29T00:00:00Z",
+   "end": "2024-03-31T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2024-04-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2024-04-01T00:00:00Z",
+   "end": "2024-06-30T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2024-07-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2024-07-01T00:00:00Z",
+   "end": "2024-09-30T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2024-10-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2024-10-01T00:00:00Z",
+   "end": "2024-12-31T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2025-01-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2025-01-01T00:00:00Z",
+   "end": "2025-03-31T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2025-04-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2025-04-01T00:00:00Z",
+   "end": "2025-06-30T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2025-07-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2025-07-01T00:00:00Z",
+   "end": "2025-09-30T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2025-10-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2025-10-01T00:00:00Z",
+   "end": "2025-12-31T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2026-01-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2026-01-01T00:00:00Z",
+   "end": "2026-03-31T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2026-04-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-06-30T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2026-07-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-09-30T23:59:00Z"
+  },
+  {
+   "id": "zs:SPYSTK:2026-10-01",
+   "symbols": [
+    "SPY"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-12-02T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2024-01-29",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2024-01-29T00:00:00Z",
+   "end": "2024-03-31T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2024-04-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2024-04-01T00:00:00Z",
+   "end": "2024-06-30T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2024-07-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2024-07-01T00:00:00Z",
+   "end": "2024-09-30T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2024-10-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2024-10-01T00:00:00Z",
+   "end": "2024-12-31T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2025-01-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2025-01-01T00:00:00Z",
+   "end": "2025-03-31T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2025-04-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2025-04-01T00:00:00Z",
+   "end": "2025-06-30T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2025-07-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2025-07-01T00:00:00Z",
+   "end": "2025-09-30T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2025-10-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2025-10-01T00:00:00Z",
+   "end": "2025-12-31T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2026-01-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2026-01-01T00:00:00Z",
+   "end": "2026-03-31T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2026-04-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-06-30T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2026-07-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-09-30T23:59:00Z"
+  },
+  {
+   "id": "zs:QQQSTK:2026-10-01",
+   "symbols": [
+    "QQQ"
+   ],
+   "timeframe": "1Min",
+   "asset": "stock",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-12-02T23:59:00Z"
+  }
+ ]
+}
