@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-03T10:47-05:00",
+ "as_of": "2026-12-03T11:02-05:00",
  "since": "2026-12-02T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-03 11:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Leads $700 Million Credit Facility for AlphaSense",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414658/0/en/alphasense-announces-700m-revolving-credit-facility-from-leading-global-investment-banks.html"
+  },
+  {
+   "time": "12-03 11:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa and Everli Announce Partnership for Marketplace Payments",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414625/0/en/everli-and-visa-announce-exclusive-partnership-to-power-every-order-as-visa-showcases-everli-as-its-model-for-marketplace-payments.html"
+  },
+  {
+   "time": "12-03 11:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America CDR (CAD Hedged) Declares Dividend",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006487860/bank-of-america-cdr-cad-hedged-to-go-ex-dividend"
+  },
   {
    "time": "12-03 09:32",
    "symbols": [
