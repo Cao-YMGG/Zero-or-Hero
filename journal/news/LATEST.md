@@ -1,9 +1,10 @@
-# Headlines since 2026-12-02 16:00 ET (as of 2026-12-03 13:45 ET)
+# Headlines since 2026-12-02 16:00 ET (as of 2026-12-03 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-03 14:01 | ON | downgrade | Goldman Sachs Downgrades ON Semiconductor to Sell |
 | 12-03 09:32 | HON | downgrade | Deutsche Bank Downgrades Honeywell International to Hold From Buy |
 | 12-03 09:32 | MRNA | downgrade | Deutsche Bank Downgrades Moderna to Sell |
 | 12-03 09:31 | GS | upgrade | Goldman Sachs Upgrades Micron Technology to Buy |
@@ -16,6 +17,15 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-03 06:01 | STX | downgrade | Goldman Sachs Downgrades Seagate Technology to Neutral From Buy |
 | 12-02 22:01 | TGT | downgrade | Roth Capital Downgrades Target to Sell |
 | 12-02 16:31 | AVGO | target down | Mizuho Lowers Broadcom Price Target to $475 |
+| 12-03 14:02 | ARM |  | Arm CEO Rene Haas Negotiates Compensation Deal to Remain at Company |
+| 12-03 14:02 | JPM |  | JPMorgan Chase Halts Bond Sale for Qualtrics |
+| 12-03 14:02 | CIEN |  | Ciena Demand Supports Over $10 Billion Backlog; Supply Limits Upside, Morgan Stanley Says |
+| 12-03 14:01 | XOM |  | Wells Fargo Adjusts Price Target on Exxon Mobil to $188 |
+| 12-03 14:01 | CRM |  | Salesforce and OpenAI Announce ChatGPTforce Partnership |
+| 12-03 14:01 | CRDO |  | Wall Street Analysts Update Ratings and Price Targets for Credo Technology |
+| 12-03 14:01 | BAC |  | Bank of America Recognized in 22nd Annual Bank Monitor Awards |
+| 12-03 14:01 | PLTR |  | Palantir Technologies UK Subsidiary Donates to Reform UK |
+| 12-03 14:01 | WMT |  | Walmart Canada and Walmart Foundation Complete $20 Million Opportunity Commitment |
 | 12-03 11:31 | CVX |  | Carvolix Successfully Raises €20 Million in Private Placement |
 | 12-03 11:01 | GS |  | Goldman Sachs Leads $700 Million Credit Facility for AlphaSense |
 | 12-03 11:01 | V |  | Visa and Everli Announce Partnership for Marketplace Payments |

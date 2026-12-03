@@ -1,7 +1,107 @@
 {
- "as_of": "2026-12-03T13:45-05:00",
+ "as_of": "2026-12-03T14:16-05:00",
  "since": "2026-12-02T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-03 14:02",
+   "symbols": [
+    "ARM"
+   ],
+   "rating": "",
+   "headline": "Arm CEO Rene Haas Negotiates Compensation Deal to Remain at Company",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/arm-ceo-haas-negotiates-salary-package-to-remain-at-helm-reject-nvidia-move-ce7851ddda88f324"
+  },
+  {
+   "time": "12-03 14:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Halts Bond Sale for Qualtrics",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-chase-halts-bond-sale-for-qualtrics-ce7851ddde88f52d"
+  },
+  {
+   "time": "12-03 14:02",
+   "symbols": [
+    "CIEN"
+   ],
+   "rating": "",
+   "headline": "Ciena Demand Supports Over $10 Billion Backlog; Supply Limits Upside, Morgan Stanley Says",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ciena-demand-supports-over-10-billion-backlog-supply-limits-upside-morgan-stanley-says-ce7851dddf8df122"
+  },
+  {
+   "time": "12-03 14:01",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "Wells Fargo Adjusts Price Target on Exxon Mobil to $188",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-exxon-mobil-to-188-from-189-ce7851dddf80f324"
+  },
+  {
+   "time": "12-03 14:01",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce and OpenAI Announce ChatGPTforce Partnership",
+   "source": "fiscal.ai",
+   "url": "https://directorsclub.news/2026/12/03/salesforce-and-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-into-chatgpt/"
+  },
+  {
+   "time": "12-03 14:01",
+   "symbols": [
+    "CRDO"
+   ],
+   "rating": "",
+   "headline": "Wall Street Analysts Update Ratings and Price Targets for Credo Technology",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/th/news/post/1006566430/a-quick-look-at-today-s-ratings-for-credo-technology"
+  },
+  {
+   "time": "12-03 14:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Recognized in 22nd Annual Bank Monitor Awards",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3415041/0/en/corporate-insight-releases-22nd-annual-bank-monitor-awards-recognizing-innovative-experiences-reviewing-key-banking-trends.html"
+  },
+  {
+   "time": "12-03 14:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Technologies UK Subsidiary Donates to Reform UK",
+   "source": "fiscal.ai",
+   "url": "https://westernmorning.news/2026/12/03/reform-uk-receives-18000-in-donations-from-controversial-us-tech-giant-palantir/"
+  },
+  {
+   "time": "12-03 14:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Canada and Walmart Foundation Complete $20 Million Opportunity Commitment",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/news-releases/the-walmart-foundation-and-walmart-canada-complete-20-million-usd-opportunity-commitment-across-canada-871152696.html"
+  },
+  {
+   "time": "12-03 14:01",
+   "symbols": [
+    "ON"
+   ],
+   "rating": "downgrade",
+   "headline": "Goldman Sachs Downgrades ON Semiconductor to Sell",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-downgrades-on-semiconductor-to-sell-from-neutral-ce7851dddd8df125"
+  },
   {
    "time": "12-03 11:31",
    "symbols": [
