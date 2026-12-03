@@ -1,0 +1,33 @@
+[
+ {
+  "route": "quotes",
+  "http": 404,
+  "keys": [
+   "error"
+  ],
+  "error": "{\"message\":\"Not Found\"}\n",
+  "rows": {},
+  "first": {}
+ },
+ {
+  "route": "trades",
+  "http": 200,
+  "keys": [
+   "next_page_token",
+   "trades"
+  ],
+  "error": null,
+  "rows": {
+   "SPY250611C00603000": 1000
+  },
+  "first": {
+   "SPY250611C00603000": {
+    "c": "I",
+    "p": 1.65,
+    "s": 5,
+    "t": "2025-06-11T14:00:00.01716652Z",
+    "x": "B"
+   }
+  }
+ }
+]
