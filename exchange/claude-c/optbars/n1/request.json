@@ -1,32 +1,185 @@
 {
- "purpose": "claude-c research: news history depth probe (which months return items)",
+ "purpose": "claude-c research: news history depth probe 2 (first month with items; source mix)",
  "jobs": [
   {
-   "id": "nw:NVDA:2026-11",
+   "id": "nw:NVDA:2025-06",
    "symbols": [
     "NVDA"
    ],
    "asset": "news",
-   "start": "2026-11-01T00:00:00Z",
-   "end": "2026-11-30T23:59:59Z"
+   "start": "2025-06-01T00:00:00Z",
+   "end": "2025-06-30T23:59:59Z"
   },
   {
-   "id": "nw:NVDA:2025-02",
+   "id": "nw:SPY:2025-06",
    "symbols": [
-    "NVDA"
+    "SPY"
    ],
    "asset": "news",
-   "start": "2025-02-01T00:00:00Z",
-   "end": "2025-02-28T23:59:59Z"
+   "start": "2025-06-01T00:00:00Z",
+   "end": "2025-06-30T23:59:59Z"
   },
   {
-   "id": "nw:NVDA:2024-02",
+   "id": "nw:NVDA:2025-09",
    "symbols": [
     "NVDA"
    ],
    "asset": "news",
-   "start": "2024-02-01T00:00:00Z",
-   "end": "2024-02-29T23:59:59Z"
+   "start": "2025-09-01T00:00:00Z",
+   "end": "2025-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2025-09",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2025-09-01T00:00:00Z",
+   "end": "2025-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2025-11",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2025-11-01T00:00:00Z",
+   "end": "2025-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2025-11",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2025-11-01T00:00:00Z",
+   "end": "2025-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-01",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-01-01T00:00:00Z",
+   "end": "2026-01-31T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-01",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-01-01T00:00:00Z",
+   "end": "2026-01-31T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-03",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-03-01T00:00:00Z",
+   "end": "2026-03-31T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-03",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-03-01T00:00:00Z",
+   "end": "2026-03-31T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-05",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-05-01T00:00:00Z",
+   "end": "2026-05-31T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-05",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-05-01T00:00:00Z",
+   "end": "2026-05-31T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-07",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-07-31T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-07",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-07-31T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-08",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-08-01T00:00:00Z",
+   "end": "2026-08-31T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-08",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-08-01T00:00:00Z",
+   "end": "2026-08-31T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-09",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-09-01T00:00:00Z",
+   "end": "2026-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-09",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-09-01T00:00:00Z",
+   "end": "2026-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-10",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-10-31T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-10",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-10-31T23:59:59Z"
   }
  ]
 }
