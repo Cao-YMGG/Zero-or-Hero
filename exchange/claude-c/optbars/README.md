@@ -45,3 +45,4 @@ Stage 10: a weekly-expiry study on SPY, QQQ and the same seven names, through th
 daily (1Day) bars of the calls expiring the Friday of the following week, strikes within about 1.5% of each entry
 day's close, from the entry day to expiry. A three-expiry pilot first, then the full set. Same read-only calls and the
 same 100-requests/minute ceiling.
+Stage 11: news timestamps (slot `n1`, workflow c-optbars-n1.yml, fetch_news.py): Alpaca historical news metadata -- id, time, symbols, source, headline, url; never the summary or the body (include_content=false). To compare when an item was published with when the price moved. Items go to a workflow artifact kept 1 day; only summary.json and errors.jsonl are committed. Same read-only calls and 100-requests/minute ceiling. A one-month pilot first.
