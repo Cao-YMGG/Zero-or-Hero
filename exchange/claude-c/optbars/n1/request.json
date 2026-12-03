@@ -1,6 +1,24 @@
 {
- "purpose": "claude-c research: when news items were published vs when prices moved (pilot, one symbol one month)",
+ "purpose": "claude-c research: news history depth probe (which months return items)",
  "jobs": [
+  {
+   "id": "nw:NVDA:2026-11",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-11-01T00:00:00Z",
+   "end": "2026-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2025-02",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2025-02-01T00:00:00Z",
+   "end": "2025-02-28T23:59:59Z"
+  },
   {
    "id": "nw:NVDA:2024-02",
    "symbols": [
