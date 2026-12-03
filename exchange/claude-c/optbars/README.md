@@ -30,3 +30,7 @@ Stage 6: `min1/request.json` -> workflow `c-optbars-min1.yml` -> artifact `min1-
 extended hours included) for 20 liquid US names (SPY QQQ IWM, the seven largest tech names, MU AVGO NFLX MSTR AMD HOOD
 PLTR ORCL SMCI TSM), 2026-07-01..2026-12-01. Same read-only calls and the same 100-requests/minute ceiling.
 Stage 6b: the same workflow re-run for SMH alone (same window).
+Stage 7: `z0/request.json` -> workflow `c-optbars-z0.yml` -> artifact `z0-option-bars`: pilot for a same-day-expiry study --
+1-minute bars of SPY options expiring 2025-06-11 (calls and puts, strikes 588-618) for that session, SPY 1-minute stock
+bars for the same session, and a status-only probe (`z0/probe_quotes.py`) of the historical option quotes and trades
+routes for two contracts over five minutes. Same read-only calls and the same 100-requests/minute ceiling.
