@@ -1,0 +1,706 @@
+{
+ "as_of": "2026-12-03T10:18-05:00",
+ "since": "2026-12-02T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-03 09:32",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Announces Winners of the 2026 App Store Awards",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/press-releases/9120501/apple-reveals-the-winners-of-the-2026-app-store-awards"
+  },
+  {
+   "time": "12-03 09:32",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "ERock Signs Deal With Joint Venture of Vistra, Diamondback, and Helix Digital",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/erock-signs-deal-with-jv-of-vistra-diamondback-helix-digital-to-deliver-power-to-ai-data-center-in-ce7851dddc88f22c"
+  },
+  {
+   "time": "12-03 09:32",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Analysts Adjust Price Targets for Costco Wholesale Corporation",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-costco-wholesale-pt-to-1-260-from-1-257-maintains-buy-rating-ce7851dddd81ff22"
+  },
+  {
+   "time": "12-03 09:32",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Supermicro and Epic Semi Sign MoU for Saudi Arabia AI Infrastructure",
+   "source": "fiscal.ai",
+   "url": "https://news.marketersmedia.com/epic-semi-announces-memorandum-of-understanding-on-ai-and-digital-infrastructure-in-saudi-arabia/89211826"
+  },
+  {
+   "time": "12-03 09:32",
+   "symbols": [
+    "HON"
+   ],
+   "rating": "downgrade",
+   "headline": "Deutsche Bank Downgrades Honeywell International to Hold From Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-downgrades-honeywell-international-to-hold-from-buy-ce7851dddd8af12c"
+  },
+  {
+   "time": "12-03 09:32",
+   "symbols": [
+    "MRNA"
+   ],
+   "rating": "downgrade",
+   "headline": "Deutsche Bank Downgrades Moderna to Sell",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-downgrades-moderna-to-sell-from-hold-price-target-is-175-ce7851dddc8bf12c"
+  },
+  {
+   "time": "12-03 09:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "upgrade",
+   "headline": "Goldman Sachs Upgrades Micron Technology to Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/20261203158/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector"
+  },
+  {
+   "time": "12-03 09:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Discloses Major Holding in Irish Residential Properties REIT",
+   "source": "fiscal.ai",
+   "url": "https://www.placera.se/pressmeddelanden/holding-s-in-company-20261203-1"
+  },
+  {
+   "time": "12-03 09:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Salesforce Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-salesforce-price-target-to-233-from-271-ce7851dddc88f120"
+  },
+  {
+   "time": "12-03 09:31",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "California Attorney General Files Amicus Briefs Supporting State Regulation of Prediction Markets",
+   "source": "fiscal.ai",
+   "url": "https://g3newswire.com/california-attorney-general-bonta-files-against-prediction-markets/"
+  },
+  {
+   "time": "12-03 09:31",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "GE Vernova CEO Projects Margin Expansion in Wind Business",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/flash/1006567315/ge-vernova-ceo-sees-step-up-in-wind-margins-as"
+  },
+  {
+   "time": "12-03 09:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Kern Medical Expands Relationship with Oracle Health",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/kern-medical-expands-relationship-with-oracle-health-to-advance-connected-care-and-reduce-administrative-burden-302955984.html"
+  },
+  {
+   "time": "12-03 09:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Ambetter Health Collaborates with Amazon Prime to Reward Healthy Activities",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261203cg11092/ambetter-health-adds-amazon-prime-membership-opportunity-to-rewards-for-healthy-activities"
+  },
+  {
+   "time": "12-03 09:03",
+   "symbols": [
+    "ARM"
+   ],
+   "rating": "",
+   "headline": "Arm CEO Rene Haas Negotiates Compensation Package to Remain at Helm",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/arm-ceo-haas-negotiates-salary-package-to-remain-at-helm-reject-nvidia-move-ce7851ddda88f324"
+  },
+  {
+   "time": "12-03 08:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Analysts Assess Eurozone Sovereign Debt Contagion Risk",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.net/nachricht/aktien/makro-talk-goldman-sachs-uebertragungsrisiken-aus-staatschulden-geringer-16099963"
+  },
+  {
+   "time": "12-03 08:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Alternatives Closes West Street Growth Equity Partners II Fund at $6.2 Billion",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/news/goldman-sachs-am-va-a-caccia-dei-prossimi-unicorni-6-2-miliardi-per-il-fondo-tech-che-ha-gia-scoperto-202612031127443648"
+  },
+  {
+   "time": "12-03 08:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Western Digital Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-western-digital-to-400-from-540-ce7851dddd8bf127"
+  },
+  {
+   "time": "12-03 08:01",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "Dutch Parliament Opposes US Bill Targeting ASML Exports to China",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/asml-s-china-exports-at-risk-as-dutch-lawmakers-oppose-us-bill-ce7851ddda8ef427"
+  },
+  {
+   "time": "12-03 08:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-agreed-to-keep-key-technology-out-of-the-us-to-secure-china-s-mellanox-deal-approval-ce7851ddda89f42d"
+  },
+  {
+   "time": "12-03 08:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla November Vehicle Registrations in Germany Increase 257% Year-Over-Year",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.net/nachricht/aktien/deutscher-automarkt-waechst-im-november-um-4-4-prozent-16099994"
+  },
+  {
+   "time": "12-03 08:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "AWS Expands AI Partnerships with OpenAI and Anthropic",
+   "source": "fiscal.ai",
+   "url": "https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories"
+  },
+  {
+   "time": "12-03 08:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "CGI Collaborates with Microsoft to Advance Azure Trusted Research Environment",
+   "source": "fiscal.ai",
+   "url": "https://technologymagazine.com/news/how-cgi-is-strengthening-nhs-data-access-with-microsoft"
+  },
+  {
+   "time": "12-03 07:33",
+   "symbols": [
+    "WDC"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Western Digital",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-western-digital-to-400-from-540-ce7851dddd8bf127"
+  },
+  {
+   "time": "12-03 07:32",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Sandisk Corporation",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-sandisk-corporation-to-180-from-250-ce7851dddd8bf02d"
+  },
+  {
+   "time": "12-03 07:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase CFO Alesia Haas to Participate in Nasdaq London Investor Conference",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/professional-services/cryptocurrency"
+  },
+  {
+   "time": "12-03 07:32",
+   "symbols": [
+    "TXN"
+   ],
+   "rating": "upgrade",
+   "headline": "Goldman Sachs Upgrades Texas Instruments to Neutral From Sell",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-texas-instruments-to-neutral-from-sell-price-target-is-325-ce7851dddd8bf026"
+  },
+  {
+   "time": "12-03 07:31",
+   "symbols": [
+    "CRDO"
+   ],
+   "rating": "target down",
+   "headline": "Needham Lowers Price Target for Credo Technology Group Holding Ltd",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006544326"
+  },
+  {
+   "time": "12-03 07:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Releases New Adaptation of 'Pride and Prejudice'",
+   "source": "fiscal.ai",
+   "url": "https://thenightly.com.au/culture/tv/pride-and-prejudice-2026-dolly-aldertons-netflix-is-romantic-witty-and-the-right-adaptation-for-this-moment-c-23248008"
+  },
+  {
+   "time": "12-03 07:31",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "target up",
+   "headline": "BofA Securities Maintains Buy Rating and Raises Price Target for Vistra Corp.",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006551970/bofa-securities-maintains-vistra-energy-vstus-with-buy-rating-raises"
+  },
+  {
+   "time": "12-03 07:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase & Co. Discloses Crossing 5% Voting Rights Threshold in Tate & Lyle PLC",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/tate-lyle--tate/holding-s-in-company/9907303"
+  },
+  {
+   "time": "12-03 07:31",
+   "symbols": [
+    "CRWD"
+   ],
+   "rating": "upgrade",
+   "headline": "Cybersecurity Stocks Surge Following Industry-Wide Call for Post-Quantum Encryption Upgrades",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/20261203131/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger"
+  },
+  {
+   "time": "12-03 06:35",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Infomina Appointed Exclusive Distributor for Broadcom Software in Asia-Pacific",
+   "source": "fiscal.ai",
+   "url": "https://themalaysianreserve.com/2026/12/03/infomina-named-exclusive-distributor-for-broadcom-software-in-15-asia-pacific-markets/"
+  },
+  {
+   "time": "12-03 06:32",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "Piper Sandler Adjusts Price Target on Exxon Mobil to $194 From $185",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-exxon-mobil-to-194-from-185-ce7851ddda8cff22"
+  },
+  {
+   "time": "12-03 06:32",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Analysts Adjust Price Targets for Salesforce Following Q3 Earnings",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-salesforce-to-174-from-195-ce7851ddda8ff42d"
+  },
+  {
+   "time": "12-03 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "VNG Engages Goldman Sachs, JPMorgan, and UBS for Potential $300 Million IPO",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/vng-sounds-out-goldman-sachs-jpmorgan-chase-ubs-for-us-300-million-ipo-ce7851ddda8bf12d"
+  },
+  {
+   "time": "12-03 06:32",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Truist Adjusts Price Target on Costco Wholesale",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-costco-wholesale-to-1-027-from-955-maintains-hold-rating-ce7851ddda89f123"
+  },
+  {
+   "time": "12-03 06:32",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Scraps Plan for New AI Chip for Full Self-Driving",
+   "source": "fiscal.ai",
+   "url": "https://ca.marketscreener.com/news/tesla-scraps-plan-for-new-ai-chip-to-power-full-self-driving-ce7851ddda89f52d"
+  },
+  {
+   "time": "12-03 06:32",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Snowflake Expands Partnership with Microsoft",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/snowflake-expands-microsoft-partnership-with-multibillion-dollar-azure-commitment"
+  },
+  {
+   "time": "12-03 06:32",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Piper Sandler Adjusts Price Target on Chevron",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-chevron-to-262-from-243-ce7851ddda8cff20"
+  },
+  {
+   "time": "12-03 06:32",
+   "symbols": [
+    "T"
+   ],
+   "rating": "upgrade",
+   "headline": "Wells Fargo Upgrades AT&T to Equalweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-upgrades-at-t-to-equalweight-from-underweight-price-target-is-23-ce7851ddda88f526"
+  },
+  {
+   "time": "12-03 06:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "upgrade",
+   "headline": "Goldman Sachs Upgrades Micron Technology to Buy From Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-micron-technology-to-buy-from-neutral-ce7851ddda88f021"
+  },
+  {
+   "time": "12-03 06:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "VNG Reportedly Consults JPMorgan Chase for Potential $300 Million IPO",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/vng-sounds-out-goldman-sachs-jpmorgan-chase-ubs-for-us-300-million-ipo-ce7851ddda8bf12d"
+  },
+  {
+   "time": "12-03 06:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "EU Accuses Meta of Breaching Digital Services Act Over Scam Ads",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/eu-says-meta-breached-digital-services-act-over-scam-ads-on-facebook-instagram-ce7851ddda8ff426"
+  },
+  {
+   "time": "12-03 06:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Denied Appeal in Apple Pay Antitrust Class Action",
+   "source": "fiscal.ai",
+   "url": "https://glenbrook.com/payments-news/all-payments-news/"
+  },
+  {
+   "time": "12-03 06:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Joins Tech Industry Call for Post-Quantum Cryptography Migration",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/20261203131/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger"
+  },
+  {
+   "time": "12-03 06:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle and Tech Industry Leaders Call for Post-Quantum Cryptography Transition",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/tech-konzerne-fordern-raschen-wechsel-bei-verschluesselung-1036820353"
+  },
+  {
+   "time": "12-03 06:01",
+   "symbols": [
+    "STX"
+   ],
+   "rating": "downgrade",
+   "headline": "Goldman Sachs Downgrades Seagate Technology to Neutral From Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-downgrades-seagate-technology-to-neutral-from-buy-ce7851ddda88f522"
+  },
+  {
+   "time": "12-03 06:01",
+   "symbols": [
+    "TSM"
+   ],
+   "rating": "",
+   "headline": "Ayar Labs and MediaTek Tape Out Optical Engines on TSMC's COUPE Platform",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor"
+  },
+  {
+   "time": "12-03 03:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Carvolix Launches \u20ac20 Million Private Placement",
+   "source": "fiscal.ai",
+   "url": "https://www.placera.se/pressmeddelanden/carvolix-launches-a-private-placement-for-an-indicative-amount-of-20-million-with-subscription-commitments-from-its-strategic-shareholders-20261202"
+  },
+  {
+   "time": "12-02 22:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Teamsters Organize Protest at Amazon Chicago Facility",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261202ph11215/teamsters-to-protest-amazon-in-chicago"
+  },
+  {
+   "time": "12-02 22:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Partners with Smart Communications for WhatsApp eSIM Service in the Philippines",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/03/business/sunday-business-it/meta-smart-to-offer-whatsapp-esims-to-philippine-visitors/2482582/amp"
+  },
+  {
+   "time": "12-02 22:01",
+   "symbols": [
+    "TGT"
+   ],
+   "rating": "downgrade",
+   "headline": "Roth Capital Downgrades Target to Sell",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9109677/why-this-analyst-is-calling-for-target-stock-to-fall-nearly-20-from-here"
+  },
+  {
+   "time": "12-02 20:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Retail Stores Facing Shortages of iPhone Duo Repair Parts",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-stores-run-short-of-iphone-duo-screens-repair-parts-ce7851dcd08bfe23"
+  },
+  {
+   "time": "12-02 20:01",
+   "symbols": [
+    "INTC"
+   ],
+   "rating": "",
+   "headline": "Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9109362/intc-stock-could-win-as-tesla-reportedly-looks-to-intel-for-ai-chip-help"
+  },
+  {
+   "time": "12-02 19:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Promotes AI-Powered Glasses for Holiday Season",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414404/0/en/tackle-holiday-gifting-with-wearable-tech-designed-for-every-lifestyle.html"
+  },
+  {
+   "time": "12-02 19:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Reports Holiday Fraud Prevention Data",
+   "source": "fiscal.ai",
+   "url": "https://investingnews.com/visa-s-ai-powered-fraud-defenses-help-protect-holiday-shoppers-as-fraud-attempts-surge-during-black-friday-and-cyber-monday/"
+  },
+  {
+   "time": "12-02 19:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Declares Quarterly Dividend",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/microsoft-announces-quarterly-dividend-302956002.html"
+  },
+  {
+   "time": "12-02 19:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Executives Testify Before Congress Regarding AI Chip Exports",
+   "source": "fiscal.ai",
+   "url": "https://michaelwest.com.au/nvidia-boss-surprises-with-appearance-at-conference/"
+  },
+  {
+   "time": "12-02 19:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron Announces 2027 Capital Expenditure Budget",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas"
+  },
+  {
+   "time": "12-02 19:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon MGM Theatrical Receives OOH Media Plan Award",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414249/0/en/amazon-mgm-theatrical-and-canvas-worldwide-take-top-honors-at-oaaa-s-2026-ooh-media-plan-awards-for-project-hail-mary-campaign.html"
+  },
+  {
+   "time": "12-02 19:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Icelandic Organizations Launch Campaign for Apple to Support Icelandic Language",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/iceland-calls-on-us-tech-companies-to-help-preserve-icelandic-302955720.html"
+  },
+  {
+   "time": "12-02 18:01",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "Rocket Lab CFO Adam Spice Executes Share Sale",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006468368/rocket-lab-rklbus-officer-sells-us-8-09-million-in"
+  },
+  {
+   "time": "12-02 17:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla to Expand Cybercab Robotaxi Service to Miami",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/20261202161/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami"
+  },
+  {
+   "time": "12-02 17:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Executives Participate in Nvidia GTC Panel",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/20261202158/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence"
+  },
+  {
+   "time": "12-02 16:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "UK Regulator Orders Visa and Mastercard to Submit Audited Financial Statements",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/legal/2026/uk-orders-visa-and-mastercard-to-open-their-books-amid-card-fee-probe/"
+  },
+  {
+   "time": "12-02 16:31",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Reports Fiscal Q3 2027 Financial Results",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/salesforce-lifts-guidance-logs-higher-3q-revenue-as-ai-product-adoption-accelerates-ce7851dcd18cf12c"
+  },
+  {
+   "time": "12-02 16:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Wholesale Corporation Reports November 2026 Sales Results",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414351/0/en/costco-wholesale-corporation-reports-november-sales-results.html"
+  },
+  {
+   "time": "12-02 16:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "target down",
+   "headline": "Mizuho Lowers Broadcom Price Target to $475",
+   "source": "fiscal.ai",
+   "url": "https://robinhood.com/us/en/stocks/AVGO/"
+  },
+  {
+   "time": "12-02 16:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Oppenheimer Projects Upside for Broadcom Ahead of Earnings",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006466573/broadcom-poised-for-quarterly-beat-amid-robust-ai-demand-oppenheimer"
+  },
+  {
+   "time": "12-02 16:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/20261202158/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence"
+  }
+ ]
+}
