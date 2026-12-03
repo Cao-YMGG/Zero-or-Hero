@@ -4,10 +4,15 @@ name: Trade
 # (08:45 ET either way, leaving slack for GitHub's cron delays before the open); the bot
 # exits immediately when started before 08:30 ET, and the concurrency group queues the
 # second run behind the first, which then sees the day is done.
+# 2026-12-03: two more off-the-hour crons (08:37 and 08:52 EST, 09:37 and 09:52 EDT, all
+# before the 10:00 signals). That morning the 07:57 wake reached the long conversation at
+# 10:01 and GitHub fired the 08:45 cron at 11:04; the bot was dispatched by hand at 10:02.
 on:
   schedule:
     - cron: "45 12 * * 1-5"
     - cron: "45 13 * * 1-5"
+    - cron: "37 13 * * 1-5"
+    - cron: "52 13 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:
