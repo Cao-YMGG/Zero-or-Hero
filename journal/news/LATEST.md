@@ -1,9 +1,10 @@
-# Headlines since 2026-12-02 16:00 ET (as of 2026-12-03 14:46 ET)
+# Headlines since 2026-12-02 16:00 ET (as of 2026-12-03 15:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-03 15:02 | CRM | rating | Oppenheimer Adjusts Salesforce Price Target to $225 |
 | 12-03 14:01 | ON | downgrade | Goldman Sachs Downgrades ON Semiconductor to Sell |
 | 12-03 09:32 | HON | downgrade | Deutsche Bank Downgrades Honeywell International to Hold From Buy |
 | 12-03 09:32 | MRNA | downgrade | Deutsche Bank Downgrades Moderna to Sell |
@@ -17,6 +18,9 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-03 06:01 | STX | downgrade | Goldman Sachs Downgrades Seagate Technology to Neutral From Buy |
 | 12-02 22:01 | TGT | downgrade | Roth Capital Downgrades Target to Sell |
 | 12-02 16:31 | AVGO | target down | Mizuho Lowers Broadcom Price Target to $475 |
+| 12-03 15:01 | JPM |  | AlphaSense Secures $700 Million Funding Led by JPMorgan Chase |
+| 12-03 15:01 | JPM |  | JPMorgan Chase Reports AI Fraud Detection Model Performance |
+| 12-03 15:01 | META |  | Zocdoc Integrates Healthcare Appointment Booking with Meta's Muse AI |
 | 12-03 14:02 | ARM |  | Arm CEO Rene Haas Negotiates Compensation Deal to Remain at Company |
 | 12-03 14:02 | JPM |  | JPMorgan Chase Halts Bond Sale for Qualtrics |
 | 12-03 14:02 | CIEN |  | Ciena Demand Supports Over $10 Billion Backlog; Supply Limits Upside, Morgan Stanley Says |
