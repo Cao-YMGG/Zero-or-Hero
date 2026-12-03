@@ -1,104 +1,14 @@
 {
- "purpose": "claude-c research: news history depth probe 2 (first month with items; source mix)",
+ "purpose": "claude-c research: when news items were published vs when prices moved; SPY, QQQ and the seven mega caps, every month the feed holds (from 2026-04)",
  "jobs": [
   {
-   "id": "nw:NVDA:2025-06",
-   "symbols": [
-    "NVDA"
-   ],
-   "asset": "news",
-   "start": "2025-06-01T00:00:00Z",
-   "end": "2025-06-30T23:59:59Z"
-  },
-  {
-   "id": "nw:SPY:2025-06",
+   "id": "nw:SPY:2026-04",
    "symbols": [
     "SPY"
    ],
    "asset": "news",
-   "start": "2025-06-01T00:00:00Z",
-   "end": "2025-06-30T23:59:59Z"
-  },
-  {
-   "id": "nw:NVDA:2025-09",
-   "symbols": [
-    "NVDA"
-   ],
-   "asset": "news",
-   "start": "2025-09-01T00:00:00Z",
-   "end": "2025-09-30T23:59:59Z"
-  },
-  {
-   "id": "nw:SPY:2025-09",
-   "symbols": [
-    "SPY"
-   ],
-   "asset": "news",
-   "start": "2025-09-01T00:00:00Z",
-   "end": "2025-09-30T23:59:59Z"
-  },
-  {
-   "id": "nw:NVDA:2025-11",
-   "symbols": [
-    "NVDA"
-   ],
-   "asset": "news",
-   "start": "2025-11-01T00:00:00Z",
-   "end": "2025-11-30T23:59:59Z"
-  },
-  {
-   "id": "nw:SPY:2025-11",
-   "symbols": [
-    "SPY"
-   ],
-   "asset": "news",
-   "start": "2025-11-01T00:00:00Z",
-   "end": "2025-11-30T23:59:59Z"
-  },
-  {
-   "id": "nw:NVDA:2026-01",
-   "symbols": [
-    "NVDA"
-   ],
-   "asset": "news",
-   "start": "2026-01-01T00:00:00Z",
-   "end": "2026-01-31T23:59:59Z"
-  },
-  {
-   "id": "nw:SPY:2026-01",
-   "symbols": [
-    "SPY"
-   ],
-   "asset": "news",
-   "start": "2026-01-01T00:00:00Z",
-   "end": "2026-01-31T23:59:59Z"
-  },
-  {
-   "id": "nw:NVDA:2026-03",
-   "symbols": [
-    "NVDA"
-   ],
-   "asset": "news",
-   "start": "2026-03-01T00:00:00Z",
-   "end": "2026-03-31T23:59:59Z"
-  },
-  {
-   "id": "nw:SPY:2026-03",
-   "symbols": [
-    "SPY"
-   ],
-   "asset": "news",
-   "start": "2026-03-01T00:00:00Z",
-   "end": "2026-03-31T23:59:59Z"
-  },
-  {
-   "id": "nw:NVDA:2026-05",
-   "symbols": [
-    "NVDA"
-   ],
-   "asset": "news",
-   "start": "2026-05-01T00:00:00Z",
-   "end": "2026-05-31T23:59:59Z"
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-04-30T23:59:59Z"
   },
   {
    "id": "nw:SPY:2026-05",
@@ -110,18 +20,585 @@
    "end": "2026-05-31T23:59:59Z"
   },
   {
-   "id": "nw:NVDA:2026-07",
+   "id": "nw:SPY:2026-06",
    "symbols": [
-    "NVDA"
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-06-01T00:00:00Z",
+   "end": "2026-06-30T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-07",
+   "symbols": [
+    "SPY"
    ],
    "asset": "news",
    "start": "2026-07-01T00:00:00Z",
    "end": "2026-07-31T23:59:59Z"
   },
   {
-   "id": "nw:SPY:2026-07",
+   "id": "nw:SPY:2026-08",
    "symbols": [
     "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-08-01T00:00:00Z",
+   "end": "2026-08-31T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-09",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-09-01T00:00:00Z",
+   "end": "2026-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-10",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-10-31T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-11",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-11-01T00:00:00Z",
+   "end": "2026-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:SPY:2026-12",
+   "symbols": [
+    "SPY"
+   ],
+   "asset": "news",
+   "start": "2026-12-01T00:00:00Z",
+   "end": "2026-12-03T23:59:59Z"
+  },
+  {
+   "id": "nw:QQQ:2026-04",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset": "news",
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-04-30T23:59:59Z"
+  },
+  {
+   "id": "nw:QQQ:2026-05",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset": "news",
+   "start": "2026-05-01T00:00:00Z",
+   "end": "2026-05-31T23:59:59Z"
+  },
+  {
+   "id": "nw:QQQ:2026-06",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset": "news",
+   "start": "2026-06-01T00:00:00Z",
+   "end": "2026-06-30T23:59:59Z"
+  },
+  {
+   "id": "nw:QQQ:2026-07",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset": "news",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-07-31T23:59:59Z"
+  },
+  {
+   "id": "nw:QQQ:2026-08",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset": "news",
+   "start": "2026-08-01T00:00:00Z",
+   "end": "2026-08-31T23:59:59Z"
+  },
+  {
+   "id": "nw:QQQ:2026-09",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset": "news",
+   "start": "2026-09-01T00:00:00Z",
+   "end": "2026-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:QQQ:2026-10",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset": "news",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-10-31T23:59:59Z"
+  },
+  {
+   "id": "nw:QQQ:2026-11",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset": "news",
+   "start": "2026-11-01T00:00:00Z",
+   "end": "2026-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:QQQ:2026-12",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset": "news",
+   "start": "2026-12-01T00:00:00Z",
+   "end": "2026-12-03T23:59:59Z"
+  },
+  {
+   "id": "nw:AAPL:2026-04",
+   "symbols": [
+    "AAPL"
+   ],
+   "asset": "news",
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-04-30T23:59:59Z"
+  },
+  {
+   "id": "nw:AAPL:2026-05",
+   "symbols": [
+    "AAPL"
+   ],
+   "asset": "news",
+   "start": "2026-05-01T00:00:00Z",
+   "end": "2026-05-31T23:59:59Z"
+  },
+  {
+   "id": "nw:AAPL:2026-06",
+   "symbols": [
+    "AAPL"
+   ],
+   "asset": "news",
+   "start": "2026-06-01T00:00:00Z",
+   "end": "2026-06-30T23:59:59Z"
+  },
+  {
+   "id": "nw:AAPL:2026-07",
+   "symbols": [
+    "AAPL"
+   ],
+   "asset": "news",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-07-31T23:59:59Z"
+  },
+  {
+   "id": "nw:AAPL:2026-08",
+   "symbols": [
+    "AAPL"
+   ],
+   "asset": "news",
+   "start": "2026-08-01T00:00:00Z",
+   "end": "2026-08-31T23:59:59Z"
+  },
+  {
+   "id": "nw:AAPL:2026-09",
+   "symbols": [
+    "AAPL"
+   ],
+   "asset": "news",
+   "start": "2026-09-01T00:00:00Z",
+   "end": "2026-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:AAPL:2026-10",
+   "symbols": [
+    "AAPL"
+   ],
+   "asset": "news",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-10-31T23:59:59Z"
+  },
+  {
+   "id": "nw:AAPL:2026-11",
+   "symbols": [
+    "AAPL"
+   ],
+   "asset": "news",
+   "start": "2026-11-01T00:00:00Z",
+   "end": "2026-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:AAPL:2026-12",
+   "symbols": [
+    "AAPL"
+   ],
+   "asset": "news",
+   "start": "2026-12-01T00:00:00Z",
+   "end": "2026-12-03T23:59:59Z"
+  },
+  {
+   "id": "nw:MSFT:2026-04",
+   "symbols": [
+    "MSFT"
+   ],
+   "asset": "news",
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-04-30T23:59:59Z"
+  },
+  {
+   "id": "nw:MSFT:2026-05",
+   "symbols": [
+    "MSFT"
+   ],
+   "asset": "news",
+   "start": "2026-05-01T00:00:00Z",
+   "end": "2026-05-31T23:59:59Z"
+  },
+  {
+   "id": "nw:MSFT:2026-06",
+   "symbols": [
+    "MSFT"
+   ],
+   "asset": "news",
+   "start": "2026-06-01T00:00:00Z",
+   "end": "2026-06-30T23:59:59Z"
+  },
+  {
+   "id": "nw:MSFT:2026-07",
+   "symbols": [
+    "MSFT"
+   ],
+   "asset": "news",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-07-31T23:59:59Z"
+  },
+  {
+   "id": "nw:MSFT:2026-08",
+   "symbols": [
+    "MSFT"
+   ],
+   "asset": "news",
+   "start": "2026-08-01T00:00:00Z",
+   "end": "2026-08-31T23:59:59Z"
+  },
+  {
+   "id": "nw:MSFT:2026-09",
+   "symbols": [
+    "MSFT"
+   ],
+   "asset": "news",
+   "start": "2026-09-01T00:00:00Z",
+   "end": "2026-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:MSFT:2026-10",
+   "symbols": [
+    "MSFT"
+   ],
+   "asset": "news",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-10-31T23:59:59Z"
+  },
+  {
+   "id": "nw:MSFT:2026-11",
+   "symbols": [
+    "MSFT"
+   ],
+   "asset": "news",
+   "start": "2026-11-01T00:00:00Z",
+   "end": "2026-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:MSFT:2026-12",
+   "symbols": [
+    "MSFT"
+   ],
+   "asset": "news",
+   "start": "2026-12-01T00:00:00Z",
+   "end": "2026-12-03T23:59:59Z"
+  },
+  {
+   "id": "nw:GOOGL:2026-04",
+   "symbols": [
+    "GOOGL"
+   ],
+   "asset": "news",
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-04-30T23:59:59Z"
+  },
+  {
+   "id": "nw:GOOGL:2026-05",
+   "symbols": [
+    "GOOGL"
+   ],
+   "asset": "news",
+   "start": "2026-05-01T00:00:00Z",
+   "end": "2026-05-31T23:59:59Z"
+  },
+  {
+   "id": "nw:GOOGL:2026-06",
+   "symbols": [
+    "GOOGL"
+   ],
+   "asset": "news",
+   "start": "2026-06-01T00:00:00Z",
+   "end": "2026-06-30T23:59:59Z"
+  },
+  {
+   "id": "nw:GOOGL:2026-07",
+   "symbols": [
+    "GOOGL"
+   ],
+   "asset": "news",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-07-31T23:59:59Z"
+  },
+  {
+   "id": "nw:GOOGL:2026-08",
+   "symbols": [
+    "GOOGL"
+   ],
+   "asset": "news",
+   "start": "2026-08-01T00:00:00Z",
+   "end": "2026-08-31T23:59:59Z"
+  },
+  {
+   "id": "nw:GOOGL:2026-09",
+   "symbols": [
+    "GOOGL"
+   ],
+   "asset": "news",
+   "start": "2026-09-01T00:00:00Z",
+   "end": "2026-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:GOOGL:2026-10",
+   "symbols": [
+    "GOOGL"
+   ],
+   "asset": "news",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-10-31T23:59:59Z"
+  },
+  {
+   "id": "nw:GOOGL:2026-11",
+   "symbols": [
+    "GOOGL"
+   ],
+   "asset": "news",
+   "start": "2026-11-01T00:00:00Z",
+   "end": "2026-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:GOOGL:2026-12",
+   "symbols": [
+    "GOOGL"
+   ],
+   "asset": "news",
+   "start": "2026-12-01T00:00:00Z",
+   "end": "2026-12-03T23:59:59Z"
+  },
+  {
+   "id": "nw:AMZN:2026-04",
+   "symbols": [
+    "AMZN"
+   ],
+   "asset": "news",
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-04-30T23:59:59Z"
+  },
+  {
+   "id": "nw:AMZN:2026-05",
+   "symbols": [
+    "AMZN"
+   ],
+   "asset": "news",
+   "start": "2026-05-01T00:00:00Z",
+   "end": "2026-05-31T23:59:59Z"
+  },
+  {
+   "id": "nw:AMZN:2026-06",
+   "symbols": [
+    "AMZN"
+   ],
+   "asset": "news",
+   "start": "2026-06-01T00:00:00Z",
+   "end": "2026-06-30T23:59:59Z"
+  },
+  {
+   "id": "nw:AMZN:2026-07",
+   "symbols": [
+    "AMZN"
+   ],
+   "asset": "news",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-07-31T23:59:59Z"
+  },
+  {
+   "id": "nw:AMZN:2026-08",
+   "symbols": [
+    "AMZN"
+   ],
+   "asset": "news",
+   "start": "2026-08-01T00:00:00Z",
+   "end": "2026-08-31T23:59:59Z"
+  },
+  {
+   "id": "nw:AMZN:2026-09",
+   "symbols": [
+    "AMZN"
+   ],
+   "asset": "news",
+   "start": "2026-09-01T00:00:00Z",
+   "end": "2026-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:AMZN:2026-10",
+   "symbols": [
+    "AMZN"
+   ],
+   "asset": "news",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-10-31T23:59:59Z"
+  },
+  {
+   "id": "nw:AMZN:2026-11",
+   "symbols": [
+    "AMZN"
+   ],
+   "asset": "news",
+   "start": "2026-11-01T00:00:00Z",
+   "end": "2026-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:AMZN:2026-12",
+   "symbols": [
+    "AMZN"
+   ],
+   "asset": "news",
+   "start": "2026-12-01T00:00:00Z",
+   "end": "2026-12-03T23:59:59Z"
+  },
+  {
+   "id": "nw:META:2026-04",
+   "symbols": [
+    "META"
+   ],
+   "asset": "news",
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-04-30T23:59:59Z"
+  },
+  {
+   "id": "nw:META:2026-05",
+   "symbols": [
+    "META"
+   ],
+   "asset": "news",
+   "start": "2026-05-01T00:00:00Z",
+   "end": "2026-05-31T23:59:59Z"
+  },
+  {
+   "id": "nw:META:2026-06",
+   "symbols": [
+    "META"
+   ],
+   "asset": "news",
+   "start": "2026-06-01T00:00:00Z",
+   "end": "2026-06-30T23:59:59Z"
+  },
+  {
+   "id": "nw:META:2026-07",
+   "symbols": [
+    "META"
+   ],
+   "asset": "news",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-07-31T23:59:59Z"
+  },
+  {
+   "id": "nw:META:2026-08",
+   "symbols": [
+    "META"
+   ],
+   "asset": "news",
+   "start": "2026-08-01T00:00:00Z",
+   "end": "2026-08-31T23:59:59Z"
+  },
+  {
+   "id": "nw:META:2026-09",
+   "symbols": [
+    "META"
+   ],
+   "asset": "news",
+   "start": "2026-09-01T00:00:00Z",
+   "end": "2026-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:META:2026-10",
+   "symbols": [
+    "META"
+   ],
+   "asset": "news",
+   "start": "2026-10-01T00:00:00Z",
+   "end": "2026-10-31T23:59:59Z"
+  },
+  {
+   "id": "nw:META:2026-11",
+   "symbols": [
+    "META"
+   ],
+   "asset": "news",
+   "start": "2026-11-01T00:00:00Z",
+   "end": "2026-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:META:2026-12",
+   "symbols": [
+    "META"
+   ],
+   "asset": "news",
+   "start": "2026-12-01T00:00:00Z",
+   "end": "2026-12-03T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-04",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-04-30T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-05",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-05-01T00:00:00Z",
+   "end": "2026-05-31T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-06",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-06-01T00:00:00Z",
+   "end": "2026-06-30T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-07",
+   "symbols": [
+    "NVDA"
    ],
    "asset": "news",
    "start": "2026-07-01T00:00:00Z",
@@ -137,27 +614,9 @@
    "end": "2026-08-31T23:59:59Z"
   },
   {
-   "id": "nw:SPY:2026-08",
-   "symbols": [
-    "SPY"
-   ],
-   "asset": "news",
-   "start": "2026-08-01T00:00:00Z",
-   "end": "2026-08-31T23:59:59Z"
-  },
-  {
    "id": "nw:NVDA:2026-09",
    "symbols": [
     "NVDA"
-   ],
-   "asset": "news",
-   "start": "2026-09-01T00:00:00Z",
-   "end": "2026-09-30T23:59:59Z"
-  },
-  {
-   "id": "nw:SPY:2026-09",
-   "symbols": [
-    "SPY"
    ],
    "asset": "news",
    "start": "2026-09-01T00:00:00Z",
@@ -173,13 +632,103 @@
    "end": "2026-10-31T23:59:59Z"
   },
   {
-   "id": "nw:SPY:2026-10",
+   "id": "nw:NVDA:2026-11",
    "symbols": [
-    "SPY"
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-11-01T00:00:00Z",
+   "end": "2026-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:NVDA:2026-12",
+   "symbols": [
+    "NVDA"
+   ],
+   "asset": "news",
+   "start": "2026-12-01T00:00:00Z",
+   "end": "2026-12-03T23:59:59Z"
+  },
+  {
+   "id": "nw:TSLA:2026-04",
+   "symbols": [
+    "TSLA"
+   ],
+   "asset": "news",
+   "start": "2026-04-01T00:00:00Z",
+   "end": "2026-04-30T23:59:59Z"
+  },
+  {
+   "id": "nw:TSLA:2026-05",
+   "symbols": [
+    "TSLA"
+   ],
+   "asset": "news",
+   "start": "2026-05-01T00:00:00Z",
+   "end": "2026-05-31T23:59:59Z"
+  },
+  {
+   "id": "nw:TSLA:2026-06",
+   "symbols": [
+    "TSLA"
+   ],
+   "asset": "news",
+   "start": "2026-06-01T00:00:00Z",
+   "end": "2026-06-30T23:59:59Z"
+  },
+  {
+   "id": "nw:TSLA:2026-07",
+   "symbols": [
+    "TSLA"
+   ],
+   "asset": "news",
+   "start": "2026-07-01T00:00:00Z",
+   "end": "2026-07-31T23:59:59Z"
+  },
+  {
+   "id": "nw:TSLA:2026-08",
+   "symbols": [
+    "TSLA"
+   ],
+   "asset": "news",
+   "start": "2026-08-01T00:00:00Z",
+   "end": "2026-08-31T23:59:59Z"
+  },
+  {
+   "id": "nw:TSLA:2026-09",
+   "symbols": [
+    "TSLA"
+   ],
+   "asset": "news",
+   "start": "2026-09-01T00:00:00Z",
+   "end": "2026-09-30T23:59:59Z"
+  },
+  {
+   "id": "nw:TSLA:2026-10",
+   "symbols": [
+    "TSLA"
    ],
    "asset": "news",
    "start": "2026-10-01T00:00:00Z",
    "end": "2026-10-31T23:59:59Z"
+  },
+  {
+   "id": "nw:TSLA:2026-11",
+   "symbols": [
+    "TSLA"
+   ],
+   "asset": "news",
+   "start": "2026-11-01T00:00:00Z",
+   "end": "2026-11-30T23:59:59Z"
+  },
+  {
+   "id": "nw:TSLA:2026-12",
+   "symbols": [
+    "TSLA"
+   ],
+   "asset": "news",
+   "start": "2026-12-01T00:00:00Z",
+   "end": "2026-12-03T23:59:59Z"
   }
  ]
 }
