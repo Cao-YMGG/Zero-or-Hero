@@ -38,3 +38,6 @@ Stage 8: `z1/request.json` -> workflow `c-optbars-z1.yml` -> artifact `z1-bars` 
 vertical-spread study on SPY and QQQ since 2024-02. First raw 1-minute stock bars for both, then 1-minute bars of the few
 same-day-expiry contracts nearest the price at 09:31, 09:45 and 10:00 each session. Same read-only calls and the same
 100-requests/minute ceiling.
+Stage 9: the same study on AAPL, MSFT, GOOGL, AMZN, NVDA, META and TSLA, through the same `z1` job file and workflow:
+raw 1-minute stock bars first, then 1-minute bars of the same-day-expiry contracts within about 1.5% of the price at the
+three morning times. Same read-only calls and the same 100-requests/minute ceiling.
