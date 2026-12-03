@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-03",
+ "picks": [],
+ "check_1016": {
+  "time": "10:18",
+  "pick": null,
+  "note": "No pick, no idea. Scan by Alpaca IEX snapshots of 130 large caps and 11 ETFs at 10:17 (140 of 141 with a bar today; no Webull in this session; no pre-market bias file today). The index gapped down and is lifting: SPY gap -0.77% / +0.31% from the open (0.13% under its high), QQQ -0.25% / +0.53%, IWM +0.27%; chips lead (SMH +1.23%, 0.23% under its high), IGV +0.51%, XLF +0.16% after a -1.91% gap, XLV -0.32%. Biggest mover is LITE +4.68% from its open (gap +1.63%) with MRVL +3.79% and AMD +2.94%: no headline on any of them since 09:30 (the Marvell-Lumentum deal is old news), so it is relative strength inside a chip rally, not a cause; MU's Goldman upgrade came at 06:31 ET (in the price by 09:32, R4); KLAC and LRCX sit at the day's high (T3) after Morgan Stanley target cuts. Cybersecurity gapped on a pre-market cause (07:31 ET: Cloudflare and other tech companies' joint call for post-quantum encryption upgrades): PANW gap +10.31% / +4.40% (past 3% from the open, 0.46% under its high), NET +11.17% / +1.78%, ZS +10.65% / +1.74%, CRWD +8.97% / +2.90%; an industry statement with gaps of 9-11% is in the price, and nothing new since the open, so not listed (priced_in and chased are the two commonest causes in the post-mortem table). Biggest decliner SNOW -6.65% from its open (gap +2.36%) is its earnings reaction day (R3). Crypto names gapped down (MSTR -12.78%, COIN -9.28%, HOOD -6.44%) and are flat to up from the open: a gap-down, no put. MRNA -2.70% after a Deutsche Bank downgrade to Sell at 09:32 ET: a downgrade is in the price by 09:32 and puts on downgrades lose (R4). APP -3.51% has no headline. In-session headlines (Alpaca feed since 09:30 ET; LATEST.md was last refreshed 12-02 15:16 ET): rating and target changes on names outside the scan, Honeywell downgraded to Hold (HON +0.86%), Snap shipping its AR glasses (SNAP -0.97%), Supermicro's Saudi MoU (SMCI +1.49%): none a cause still unfolding with the tape behind it. Nothing clears the bar.",
+  "note_zh": "今天不选股，也不列观察想法。涨得最多的 Lumentum（+4.7%）、Marvell、AMD 开盘后都没有新消息，只是芯片股整体在涨；网络安全股因为开盘前一份行业联合声明已经高开 9-11%，消息已经反映在价格里。跌得最多的 Snowflake 是财报后第一天，按规定不碰。",
+  "by": "fresh-session"
+ },
+ "opportunities": []
+}
