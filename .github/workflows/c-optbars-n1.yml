@@ -1,0 +1,48 @@
+name: claude-c news timestamps (branch c/optbars only)
+
+# claude-c research fetch: when each news item was published (Alpaca historical news metadata -- id, time, symbols,
+# source, headline, url; no summary, no article body), to compare with when prices moved.
+# Market data only, read-only calls, <= 100 requests/minute. Runs only on its own branch c/optbars.
+# Items go to a short-lived workflow artifact (1 day); only summary.json and errors.jsonl are committed.
+on:
+  push:
+    branches: ["c/optbars"]
+    paths: ["exchange/claude-c/optbars/n1/request.json", ".github/workflows/c-optbars-n1.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: c-optbars
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
+      APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch news timestamps
+        run: python exchange/claude-c/optbars/fetch_news.py exchange/claude-c/optbars/n1/request.json exchange/claude-c/optbars/n1/out
+      - name: Upload as an artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: n1-news
+          path: exchange/claude-c/optbars/n1/out/
+          retention-days: 1
+      - name: Commit the summary to c/optbars
+        if: always()
+        run: |
+          git config user.name "claude-c-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exchange/claude-c/optbars/n1/out/summary.json exchange/claude-c/optbars/n1/out/errors.jsonl || true
+          git diff --cached --quiet && exit 0
+          git commit -m "c/optbars: n1 summary $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase origin c/optbars && git push origin HEAD:c/optbars && break; sleep 5; done
