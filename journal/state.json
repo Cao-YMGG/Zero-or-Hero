@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "done": true,
+  "date": "2026-12-03",
+  "done": false,
   "variants": {
     "catalyst_open_hero@2026-11-30": {
       "entered": true,
@@ -13,34 +13,14 @@
         "entry_price": 1.78,
         "peak": 4.54,
         "qty": 2,
-        "last": 2.07,
-        "last_time": "2026-12-02T15:45:26-05:00"
-      },
-      "hold": true
+        "last": 0.67,
+        "last_time": "2026-12-03T10:32:32-05:00"
+      }
     },
-    "catalyst_open_hero@2026-12-01": {
+    "catalyst_open_hero@2026-12-02": {
       "entered": true,
       "carried": true,
       "of": "catalyst_open_hero",
-      "closed": true
-    },
-    "claude_bias": {},
-    "meta_follow2": {
-      "attempts": 1,
-      "entered": true,
-      "closed": true
-    },
-    "nvda_gapdown_put": {
-      "attempts": 1,
-      "entered": true,
-      "closed": true
-    },
-    "catalyst_open": {
-      "attempts": 3
-    },
-    "catalyst_open_hero": {
-      "attempts": 1,
-      "entered": true,
       "shadow": {
         "contract": "AMGN261204C00497500",
         "direction": "call",
@@ -49,10 +29,14 @@
         "peak": 1.28,
         "qty": 5,
         "last": 0.13,
-        "last_time": "2026-12-02T15:45:26-05:00"
-      },
-      "hold": true
+        "last_time": "2026-12-03T10:32:32-05:00"
+      }
     },
+    "claude_bias": {},
+    "meta_follow2": {},
+    "nvda_gapdown_put": {},
+    "catalyst_open": {},
+    "catalyst_open_hero": {},
     "catalyst_intraday": {},
     "catalyst_intraday_hero": {},
     "spy_open_drive": {},
@@ -60,13 +44,13 @@
     "stock_open_drive": {}
   },
   "generation": 1,
-  "equity_start": 385.1600000000035,
+  "equity_start": 385.0400000000009,
   "phase": "zero-or-hero",
   "risk_per_trade": 0.2,
   "champion": "nvda_gapdown_put",
   "ledgers": {
     "nvda_gapdown_put": {
-      "equity": 691.0,
+      "equity": 600.0,
       "generation": 1,
       "paused": false,
       "gated": false
@@ -81,7 +65,7 @@
       "equity": 211.0,
       "generation": 1,
       "paused": false,
-      "gated": true
+      "gated": false
     },
     "spy_open_drive_put": {
       "equity": 500.0,
