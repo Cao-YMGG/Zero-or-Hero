@@ -1,0 +1,184 @@
+{
+ "target_date": "2026-12-04",
+ "written": "2026-12-03T16:41:00-05:00",
+ "by": "long-session",
+ "note": "Next-trading-day forecast for Friday 12-04 (November jobs report at 08:30), by opening gap (if_gap): only the bucket that happens is scored, the others are void. The morning reads the bucket and revises only for news (the jobs print is news). The week to 12-04 (week_2026-12-04.json) closes with this day; December (month_2026-12-31.json) stands. The long SPY file (2004 onward) was lost with the container this morning, so tonight's base rates start in 2016 (Alpaca daily bars), with last night's 2004-onward numbers quoted beside them.",
+ "environment": {
+  "as_of": "2026-12-03 close (journal/environment/2026-12-03.json)",
+  "label": "SPY 739.18, +1.0% above its 200-day average (fourth close above it), -2.0% on the month, -5.1% from its one-year high; realized volatility 31% over 20 days against 15% over a year, 9 of the last 20 sessions moved 1% or more; AI names move together (0.87 against 0.60 before); 58% of large caps above their 20-day average.",
+  "near": "13 days in 7 episodes since 2016 sat this close to today: six sessions later SPY was up on 60% of them, 24 sessions later on 44% (-14.8% to +7.9%). Seven episodes: context only."
+ },
+ "movement": {
+  "seen": "A -0.78% gap on the overnight crypto and encryption scare (bitcoin -11%) was bought from the first minutes: SPY +0.83% open to close and back to Tuesday's close; chips led again (+3.1%), software followed CRM back from a -10% open, health lagged, oil fell. Four sessions in a row SPY has closed within 0.5% of 739 with intraday swings of 0.6-1.2%: the index is holding while the sectors rotate under it.",
+  "turn_if": "As written 11-26 for the 12-04 close: SMH above its 11-25 low 393.88 (now 468.55) and above its 10-day average, XLP and XLV lagging SPY over the week. SMH holds; the defensives' lag over the week is close (XLV led on 12-02, lagged on 12-03). The week's file scores them tomorrow at the close.",
+  "watch": "Friday 08:30: November jobs (90k expected in the 11-26 note; check the morning's consensus), unemployment rate and wages; the 10-year near 5% and a December hike priced near 100% make a hot print the one-sided case. Huang's public Senate hearing was today (read the reaction before the open). Fed 12-08/09."
+ },
+ "forecast": {
+  "expected_gap": "Unknown: the jobs report lands at 08:30, before the open, and most of its move is usually in the gap. Hence the buckets.",
+  "by_gap": "SPY close above its open with 20-day volatility of 22% or more the evening before: 2004-2026 (841 days) 44%, 52%, 50%, 52%, 60% by gap bucket; 2016-2026 (375 days) 57%, 51%, 54%, 56%, 59%; high-volatility first Fridays of the month (jobs days, 20 since 2016) 43% (7), 60% (5), 67% (3), 0% (2), 67% (3), too few to use alone. -> 0.49, 0.51, 0.52, 0.53, 0.57. The draws move each bucket 5-15 points; none carries a call (pre-market step 3).",
+  "size": "Open to close under 1% with volatility of 22% or more: 2004 onward 35%, 62%, 70%, 61%, 48%; 2016 onward 38%, 59%, 74%, 64%, 56%; high-volatility jobs Fridays since 2016 45% of 20 (all jobs Fridays 79% of 113: in calm times the print is absorbed in the gap). Shaded down for a jobs day in a volatile month: 0.33, 0.52, 0.60, 0.55, 0.45. The volatility arithmetic (vol_model) says 0.48 for every gap; the last four sessions were all under 1%.",
+  "level": "Close above today's 739.18: 0.50 (high-volatility days 53% since 2016; high-volatility jobs Fridays 30% of 20, a small sample).",
+  "range": "80% range for Friday's close 718-760: one day at 31% volatility is about 2.0%, times 1.28 either side, widened a little for the report.",
+  "wrong_if": "The jobs print is the night's news: a print far from consensus with yields moving 10bp or more the same way is one-sided evidence and sends a revision before 09:30. Without that, the buckets stand."
+ },
+ "overnight": "Nothing directional is held tonight on purpose. The open positions are two sniper shadows expiring tomorrow (GS 870 call, AMGN 497.5 call), paper samples. A jobs report the night before is a coin toss for direction; no edge to hold.",
+ "scoring": "At the 12-04 evening round: the bucket that happened, the level and the range; the rest void. The week's claims (week_2026-12-04.json) are scored at the same close.",
+ "vol_model": {
+  "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-03 as a normal spread (not a claim; set beside the size claims, CLAUDE.md Forecasts)",
+  "p_quiet_under_1pct": 0.48,
+  "p_above_prev_by_gap": {
+   "-1.0": 0.26,
+   "-0.5": 0.37,
+   "0.0": 0.5,
+   "+0.5": 0.63,
+   "+1.0": 0.74
+  }
+ },
+ "claims": [
+  {
+   "id": "oc_up_gap_dn_big",
+   "horizon": "day",
+   "p": 0.49,
+   "kind": "close_above_open",
+   "date": "2026-12-04",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_dn",
+   "horizon": "day",
+   "p": 0.51,
+   "kind": "close_above_open",
+   "date": "2026-12-04",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_flat",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "close_above_open",
+   "date": "2026-12-04",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-04",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up_big",
+   "horizon": "day",
+   "p": 0.57,
+   "kind": "close_above_open",
+   "date": "2026-12-04",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn_big",
+   "horizon": "day",
+   "p": 0.33,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-04",
+   "pct": 1.0,
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-04",
+   "pct": 1.0,
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "quiet_gap_flat",
+   "horizon": "day",
+   "p": 0.6,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-04",
+   "pct": 1.0,
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "quiet_gap_up",
+   "horizon": "day",
+   "p": 0.55,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-04",
+   "pct": 1.0,
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "quiet_gap_up_big",
+   "horizon": "day",
+   "p": 0.45,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-04",
+   "pct": 1.0,
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "above_prev",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "close_above",
+   "date": "2026-12-04",
+   "level": 739.18,
+   "written": "2026-12-03T16:41:00-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "day",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-04",
+   "low": 718.0,
+   "high": 760.0,
+   "written": "2026-12-03T16:41:00-05:00"
+  }
+ ],
+ "zh": "周五（12-04，08:30 公布 11 月非农）：标普今天低开 0.78% 后收回，收 739.18，连续第四天在 200 日均线上方，四天都收在 739 附近，下面的板块轮着涨跌；波动是平时的两倍。按开盘跳空分档：低开超过 1% 收在开盘价上方 0.49；低开 0.3%-1% 0.51；平开 0.52；高开 0.3%-1% 0.53；高开超过 1% 0.57。开到收在 1% 以内：大幅低开 0.33、平开 0.60、大幅高开 0.45（非农那天波动通常更大）。收在今天 739.18 上方 0.50；80% 区间 718-760。都接近一半一半，不下注，不留方向单过夜。"
+}
