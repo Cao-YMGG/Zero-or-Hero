@@ -41,3 +41,7 @@ same-day-expiry contracts nearest the price at 09:31, 09:45 and 10:00 each sessi
 Stage 9: the same study on AAPL, MSFT, GOOGL, AMZN, NVDA, META and TSLA, through the same `z1` job file and workflow:
 raw 1-minute stock bars first, then 1-minute bars of the same-day-expiry contracts within about 1.5% of the price at the
 three morning times. Same read-only calls and the same 100-requests/minute ceiling.
+Stage 10: a weekly-expiry study on SPY, QQQ and the same seven names, through the same `z1` job file and workflow:
+daily (1Day) bars of the calls expiring the Friday of the following week, strikes within about 1.5% of each entry
+day's close, from the entry day to expiry. A three-expiry pilot first, then the full set. Same read-only calls and the
+same 100-requests/minute ceiling.
