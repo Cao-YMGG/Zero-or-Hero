@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-04",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.51,
+ "summary": "No SPY bet: a -0.30% gap at 08:35 with chips -3.9% (NVDA -4.2% after Huang's Senate hearing and Trump's 'could easily change my mind', ORCL -4.9% on a report that OpenAI trails its revenue target by about 20%) against defensives and banks +1.1-1.2%; the jobs print was not yet in any feed this conversation reads, but long bonds rose after 08:30 (TLT +0.4%) and SPY narrowed from -0.51%. The gap sits on the line between last night's flat bucket (0.52) and the -1% to -0.3% bucket (0.51): 0.51.",
+ "reasons": [
+  "Pre-market (Webull, 08:35 ET, against Thursday's close): SPY 736.99 (-0.30%; -0.51% at 08:05), QQQ -1.26%, SMH -3.86%, IWM +0.11%, IGV -0.90%; XLP +1.20%, XLV +1.23%, XLF +1.13%, XLE +0.27%; TLT +0.39% (+0.14% at 08:05), USO -2.1%, UUP +0.10%, GLD -1.5%, VIXY +1.4%. Futures (Webull, 10 minutes delayed, about 08:20): ES -0.59%, NQ -1.61%, 10-year note flat. Stocks: ORCL -4.9%, NVDA -4.2%, AVGO -4.2%, AMD -4.2%, MU -2.9%, MSFT -2.2%, TSLA -0.9%, AMZN -0.5%, GOOGL -0.2%; META +0.8%, AAPL +0.6%, LLY +1.9%, WMT +1.3%, UNH +1.3%, COST +1.0%, KO +0.9% (despite a Deutsche Bank downgrade), JPM +0.5%; BAC +0.3% (Morgan Stanley downgrade), GEV -4.5% (Redburn downgrade).",
+  "Why: Huang's public Senate Banking hearing Thursday afternoon (he conceded computers with NVIDIA chips are being smuggled into China and that he did not disclose the relationship on a clearance form; his Q clearance reported revoked; Warren is moving toward a criminal referral; Trump told the NYT Republicans should feel free to investigate and he could 'very easily change my mind'): NVDA -4% overnight. OpenAI's annualized revenue flat near $50B since September, about 20% under its internal forecast (Benzinga 08:27 ET, citing a report; not cross-checked) weighs on ORCL and the AI build-out names. Korea's KOSPI +2.6% overnight on memory (SK Hynix +6.8%) did not carry into US chips. Futures were -0.98% (S&P) and -2.07% (Nasdaq 100) at 04:41 ET and have narrowed since.",
+  "Rates and data: 10-year 5.06%, 2-year 4.86% (Benzinga 04:41 ET); a December hike priced near 100%. November jobs at 08:30 (consensus 80-92k across previews, unemployment 4.1%, wages +0.3%; ADP was 76k): the print was not in the Webull feed, LATEST.md or a web search by 08:37, so it is not in this estimate as a number; the reaction so far is bonds up and SPY's gap halved. University of Michigan sentiment at 10:00. Lutnick testifies 12-17; Huang is asked to a classified House session 12-09.",
+  "Day forecast (journal/forecasts/2026-12-04.json, written last night with gap buckets): at -0.30% the gap sits on the line between the flat bucket (close above open 0.52, under 1% 0.60) and -1% to -0.3% (0.51, 0.52); the open decides which is scored. The night is split by sector (chips and AI infra down hard, defensives and banks up) and the jobs reaction is not one-sided yet: no revision is added. Light at the 12-03 close: rates (R6: described, not a reason).",
+  "Sniper: none. The morning's rating changes on large caps are downgrades (Morgan Stanley on BAC to Equalweight, Deutsche Bank on KO to Hold, Redburn on GEV to Neutral) and Barclays only kept META at Overweight ($880); a put sniper needs a put day (S4), and this is not one (p_up 0.51, the macro evidence mixed). No upgrade or target change on a mega cap.",
+  "Ideas (T6): none listed. NVDA's governance story is a put case, and morning put ideas wait for a put day; the defensives' bid has no news of its own; ORCL's drop is a report about a customer, not a call.",
+  "Report window (R3): AVGO reports 12-09 (inside ten trading days: drift candidate, not the window), ORCL 12-14 (Webull dates). DOCU and others reported last night (not our names).",
+  "Theme states at the 12-03 close: optical, industrials and power heating; software turning (REL_WEAK, BREADTH, RATIO_LOW: S3, no call on a software name on a bounce or relative strength); chips neutral (heat REL_STRONG, turn BREADTH); internet, banks, health, consumer neutral with one flag each. Described, not forecast (R6).",
+  "Variants today (Friday, not an expiry week; monthly expiry 12-18): spy_open_drive (SPY 0.5% above its open at 10:00, ledger $238) and spy_open_drive_put (0.5% below, $500); nvda_gapdown_put if NVDA opens 1% or more below Thursday's 150.57 (it is -4.2% at 08:35) and is 0.1% under its open at 10:00 (ledger $600); stock_open_drive (NVDA or TSLA +0.8% from the open at 10:00, both with Friday expiries) shadow only: SMH closed 469.17 above its 20-day average 459.88 (S1); meta_follow2; no sniper; the carried GS 870 and AMGN 497.5 call shadows expire today."
+ ],
+ "events": [
+  "08:30 November jobs report; 10:00 University of Michigan sentiment (preliminary)",
+  "Fed meeting 12-08/09 (hike priced near 100%); Huang to a classified House session 12-09; AVGO reports 12-09; Lutnick before the Senate Banking Committee 12-17"
+ ],
+ "inputs": {
+  "spy_premarket_pct": -0.3,
+  "qqq_premarket_pct": -1.26,
+  "es_futures_pct": -0.59,
+  "vix": null,
+  "vixy_premarket_pct": 1.4,
+  "wti_pct": -2.4,
+  "uso_premarket_pct": -2.1,
+  "us10y": 5.06,
+  "us10y_change_bp": 0,
+  "us2y_change_bp": 1,
+  "tlt_premarket_pct": 0.39,
+  "dxy_pct": null,
+  "uup_premarket_pct": 0.1,
+  "overnight": "S&P futures -0.98%, Nasdaq 100 -2.07% at 04:41 ET (Benzinga); ES -0.49% / NQ -1.53% at about 07:55 and -0.59% / -1.61% at about 08:20 (Webull, 10 minutes delayed). Yields from Benzinga's 04:41 ET note; the note futures were flat through 08:20, and TLT rose after 08:30. KOSPI +2.6% (Benzinga). VIX and DXY not read."
+ },
+ "rotation": {
+  "heating": [
+   "optical, power, industrials (theme states heating)",
+   "staples, health and banks this morning (+1.1% to +1.2% pre-market)"
+  ],
+  "cooling": [
+   "software (theme state turning)",
+   "chips and AI infrastructure this morning (SMH -3.9%, ORCL -4.9%)"
+  ],
+  "note": "The sessions keep alternating: chips led on 11-30, 12-01 and 12-03, defensives on 12-02 and again this morning. R6: describes, does not forecast.",
+  "theme_state": {
+   "optical": "heating (REL_STRONG, AT_HIGH, BREADTH_UP, RATIO_HIGH, PERIPH_UP)",
+   "power": "heating (REL_STRONG, AT_HIGH, BREADTH_UP, RATIO_HIGH, PERIPH_UP)",
+   "industrials": "heating (AT_HIGH, BREADTH_UP, RATIO_HIGH)",
+   "software": "turning (REL_WEAK, BREADTH, RATIO_LOW)",
+   "chips": "neutral (heat REL_STRONG; turn BREADTH)",
+   "internet": "neutral (turn RATIO_LOW)",
+   "banks": "neutral (turn RATIO_LOW)",
+   "health": "neutral (turn REL_WEAK)",
+   "consumer": "neutral (turn REL_WEAK; heat BREADTH_UP)",
+   "energy": "neutral",
+   "lights": "rates lit at the 12-03 close"
+  }
+ },
+ "sniper": null,
+ "opportunities": [],
+ "zh": {
+  "summary": "今天不下注。8:35 盘前标普 −0.30%（8:05 是 −0.51%）；芯片 −3.9%（英伟达 −4.2%：黄仁勋参议院听证后，特朗普说「很容易改变主意」），甲骨文 −4.9%（有报道说 OpenAI 收入比内部目标低约两成）；必需消费、医疗、银行 +1.1% 到 +1.2%。8:30 的非农数字到 8:37 还没在我们能看到的新闻里出现，但数据出来后长债上涨、标普跌幅收窄一半。昨晚的数：平开 0.52、低开 0.3%-1% 0.51，现在正好卡在两档中间，写 0.51；消息一涨一跌，不改。",
+  "sniper": "今天没有狙击：早上大票的评级变化都是下调（美国银行、可口可乐、GE Vernova），看跌狙击只在看跌日做，今天不是。",
+  "heating": "光模块、电力、工业（主题状态升温）；今早必需消费、医疗、银行在涨",
+  "cooling": "软件（主题状态转弱）；今早芯片和 AI 基建大跌"
+ },
+ "generated_at": "2026-12-04T08:32:24-05:00"
+}
