@@ -1,9 +1,10 @@
-# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 08:31 ET)
+# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-04 09:32 | COIN | rating | Monness Crespi & Hardt Adjusts Coinbase Global Price Target to $90 From $100 |
 | 12-04 07:33 | T | upgrade | Morgan Stanley Upgrades TELUS to Equalweight |
 | 12-04 07:31 | RIVN | upgrade | Morgan Stanley Upgrades Rivian Automotive to Equalweight |
 | 12-04 06:32 | GEV | downgrade | Rothschild & Co Redburn Downgrades GE Vernova to Neutral |
@@ -13,6 +14,12 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-04 06:31 | NVDA | initiate | US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang |
 | 12-04 06:31 | KO | downgrade | Deutsche Bank Downgrades Coca-Cola to Hold From Buy |
 | 12-03 22:01 | BAC | upgrade | Bank of America Securities Upgrades H. Lundbeck |
+| 12-04 09:32 | MU |  | New Street Research Adjusts Micron Technology Price Target |
+| 12-04 09:31 | GE |  | GE Aerospace Announces £30 Million Investment in Prestwick Facility |
+| 12-04 09:31 | ORCL |  | Cerdivo Announces Strategic Alliance with Asure to Integrate U.S. Payroll Tax Services with Oracle Cloud |
+| 12-04 09:31 | WMT |  | Walmart Named Corporate Inductee for 2027 Advertising Hall of Fame |
+| 12-04 09:31 | TSLA |  | Tesla UK Car Registrations Increase 37.5% in November 2026 |
+| 12-04 09:02 | ASML |  | Deutsche Bank Research Adjusts ASML Price Target |
 | 12-04 08:02 | HOOD |  | Needham Adjusts Price Target on Robinhood Markets to $105 From $116 |
 | 12-04 08:02 | CRM |  | HSBC Adjusts Price Target on Salesforce |
 | 12-04 08:01 | ORCL |  | Oracle Shares Decline Amid Market Concerns Over OpenAI Performance |

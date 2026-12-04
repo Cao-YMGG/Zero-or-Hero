@@ -1,7 +1,77 @@
 {
- "as_of": "2026-12-04T08:31-05:00",
+ "as_of": "2026-12-04T10:02-05:00",
  "since": "2026-12-03T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-04 09:32",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "New Street Research Adjusts Micron Technology Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/new-street-research-adjusts-micron-technology-pt-to-1-360-from-1-350-ce7851d2dd8afe2c"
+  },
+  {
+   "time": "12-04 09:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "rating",
+   "headline": "Monness Crespi & Hardt Adjusts Coinbase Global Price Target to $90 From $100",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/monness-crespi-hardt-adjusts-coinbase-global-price-target-to-90-from-100-ce7851d2da8ff125"
+  },
+  {
+   "time": "12-04 09:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "GE Aerospace Announces \u00a330 Million Investment in Prestwick Facility",
+   "source": "fiscal.ai",
+   "url": "https://avi-go.com/news/articles/ffb895e1968e7143138a7bef2d835ab9"
+  },
+  {
+   "time": "12-04 09:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Cerdivo Announces Strategic Alliance with Asure to Integrate U.S. Payroll Tax Services with Oracle Cloud",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415536/13760/en/asure-software-and-cerdivo-announce-enterprise-payroll-tax-management-alliance.html"
+  },
+  {
+   "time": "12-04 09:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Named Corporate Inductee for 2027 Advertising Hall of Fame",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/aaf-announces-the-advertising-hall-of-fame-class-of-2027-302957399.html"
+  },
+  {
+   "time": "12-04 09:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla UK Car Registrations Increase 37.5% in November 2026",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006700028/tesla-s-uk-car-registrations-surge-37-5-while-ford"
+  },
+  {
+   "time": "12-04 09:02",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "Deutsche Bank Research Adjusts ASML Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-research-cuts-asml-pt-keeps-buy-rating-ce7851d2dd89f42c"
+  },
   {
    "time": "12-04 08:02",
    "symbols": [
