@@ -1,23 +1,23 @@
-# Review — 2026-12-03
+# Review — 2026-12-04
 
 - Champion: **nvda_gapdown_put**
-- Equity: **$385.04** (phase zero-or-hero)
-- Real trades: 39, realised P&L $-1,148.00
+- Equity: **$384.99** (phase zero-or-hero)
+- Real trades: 40, realised P&L $-1,173.00
 
 ## Shadow leaderboard (last 20 trades / all)
 
 | variant | n | win% | avg/trade | sum | best | worst | all-time n | all-time avg |
 |---|---|---|---|---|---|---|---|---|
 | claude_bias | 5 | 80% | +76.1% | +380% | +141% | -97% | 5 | +76.1% |
-| nvda_gapdown_put 👑 | 3 | 67% | +51.4% | +154% | +203% | -97% | 3 | +51.4% |
 | catalyst_intraday_hero | 6 | 17% | +37.1% | +222% | +721% | -100% | 6 | +37.1% |
+| nvda_gapdown_put 👑 | 4 | 50% | +33.4% | +134% | +203% | -97% | 4 | +33.4% |
 | meta_follow2 | 12 | 58% | +29.4% | +352% | +262% | -100% | 12 | +29.4% |
 | catalyst_intraday | 10 | 60% | +11.3% | +113% | +299% | -100% | 10 | +11.3% |
 | spy_open_drive_put | 0 | 0% | +0.0% | +0% | +0% | +0% | 0 | +0.0% |
 | catalyst_open | 19 | 42% | -10.7% | -204% | +339% | -100% | 19 | -10.7% |
 | stock_open_drive | 8 | 38% | -14.4% | -115% | +230% | -100% | 8 | -14.4% |
 | spy_open_drive | 2 | 0% | -99.7% | -199% | -99% | -100% | 2 | -99.7% |
-| catalyst_open_hero | 9 | 0% | -100.0% | -900% | -100% | -100% | 9 | -100.0% |
+| catalyst_open_hero | 11 | 0% | -100.0% | -1100% | -100% | -100% | 11 | -100.0% |
 
 Left out above: 6 shadow trades whose real order was cancelled unfilled (journal/unfilled.csv): catalyst_intraday ORCL261023C00128000 +29%, catalyst_intraday AMAT261030C00445000 -100%, catalyst_open LLY261106C01430000 -100%, catalyst_intraday GE261106C00330000 -98%, spy_open_drive SPY261109C00753000 +280%, nvda_gapdown_put NVDA261120P00141000 +208%.
 
@@ -25,7 +25,7 @@ Left out above: 6 shadow trades whose real order was cancelled unfilled (journal
 
 | variant | generation | equity | real trades | losses in a row | earlier generations |
 |---|---|---|---|---|---|
-| nvda_gapdown_put | 1 | $600.00 | 2 | 1 | - |
+| nvda_gapdown_put | 1 | $575.00 | 3 | 2 | - |
 | spy_open_drive | 1 | $238.00 | 2 | 1 | - |
 | stock_open_drive | 1 | $211.00 | 6 | 0 | - |
 | spy_open_drive_put | 1 | $500.00 | 0 | 0 | - |
@@ -34,7 +34,6 @@ Left out above: 6 shadow trades whose real order was cancelled unfilled (journal
 
 | date | variant | contract | entry | exit | qty | P&L | reason |
 |---|---|---|---|---|---|---|---|
-| 2026-10-30 | catalyst_open | V261030C00420000 | 0.7 | 0.0 | 2 | -140.00 | expired |
 | 2026-11-02 | catalyst_intraday | AMZN261102C00255000 | 0.43 | 0.01 | 2 | -84.00 | time |
 | 2026-11-04 | spy_open_drive | SPY261104C00773000 | 0.3 | 0.0 | 3 | -90.00 | expired |
 | 2026-11-04 | stock_open_drive | TSLA261104C00392500 | 0.72 | 0.01 | 1 | -71.00 | time |
@@ -44,3 +43,4 @@ Left out above: 6 shadow trades whose real order was cancelled unfilled (journal
 | 2026-11-23 | stock_open_drive | TSLA261123C00397500 | 1.23 | 0.01 | 1 | -122.00 | time |
 | 2026-11-24 | spy_open_drive | SPY261124C00724000 | 1.73 | 0.01 | 1 | -172.00 | time |
 | 2026-12-02 | nvda_gapdown_put | NVDA261202P00149000 | 0.92 | 0.01 | 1 | -91.00 | time |
+| 2026-12-04 | nvda_gapdown_put | NVDA261204P00138000 | 1.3 | 1.05 | 1 | -25.00 | time |
