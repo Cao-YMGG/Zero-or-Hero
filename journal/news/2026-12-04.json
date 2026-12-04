@@ -1,0 +1,166 @@
+{
+ "as_of": "2026-12-04T03:54-05:00",
+ "since": "2026-12-03T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-04 03:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Carvolix Receives \u20ac1.98 Million in Government Funding for ARTEDRONE",
+   "source": "fiscal.ai",
+   "url": "https://dealroom.co/news/178668-carvolix-lands-1-98-million-france-2030-grant-for-stroke-robot/"
+  },
+  {
+   "time": "12-03 22:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "upgrade",
+   "headline": "Bank of America Securities Upgrades H. Lundbeck",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bank-of-america-securities-upgrades-h-lundbeck-to-buy-boosts-pt-ce7851dddc88f327"
+  },
+  {
+   "time": "12-03 22:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta CTO Discusses Hardware Strategy and AI Integration",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-rethinks-shelved-hardware-devices-thanks-to-muse/"
+  },
+  {
+   "time": "12-03 22:01",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Declares Quarterly Cash Dividend",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006614344/press-release-salesforce-announces-quarterly-dividend"
+  },
+  {
+   "time": "12-03 20:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "3M and Amazon Web Services Announce Strategic AI Collaboration",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/3m-expands-its-collaboration-with-aws-to-scale-enterprise-ai-302957339.html"
+  },
+  {
+   "time": "12-03 20:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "SentinelOne Integrates Prompt Security with Amazon Bedrock AgentCore",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/news-releases/ai-agents-move-to-the-center-of-software-security-and-operations-879129715.html"
+  },
+  {
+   "time": "12-03 19:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Dynamics 365 Recognized as a Champion in 2026 ERP Emotional Footprint Report",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/news-releases/infotech-names-four-erp-solutions-as-champions-in-2026-emotional-footprint-report-835890101.html"
+  },
+  {
+   "time": "12-03 19:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "PixelWerks Selects AWS as Cloud Infrastructure Provider",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3415330/0/en/pixelwerks-and-aws-collaborate-to-establish-the-luxury-personal-mobility-category.html"
+  },
+  {
+   "time": "12-03 19:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Announces Quarterly Cash Dividend",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/meta-announces-quarterly-cash-dividend-302957393.html"
+  },
+  {
+   "time": "12-03 17:32",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Levi & Korsinsky Commences Investigation into Salesforce Following Guidance Miss",
+   "source": "fiscal.ai",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/03/crm-shareholder-investigation-levi-korsinsky-notifies-investors-of-potential"
+  },
+  {
+   "time": "12-03 16:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "CalPERS Votes Against Elon Musk's Compensation Package",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/tesla-shareholder-california-public-employees-retirement-system-votes-against-musk-s-pay-package-ce7851ddde8af327"
+  },
+  {
+   "time": "12-03 16:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Collaborates with Bruno Mars for Global Tour and After-Party Experiences",
+   "source": "fiscal.ai",
+   "url": "https://investingnews.com/bruno-mars-takes-pinky-ring-on-tour-visa-infinite-cardholders-have-a-way-in/"
+  },
+  {
+   "time": "12-03 16:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Flipkart Appoints Rohit Bhagat as Group CEO and Executive Chair",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/personnel/2026/walmarts-flipkart-names-blackrock-vet-rohit-bhagat-ceo/"
+  },
+  {
+   "time": "12-03 16:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA CEO Comments on New Chip Export Rules",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006590681/nvidia-ceo-huang-says-trump-s-new-chip-export-rules"
+  },
+  {
+   "time": "12-03 16:31",
+   "symbols": [
+    "HD"
+   ],
+   "rating": "",
+   "headline": "The Home Depot and Army & Air Force Exchange Service to Host Kids Workshop",
+   "source": "fiscal.ai",
+   "url": "https://www.dvidshub.net/news/580677/army-air-force-exchange-service-home-depot-build-holiday-cheer-with-free-kids-workshop-dec-5"
+  },
+  {
+   "time": "12-03 16:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "American Council of the Blind and Microsoft Collaborate on Accessibility Training",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/acb-microsoft-and-linkedin-collaborate-to-launch-training-for-people-who-are-blind-or-have-low-vision-302957280.html"
+  }
+ ]
+}
