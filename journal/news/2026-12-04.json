@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-04T10:32-05:00",
+ "as_of": "2026-12-04T11:02-05:00",
  "since": "2026-12-03T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-04 11:01",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Addresses Cybersecurity and Encryption Standards",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/20261204138/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know"
+  },
+  {
+   "time": "12-04 11:01",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "ExxonMobil Joins EcoDesignBlade Project for Sustainable Wind Turbine Blades",
+   "source": "fiscal.ai",
+   "url": "https://news.europawire.eu/rwe-and-nordex-launch-four-year-trial-to-make-wind-turbine-blades-recyclable-at-industrial-scale/2026/12/04/16/30/06/191780/"
+  },
+  {
+   "time": "12-04 11:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Economic Empowerment Institute Launches Financial Connectivity Indicator",
+   "source": "fiscal.ai",
+   "url": "https://natlawreview.com/press-releases/new-visa-data-tool-measures-financial-connectivity-across-42-economies"
+  },
   {
    "time": "12-04 09:32",
    "symbols": [
