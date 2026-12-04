@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-04",
+ "picks": [],
+ "check_1016": {
+  "time": "10:17",
+  "pick": null,
+  "note": "No pick, no idea. Scan by Alpaca IEX snapshots of 129 large caps and 11 ETFs at 10:16 (140 of 141 with a bar today; no Webull in this session). The index is below its gap: SPY gap -0.65% / -0.35% from the open (0.37% over its low), QQQ -1.69% / -0.57%, IWM +0.14% / -0.27%; chips gapped and kept falling (SMH -4.88% / -1.42%, 0.51% over its low), IGV -0.81% / +0.18%; defensives lead (XLP +0.92% from the open, XLV +0.44%, TLT +0.47%), XLF -0.32%. Biggest movers from the open: MSTR -5.44% and STX -5.15% (-10.0% on the day), AVGO -3.64%, AMD -3.55%, NVDA -1.39% after a -6.92% gap; no headline on any of them since 09:30 ET (in-session feed: price-target notes at 09:32, MU's New Street target change). The chip slide rests on pre-market causes (Huang's hearing and Warren's criminal-referral move, 06:31 ET; the OpenAI revenue report on ORCL, 08:01 ET): those are in the gap (R1, R2), the names sit within 0.5-1.2% of the day's low (T3), and a put on a chip name without a cause of its own would be the retired put mirror. Up side: SNOW +3.76% from the open, ADBE +2.60%, INTU +2.59%, CRM +2.54%, ISRG +2.15%, VZ +2.04%, GM +2.01%: no in-session headline on any (CRM's guidance-miss news is from 12-03; VZ only an HSBC target change at 09:32, which R4 puts in the price), and software is a turning theme, so no call on a bounce or relative strength (S3). Defensives' bid has no news of its own. Nothing is a cause still unfolding with the tape behind it.",
+  "note_zh": "今天不选股，也不列观察想法。跌得最多的是 MicroStrategy 和希捷（开盘后再跌 5% 左右）以及博通、AMD、英伟达，开盘后都没有新消息，芯片下跌的原因（黄仁勋听证、OpenAI 收入报道）开盘前就已经反映在价格里，而且它们都贴着当天最低点。涨得多的 Snowflake、Adobe、Intuit、Salesforce 也没有新消息，软件板块正在转弱，只是反弹，按规定不做。",
+  "by": "fresh-session"
+ },
+ "opportunities": []
+}
