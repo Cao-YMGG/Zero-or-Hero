@@ -1,7 +1,57 @@
 {
- "as_of": "2026-12-04T14:46-05:00",
+ "as_of": "2026-12-04T15:17-05:00",
  "since": "2026-12-03T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-04 15:02",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Credit Risk Reaches Record High",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/oracle-credit-risk-hits-record-high-ce7851d2dc8bf72c"
+  },
+  {
+   "time": "12-04 15:02",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart of Mexico and Central America Reopens Stores in Nuevo Le\u00f3n",
+   "source": "fiscal.ai",
+   "url": "https://supplychaindigital.com/logistics/articles/walmarts-growth-strategy-supply-chain-modernisation"
+  },
+  {
+   "time": "12-04 15:02",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "initiate",
+   "headline": "Walmart Initiates Buyback of Flipkart Employee Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/WMT-CA?chain_id=Name1K9-3FXPhg.1lfo5sg&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A64,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fmichael-mccarthy-ceo-151064678%22%7D"
+  },
+  {
+   "time": "12-04 15:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Updates Global Semiconductor Equipment Spending Forecasts",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006704518/global-research-selection-goldman-sachs-2027-semiconductor-outlook-ai-investment"
+  },
+  {
+   "time": "12-04 15:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/apple-iphone-18-18e-rumored-to-share-a20-chipset-and-9gb-ram-1036826056"
+  },
   {
    "time": "12-04 14:02",
    "symbols": [

@@ -1,9 +1,10 @@
-# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 14:46 ET)
+# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 15:17 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-04 15:02 | WMT | initiate | Walmart Initiates Buyback of Flipkart Employee Shares |
 | 12-04 14:02 | KLAC | upgrade | S&P Upgrades KLA Corporation Credit Rating to 'A' |
 | 12-04 14:01 | COST | rating | Raymond James Adjusts Costco Wholesale Price Target to $1,200 From $1,050 |
 | 12-04 12:32 | NET | upgrade | Peel Hunt Upgrades Netcall plc to Buy |
@@ -17,6 +18,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-04 06:31 | NVDA | initiate | US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang |
 | 12-04 06:31 | KO | downgrade | Deutsche Bank Downgrades Coca-Cola to Hold From Buy |
 | 12-03 22:01 | BAC | upgrade | Bank of America Securities Upgrades H. Lundbeck |
+| 12-04 15:02 | ORCL |  | Oracle Credit Risk Reaches Record High |
+| 12-04 15:02 | WMT |  | Walmart of Mexico and Central America Reopens Stores in Nuevo León |
+| 12-04 15:01 | GS |  | Goldman Sachs Updates Global Semiconductor Equipment Spending Forecasts |
+| 12-04 15:01 | AAPL |  | Apple Reportedly Delays iPhone 18 Production Amid Rising Costs |
 | 12-04 14:02 | VST |  | Vistra Corp. Receives Analyst Rating Updates |
 | 12-04 14:02 | TSLA |  | Tesla Rolls Out Assisted Driving Features in China |
 | 12-04 14:02 | TSLA |  | France to Support Approval of Tesla Assisted Driving in EU |
