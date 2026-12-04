@@ -61,7 +61,7 @@ The move with beta times SPY's move over the same minutes taken out (60-day beta
 | all ideas | 227 | 49% | +0.00% | -0.03% | -0.01% |
 | picked (sniper or intraday pick) | 28 | 71% | +0.53% | +0.42% | -0.02% |
 | listed, not picked | 199 | 46% | -0.07% | -0.10% | -0.01% |
-| call | 134 | 50% | +0.23% | +0.18% | -0.22% |
+| call | 134 | 50% | +0.23% | +0.18% | -0.23% |
 | put | 93 | 47% | -0.32% | -0.39% | +0.31% |
 | conviction yes | 28 | 71% | +0.53% | +0.42% | -0.02% |
 | conviction no | 27 | 52% | +0.55% | +0.34% | -0.07% |
