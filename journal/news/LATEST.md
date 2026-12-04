@@ -1,4 +1,4 @@
-# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 12:33 ET)
+# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 13:15 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -15,6 +15,7 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-04 06:31 | NVDA | initiate | US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang |
 | 12-04 06:31 | KO | downgrade | Deutsche Bank Downgrades Coca-Cola to Hold From Buy |
 | 12-03 22:01 | BAC | upgrade | Bank of America Securities Upgrades H. Lundbeck |
+| 12-04 13:02 | ASML |  | Netherlands Rejects Washington's Latest Export-Curb Concessions Regarding ASML |
 | 12-04 12:31 | COST |  | Costain Group CFO Helen Willis Appointed as Non-Executive Director at Travis Perkins |
 | 12-04 12:31 | ARM |  | Hunterbrook Capital Discloses Short Position in Arm Holdings |
 | 12-04 11:02 | NFLX |  | U.S. Government Criticizes UK Proposal to Tax Streaming Services for BBC Funding |
