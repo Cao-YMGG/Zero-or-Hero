@@ -1,9 +1,11 @@
-# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 13:46 ET)
+# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-04 14:02 | KLAC | upgrade | S&P Upgrades KLA Corporation Credit Rating to 'A' |
+| 12-04 14:01 | COST | rating | Raymond James Adjusts Costco Wholesale Price Target to $1,200 From $1,050 |
 | 12-04 12:32 | NET | upgrade | Peel Hunt Upgrades Netcall plc to Buy |
 | 12-04 09:32 | COIN | rating | Monness Crespi & Hardt Adjusts Coinbase Global Price Target to $90 From $100 |
 | 12-04 07:33 | T | upgrade | Morgan Stanley Upgrades TELUS to Equalweight |
@@ -15,6 +17,14 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-04 06:31 | NVDA | initiate | US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang |
 | 12-04 06:31 | KO | downgrade | Deutsche Bank Downgrades Coca-Cola to Hold From Buy |
 | 12-03 22:01 | BAC | upgrade | Bank of America Securities Upgrades H. Lundbeck |
+| 12-04 14:02 | VST |  | Vistra Corp. Receives Analyst Rating Updates |
+| 12-04 14:02 | TSLA |  | Tesla Rolls Out Assisted Driving Features in China |
+| 12-04 14:02 | TSLA |  | France to Support Approval of Tesla Assisted Driving in EU |
+| 12-04 14:01 | COIN |  | Goldman Sachs Adjusts Coinbase Price Target |
+| 12-04 14:01 | NFLX |  | Netflix Announces Plans for 'Netflix House' Entertainment Venue in Las Vegas |
+| 12-04 14:01 | V |  | Visa Pilots AI Agent Payment Technology |
+| 12-04 14:01 | META |  | Videowise Partners with Meta for Live Shopping Ads |
+| 12-04 14:01 | JPM |  | JPMorgan Chase Files Voting Rights Notification for LANXESS AG |
 | 12-04 13:02 | ASML |  | Netherlands Rejects Washington's Latest Export-Curb Concessions Regarding ASML |
 | 12-04 12:31 | COST |  | Costain Group CFO Helen Willis Appointed as Non-Executive Director at Travis Perkins |
 | 12-04 12:31 | ARM |  | Hunterbrook Capital Discloses Short Position in Arm Holdings |
