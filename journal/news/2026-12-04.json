@@ -1,7 +1,17 @@
 {
- "as_of": "2026-12-04T11:02-05:00",
+ "as_of": "2026-12-04T11:33-05:00",
  "since": "2026-12-03T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-04 11:02",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "U.S. Government Criticizes UK Proposal to Tax Streaming Services for BBC Funding",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9140815/the-us-opposes-a-proposal-to-change-the-way-the-bbc-is-funded-in-the-uk-here-s-what-to-know"
+  },
   {
    "time": "12-04 11:01",
    "symbols": [
