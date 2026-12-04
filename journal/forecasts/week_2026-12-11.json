@@ -1,0 +1,47 @@
+{
+ "target": "SPY close on 2026-12-11 against the 2026-12-04 close 728.08 (5 sessions)",
+ "written": "2026-12-04T16:40:00-05:00",
+ "by": "long-session",
+ "p_up": 0.53,
+ "range_80pct": "about -4% to +4.5% (700 to 760)",
+ "p_close_3pct_under_728_08_at_some_close": 0.22,
+ "base_rates": "SPY daily bars 2016-2026 (Alpaca; the 2004-onward file was lost on 12-03). Five sessions ahead from evenings with 20-day volatility of 22% or more (372): up 62%, median +1.0%, 10th to 90th percentile -3.8% to +4.6%; with SPY also within 3% of its 200-day (105): 61%, -3.0% to +3.4%; with the month down 4% or more (166): 61%, -4.6% to +6.2%; SPY 0-2% under its 200-day regardless of volatility (126): 56%, -3.8% to +3.9%. The environment file's own neighbourhood (44 days, 8 episodes since 2016) says 32% up six sessions later. The draws disagree by up to 30 points: the number stays near the middle.",
+ "why": [
+  "The usual upward drift after volatile weeks (56-62% across wide draws) against a neighbourhood of eight episodes that went lower (32%), with SPY just back under its 200-day: pulled toward one half.",
+  "The week is crowded: the FOMC decision on 12-09 (a hike was priced near 100% before Friday's jobs miss; a softer statement after a -6,000 print would help, a hike with hawkish guidance would not), November CPI on 12-10, AVGO's report on 12-09 (a read on the AI chain the day after Huang's classified session).",
+  "The AI chain carries the index: SMH fell 6% on Friday on governance and demand worries; if it does not stabilize, the index cannot rise much with it."
+ ],
+ "wrong_if": "SPY closes under 716.70 (the 11-25 close) early in the week: the up claim is then in trouble. A close back above the 200-day (about 732) with chips leading would say Friday was a one-day scare.",
+ "claims": [
+  {
+   "id": "up",
+   "horizon": "week",
+   "p": 0.53,
+   "kind": "close_above",
+   "date": "2026-12-11",
+   "level": 728.08,
+   "written": "2026-12-04T16:40:00-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "week",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-11",
+   "low": 700.0,
+   "high": 760.0,
+   "written": "2026-12-04T16:40:00-05:00"
+  },
+  {
+   "id": "below_706",
+   "horizon": "week",
+   "p": 0.22,
+   "kind": "any_close_below",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "level": 706.24,
+   "written": "2026-12-04T16:40:00-05:00"
+  }
+ ],
+ "zh": "下周（到 12-11 收盘）：标普收在 728.08 上方，我给 0.53。波动大的周之后一周上涨的比例大多在 56%-62%，但和现在最像的 8 段行情里只有 32% 上涨，两边差很多，所以取中间偏一点。这周事情很多：周三美联储议息（周五非农很差，加息还会不会那么确定）、周四 CPI、周三盘后博通财报。八成落在 700 到 760；周中某天收盘比 728.08 低 3% 以上（706 以下）的可能性约两成。"
+}
