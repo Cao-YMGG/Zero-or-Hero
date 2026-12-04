@@ -197,6 +197,10 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
 - A policy or regulation headline has winners as well as losers: name both before filing it.
 - For the candidate, check Webull get_analyst_target_price / get_analyst_rating (read-only): a price already above
   the median target leaves less room.
+- On an 08:30 release day the print comes before the bias: when it is not in the Webull news, LATEST.md or a web search
+  by 08:35, search again at 08:45 and write the bias after that (the line is 09:30). 12-04: the bias went out at 08:32
+  without the jobs number (-6,000 against about +86,000); the Alpaca news feed does not carry macro prints and bls.gov
+  refuses automated requests (403), so the search is the route. Say in the file when the print could not be read.
 - No pre-market price for the candidate (Webull down and no Alpaca/IEX print): do not name it. When Webull is
   unavailable use Alpaca snapshots (zoh.alpaca, feed iex) and say so in the file.
 - Relative strength or "money is moving into it" is not a catalyst. Search a leader's own news (product launches,
