@@ -1,4 +1,4 @@
-# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 07:58 ET)
+# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 08:31 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -13,6 +13,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-04 06:31 | NVDA | initiate | US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang |
 | 12-04 06:31 | KO | downgrade | Deutsche Bank Downgrades Coca-Cola to Hold From Buy |
 | 12-03 22:01 | BAC | upgrade | Bank of America Securities Upgrades H. Lundbeck |
+| 12-04 08:02 | HOOD |  | Needham Adjusts Price Target on Robinhood Markets to $105 From $116 |
+| 12-04 08:02 | CRM |  | HSBC Adjusts Price Target on Salesforce |
+| 12-04 08:01 | ORCL |  | Oracle Shares Decline Amid Market Concerns Over OpenAI Performance |
+| 12-04 08:01 | JPM |  | JPMorgan Chase Analysts Update Price Target for Roche |
 | 12-04 07:32 | LLY |  | Guggenheim Adjusts Price Target on Eli Lilly |
 | 12-04 07:32 | HD |  | TD Cowen Adjusts Price Target on Home Depot to $420 From $410 |
 | 12-04 07:31 | COST |  | RBC Capital Markets Adjusts Costco Wholesale Price Target |

@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-04T07:58-05:00",
+ "as_of": "2026-12-04T08:31-05:00",
  "since": "2026-12-03T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-04 08:02",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Needham Adjusts Price Target on Robinhood Markets to $105 From $116",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/needham-adjusts-price-target-on-robinhood-markets-to-105-from-116-ce7851d2da8af626"
+  },
+  {
+   "time": "12-04 08:02",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "HSBC Adjusts Price Target on Salesforce",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/hsbc-adjusts-price-target-on-salesforce-to-287-from-325-ce7851d2da8af720"
+  },
+  {
+   "time": "12-04 08:01",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Shares Decline Amid Market Concerns Over OpenAI Performance",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006706331/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions"
+  },
+  {
+   "time": "12-04 08:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Analysts Update Price Target for Roche",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/analyse-jp-morgan-chase-co-bewertet-roche-aktie-mit-neutral-in-neuer-analyse-1036820731"
+  },
   {
    "time": "12-04 07:33",
    "symbols": [
