@@ -1,7 +1,257 @@
 {
- "as_of": "2026-12-04T03:54-05:00",
+ "as_of": "2026-12-04T07:58-05:00",
  "since": "2026-12-03T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-04 07:33",
+   "symbols": [
+    "T"
+   ],
+   "rating": "upgrade",
+   "headline": "Morgan Stanley Upgrades TELUS to Equalweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-telus-to-equalweight-from-underweight-price-target-is-ca-16-ce7851d2db8af726"
+  },
+  {
+   "time": "12-04 07:32",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Guggenheim Adjusts Price Target on Eli Lilly",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/guggenheim-adjusts-price-target-on-eli-lilly-to-1-553-from-1-284-ce7851d2da88f621"
+  },
+  {
+   "time": "12-04 07:32",
+   "symbols": [
+    "HD"
+   ],
+   "rating": "",
+   "headline": "TD Cowen Adjusts Price Target on Home Depot to $420 From $410",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-home-depot-to-420-from-410-ce7851d2db80f627"
+  },
+  {
+   "time": "12-04 07:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "RBC Capital Markets Adjusts Costco Wholesale Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rbc-lifts-price-target-on-costco-wholesale-to-1-003-from-1-000-keeps-sector-perform-rating-ce7851d2da88f224"
+  },
+  {
+   "time": "12-04 07:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle NetSuite Recognized as a Leader in Gartner Magic Quadrant Reports",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/data-analytics-list/"
+  },
+  {
+   "time": "12-04 07:31",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Mizuho Raises Chevron Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/flash/1006701693/chevron-corporation-mizuho-raises-target-price-to-256-from-234"
+  },
+  {
+   "time": "12-04 07:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon UK Country Manager John Boumphrey to Step Down",
+   "source": "fiscal.ai",
+   "url": "https://www.retailtechinnovationhub.com/home/2026/12/4/amazon-uk-head-honcho-john-boumphrey-to-step-down-and-leave-online-giant-in-january"
+  },
+  {
+   "time": "12-04 07:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Signs 120-Launch Contract with Blue Origin",
+   "source": "fiscal.ai",
+   "url": "https://www.aboutamazon.com/news/company-news/amazon-news-today-top-stories-company"
+  },
+  {
+   "time": "12-04 07:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Elon Musk Targets Global Autonomous Driving Availability by 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-gibt-nach-musk-stellt-weltweites-autonomes-fahren-bis-ende-2027-in-aussicht-1036823760"
+  },
+  {
+   "time": "12-04 07:31",
+   "symbols": [
+    "RIVN"
+   ],
+   "rating": "upgrade",
+   "headline": "Morgan Stanley Upgrades Rivian Automotive to Equalweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-rivian-automotive-to-equalweight-from-underweight-price-target-is-14-ce7851d2db8af725"
+  },
+  {
+   "time": "12-04 06:32",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood CIO Stephanie Guild Discusses Bitcoin Cybersecurity and Market Outlook",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/LINK-CC?chain_id=Name1K9-3FXPhg.1lh508g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A108%2C%22f%22%3A%22www.moomoo.com%2Fcrypto%2FDOGE-CC%22%7D"
+  },
+  {
+   "time": "12-04 06:32",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "downgrade",
+   "headline": "Rothschild & Co Redburn Downgrades GE Vernova to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rothschild-co-redburn-downgrades-ge-vernova-to-neutral-from-buy-price-target-is-590-ce7851d2db8df123"
+  },
+  {
+   "time": "12-04 06:32",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Removes AI Chatbot Toys Over Child Safety Concerns",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/amazon-removes-ai-chatbot-toys-over-child-safety-concerns"
+  },
+  {
+   "time": "12-04 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Adjusts Price Target on Goldman Sachs",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-goldman-sachs-to-966-from-1-145-ce7851d2db8efe2c"
+  },
+  {
+   "time": "12-04 06:32",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Adjusts Price Target on JPMorgan Chase",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-jpmorgan-chase-to-367-from-377-ce7851d2db8ef023"
+  },
+  {
+   "time": "12-04 06:32",
+   "symbols": [
+    "NKE"
+   ],
+   "rating": "downgrade",
+   "headline": "Moody's Downgrades Nike to A3 from A2, Maintains Negative Outlook",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nike-downgraded-by-moody-s-to-a3-from-a2-maintains-negative-outlook-ce7851d2db8bf324"
+  },
+  {
+   "time": "12-04 06:31",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "SanDisk Stock Jumps Following CEO Defense and Analyst Boost",
+   "source": "fiscal.ai",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=26805648"
+  },
+  {
+   "time": "12-04 06:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "downgrade",
+   "headline": "Morgan Stanley Downgrades Bank of America to Equalweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-bank-of-america-to-equalweight-from-overweight-price-target-is-58-ce7851d2db8df52d"
+  },
+  {
+   "time": "12-04 06:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Fubon Securities Adjusts Price Target on Broadcom to $450 From $600",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/fubon-securities-adjusts-price-target-on-broadcom-to-450-from-600-ce7851d2db81f222"
+  },
+  {
+   "time": "12-04 06:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Technologies CTO Shyam Sankar Sells Shares Worth Over $20 Million",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/palantir-technologies-insider-sold-shares-worth-20-182-937-according-to-a-recent-sec-filing-ce7851d2d881fe2d"
+  },
+  {
+   "time": "12-04 06:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "rating",
+   "headline": "Barclays Maintains Overweight Rating on Meta Platforms with $880 Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/post/1006686075"
+  },
+  {
+   "time": "12-04 06:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Updates Driver Assistance Options on China Website, Signaling Imminent FSD Roll-out",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/post/1006693823/tesla-updates-driver-assistance-options-on-china-website-signaling-imminent"
+  },
+  {
+   "time": "12-04 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "initiate",
+   "headline": "US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006691289/nvidia-ceo-huang-may-be-referred-to-department-of-justice"
+  },
+  {
+   "time": "12-04 06:31",
+   "symbols": [
+    "KO"
+   ],
+   "rating": "downgrade",
+   "headline": "Deutsche Bank Downgrades Coca-Cola to Hold From Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-downgrades-coca-cola-to-hold-from-buy-price-target-is-99-ce7851d2db8aff25"
+  },
+  {
+   "time": "12-04 06:02",
+   "symbols": [
+    "TSM"
+   ],
+   "rating": "",
+   "headline": "TSMC to Reassess Taiwan Expansion Sites Following Longtan Park Approval",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/taiwan-semiconductor-manufacturing-to-reassess-taiwan-expansion-sites-following-longtan-park-approva-ce7851d2d881fe26"
+  },
   {
    "time": "12-04 03:01",
    "symbols": [

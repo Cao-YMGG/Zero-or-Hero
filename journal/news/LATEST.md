@@ -1,10 +1,35 @@
-# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 03:54 ET)
+# Headlines since 2026-12-03 16:00 ET (as of 2026-12-04 07:58 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-04 07:33 | T | upgrade | Morgan Stanley Upgrades TELUS to Equalweight |
+| 12-04 07:31 | RIVN | upgrade | Morgan Stanley Upgrades Rivian Automotive to Equalweight |
+| 12-04 06:32 | GEV | downgrade | Rothschild & Co Redburn Downgrades GE Vernova to Neutral |
+| 12-04 06:32 | NKE | downgrade | Moody's Downgrades Nike to A3 from A2, Maintains Negative Outlook |
+| 12-04 06:31 | BAC | downgrade | Morgan Stanley Downgrades Bank of America to Equalweight |
+| 12-04 06:31 | META | rating | Barclays Maintains Overweight Rating on Meta Platforms with $880 Price Target |
+| 12-04 06:31 | NVDA | initiate | US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang |
+| 12-04 06:31 | KO | downgrade | Deutsche Bank Downgrades Coca-Cola to Hold From Buy |
 | 12-03 22:01 | BAC | upgrade | Bank of America Securities Upgrades H. Lundbeck |
+| 12-04 07:32 | LLY |  | Guggenheim Adjusts Price Target on Eli Lilly |
+| 12-04 07:32 | HD |  | TD Cowen Adjusts Price Target on Home Depot to $420 From $410 |
+| 12-04 07:31 | COST |  | RBC Capital Markets Adjusts Costco Wholesale Price Target |
+| 12-04 07:31 | ORCL |  | Oracle NetSuite Recognized as a Leader in Gartner Magic Quadrant Reports |
+| 12-04 07:31 | CVX |  | Mizuho Raises Chevron Price Target |
+| 12-04 07:31 | AMZN |  | Amazon UK Country Manager John Boumphrey to Step Down |
+| 12-04 07:31 | AMZN |  | Amazon Signs 120-Launch Contract with Blue Origin |
+| 12-04 07:31 | TSLA |  | Elon Musk Targets Global Autonomous Driving Availability by 2027 |
+| 12-04 06:32 | HOOD |  | Robinhood CIO Stephanie Guild Discusses Bitcoin Cybersecurity and Market Outlook |
+| 12-04 06:32 | AMZN |  | Amazon Removes AI Chatbot Toys Over Child Safety Concerns |
+| 12-04 06:32 | GS |  | Morgan Stanley Adjusts Price Target on Goldman Sachs |
+| 12-04 06:32 | JPM |  | Morgan Stanley Adjusts Price Target on JPMorgan Chase |
+| 12-04 06:31 | SNDK |  | SanDisk Stock Jumps Following CEO Defense and Analyst Boost |
+| 12-04 06:31 | AVGO |  | Fubon Securities Adjusts Price Target on Broadcom to $450 From $600 |
+| 12-04 06:31 | PLTR |  | Palantir Technologies CTO Shyam Sankar Sells Shares Worth Over $20 Million |
+| 12-04 06:31 | TSLA |  | Tesla Updates Driver Assistance Options on China Website, Signaling Imminent FSD Roll-out |
+| 12-04 06:02 | TSM |  | TSMC to Reassess Taiwan Expansion Sites Following Longtan Park Approval |
 | 12-04 03:01 | CVX |  | Carvolix Receives €1.98 Million in Government Funding for ARTEDRONE |
 | 12-03 22:01 | META |  | Meta CTO Discusses Hardware Strategy and AI Integration |
 | 12-03 22:01 | CRM |  | Salesforce Declares Quarterly Cash Dividend |
