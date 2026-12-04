@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-04T12:03-05:00",
+ "as_of": "2026-12-04T12:33-05:00",
  "since": "2026-12-03T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-04 12:32",
+   "symbols": [
+    "NET"
+   ],
+   "rating": "upgrade",
+   "headline": "Peel Hunt Upgrades Netcall plc to Buy",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/netcall-plc-von-peel-hunt-zum-kaufen-aufgeruestet-ce7851d2dd8af421"
+  },
+  {
+   "time": "12-04 12:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costain Group CFO Helen Willis Appointed as Non-Executive Director at Travis Perkins",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/travis-perkins--tpk/directorate-and-committee-changes/9910248"
+  },
+  {
+   "time": "12-04 12:31",
+   "symbols": [
+    "ARM"
+   ],
+   "rating": "",
+   "headline": "Hunterbrook Capital Discloses Short Position in Arm Holdings",
+   "source": "fiscal.ai",
+   "url": "https://tradersunion.com/news/stocks/show/4548830-arm-holdings-slides-10-17percent-to/"
+  },
   {
    "time": "12-04 11:02",
    "symbols": [
