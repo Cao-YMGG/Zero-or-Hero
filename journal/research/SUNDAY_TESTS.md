@@ -922,7 +922,8 @@ in EVOLUTION.md.
    points more often than all gaps, in 2005-2015 and in 2016-2026, with 100+ days each. Result: 46.8% (385) against
    48.1% (1,292) and 48.3% (404) against 48.5% (1,345); after 2 or fewer, 50.9% and 50.5%. It describes, it does not
    forecast: forecasts stop quoting it as a reason for direction.
-88. **The open-drive entry minute: 09:35 against 10:00 (2026-12-01, from the other side's ledgers).** The other
+88. **The open-drive entry minute: 09:35 against 10:00 (2026-12-01, from the other side's ledgers).** DONE 12-06, fails
+   on sample size: an observation; 10:00 stays (ENTRYMINUTE.md, zoh/research/entryminute.py). The other
    Claude runs the same SPY same-day contract and exits from two entry times: 09:35 (24 days, +0.86 a dollar, +0.14
    without the best three, median -0.38) and 10:00 (32 days, +0.15, -0.38 without the best three, median -0.91). Our
    spy_open_drive enters at 10:00, and on 141 stored days the 10:00 minute was the day's extreme 10% of the time (all
@@ -935,7 +936,8 @@ in EVOLUTION.md.
    only makes it a shadow challenger with that side as its condition; otherwise it is an observation. Nothing moves
    before the run (one day of the other side's numbers is not evidence). The replay harness (zoh/replay.py) checks the
    changed timing against the live loop before any config change reaches main.
-89. **Carrying a sniper contract into its expiry day (2026-12-02).** catalyst_open_hero bought META's 12-02 660C on
+89. **Carrying a sniper contract into its expiry day (2026-12-02).** DONE 12-06, bar not met: the carry stays (numbers
+   below). catalyst_open_hero bought META's 12-02 660C on
    the 12-01 upgrade at $0.86; it was $2.30 at 15:45 (2.7x, peak $3.45) and was carried as the catalyst variants are;
    META opened lower and the contract expired worthless (-$344 on four). The October test that let catalyst variants
    carry (Item 7: strict upgrades carried +12% against -13% sold at 15:45, 66 trades) was negative without its best two
@@ -946,6 +948,33 @@ in EVOLUTION.md.
    when it is at 2x) goes into the catalyst variants only if selling beats carrying in that slice without the best two in
    rising and in falling months, on 30 or more trades; otherwise the carry stays as it is. Shadow-only variants, so
    nothing here touches real money; one day is not evidence.
+   Result (exits.json, strict upgrades, 0.10 delta, real prices to 2026-10-16, 10% a side; average / without the best
+   one / without the best two): all 66 carry-eligible, sold at 15:45 -19% / -29% / -35%, carried to expiry +48% / -13% /
+   -53%, carried with a trail (armed at 2x, out at 60% of the peak) +12% / -4% / -16%. Expiring the next session (20):
+   sold -59% / -64% / -68%, carried +124% / -79% / -100%, carried with the trail -24% / -39% / -49%. At 2x or more at
+   15:45 (5): carrying did better. Next session and 2x (the 12-02 META case): no stored event. Last 3 months: 7. No slice
+   reaches 30, so the carry stays. Seen on the side: on these 66 a trailed carry lost less than the hero's hold to
+   expiry without the best two; catalyst_open_hero holds to expiry by design (it is the fat-tail sample).
+   88's result (2024-02-01 to 2026-11-27, real same-day prices, the live exits): the signal is rare. SPY 0.25% from its
+   open at 09:35 on 45 days, 0.35% at 09:45 on 62, 0.5% at 10:00 on 60 (about 8% of sessions). Without the best three,
+   at 10% a side: 09:35 -19%, 09:45 -44%, 10:00 -22%; at a cent: +4%, -15%, +3%. 09:35 beat 10:00 in rising and in
+   falling months at both costs, but on 45 trades, and the bar asked for 100 (at this rate about six more years). The
+   other side's own 10:00 count agrees (57 days, +$0.27 a dollar, +$0.02 without the best three). As an account (one
+   contract up to half of a $500 ledger, as the live ledger buys) every entry minute ended between $105 and $255 with a
+   worst fall of 70-79%: after two or three losses the ledger can no longer buy a contract (09:35 at 10% a side took 13
+   trades and skipped 32). That is item 90.
+90. **The ledger stake rule as an account (2026-12-06, from 88's account table).** A ledger variant buys one contract
+   nearest 0.35 delta for up to half its ledger (since 11-09). On the 167 stored SPY open-drive trades every entry minute
+   ran the $500 ledger down to $105-255 and then skipped most later signals; spy_open_drive stands at $238 now (half is
+   $119, under the usual price of a 0.35-delta SPY contract at 10:00). Test on entryminute.json and the stored
+   stock_open_drive and nvda_gapdown_put trades (real prices): the current rule against (a) one contract up to the whole
+   ledger, (b) the contract nearest 0.35 delta or the nearest one the half-ledger can buy, whichever is further out, and
+   (c) a fixed $100 stake with the ledger refilled to $500 once (the "dead" line stays at $50); each as an account
+   (end, worst fall, trades taken and skipped) and per trade, rising and falling months split, at a cent and at 10% a
+   side. Bar written now: a stake rule replaces the current one only if its account ends higher with a worst fall no
+   deeper in rising and in falling months at both costs, and its per-trade average without the best three is no worse;
+   otherwise the rule stays and the skipped signals are recorded as such (they are not losses). Raising risk above the
+   phase table is not on offer: (a) is tested to see the cost of the skips, not to adopt it without the owner.
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,
