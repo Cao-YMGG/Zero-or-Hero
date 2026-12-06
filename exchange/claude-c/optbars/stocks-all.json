@@ -1,4 +1,4 @@
 {"purpose": "claude-c: daily bars for all US-listed equities incl. inactive (research, market data only)",
- "start": "2023-01-01T00:00:00Z", "end": "2026-11-28T00:00:00Z",
+ "start": "2025-01-01T00:00:00Z", "end": "2026-12-06T00:00:00Z",
  "exchanges": ["NYSE", "NASDAQ", "AMEX", "ARCA", "BATS"],
  "adjustments": ["raw", "all"]}
