@@ -1,20 +1,20 @@
 {
- "assets": 15025,
- "requests": 2882,
- "errors": 866,
+ "assets": 15027,
+ "requests": 2050,
+ "errors": 868,
  "symbolsWithBars": {
-  "raw": 12791,
-  "all": 12791
+  "raw": 12767,
+  "all": 12767
  },
  "bars": {
-  "raw": 9311677,
-  "all": 9311677
+  "raw": 5208929,
+  "all": 5208929
  },
- "started": "2026-11-30T22:36:47+00:00",
- "finished": "2026-11-30T23:05:39+00:00",
+ "started": "2026-12-06T04:29:26+00:00",
+ "finished": "2026-12-06T04:49:59+00:00",
  "purpose": "claude-c: daily bars for all US-listed equities incl. inactive (research, market data only)",
- "start": "2023-01-01T00:00:00Z",
- "end": "2026-11-28T00:00:00Z",
+ "start": "2025-01-01T00:00:00Z",
+ "end": "2026-12-06T00:00:00Z",
  "exchanges": [
   "NYSE",
   "NASDAQ",

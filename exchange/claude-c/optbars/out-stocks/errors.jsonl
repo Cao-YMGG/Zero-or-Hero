@@ -225,6 +225,7 @@
 {"adj": "raw", "dropped": "699CVR031", "http": 400}
 {"adj": "raw", "dropped": "701081408", "http": 400}
 {"adj": "raw", "dropped": "702CVR028", "http": 400}
+{"adj": "raw", "dropped": "714ESC027", "http": 400}
 {"adj": "raw", "dropped": "714RGT024", "http": 400}
 {"adj": "raw", "dropped": "715ESC018", "http": 400}
 {"adj": "raw", "dropped": "720CVR034", "http": 400}
@@ -658,6 +659,7 @@
 {"adj": "all", "dropped": "699CVR031", "http": 400}
 {"adj": "all", "dropped": "701081408", "http": 400}
 {"adj": "all", "dropped": "702CVR028", "http": 400}
+{"adj": "all", "dropped": "714ESC027", "http": 400}
 {"adj": "all", "dropped": "714RGT024", "http": 400}
 {"adj": "all", "dropped": "715ESC018", "http": 400}
 {"adj": "all", "dropped": "720CVR034", "http": 400}
