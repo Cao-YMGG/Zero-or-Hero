@@ -740,6 +740,26 @@ class OpportunityScoreTest(unittest.TestCase):
         self.assertNotIn("after_mkt_pct", rows[1])                       # no daily bars for it: left empty
         self.assertEqual(rows[2]["after_mkt_pct"], "")                   # no SPY window on the row: left empty
 
+    def test_the_opening_gap_is_signed_the_ideas_way(self):
+        from zoh.research import opportunities as opp
+        days = [{"t": "2026-12-04T05:00:00Z", "o": 178.0, "c": 180.23}, {"t": "2026-12-07T05:00:00Z", "o": 184.30, "c": 180.21}]
+        self.assertEqual(opp.gap_of(days, "2026-12-07", "call"), 2.26)   # CRM 12-07: opened 2.3% the call's way
+        self.assertEqual(opp.gap_of(days, "2026-12-07", "put"), -2.26)   # the same open is against a put
+        self.assertIsNone(opp.gap_of(days, "2026-12-04", "call"))        # no bar before it: no number
+        self.assertIsNone(opp.gap_of(days, "2026-12-08", "call"))        # no bar for the day
+        self.assertEqual([opp.gap_bucket(g) for g in (-0.4, 1.4, 2.26, 3.0)], list(opp.GAP_BUCKETS))
+
+        class Api:
+            def daily_bars_multi(self, symbols, start, end, feed="sip"):
+                return {"CRM": days}
+        rows = [{"date": "2026-12-07", "symbol": "CRM", "direction": "call"},
+                {"date": "2026-12-07", "symbol": "LLY", "direction": "call"},
+                {"date": "2026-12-07", "symbol": "CRM", "direction": "call", "gap_pct": "9.9"}]
+        opp.fill_gaps(Api(), rows)
+        self.assertEqual(rows[0]["gap_pct"], 2.26)
+        self.assertNotIn("gap_pct", rows[1])                              # no daily bars for it: left empty
+        self.assertEqual(rows[2]["gap_pct"], "9.9")                       # filled once, never rewritten
+
     def test_a_pick_leads_the_idea_it_repeats(self):
         from zoh.research import opportunities as opp
 

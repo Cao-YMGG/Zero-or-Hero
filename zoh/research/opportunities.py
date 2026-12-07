@@ -38,7 +38,7 @@ BOARD_PATH = journal.JOURNAL_DIR / "research" / "OPPORTUNITY_SCORES.md"
 FIELDS = ["date", "time", "type", "symbol", "direction", "action", "source", "open", "entry",
           "close", "open_close_pct", "entry_close_pct", "best_after_entry_pct", "why",
           "spy_pct", "vs_spy_pct", "grade", "repeat", "final", "conviction", "from_extreme_pct", "beta",
-          "after_mkt_pct"]
+          "after_mkt_pct", "gap_pct"]
 # from_extreme_pct (2026-11-17): how far the stock was from the day's best price so far, the idea's way, when
 # the idea was listed: a call's distance under the session high before its time, a put's above the low; 0 = listed
 # at the extreme; NO_BARS when it was listed in the first minute. The post-mortems' top cause is `chased` (7 of 25
@@ -335,6 +335,54 @@ def fill_after_market(api, rows, now=None):
     return rows
 
 
+# gap_pct (2026-12-07): the stock's opening gap against the prior close, signed the idea's way (+ = it opened
+# already moved the idea's way, - = against it). The 12-07 sniper (CRM, a small broker's upgrade) was +1.4% at
+# 08:31 and opened +2.3%, past T7's line for a weak catalyst, then fell 2.2% from the open; `priced_in` is the
+# second cause in the post-mortems (9 of 39). The column lets the record split by how much the open had taken.
+GAP_BUCKETS = ("opened against it", "under 1.5% its way", "1.5% to 3% its way", "3% or more its way")
+
+
+def gap_of(days, day, direction):
+    """The opening gap on `day` from daily bars ("t", "o", "c"; oldest first), in %, signed the idea's way;
+    None without the day's bar or the one before it."""
+    prev = None
+    for b in days:
+        d = b["t"][:10]
+        if d == day:
+            if not prev:
+                return None
+            g = (b["o"] / prev - 1) * 100
+            return round(g if direction != "put" else -g, 2)
+        if d > day:
+            return None
+        prev = b["c"]
+    return None
+
+
+def gap_bucket(g):
+    return GAP_BUCKETS[0] if g < 0 else GAP_BUCKETS[1] if g < 1.5 else GAP_BUCKETS[2] if g < 3 else GAP_BUCKETS[3]
+
+
+def fill_gaps(api, rows, now=None):
+    """gap_pct on every row that lacks it (old rows once, new rows as they come): one daily-bars call."""
+    need = [r for r in rows if r.get("gap_pct") in (None, "") and r.get("date") and r.get("symbol")]
+    if not need:
+        return rows
+    now = now or datetime.now(ET)
+    first = datetime.fromisoformat(min(r["date"] for r in need)).replace(tzinfo=ET)
+    try:
+        daily = api.daily_bars_multi(sorted({r["symbol"] for r in need}), first - timedelta(days=10),
+                                     now - timedelta(minutes=20))
+    except AlpacaError as e:
+        print(f"opportunities: no daily bars for the gaps: {e}")
+        return rows
+    for r in need:
+        g = gap_of(daily.get(r["symbol"], []), r["date"], r.get("direction", "call"))
+        if g is not None:
+            r["gap_pct"] = g
+    return rows
+
+
 # ---- the daily post-mortem ------------------------------------------------------------------
 
 def load_reviews(path=None):
@@ -513,6 +561,18 @@ def scoreboard(rows, small=3, reviews=()):
         for k in ("listed in the first minute", "at the day's extreme (under 0.25%)", "0.25% to 1% from it", "1% or more from it"):
             if k in near:
                 out.append(_line(k, stats(near[k])))
+    gaps = {}
+    for r in one:
+        if r.get("gap_pct") not in (None, ""):
+            gaps.setdefault(gap_bucket(float(r["gap_pct"])), []).append(r)
+    if gaps:
+        out += ["", "## By the opening gap, the idea's way (since 2026-12-07, all rows)", "",
+                "The stock's open against the prior close, signed the idea's way: how much of the idea the open had already "
+                "taken (T7's line for a sniper is about 3% on a major broker's upgrade, 1.5% on a weaker catalyst; the "
+                "post-mortems' second cause is `priced_in`).", ""] + HEAD
+        for k in GAP_BUCKETS:
+            if k in gaps:
+                out.append(_line(k, stats(gaps[k])))
     net = [r for r in one if r.get("after_mkt_pct") not in (None, "")]
     if net:
         def after(label, rs):
@@ -644,7 +704,7 @@ def main(day=None, backfill_only=False):
         added += 1
     if not rows:
         return
-    save_rows(fill_after_market(api, rescore(api, rows)))
+    save_rows(fill_gaps(api, fill_after_market(api, rescore(api, rows))))
     try:
         BOARD_PATH.parent.mkdir(parents=True, exist_ok=True)
         BOARD_PATH.write_text(scoreboard(rows, reviews=load_reviews()))
