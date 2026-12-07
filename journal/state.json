@@ -6,16 +6,7 @@
     "meta_follow2": {
       "attempts": 1,
       "entered": true,
-      "shadow": {
-        "contract": "META261207C00662500",
-        "direction": "call",
-        "entry_time": "2026-12-07T10:34:04-05:00",
-        "entry_price": 0.75,
-        "peak": 1.1,
-        "qty": 1,
-        "last": 0.66,
-        "last_time": "2026-12-07T11:02:29-05:00"
-      }
+      "closed": true
     },
     "nvda_gapdown_put": {
       "attempts": 1,
@@ -27,8 +18,8 @@
         "entry_price": 0.85,
         "peak": 0.85,
         "qty": 1,
-        "last": 0.25,
-        "last_time": "2026-12-07T11:02:29-05:00"
+        "last": 0.27,
+        "last_time": "2026-12-07T11:32:29-05:00"
       },
       "real": {
         "contract": "NVDA261207P00128000",
@@ -49,7 +40,7 @@
         "peak": 0.53,
         "qty": 1,
         "last": 0.13,
-        "last_time": "2026-12-07T11:02:29-05:00"
+        "last_time": "2026-12-07T11:32:29-05:00"
       }
     },
     "catalyst_open_hero": {
@@ -63,7 +54,7 @@
         "peak": 0.57,
         "qty": 6,
         "last": 0.13,
-        "last_time": "2026-12-07T11:02:29-05:00"
+        "last_time": "2026-12-07T11:32:29-05:00"
       }
     },
     "catalyst_intraday": {},
