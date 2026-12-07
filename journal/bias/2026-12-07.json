@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-07",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.48,
+ "summary": "No SPY bet: a -0.37% gap at 08:31 with chips down again (SMH -3.3%; NVDA -5.5% after Friday's 10-Q delay and its material-weakness disclosure and an FBI probe of Alice Huang, MU -5.7% on Bernstein's downgrade) and TSLA -8.8% after its SpaceX merger talks ended, against health and the internet names green (LLY on a head-to-head obesity win, META +1.5%). Friday evening's bucket for a -0.3% to -1% gap reads 0.48 close above the open; the night's news is about single names the gap already prices (R1), so no revision: 0.48.",
+ "reasons": [
+  "Pre-market (Webull, 08:31 ET, against Friday's close): SPY 725.41 (-0.37%; -0.34% at 07:58), QQQ -1.01%, SMH -3.34%, IWM -0.30%, IGV +0.09%; XLP +0.93%, XLV +0.81%, XLE +0.64%, XLF +0.35%; TLT -0.01%, USO +0.29%, UUP -0.20%, VIXY +0.46%. Futures (Webull, 10 minutes delayed): ES -0.41%, NQ -1.10%, 10-year note +0.13% (yields a little lower), WTI +0.05% (about 08:20). Stocks: TSLA 374.55 (-8.8%), GEV -5.8% (JPMorgan downgrade), AMD -5.7%, MU -5.7%, NVDA 131.22 (-5.5%), INTC -4.2%, ARM -3.7%, TSM -3.5%, ORCL -2.5%, AVGO -2.2%, GS -1.0%, JPM -0.1%; META +1.5%, CRM +1.4%, GOOGL +1.4%, LLY +1.3%, WMT +1.1%, MSFT +0.6%, UNH +0.6%, AMZN +0.5%, XOM +0.4%, AAPL +0.4%.",
+  "Why: NVDA said Friday after the close it will file its 10-Q late; the filing cites material weaknesses in internal control (senior management's 'tone at the top' and undisclosed relationships, tied to Huang and Alice Huang), says past results are not misstated, and PwC's control report should no longer be relied on; it plans to file within the five-day extension (Benzinga 06:37 ET; CNBC 12-04/05). Over the weekend: an FBI foreign-agent probe of Alice Huang (report), Taiwan cooperating with the US on suspected illegal AI-server shipments, while the Deputy Attorney General said there is no evidence Huang or NVIDIA broke criminal law. Huang is due at a classified House Intelligence session (12-09 or 12-10: the reports differ). TSLA: a filing says the SpaceX merger talks ended without agreement on terms including valuation (several outlets); Jefferies raised its target to $435 from $375 the same morning. MU: Bernstein downgrade to Market-Perform (06:31 ET). LLY: TRIUMPH-5, retatrutide against Zepbound head to head, 28.9% against 23.5% weight loss at 80 weeks, all endpoints met (Benzinga 06:33 ET via Webull and Alpaca; Lilly's own release not found by search at 08:10, so one wire for now).",
+  "Overnight: Asia mixed after Friday's AI sell-off (Nikkei about -0.5%, KOSPI about flat to -0.3% after being -2% early; sources differ by hour); Europe a little lower (Stoxx 600 -0.15% shortly after the open). S&P futures -0.25% and Nasdaq 100 -0.52% at 07:15 ET (Investing.com). NYSE and Nasdaq began 23-hour weekday trading Sunday 21:00 ET: the night session is for news, not direction (R1).",
+  "Rates and data: no US data today. 10-year about 5.03% and 2-year 4.81% at Friday's close after the -6,000 payrolls (CNBC); the 10-year note future a little higher this morning (yields slightly lower). FOMC decision Wednesday 12-09 (a 25 bp hike priced about 88-100%, sources differ), November CPI Thursday 12-10 (consensus -0.1% headline, +0.2% core per Benzinga), 30-year auction Thursday 13:00. WTI about $83 (flat on Webull; Benzinga had it +1.5% at 06:25). Dollar a little lower (UUP -0.3%).",
+  "Day forecast (journal/forecasts/2026-12-07.json, written Friday evening with gap buckets): a gap of -0.3% to -1% reads close above open 0.48 and under 1% open to close 0.57; flat 0.53 and 0.66. The night's news is single-name (NVDA governance, TSLA's merger, MU's downgrade) and the gap already carries it (R1); the macro side is quiet before Wednesday's Fed. Not one-sided: no revision is added. Lights at the 12-04 close: stretched and breadth (R6: stretched has lift for big days either way within five sessions, 55-60% against 23-27%; described, not a reason for direction or size here).",
+  "Sniper: CRM call, class upgrade, on Phillip Securities' upgrade to Buy (Benzinga 07:32 ET). A small broker, so a weak catalyst (T7: gap up to about 1.5%); CRM +1.4% pre-market. CRM fell after its 12-02 report (outside R3 now: the reaction day was 12-03) and on 13 target cuts; $182 against a median target of $250 (Webull, 55 analysts, 40 buy). Software is turning (S3): allowed only because the upgrade is CRM's own catalyst. R4: a rating change is in the price by 09:32; named for catalyst_open's shadow record only (S2). Nearest expiry Friday 12-11. Not named: MU (Bernstein downgrade: a put sniper needs a put day, S4, and the gap is past 4%), GEV (JPMorgan downgrade: same), LLY (William Blair initiation: not a rating change or target change; its trial result is company news, listed below), TSLA (Jefferies target raise against a -9% gap on other news).",
+  "Ideas (T6): one. LLY call (company_news, maybe): a head-to-head win of its next drug over its own best seller, health heating on breadth; the risk is the usual one for company news (priced in by the open: 8 of the 38 post-mortems so far). Above $1,000, so a shadow sample at most. Not listed: NVDA (governance, a put case; no morning put idea off a put day), TSLA (a put case, same), META's +1.5% (no headline found: relative strength is not a catalyst).",
+  "Report window (R3): AVGO reports 12-09 after the close (Webull): no sniper on AVGO 12-08 to 12-10; ORCL 12-14 on Webull and most calendars (12-09 or 12-10 on some; not confirmed by Oracle); MU 12-17. Peers: AVGO's report is the read-through for chips this week; ADBE and COST also report this week (dates from a weekly preview, not checked).",
+  "Theme states at the 12-04 close: industrials heating (REL_STRONG, BREADTH_UP, RATIO_HIGH); software turning (REL_WEAK, BREADTH, RATIO_LOW); chips neutral (turn BREADTH), internet neutral (turn RATIO_LOW), health and consumer neutral (heat BREADTH_UP), power and optical neutral (heat REL_STRONG), banks and energy neutral. One week: optical +10%, memory +16% (after -49% on the month), disk +7-8%, power +6%, industrials +4%; GPU -8%, banks and internet -2%. Described, not forecast (R6).",
+  "Variants today (Monday; not an expiry week, monthly expiry 12-18; no event day): nvda_gapdown_put if NVDA opens 1% or more under Friday's 138.81 (it is -5.5%) and is 0.1% under its open at 10:00 (ledger $575); spy_open_drive (SPY 0.5% above its open at 10:00, ledger $238: half is $119, often under the price of a 0.35-delta contract) and spy_open_drive_put (0.5% below, $500); stock_open_drive (NVDA or TSLA +0.8% from the open at 10:00, Monday same-day expiries) may trade real: SMH closed 440.79 under its 20-day average 459.54 (S1); meta_follow2 (META 2% from its open after 10:00, Monday); catalyst_open and its hero on CRM (shadow)."
+ ],
+ "events": [
+  "No US data. FOMC decision Wednesday 12-09 14:00 (25 bp hike priced); November CPI Thursday 12-10 08:30; 30-year auction 12-10 13:00",
+  "AVGO reports 12-09 after the close; Huang at a classified House Intelligence session (12-09 or 12-10); ORCL 12-14 (expected); Lutnick before the Senate Banking Committee 12-17"
+ ],
+ "inputs": {
+  "spy_premarket_pct": -0.37,
+  "qqq_premarket_pct": -1.01,
+  "es_futures_pct": -0.41,
+  "vix": null,
+  "vixy_premarket_pct": 0.46,
+  "wti_pct": 0.05,
+  "uso_premarket_pct": 0.29,
+  "us10y": 5.03,
+  "us10y_change_bp": -1,
+  "us2y_change_bp": null,
+  "tlt_premarket_pct": -0.01,
+  "dxy_pct": null,
+  "uup_premarket_pct": -0.2,
+  "overnight": "S&P futures -0.25% and Nasdaq 100 -0.52% at 07:15 ET (Investing.com); ES -0.42% / NQ -1.13% at about 07:48 and -0.41% / -1.10% at about 08:20 (Webull, 10 minutes delayed); 10-year note future +0.13%. Nikkei about -0.5%, KOSPI flat to -0.3% after -2% early; Stoxx 600 -0.15% early. VIX and DXY not read; the 10-year level is Friday's close (CNBC)."
+ },
+ "rotation": {
+  "heating": [
+   "industrials (theme state heating); optical, power, disk and memory the strongest week (+6% to +16%)",
+   "health and the internet names this morning (LLY, META, GOOGL green)"
+  ],
+  "cooling": [
+   "software (theme state turning)",
+   "GPU and chips again this morning (NVDA, MU, AMD, TSM down 3-6%); banks -2% on the week"
+  ],
+  "note": "Chips gave back Friday what they made in the week; health and staples led Friday, and health leads again this morning. R6: describes, does not forecast.",
+  "theme_state": {
+   "industrials": "heating (REL_STRONG, BREADTH_UP, RATIO_HIGH)",
+   "software": "turning (REL_WEAK, BREADTH, RATIO_LOW)",
+   "chips": "neutral (turn BREADTH)",
+   "internet": "neutral (turn RATIO_LOW)",
+   "health": "neutral (heat BREADTH_UP)",
+   "consumer": "neutral (heat BREADTH_UP)",
+   "power": "neutral (heat REL_STRONG)",
+   "optical": "neutral (heat REL_STRONG, PERIPH_UP)",
+   "banks": "neutral",
+   "energy": "neutral",
+   "lights": "stretched and breadth lit at the 12-04 close"
+  }
+ },
+ "sniper": {
+  "symbol": "CRM",
+  "direction": "call",
+  "class": "upgrade",
+  "confidence": 0.3,
+  "catalyst": "Phillip Securities upgrades Salesforce to Buy (Benzinga via Alpaca, 07:32 ET). CRM 182.80 at 08:31 (+1.4% pre-market); $182 against a median target of $250 (Webull). Reported 12-02 (outside R3); software turning, allowed by S3 only as CRM's own catalyst; a small broker (T7 weak, gap under 1.5%). R4: no edge after 09:32; named for catalyst_open's shadow record only (S2). Nearest expiry Friday 12-11.",
+  "wrong_if": "CRM is below its open at 10:00."
+ },
+ "opportunities": [
+  {
+   "type": "company_news",
+   "symbol": "LLY",
+   "direction": "call",
+   "time": "10:00",
+   "why": "TRIUMPH-5: retatrutide beat Zepbound head to head (28.9% against 23.5% weight loss at 80 weeks, all endpoints met); health heating on breadth; +1.3% pre-market. Above $1,000: a shadow sample at most.",
+   "why_zh": "礼来的下一代减肥药在三期试验里正面打赢了自家的 Zepbound（80 周减重 28.9% 对 23.5%，所有指标达标）；医疗板块在升温。盘前 +1.3%。股价超过 1000 美元，最多只记影子。",
+   "conviction": "maybe",
+   "action": "none"
+  }
+ ],
+ "zh": {
+  "summary": "今天不下注。8:31 盘前标普 −0.37%，芯片又跌 3.3%：英伟达 −5.5%（周五晚上宣布季报要推迟提交，文件里承认内部控制有重大缺陷，和黄仁勋与 Alice Huang 的关系有关；周末又有 FBI 调查 Alice Huang 的报道，但司法部副部长说没有证据显示黄仁勋或英伟达违法），美光 −5.7%（伯恩斯坦下调评级）；特斯拉 −8.8%（和 SpaceX 的合并谈判告吹）。医疗、必需消费和互联网大票在涨（礼来新减肥药正面赢了自家的 Zepbound，Meta +1.5%）。周五晚上的数：低开 0.3%–1% 这一档收在开盘价上方 0.48；夜里的消息都是个股的，跳空已经算进去了，宏观在周三议息前很安静，不改，写 0.48。",
+  "sniper": "狙击：Salesforce 看涨。辉立证券把它上调到买入，盘前 1.4%_ZH。这是小券商，消息偏弱；软件板块在转弱，只因为这是它自己的消息才可以选。规则上评级变化开盘两分钟就进价格了，这一单只记影子，用来攒狙击的样本。",
+  "heating": "工业（主题升温）；这一周光模块、电力、硬盘、存储最强；今早医疗和互联网大票在涨",
+  "cooling": "软件（主题转弱）；今早芯片又跌（英伟达、美光、AMD、台积电跌 3% 到 6%）；银行这一周 −2%"
+ },
+ "generated_at": "2026-12-07T08:31:14-05:00"
+}
