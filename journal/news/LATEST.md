@@ -1,9 +1,10 @@
-# Headlines since 2026-12-04 16:00 ET (as of 2026-12-07 13:46 ET)
+# Headlines since 2026-12-04 16:00 ET (as of 2026-12-07 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-07 14:02 | AVGO | target down | StoneX Lowers Broadcom Price Target to $425 |
 | 12-07 09:31 | GE | rating | Analyst Maintains Buy Rating for GE Aerospace |
 | 12-07 07:32 | CRM | upgrade | Phillip Securities Upgrades Salesforce to Buy |
 | 12-07 07:32 | SNOW | upgrade | Phillip Securities Upgrades Snowflake to Buy From Neutral |
@@ -20,6 +21,13 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-04 20:01 | CVX | target up | Jefferies Maintains Buy Rating and Raises Chevron Price Target |
 | 12-04 19:01 | MRVL | upgrade | Marvell Technology Receives Analyst Upgrade |
 | 12-04 18:02 | COIN | upgrade | Monness Crespi & Hardt Upgrades Coinbase to Neutral |
+| 12-07 14:02 | JPM |  | JPMorgan in Talks With AI Firms on Direct Card Payment Integrations |
+| 12-07 14:01 | RKLB |  | Rocket Lab's Neutron Forward Dome Passes Inspection |
+| 12-07 14:01 | GS |  | Goldman Sachs Files Voting Rights Disclosure for Nagarro SE |
+| 12-07 14:01 | PLTR |  | NinjaTrader Launches Single Stock Perpetual Futures Including Palantir |
+| 12-07 14:01 | META |  | Trivago Partners with Meta to Integrate Hotel Price Comparisons into Muse AI |
+| 12-07 14:01 | META |  | Meta Contributes Velox to the Linux Foundation to Launch Velox Foundation |
+| 12-07 14:01 | MSFT |  | Microsoft Graph API Found Unprepared for Post-Quantum Cryptography |
 | 12-07 11:01 | GEV |  | GE Vernova Secures Contract to Supply Three Gas Turbines for 150 MW Canadian Power Project |
 | 12-07 11:01 | JPM |  | J.P. Morgan Asset Management Releases 2027 Alternative Investments Outlook |
 | 12-07 09:31 | GE |  | GE Aerospace Global CISO Inducted into 2027 CSO Hall of Fame |

@@ -1,7 +1,87 @@
 {
- "as_of": "2026-12-07T13:46-05:00",
+ "as_of": "2026-12-07T14:16-05:00",
  "since": "2026-12-04T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-07 14:02",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "target down",
+   "headline": "StoneX Lowers Broadcom Price Target to $425",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/AVGO-US?chain_id=Name1K9-3FXPhg.1lhdifg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FSMCI-US%22%7D"
+  },
+  {
+   "time": "12-07 14:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-in-talks-with-ai-firms-on-direct-card-payment-integrations-ce7851d3dc8ff722"
+  },
+  {
+   "time": "12-07 14:01",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "Rocket Lab's Neutron Forward Dome Passes Inspection",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9172082/a-little-bit-late-and-it-be-reliable-rocket-labs-ceo-refused-to-rush-neutron-and-it-just-cleared-a-key-test"
+  },
+  {
+   "time": "12-07 14:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Files Voting Rights Disclosure for Nagarro SE",
+   "source": "fiscal.ai",
+   "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/d3da2f7b-0cf3-421a-84eb-71639a6004d8_en"
+  },
+  {
+   "time": "12-07 14:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "NinjaTrader Launches Single Stock Perpetual Futures Including Palantir",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/ninjatrader-launches-single-stock-perpetual-futures-302959194.html"
+  },
+  {
+   "time": "12-07 14:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Trivago Partners with Meta to Integrate Hotel Price Comparisons into Muse AI",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416450/0/en/trivago-brings-comprehensive-hotel-price-comparison-to-muse-from-meta.html"
+  },
+  {
+   "time": "12-07 14:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Contributes Velox to the Linux Foundation to Launch Velox Foundation",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/linux-foundation-announces-intent-to-launch-velox-foundation-302959293.html"
+  },
+  {
+   "time": "12-07 14:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Graph API Found Unprepared for Post-Quantum Cryptography",
+   "source": "fiscal.ai",
+   "url": "https://www.securitymagazine.com/articles/102770-is-microsofts-api-ready-for-post-quantum-computing"
+  },
   {
    "time": "12-07 11:01",
    "symbols": [
