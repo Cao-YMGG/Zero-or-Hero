@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-07T10:32-05:00",
+ "as_of": "2026-12-07T11:02-05:00",
  "since": "2026-12-04T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-07 11:01",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "GE Vernova Secures Contract to Supply Three Gas Turbines for 150 MW Canadian Power Project",
+   "source": "fiscal.ai",
+   "url": "https://finviz.com/news/430746/ge-vernova-secures-contract-to-supply-three-gas-turbines-for-150-mw-canadian-power-project"
+  },
+  {
+   "time": "12-07 11:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "J.P. Morgan Asset Management Releases 2027 Alternative Investments Outlook",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261207ny13589/jp-morgan-releases-2027-alternative-investments-outlook-highlighting-selectivity-and-expertise-as-private-and-public-markets-converge"
+  },
   {
    "time": "12-07 09:31",
    "symbols": [

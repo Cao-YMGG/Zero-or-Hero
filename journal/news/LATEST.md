@@ -1,4 +1,4 @@
-# Headlines since 2026-12-04 16:00 ET (as of 2026-12-07 10:32 ET)
+# Headlines since 2026-12-04 16:00 ET (as of 2026-12-07 11:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -20,6 +20,8 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-04 20:01 | CVX | target up | Jefferies Maintains Buy Rating and Raises Chevron Price Target |
 | 12-04 19:01 | MRVL | upgrade | Marvell Technology Receives Analyst Upgrade |
 | 12-04 18:02 | COIN | upgrade | Monness Crespi & Hardt Upgrades Coinbase to Neutral |
+| 12-07 11:01 | GEV |  | GE Vernova Secures Contract to Supply Three Gas Turbines for 150 MW Canadian Power Project |
+| 12-07 11:01 | JPM |  | J.P. Morgan Asset Management Releases 2027 Alternative Investments Outlook |
 | 12-07 09:31 | GE |  | GE Aerospace Global CISO Inducted into 2027 CSO Hall of Fame |
 | 12-07 09:31 | JPM |  | JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses |
 | 12-07 09:31 | ORCL |  | Oracle Announces Date for Second Quarter Fiscal Year 2027 Earnings Release |
