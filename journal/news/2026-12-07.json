@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-07T14:47-05:00",
+ "as_of": "2026-12-07T15:17-05:00",
  "since": "2026-12-04T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-07 15:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Launches Muse AI Agent in the European Union",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/META-US?chain_id=Name1K9-3FXPhg.1lhdifg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FUYG-US%22%7D"
+  },
+  {
+   "time": "12-07 15:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Global Institute Releases 'The AI Swing States' Report",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/goldman-sachs-says-ai-could-give-small-nations-more-influence/"
+  },
+  {
+   "time": "12-07 15:01",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "UnitedHealthcare Wins Gold in 11th Annual Health Plan Monitor Awards",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416755/0/en/corporate-insight-announces-11th-annual-health-plan-monitor-awards-recognizing-leading-digital-member-experiences.html"
+  },
   {
    "time": "12-07 14:02",
    "symbols": [

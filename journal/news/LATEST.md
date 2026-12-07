@@ -1,4 +1,4 @@
-# Headlines since 2026-12-04 16:00 ET (as of 2026-12-07 14:47 ET)
+# Headlines since 2026-12-04 16:00 ET (as of 2026-12-07 15:17 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -21,6 +21,9 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-04 20:01 | CVX | target up | Jefferies Maintains Buy Rating and Raises Chevron Price Target |
 | 12-04 19:01 | MRVL | upgrade | Marvell Technology Receives Analyst Upgrade |
 | 12-04 18:02 | COIN | upgrade | Monness Crespi & Hardt Upgrades Coinbase to Neutral |
+| 12-07 15:01 | META |  | Meta Launches Muse AI Agent in the European Union |
+| 12-07 15:01 | GS |  | Goldman Sachs Global Institute Releases 'The AI Swing States' Report |
+| 12-07 15:01 | UNH |  | UnitedHealthcare Wins Gold in 11th Annual Health Plan Monitor Awards |
 | 12-07 14:02 | JPM |  | JPMorgan in Talks With AI Firms on Direct Card Payment Integrations |
 | 12-07 14:01 | RKLB |  | Rocket Lab's Neutron Forward Dome Passes Inspection |
 | 12-07 14:01 | GS |  | Goldman Sachs Files Voting Rights Disclosure for Nagarro SE |
