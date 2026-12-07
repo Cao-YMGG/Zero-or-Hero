@@ -1,0 +1,616 @@
+{
+ "as_of": "2026-12-07T07:58-05:00",
+ "since": "2026-12-04T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-07 07:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "The Smarter Web Company Repays Coinbase Credit Facility",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/the-smarter-web-to-repay-coinbase-loan-via-bitcoin-sale-ce7851d3d88cf327"
+  },
+  {
+   "time": "12-07 07:32",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "upgrade",
+   "headline": "Phillip Securities Upgrades Salesforce to Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/phillip-securities-upgrades-salesforce-to-buy-from-neutral-price-target-is-251-ce7851d3da89f020"
+  },
+  {
+   "time": "12-07 07:32",
+   "symbols": [
+    "SNOW"
+   ],
+   "rating": "upgrade",
+   "headline": "Phillip Securities Upgrades Snowflake to Buy From Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/phillip-securities-upgrades-snowflake-to-buy-from-neutral-price-target-is-417-ce7851d3da89ff26"
+  },
+  {
+   "time": "12-07 07:31",
+   "symbols": [
+    "INTC"
+   ],
+   "rating": "",
+   "headline": "Reply S.p.A. and Intel Announce Strategic Collaboration for AWS Cloud Solutions",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/reply-intel-collaborate-on-aws-cloud-modernization-and-ai-solutions-1036828117"
+  },
+  {
+   "time": "12-07 07:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Head of Execution Services Outlines 2027 Investment Themes",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/2026120725/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead"
+  },
+  {
+   "time": "12-07 07:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "AWS Announces New AI Infrastructure and Agent Governance Tools at re:Invent 2026",
+   "source": "fiscal.ai",
+   "url": "https://money.udn.com/money/story/12987/9925234?from=edn_newest_index"
+  },
+  {
+   "time": "12-07 07:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006846209/us-equity-investors-to-focus-on-nvidia-as-huang-to"
+  },
+  {
+   "time": "12-07 07:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Discloses Increased Voting Rights in Evotec SE",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-evotec-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036828103"
+  },
+  {
+   "time": "12-07 07:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly Reports Positive Phase 3 Results for Retatrutide in TRIUMPH-5 Trial",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html"
+  },
+  {
+   "time": "12-07 06:32",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Jefferies Adjusts Price Target on Tesla to $435 From $375",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-tesla-to-435-from-375-ce7851d3db8af026"
+  },
+  {
+   "time": "12-07 06:32",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "downgrade",
+   "headline": "JPMorgan Downgrades GE Vernova to Neutral From Overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-downgrades-ge-vernova-to-neutral-from-overweight-ce7851d3db88f023"
+  },
+  {
+   "time": "12-07 06:32",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "initiate",
+   "headline": "William Blair Initiates Coverage of Eli Lilly and Company with Outperform Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/william-blair-initiates-eli-lilly-and-co-at-outperform-ce7851d3db8bf322"
+  },
+  {
+   "time": "12-07 06:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta to Launch Anti-Grooming Measures on Facebook and Instagram in the UK",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-to-launch-anti-grooming-measures-on-facebook-instagram-in-uk-ce7851d3db88f224"
+  },
+  {
+   "time": "12-07 06:32",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "upgrade",
+   "headline": "Morgan Stanley Upgrades American Assets Trust to Equalweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-american-assets-trust-to-equalweight-from-underweight-ce7851d3db8af32c"
+  },
+  {
+   "time": "12-07 06:32",
+   "symbols": [
+    "WFC"
+   ],
+   "rating": "downgrade",
+   "headline": "Wells Fargo Downgrades thredUP to Equalweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-thredup-to-equalweight-from-overweight-price-target-is-2-ce7851d3db88f022"
+  },
+  {
+   "time": "12-07 06:32",
+   "symbols": [
+    "WFC"
+   ],
+   "rating": "downgrade",
+   "headline": "Wells Fargo Downgrades Carter's to Underweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-carter-s-to-underweight-from-equalweight-price-target-is-30-ce7851d3db88f123"
+  },
+  {
+   "time": "12-07 06:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Explores Potential App Store for AI Agents",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-held-internal-talks-to-create-app-store-for-ai-agents-ce7851d3d88afe27"
+  },
+  {
+   "time": "12-07 06:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Withdraws Major Holdings Notification for Bodycote Plc",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70319815-bodycote-plc-holding-s-in-company-disregard-008.htm"
+  },
+  {
+   "time": "12-07 06:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Strategic Investment Group Participates in Blue Origin Funding Round",
+   "source": "fiscal.ai",
+   "url": "https://michaelwest.com.au/blue-origins-first-fundraising-tops-us10-billion/"
+  },
+  {
+   "time": "12-07 06:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "downgrade",
+   "headline": "Bernstein Downgrades Micron Technology to Market-Perform",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/2026120720/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip"
+  },
+  {
+   "time": "12-07 06:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Addresses December 2026 Exchange Server Vulnerability",
+   "source": "fiscal.ai",
+   "url": "https://natlawreview.com/press-releases/epc-group-launches-exchange-zero-day-response-consulting-after-microsoft"
+  },
+  {
+   "time": "12-06 21:03",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Prosecutors Charge Bronx Man in $6M Coinbase Impersonation Scheme",
+   "source": "fiscal.ai",
+   "url": "https://www.crowdfundinsider.com/tag/crypto-fraud-scheme/"
+  },
+  {
+   "time": "12-06 21:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Bank of America Reaffirms Buy Rating on Amazon",
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_9a11c001-aded-49c3-9354-da32f19f3f6b"
+  },
+  {
+   "time": "12-06 21:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase CEO Jamie Dimon Criticizes Rising Costs of AI-Driven Cybersecurity",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections/"
+  },
+  {
+   "time": "12-06 21:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Enters SIPRI Top 100 Arms Manufacturers Ranking",
+   "source": "fiscal.ai",
+   "url": "https://michaelwest.com.au/european-rearmament-fuels-record-bonanza-in-arms-sales/"
+  },
+  {
+   "time": "12-06 21:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Expands Robotaxi Service Area in Austin",
+   "source": "fiscal.ai",
+   "url": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/"
+  },
+  {
+   "time": "12-06 09:03",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "California Judge Issues Tentative Ruling in Tesla Race Discrimination Case",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/002594-SZ?chain_id=Name1K9-3FXPhg.1lh99c0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A61%2C%22invite%22%3A%22103066836%22%2C%22promote_content%22%3A%22mm%3Afeed%3A111187552960518%22%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F300339-SZ%22%7D"
+  },
+  {
+   "time": "12-06 09:03",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Reports Removal of 1.5 Million Australian Teen Accounts Under Social Media Ban",
+   "source": "fiscal.ai",
+   "url": "https://www.chinadailyasia.com/article/643804"
+  },
+  {
+   "time": "12-06 09:02",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Introduces New AI Agent Features: Agent Identity and Agent Memory",
+   "source": "fiscal.ai",
+   "url": "https://www.actuia.com/veille/2026-12-06/"
+  },
+  {
+   "time": "12-06 09:02",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Releases Chronos-3 Time-Series Forecasting Model",
+   "source": "fiscal.ai",
+   "url": "https://www.actuia.com/veille/2026-12-06/"
+  },
+  {
+   "time": "12-06 09:02",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Releases Preview of MAI-Transcribe-2.5 Speech Model",
+   "source": "fiscal.ai",
+   "url": "https://www.actuia.com/veille/2026-12-06/"
+  },
+  {
+   "time": "12-06 09:02",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Named as Coordinator for Moonshot AI IPO",
+   "source": "fiscal.ai",
+   "url": "https://stockanalysis.com/private/moonshot-ai/"
+  },
+  {
+   "time": "12-06 09:02",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Reports of Investor and Internal Criticism Regarding CEO Brian Moynihan",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten/top-news.htm"
+  },
+  {
+   "time": "12-06 09:02",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Luigi Mangione Apologizes for Killing UnitedHealthcare CEO in Court Filing",
+   "source": "fiscal.ai",
+   "url": "https://timesofindia.indiatimes.com/world/us/i-am-certainly-not-a-hero-luigi-mangione-apologises-for-killing-unitedhealthcare-ceo-ahead-of-sentencing/articleshow/136491649.cms"
+  },
+  {
+   "time": "12-05 21:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "rating",
+   "headline": "Goldman Sachs Maintains Neutral Rating on Keurig Dr Pepper",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9156870/keurig-dr-pepper-is-preparing-for-a-major-split-its-18-billion-coffee-deal-sets-up-a-huge-2027"
+  },
+  {
+   "time": "12-05 21:02",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Moroccan Minister Ahmed Rahhou Meets with Oracle Delegation",
+   "source": "fiscal.ai",
+   "url": "https://www.africa-newsroom.com/press/media/maroc--le-ministre-ahmed-rahhou-recoit-une-delegation-du-groupe-oracle?lang=fr?display=image"
+  },
+  {
+   "time": "12-05 21:01",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Super Micro Computer, Inc. Delays 10-Q Filing Due to Internal Control Weaknesses",
+   "source": "fiscal.ai",
+   "url": "https://techmeme.com/index.html"
+  },
+  {
+   "time": "12-05 21:01",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Subsidiary Provides $250 Million Loan to Trump Media & Technology Group",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9153320/trump-media-reportedly-pays-25-million-to-cover-bitcoin-loan-margin-call"
+  },
+  {
+   "time": "12-05 21:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Hosts Regional AI Summit in Istanbul",
+   "source": "fiscal.ai",
+   "url": "https://af.net/realtime/neural-labs-africa-wins-15000-grand-prize-at-meta-regional-ai-summit/"
+  },
+  {
+   "time": "12-05 21:01",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "downgrade",
+   "headline": "Morgan Stanley Downgrades Bank of America to Equal Weight",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006697171/morgan-stanley-downgrades-bank-of-america-to-equalweight-from-overweight"
+  },
+  {
+   "time": "12-05 09:01",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Declares 'Code Red' to Accelerate Post-Quantum Security Protections",
+   "source": "fiscal.ai",
+   "url": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning"
+  },
+  {
+   "time": "12-05 09:01",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "GE Vernova CEO Outlines Timeline for SMR Cost Reduction",
+   "source": "fiscal.ai",
+   "url": "https://www.utilitydive.com/what-we-are-reading/"
+  },
+  {
+   "time": "12-05 09:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Restricts Accounts of Malaysian Education Minister",
+   "source": "fiscal.ai",
+   "url": "https://themalaysianreserve.com/2026/12/05/fadhlinas-instagram-threads-accounts-blocked/"
+  },
+  {
+   "time": "12-05 09:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "rating",
+   "headline": "Wells Fargo Maintains Buy Rating on Chevron",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006777498/wells-fargo-maintains-chevron-cvxus-with-buy-rating-maintains-target"
+  },
+  {
+   "time": "12-05 09:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft and Other Tech Leaders Endorse Quantum-Resistant Cryptographic Standards",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/tech-giants-sound-urgent-encryption-alarm"
+  },
+  {
+   "time": "12-05 09:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon and Tech Industry Leaders Endorse Quantum-Resistant Cryptography Standards",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/tech-giants-sound-urgent-encryption-alarm"
+  },
+  {
+   "time": "12-05 09:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "NHTSA Closes Defect Petition Into Estimated 2.2 Million Tesla Vehicles",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nhtsa-closes-a-defect-petition-into-an-estimated-2-2-million-tesla-vehicles-over-alleged-sudden-unin-ce7851d2d189fe25"
+  },
+  {
+   "time": "12-05 09:01",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "downgrade",
+   "headline": "Morgan Stanley Downgrades Bank of America to Hold",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006697171/morgan-stanley-downgrades-bank-of-america-to-equalweight-from-overweight"
+  },
+  {
+   "time": "12-04 22:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Announces 400,000 Apps Optimized for iPhone Duo",
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/apple-says-over-400000-apps-are-optimized-iphone-duo"
+  },
+  {
+   "time": "12-04 20:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Executive Vice President Sells Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/WMT-CA?chain_id=Name1K9-3FXPhg.1lfo5sg&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A64,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fmichael-mccarthy-ceo-151064678%22%7D"
+  },
+  {
+   "time": "12-04 20:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "target up",
+   "headline": "Jefferies Maintains Buy Rating and Raises Chevron Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006748709/jefferies-maintains-chevron-cvxus-with-buy-rating-raises-target-price"
+  },
+  {
+   "time": "12-04 20:01",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Reports AI Agent Influence on Cyber Week Sales",
+   "source": "fiscal.ai",
+   "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-4-2026/"
+  },
+  {
+   "time": "12-04 19:02",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Analyst Coverage Updates for Broadcom Inc.",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/fubon-securities-adjusts-price-target-on-broadcom-to-450-from-600-ce7851d2db81f222"
+  },
+  {
+   "time": "12-04 19:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase in Talks to Sell Barclays' Paris Headquarters",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006736864/market-chatter-jpmorgan-in-talks-to-sell-barclays-paris-office"
+  },
+  {
+   "time": "12-04 19:01",
+   "symbols": [
+    "MRVL"
+   ],
+   "rating": "upgrade",
+   "headline": "Marvell Technology Receives Analyst Upgrade",
+   "source": "fiscal.ai",
+   "url": "https://stocktwits.com/symbol/MRVL/news"
+  },
+  {
+   "time": "12-04 18:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "upgrade",
+   "headline": "Monness Crespi & Hardt Upgrades Coinbase to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/monness-crespi-hardt-upgrades-coinbase-to-neutral-from-sell-90-price-target-ce7851d2dc8ff222"
+  },
+  {
+   "time": "12-04 16:32",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Needham and Goldman Sachs Adjust Price Targets for Robinhood Markets",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/needham-adjusts-price-target-on-robinhood-markets-to-105-from-116-ce7851d2da8af626"
+  },
+  {
+   "time": "12-04 16:32",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly Launches Oral GLP-1 Weight-Loss Drug Orforglipron in China",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/LLY-US?chain_id=Name1K9-3FXPhg.1lh5hr0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F02423-HK%22%7D"
+  },
+  {
+   "time": "12-04 16:31",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Announces Investor Relations Webinar on Customer Success & Monetization",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/news/home/20261204341214/en/Salesforce-Announces-Investor-Relations-Webinar"
+  },
+  {
+   "time": "12-04 16:31",
+   "symbols": [
+    "HD"
+   ],
+   "rating": "",
+   "headline": "The Home Depot Enhances Material List Builder AI Tool",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/retail/2026/home-depot-expands-ai-planning-tool-to-lock-in-pro-loyalty/"
+  },
+  {
+   "time": "12-04 16:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Thredd Partners with Visa to Expand Agentic Commerce Capabilities",
+   "source": "fiscal.ai",
+   "url": "https://af.net/realtime/thredd-brings-visa-agentic-commerce-tools-to-apac-issuers/"
+  }
+ ]
+}
