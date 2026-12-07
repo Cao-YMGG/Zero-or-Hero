@@ -1,28 +1,58 @@
 {
-  "date": "2026-12-04",
-  "done": true,
+  "date": "2026-12-07",
+  "done": false,
   "variants": {
-    "catalyst_open_hero@2026-11-30": {
-      "entered": true,
-      "carried": true,
-      "of": "catalyst_open_hero",
-      "closed": true
-    },
-    "catalyst_open_hero@2026-12-02": {
-      "entered": true,
-      "carried": true,
-      "of": "catalyst_open_hero",
-      "closed": true
-    },
     "claude_bias": {},
     "meta_follow2": {},
     "nvda_gapdown_put": {
       "attempts": 1,
       "entered": true,
-      "closed": true
+      "shadow": {
+        "contract": "NVDA261207P00128000",
+        "direction": "put",
+        "entry_time": "2026-12-07T10:01:16-05:00",
+        "entry_price": 0.85,
+        "peak": 0.85,
+        "qty": 1,
+        "last": 0.71,
+        "last_time": "2026-12-07T10:02:18-05:00"
+      },
+      "real": {
+        "contract": "NVDA261207P00128000",
+        "qty": 1,
+        "underlying": "NVDA",
+        "entry_price": 0.83,
+        "entry_time": "2026-12-07T10:01:17-05:00"
+      }
     },
-    "catalyst_open": {},
-    "catalyst_open_hero": {},
+    "catalyst_open": {
+      "attempts": 1,
+      "entered": true,
+      "shadow": {
+        "contract": "CRM261211C00202500",
+        "direction": "call",
+        "entry_time": "2026-12-07T09:33:03-05:00",
+        "entry_price": 0.53,
+        "peak": 0.53,
+        "qty": 1,
+        "last": 0.4,
+        "last_time": "2026-12-07T10:02:18-05:00"
+      }
+    },
+    "catalyst_open_hero": {
+      "attempts": 1,
+      "entered": true,
+      "shadow": {
+        "contract": "CRM261211C00202500",
+        "direction": "call",
+        "entry_time": "2026-12-07T09:33:03-05:00",
+        "entry_price": 0.57,
+        "peak": 0.57,
+        "qty": 6,
+        "last": 0.4,
+        "last_time": "2026-12-07T10:02:18-05:00"
+      }
+    },
     "catalyst_intraday": {},
     "catalyst_intraday_hero": {},
     "spy_open_drive": {},
@@ -30,13 +60,13 @@
     "stock_open_drive": {}
   },
   "generation": 1,
-  "equity_start": 385.0400000000009,
+  "equity_start": 384.91999999999825,
   "phase": "zero-or-hero",
   "risk_per_trade": 0.2,
   "champion": "nvda_gapdown_put",
   "ledgers": {
     "nvda_gapdown_put": {
-      "equity": 600.0,
+      "equity": 575.0,
       "generation": 1,
       "paused": false,
       "gated": false
@@ -51,7 +81,7 @@
       "equity": 211.0,
       "generation": 1,
       "paused": false,
-      "gated": true
+      "gated": false
     },
     "spy_open_drive_put": {
       "equity": 500.0,

@@ -1,9 +1,10 @@
-# Headlines since 2026-12-04 16:00 ET (as of 2026-12-07 07:58 ET)
+# Headlines since 2026-12-04 16:00 ET (as of 2026-12-07 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-07 09:31 | GE | rating | Analyst Maintains Buy Rating for GE Aerospace |
 | 12-07 07:32 | CRM | upgrade | Phillip Securities Upgrades Salesforce to Buy |
 | 12-07 07:32 | SNOW | upgrade | Phillip Securities Upgrades Snowflake to Buy From Neutral |
 | 12-07 06:32 | GEV | downgrade | JPMorgan Downgrades GE Vernova to Neutral From Overweight |
@@ -19,6 +20,15 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-04 20:01 | CVX | target up | Jefferies Maintains Buy Rating and Raises Chevron Price Target |
 | 12-04 19:01 | MRVL | upgrade | Marvell Technology Receives Analyst Upgrade |
 | 12-04 18:02 | COIN | upgrade | Monness Crespi & Hardt Upgrades Coinbase to Neutral |
+| 12-07 09:31 | GE |  | GE Aerospace Global CISO Inducted into 2027 CSO Hall of Fame |
+| 12-07 09:31 | JPM |  | JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses |
+| 12-07 09:31 | ORCL |  | Oracle Announces Date for Second Quarter Fiscal Year 2027 Earnings Release |
+| 12-07 09:31 | WDC |  | Morgan Stanley Adjusts Price Target on Western Digital to $620 From $668 |
+| 12-07 09:01 | STX |  | Morgan Stanley Adjusts Seagate Technology Price Target |
+| 12-07 08:01 | CRM |  | Salesforce Insider David Kirk Purchases Shares |
+| 12-07 08:01 | ORCL |  | Oracle Fusion Cloud ERP Named a Champion in 2026 Emotional Footprint Report |
+| 12-07 08:01 | AMZN |  | Space42 and Amazon Leo Announce Partnership for Broadband Services in the UAE |
+| 12-07 08:01 | AMZN |  | Amazon Participates in Blue Origin's $10 Billion Series A Funding Round |
 | 12-07 07:32 | COIN |  | The Smarter Web Company Repays Coinbase Credit Facility |
 | 12-07 07:31 | INTC |  | Reply S.p.A. and Intel Announce Strategic Collaboration for AWS Cloud Solutions |
 | 12-07 07:31 | GS |  | Goldman Sachs Head of Execution Services Outlines 2027 Investment Themes |

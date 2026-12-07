@@ -1,7 +1,107 @@
 {
- "as_of": "2026-12-07T07:58-05:00",
+ "as_of": "2026-12-07T10:02-05:00",
  "since": "2026-12-04T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-07 09:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "GE Aerospace Global CISO Inducted into 2027 CSO Hall of Fame",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.com/newsroom/en/publishing-and-media/2027-cso-award-winners-and-hall-of-fame-inductees-to-be-recognized-at-the-cso-cybers-1548867"
+  },
+  {
+   "time": "12-07 09:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "rating",
+   "headline": "Analyst Maintains Buy Rating for GE Aerospace",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006850696/wells-fargo-maintains-ge-aerospace-geus-with-buy-rating-maintains"
+  },
+  {
+   "time": "12-07 09:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
+  },
+  {
+   "time": "12-07 09:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Announces Date for Second Quarter Fiscal Year 2027 Earnings Release",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261207sf12731/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement"
+  },
+  {
+   "time": "12-07 09:31",
+   "symbols": [
+    "WDC"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Adjusts Price Target on Western Digital to $620 From $668",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-western-digital-to-620-from-668-ce7851d3da80f524"
+  },
+  {
+   "time": "12-07 09:01",
+   "symbols": [
+    "STX"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Adjusts Seagate Technology Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/flash/1006846014/seagate-technology-morgan-stanley-cuts-target-price-to-1073-00"
+  },
+  {
+   "time": "12-07 08:01",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Insider David Kirk Purchases Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006850949/bullish-salesforce-insiders-loaded-up-on-us-2-50m-of"
+  },
+  {
+   "time": "12-07 08:01",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Fusion Cloud ERP Named a Champion in 2026 Emotional Footprint Report",
+   "source": "fiscal.ai",
+   "url": "https://ai-techpark.com/infotechs-2026-report-highlights-four-champion-erp-solutions/"
+  },
+  {
+   "time": "12-07 08:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Space42 and Amazon Leo Announce Partnership for Broadband Services in the UAE",
+   "source": "fiscal.ai",
+   "url": "https://www.newswirenz.co.nz/media-releases.html?id=1063484&headline=space42-and-amazon-leo-establish-low-earth-orbit-broadband-services-in-the-uae"
+  },
+  {
+   "time": "12-07 08:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Participates in Blue Origin's $10 Billion Series A Funding Round",
+   "source": "fiscal.ai",
+   "url": "https://michaelwest.com.au/blue-origins-first-fundraising-tops-us10-billion/"
+  },
   {
    "time": "12-07 07:32",
    "symbols": [
