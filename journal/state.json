@@ -18,8 +18,8 @@
         "entry_price": 0.85,
         "peak": 0.85,
         "qty": 1,
-        "last": 0.21,
-        "last_time": "2026-12-07T13:15:59-05:00"
+        "last": 0.17,
+        "last_time": "2026-12-07T13:46:26-05:00"
       },
       "real": {
         "contract": "NVDA261207P00128000",
@@ -39,8 +39,8 @@
         "entry_price": 0.53,
         "peak": 0.53,
         "qty": 1,
-        "last": 0.13,
-        "last_time": "2026-12-07T13:15:59-05:00"
+        "last": 0.12,
+        "last_time": "2026-12-07T13:46:26-05:00"
       }
     },
     "catalyst_open_hero": {
@@ -53,8 +53,8 @@
         "entry_price": 0.57,
         "peak": 0.57,
         "qty": 6,
-        "last": 0.13,
-        "last_time": "2026-12-07T13:15:59-05:00"
+        "last": 0.12,
+        "last_time": "2026-12-07T13:46:26-05:00"
       }
     },
     "catalyst_intraday": {},
