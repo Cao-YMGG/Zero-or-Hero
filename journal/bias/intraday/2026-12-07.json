@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-07",
+ "picks": [],
+ "check_1016": {
+  "time": "10:17",
+  "pick": null,
+  "note": "No pick, no idea. Scan by Alpaca IEX snapshots of 129 large caps and 11 ETFs at 10:16 (140 of 141 with a bar today). The index is below its gap and near its low: SPY gap -0.47% / -0.21% from the open (0.14% over its low), QQQ -1.19% / -0.08%, IWM -0.36% / -0.40%; chips gapped and are flat since (SMH -3.97% / +0.04%, NVDA -6.53% / +0.44%, MU -6.26% / -1.94%); defensives gave back their gap (XLP +0.94% / -0.53%, XLV -0.57%), XLF -0.26%, XLE -0.40%, IGV -0.49%, TLT +0.16%. Biggest movers from the open: CRWD -5.24% and ZS -4.44% (both at the day's low, 0.14% and 0.00%), PANW -2.63%, RBLX -3.16% after a +10.6% gap (at its low): the only in-session headlines on them are Wedbush target raises (CRWD 08:02, PANW/ZS 09:32 ET) and an SEO-poisoning research note on RBLX (09:31), none a cause for the fall; the CRWD-Zscaler deal item is from 12-06 and in the gap. A put there would sit at the day's extreme (T3) with no cause of its own. Up side: COIN +5.68% (at its high), APP +5.00%, CSCO +4.33%, COHR +4.31%, DASH +4.23%, SHOP +3.21%, ANET +3.00%, CIEN +2.52%: no headline since 09:30 ET on any; DASH's Wing drone partnership is pre-market (06:31 ET) and DASH is past 3% from its open (priced, T3); the optical and chip names are rebounding off gaps with no news (gapdown rebounds, relative strength: not a pick). The morning's LLY idea is 1.15% below its open (tape against, T5) and above $1,000; CRM (sniper) -0.23% from its open. Nothing is a cause still unfolding with the tape behind it, so the list is empty (T6).",
+  "note_zh": "今天不选股，也不列观察想法。跌得最多的是网络安全股 CrowdStrike、Zscaler（开盘后再跌 4% 到 5%），都贴着当天最低点，开盘后只有分析师上调目标价的消息，找不到下跌的原因。涨得多的 Coinbase、AppLovin、思科和光模块股开盘后都没有新消息，只是低开后反弹或相对强势，按规定不做。",
+  "by": "fresh-session"
+ },
+ "opportunities": []
+}
