@@ -16,8 +16,8 @@
   "nvda_gapdown_put": {
     "generation": 1,
     "history": [],
-    "real_trades": 3,
-    "realized": 75.0,
+    "real_trades": 4,
+    "realized": -5.0,
     "started": "2026-10-19"
   },
   "rebound_scanner": {
