@@ -1,4 +1,4 @@
-# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 14:46 ET)
+# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 15:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -18,6 +18,8 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-07 16:32 | AAPL | rating | Morgan Stanley Adjusts Apple Price Target to $373 |
 | 12-07 16:32 | AMAT | upgrade | New Street Research Upgrades Applied Materials to Buy and Raises Price Target |
 | 12-07 16:31 | SNDK | target down | Bernstein Analyst Cuts Target Prices Across Storage Sector |
+| 12-08 15:02 | V |  | Visa and Airwallex Partner to Modernize Payments for Logistics Networks |
+| 12-08 15:01 | AAPL |  | Apple Launches Managed Financing for iPhone in South Africa |
 | 12-08 14:03 | GS |  | Goldman Sachs Adjusts Price Target on Eli Lilly |
 | 12-08 14:02 | COIN |  | Oppenheimer Adjusts Price Target on Coinbase Global |
 | 12-08 14:02 | SMCI |  | Justice Department Charges Executive in Illegal China Trade Conspiracy |

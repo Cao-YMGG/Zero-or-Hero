@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-08T14:46-05:00",
+ "as_of": "2026-12-08T15:16-05:00",
  "since": "2026-12-07T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-08 15:02",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa and Airwallex Partner to Modernize Payments for Logistics Networks",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/shipping/2026/visa-and-airwallex-launch-commercial-payment-solutions-for-logistics-businesses/"
+  },
+  {
+   "time": "12-08 15:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Launches Managed Financing for iPhone in South Africa",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/j655606/"
+  },
   {
    "time": "12-08 14:03",
    "symbols": [
