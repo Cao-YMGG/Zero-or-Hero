@@ -1,9 +1,10 @@
-# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 07:57 ET)
+# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-08 10:01 | PDD | upgrade | PDD Holdings Upgrades Merchant Payment Services |
 | 12-08 07:31 | TSLA | downgrade | BNP Paribas Downgrades Tesla to Underperform |
 | 12-08 06:32 | HOOD | upgrade | Rothschild & Co Redburn Upgrades Robinhood Markets to Neutral |
 | 12-08 06:32 | MS | upgrade | Morgan Stanley Upgrades Elanco Animal Health to Overweight |
@@ -14,6 +15,16 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-07 16:32 | AAPL | rating | Morgan Stanley Adjusts Apple Price Target to $373 |
 | 12-07 16:32 | AMAT | upgrade | New Street Research Upgrades Applied Materials to Buy and Raises Price Target |
 | 12-07 16:31 | SNDK | target down | Bernstein Analyst Cuts Target Prices Across Storage Sector |
+| 12-08 09:32 | CIEN |  | B. Riley Cuts Price Target on Ciena to $289 From $347, Keeps Neutral Rating |
+| 12-08 09:32 | COIN |  | Coinbase Participates in Collaborative Anti-Fraud Sprint with UK Law Enforcement and Financial Institutions |
+| 12-08 09:32 | CVX |  | Chevron CEO Signals Potential Slowdown in Data Center Development |
+| 12-08 09:31 | NFLX |  | Netflix and Expedia Launch 'Going Places with Emily' Campaign |
+| 12-08 09:31 | CRM |  | SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce |
+| 12-08 09:31 | TSLA |  | Tesla Receives Partial Regulatory Approval for Advanced Driver-Assistance Features in China |
+| 12-08 09:31 | MU |  | Micron Participates in Funding Round for Ceres |
+| 12-08 09:31 | WMT |  | Fiserv Launches Real-Time Pay by Bank for Walmart Customers |
+| 12-08 08:02 | MSFT |  | Microsoft Reportedly Ending NDAs with Local Officials for Data Center Projects |
+| 12-08 08:02 | JPM |  | Wells Fargo Adjusts Price Target on JPMorgan Chase to $385 From $390 |
 | 12-08 07:33 | XOM |  | TotalEnergies Signs Long-Term LNG Supply Agreement for Papua LNG Project |
 | 12-08 07:32 | AAPL |  | Apple Expands Operations in Germany with New Berlin Developer Center and Munich Investment |
 | 12-08 07:31 | MU |  | Analysts Adjust Price Targets for Micron Technology |

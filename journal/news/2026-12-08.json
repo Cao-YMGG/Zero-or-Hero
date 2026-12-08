@@ -1,7 +1,117 @@
 {
- "as_of": "2026-12-08T07:57-05:00",
+ "as_of": "2026-12-08T10:02-05:00",
  "since": "2026-12-07T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-08 10:01",
+   "symbols": [
+    "PDD"
+   ],
+   "rating": "upgrade",
+   "headline": "PDD Holdings Upgrades Merchant Payment Services",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/post/1006990534"
+  },
+  {
+   "time": "12-08 09:32",
+   "symbols": [
+    "CIEN"
+   ],
+   "rating": "",
+   "headline": "B. Riley Cuts Price Target on Ciena to $289 From $347, Keeps Neutral Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/b-riley-cuts-price-target-on-ciena-to-289-from-347-keeps-neutral-rating-ce7850dad880f123"
+  },
+  {
+   "time": "12-08 09:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Participates in Collaborative Anti-Fraud Sprint with UK Law Enforcement and Financial Institutions",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417104/0/en/uk-banks-cryptoasset-firms-and-city-of-london-police-pilot-collaborative-model-to-combat-money-mule-activity.html"
+  },
+  {
+   "time": "12-08 09:32",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron CEO Signals Potential Slowdown in Data Center Development",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/chevron-ceo-mike-wirth-says-data-center-development-likely-to-slow-ce7850dadb8ef624"
+  },
+  {
+   "time": "12-08 09:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix and Expedia Launch 'Going Places with Emily' Campaign",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/expedia-taps-lily-collins-for-going-places-with-emily-to-celebrate-the-final-season-of-emily-in-paris-302959775.html"
+  },
+  {
+   "time": "12-08 09:31",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences-302959607.html"
+  },
+  {
+   "time": "12-08 09:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Receives Partial Regulatory Approval for Advanced Driver-Assistance Features in China",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9184350/half-a-green-light-for-tesla-in-china-is-still-an-important-milestone"
+  },
+  {
+   "time": "12-08 09:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Participates in Funding Round for Ceres",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html"
+  },
+  {
+   "time": "12-08 09:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Fiserv Launches Real-Time Pay by Bank for Walmart Customers",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/9891467/fiserv-launches-real-time-pay-by-bank-for-walmart-customers"
+  },
+  {
+   "time": "12-08 08:02",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Reportedly Ending NDAs with Local Officials for Data Center Projects",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/MSFT-US?chain_id=Name1K9-3FXPhg.1kubcmg&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2F5248-BMS%22%7D"
+  },
+  {
+   "time": "12-08 08:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "Wells Fargo Adjusts Price Target on JPMorgan Chase to $385 From $390",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-jpmorgan-chase-to-385-from-390-ce7850dad981fe20"
+  },
   {
    "time": "12-08 07:33",
    "symbols": [
