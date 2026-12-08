@@ -13,8 +13,8 @@
         "entry_price": 0.53,
         "peak": 0.53,
         "qty": 1,
-        "last": 0.06,
-        "last_time": "2026-12-08T11:33:11-05:00"
+        "last": 0.09,
+        "last_time": "2026-12-08T12:03:19-05:00"
       }
     },
     "catalyst_open_hero@2026-12-07": {
@@ -28,8 +28,8 @@
         "entry_price": 0.57,
         "peak": 0.57,
         "qty": 6,
-        "last": 0.06,
-        "last_time": "2026-12-08T11:33:11-05:00"
+        "last": 0.09,
+        "last_time": "2026-12-08T12:03:19-05:00"
       }
     },
     "claude_bias": {},
@@ -48,8 +48,8 @@
         "entry_price": 1.27,
         "peak": 1.27,
         "qty": 3,
-        "last": 0.73,
-        "last_time": "2026-12-08T11:33:11-05:00"
+        "last": 0.7,
+        "last_time": "2026-12-08T12:03:19-05:00"
       }
     },
     "catalyst_intraday": {},
