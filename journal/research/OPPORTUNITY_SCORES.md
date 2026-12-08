@@ -119,7 +119,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 | sell_the_news | 6 | 50% | 17% | -1.64% | -2.87% | -1.67% | 50% |
 | earnings_reaction | 6 | 83% | 33% | +1.72% | +0.92% | +1.18% | 67% |
 | relative_strength | 6 | 83% | 50% | +0.80% | +0.62% | +0.40% | 50% |
-| sniper | 6 | 67% | 33% | +0.37% | +0.02% | -0.11% | 67% |
+| sniper | 6 | 67% | 33% | +0.38% | +0.02% | -0.10% | 67% |
 | ma_acquirer | 3 | 67% | 33% | +2.47% | +0.29% | +2.17% | 67% |
 | news_heating | 3 | 0% | 0% | -0.64% | -0.92% | +0.08% | 67% |
 | other types (fewer than 3 ideas each) | 9 | 22% | 22% | -0.81% | -1.23% | -0.42% | 44% |
@@ -131,7 +131,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 | sector_intraday | 9 | 56% | 33% | +1.32% | +0.48% | +0.60% | 56% |
 | analyst | 8 | 25% | 12% | -0.25% | -0.64% | +0.06% | 50% |
 | company_news | 8 | 62% | 38% | -0.96% | -1.35% | -0.35% | 50% |
-| sniper | 6 | 67% | 33% | +0.37% | +0.02% | -0.11% | 67% |
+| sniper | 6 | 67% | 33% | +0.38% | +0.02% | -0.10% | 67% |
 | other types (fewer than 3 ideas each) | 10 | 60% | 40% | +0.31% | -0.32% | +0.96% | 60% |
 
 ## Why the wrong ones were wrong
