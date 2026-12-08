@@ -1,9 +1,10 @@
-# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 15:16 ET)
+# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 18:45 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-08 17:31 | GS | upgrade | Goldman Sachs Partners with Templum to Upgrade Private Wealth Secondaries Platform |
 | 12-08 14:03 | GS | upgrade | Goldman Sachs Upgrades Burberry to Buy Rating |
 | 12-08 14:03 | GS | target down | Goldman Sachs Lowers Price Target for Glencore |
 | 12-08 11:02 | GEV | rating | BMO Capital Adjusts GE Vernova Price Target to $1,075 From $1,200 |
@@ -18,6 +19,22 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-07 16:32 | AAPL | rating | Morgan Stanley Adjusts Apple Price Target to $373 |
 | 12-07 16:32 | AMAT | upgrade | New Street Research Upgrades Applied Materials to Buy and Raises Price Target |
 | 12-07 16:31 | SNDK | target down | Bernstein Analyst Cuts Target Prices Across Storage Sector |
+| 12-08 18:01 | RKLB |  | NASA Awards Rocket Lab $36.8 Million Contract for Geospace Dynamics Constellation Mission |
+| 12-08 17:32 | JPM |  | JPMorgan Chase Declares Quarterly Dividend |
+| 12-08 17:31 | SNDK |  | SanDisk Executives Sell Shares in SEC-Reported Transactions |
+| 12-08 17:31 | META |  | Meta Introduces Muse Ember 1.1 AI Model |
+| 12-08 17:31 | BAC |  | Bank of America to Expand Scam and Fraud Education Program in 2027 |
+| 12-08 17:31 | NVDA |  | NVIDIA Cooperating with Law Enforcement and US Government |
+| 12-08 17:31 | AMD |  | AMD Announces Executive Appointments and Organizational Changes |
+| 12-08 17:31 | V |  | Visa Releases Research on 'AI Builders' Entrepreneurial Trend |
+| 12-08 17:31 | XOM |  | Fortinet to Host Investor Webcast on OT Security with ExxonMobil |
+| 12-08 16:32 | GS |  | Goldman Sachs CFO Projects Constructive 2027 Outlook at Financial Services Conference |
+| 12-08 16:32 | GE |  | Geneva Trader Pleads Guilty to Insider Trading Ahead of 2014 GE-Alstom Deal |
+| 12-08 16:31 | TSLA |  | Tesla Reputation Shows Recovery in Western Europe |
+| 12-08 16:31 | WMT |  | Walmart Reports Increased Conversion Rates from AI Shopping Agents |
+| 12-08 16:31 | ORCL |  | Oracle Co-CEO Discusses AI Strategy and Political Climate |
+| 12-08 16:31 | BAC |  | Banks Under Regulatory Scrutiny Over AI Agent Liability |
+| 12-08 16:31 | PLTR |  | Palantir Secures $300 Million AI Software Contract with Poland |
 | 12-08 15:02 | V |  | Visa and Airwallex Partner to Modernize Payments for Logistics Networks |
 | 12-08 15:01 | AAPL |  | Apple Launches Managed Financing for iPhone in South Africa |
 | 12-08 14:03 | GS |  | Goldman Sachs Adjusts Price Target on Eli Lilly |

@@ -1,7 +1,177 @@
 {
- "as_of": "2026-12-08T15:16-05:00",
+ "as_of": "2026-12-08T18:45-05:00",
  "since": "2026-12-07T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-08 18:01",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "NASA Awards Rocket Lab $36.8 Million Contract for Geospace Dynamics Constellation Mission",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/9892351/nasa-selects-rocket-lab-to-build-launch-and-operate-gdc-spacecraft-first-step-toward-pioneering-heliophysics-constellation"
+  },
+  {
+   "time": "12-08 17:32",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Declares Quarterly Dividend",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-chase-keeps-quarterly-dividend-at-1-65-a-share-payable-jan-31-to-holders-of-record-jan-ce7850dadc8cf127"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "SanDisk Executives Sell Shares in SEC-Reported Transactions",
+   "source": "fiscal.ai",
+   "url": "https://pluang.com/en/news-feed/saham-sandisk-turun-usai-penjualan-saham-eksekutif"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Introduces Muse Ember 1.1 AI Model",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America to Expand Scam and Fraud Education Program in 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/bank-of-america-hosts-2-700-scaminars-in-2026--will-expand-nationwide-scam-and-fraud-education-program-in-2027--302960832.html"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Cooperating with Law Enforcement and US Government",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007020795/nvidia-says-it-s-cooperating-with-law-enforcement-us-government"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "upgrade",
+   "headline": "Goldman Sachs Partners with Templum to Upgrade Private Wealth Secondaries Platform",
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/gs-expand-secondaries-platform-can-it-drive-wealth-management-growth"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "AMD Announces Executive Appointments and Organizational Changes",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417771/0/en/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth.html"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Releases Research on 'AI Builders' Entrepreneurial Trend",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/press-releases/9185315/the-ai-builder-boom-how-1-2-million-entrepreneurs-are-turning-ideas-into-businesses"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "Fortinet to Host Investor Webcast on OT Security with ExxonMobil",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417769/0/en/fortinet-to-host-ot-security-deep-dive-webcast-for-investors.html"
+  },
+  {
+   "time": "12-08 16:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs CFO Projects Constructive 2027 Outlook at Financial Services Conference",
+   "source": "fiscal.ai",
+   "url": "https://tradersunion.com/news/institutions/show/4618502-goldman-sachs-deal-pipeline-2027-outlook/"
+  },
+  {
+   "time": "12-08 16:32",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "Geneva Trader Pleads Guilty to Insider Trading Ahead of 2014 GE-Alstom Deal",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/geneva-trader-pleads-guilty-to-insider-trading-ahead-of-ge-alstom-deal-ce7850dadd89f121"
+  },
+  {
+   "time": "12-08 16:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Reputation Shows Recovery in Western Europe",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.co.uk/news-releases/reputation-and-trust-analytics-study-exceptionally-strong-reputation-for-nationwide--teslas-reputation-on-the-rise-across-western-europe-302960684.html"
+  },
+  {
+   "time": "12-08 16:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Reports Increased Conversion Rates from AI Shopping Agents",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/"
+  },
+  {
+   "time": "12-08 16:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Co-CEO Discusses AI Strategy and Political Climate",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/dow-jones/202612086865/oracle-co-ceo-isnt-concerned-about-political-shifts-around-ai"
+  },
+  {
+   "time": "12-08 16:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Banks Under Regulatory Scrutiny Over AI Agent Liability",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/legal/2026/california-scrutinizes-bank-terms-that-put-ai-agent-losses-on-customers/"
+  },
+  {
+   "time": "12-08 16:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Secures $300 Million AI Software Contract with Poland",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9190751/this-is-why-palantir-stock-could-easily-retest-200-before-the-year-ends"
+  },
   {
    "time": "12-08 15:02",
    "symbols": [
