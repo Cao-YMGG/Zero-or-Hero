@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-08",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.53,
+ "summary": "No SPY bet: a +0.34% gap at 08:30 on a chip rebound (SMH +1.4%; AMD, MU and the equipment names +1.4% to +1.8%, AMAT and KLAC upgraded by New Street after Monday's close; NVDA +1.3% before its 10-Q deadline Wednesday) with META up again (+2.5% after +4.0% on its Muse agent's EU launch) and TSLA, UBER and staples a little lower, on the eve of the Fed's decision. The gap sits on the line between last night's flat bucket (0.52) and the +0.3% to +1% bucket (0.53); the night's move is a rebound in names that fell four sessions, with no data and the Fed tomorrow: no revision, 0.53.",
+ "reasons": [
+  "Pre-market (Webull, 08:30 ET, against Monday's close): SPY 723.59 (+0.34%; +0.42% at 07:58), QQQ +0.53%, SMH +1.44%, IWM +0.17%, IGV +0.14%; XLF +0.28%, XLE +0.37%, XLV -0.01%, XLP -0.32%; TLT +0.07%, USO +1.41%, UUP +0.30%, VIXY -1.7%. Futures (Webull, 10 minutes delayed): ES +0.34%, NQ +0.59%, 10-year note -0.04%, WTI +1.2% (about 08:20). Stocks: META 666.84 (+2.5%), AMD +1.8%, LRCX +1.8%, KLAC +1.8%, MU +1.6%, AMAT +1.4%, NVDA 132.61 (+1.3%), GOOGL +1.0%, TSM +1.0%, AMZN +0.7%, ORCL +0.7%, JPM +0.5%, AVGO +0.4%, MSFT +0.4%; LLY 0.0%, AAPL -0.2%, WMT -0.2%, COST -0.3%, TSLA -1.4% (BNP Paribas downgrade), UBER -1.7% (MoffetNathanson downgrade).",
+  "Why: a rebound in the AI chain after four down sessions (NVDA -16% over them): SK Hynix +4% in New York pre-market, equipment upgraded by New Street Research after Monday's close (AMAT to Buy with a higher target 16:32 ET, KLAC to Buy 20:02 ET; Benzinga via Alpaca; not found in a web search with today's date, so one wire). NVDA's 10-Q is due by Wednesday within its extension; an investor filed a complaint against its board over Huang's reinstatement (Benzinga 06:32), and a report says NVDA blocked commercial agreements with SMCI (07:31). META: Muse launched in the EU Monday with Morgan Stanley's Overweight reiterated (several outlets); this morning a report that Meta weighs an India launch (Benzinga 06:32, unconfirmed). TSLA: BNP Paribas downgrade to Underperform (07:31). Micron exits its 'Crucial' consumer business (07:31).",
+  "Overnight: S&P futures about +0.55%, Nasdaq 100 +0.9% early (several outlets); ES +0.43%, NQ +0.74% at about 07:48 on Webull. Asia and Europe not read this morning beyond the futures reports (no confirmed index closes found). 23-hour trading continues (night session for news, not direction, R1).",
+  "Rates and data: no major US data today. FOMC day one; the decision Wednesday 14:00 (Webull calendar: target 4.125% midpoint, a 25 bp hike to 4.00-4.25%), Warsh's press conference 14:30, new projections. CPI Thursday 08:30, 30-year auction Thursday 13:00. The 10-year note future -0.10% (yields 1-2 bp higher); WTI +1.0% to about $82.4; dollar about flat (UUP +0.1%). VIX not read; VIXY -2.6% pre-market.",
+  "Day forecast (journal/forecasts/2026-12-08.json, written last night with gap buckets): a gap of +0.3% to +1% reads close above open 0.53 and under 1% open to close 0.64; flat 0.52 and 0.68 (at +0.34% the open decides which bucket is scored). The night is a rebound in the names that fell, no data, the Fed tomorrow: not one-sided beyond the gap itself (R1). No revision is added. Light at the 12-07 close: breadth (R6: described, not a reason).",
+  "Sniper: AMAT call, class upgrade, confidence 0.25, on New Street Research's upgrade to Buy with a higher target (Benzinga via Alpaca, 12-07 16:32 ET; Benzinga's 06:41 ET piece on AMAT this morning). New Street is a specialist, not a major broker: T7's weak line (about 1.5%) applies, and AMAT is +1.4% at 08:30, inside it. But the whole equipment group is up as much without an upgrade (LRCX +1.8%, KLAC +1.8% on its own New Street upgrade, SMH +1.4%), so most of the gap is the sector's rebound; and on 12-07 CRM was +1.4% at 08:31 on a small broker's upgrade, opened +2.3% and fell 2.2% (the gap at the open, not at 08:30, is what T7 means). AMAT $316 against a median target of $570 (Webull); reported 11-12 (outside R3); chips neutral. R4: no edge after 09:32; named for catalyst_open's shadow record only (S2). Nearest expiry Friday 12-11. KLAC not named (past 1.5%). TSLA (BNP Paribas downgrade) and UBER (MoffetNathanson downgrade): a put sniper needs a put day (S4). NFLX (Stifel initiation at Hold) and HOOD (Redburn upgrade to Neutral; not a mega cap): no. AVGO reports Wednesday after the close: today is inside its window (R3).",
+  "Ideas (T6): none. META's second gap up after +4.0% on Monday (Muse in the EU; India only a report) is a continuation already in the price (the post-mortems' top cause is `chased`); the chip rebound is a gap-down rebound with no news of its own beyond two upgrades (the type is 40% right, -0.73%). No morning put idea off a put day.",
+  "Report window (R3): AVGO reports 12-09 after the close (Webull): no AVGO sniper 12-08 to 12-10; ORCL 12-14 (expected), MU 12-17; Synopsys and Lululemon after today's close and AutoZone before it (not our names, per the other side's file).",
+  "Theme states at the 12-07 close: software turning (REL_WEAK, BREADTH, RATIO_LOW); chips neutral (turn BREADTH, heat PERIPH_UP), optical neutral (turn BREADTH, heat PERIPH_UP); banks neutral (turn RATIO_LOW); consumer and industrials neutral (heat BREADTH_UP); internet, health, energy, power neutral. Industrials left heating. Monday: memory, disk and optical gave back the week (-3% to -11%), internet led. Described, not forecast (R6).",
+  "Variants today (Tuesday; not an expiry week, monthly expiry 12-18; not an event day: FOMC is Wednesday): spy_open_drive (SPY 0.5% above its open at 10:00, ledger $238: half $119, often under the price of a 0.35-delta contract) and spy_open_drive_put (0.5% below, $500); nvda_gapdown_put only on a gap down of 1% or more (NVDA is +1.3%: no); stock_open_drive and meta_follow2 trade Monday, Wednesday and Friday only; catalyst_open and its hero on AMAT (shadow). The CRM 202.5 call shadows (catalyst_open and its hero) are carried from Monday (expiry Friday)."
+ ],
+ "events": [
+  "No major US data. FOMC day one (decision Wednesday 14:00, 25 bp hike expected; press conference 14:30)",
+  "AVGO reports Wednesday after the close; NVDA's 10-Q due by Wednesday; Huang at a classified House session (12-09 or 12-10); CPI Thursday 08:30; 30-year auction Thursday 13:00; ORCL 12-14 (expected)"
+ ],
+ "inputs": {
+  "spy_premarket_pct": 0.34,
+  "qqq_premarket_pct": 0.53,
+  "es_futures_pct": 0.34,
+  "vix": null,
+  "vixy_premarket_pct": -1.7,
+  "wti_pct": 1.2,
+  "uso_premarket_pct": 1.41,
+  "us10y": null,
+  "us10y_change_bp": 1,
+  "us2y_change_bp": null,
+  "tlt_premarket_pct": 0.07,
+  "dxy_pct": null,
+  "uup_premarket_pct": 0.3,
+  "overnight": "S&P futures about +0.55%, Nasdaq 100 +0.89% early Tuesday (several outlets); ES +0.43% / NQ +0.74% at about 07:48 and +0.34% / +0.59% at about 08:20 (Webull, 10 minutes delayed); 10-year note future -0.10%. Asia and Europe closes not read. VIX and DXY not read."
+ },
+ "rotation": {
+  "heating": [
+   "internet (META, MSFT, AAPL, GOOGL led Monday; META +2.4% pre-market again)",
+   "chips and equipment this morning (a rebound, +1.5% to +4% pre-market)"
+  ],
+  "cooling": [
+   "software (theme state turning)",
+   "last week's leaders (memory, disk, optical fell 3-11% Monday); staples and health give back this morning"
+  ],
+  "note": "Monday moved the selling from chips to small caps, software and last week's leaders; this morning chips bounce. R6: describes, does not forecast.",
+  "theme_state": {
+   "software": "turning (REL_WEAK, BREADTH, RATIO_LOW)",
+   "chips": "neutral (turn BREADTH; heat PERIPH_UP)",
+   "optical": "neutral (turn BREADTH; heat PERIPH_UP)",
+   "banks": "neutral (turn RATIO_LOW)",
+   "consumer": "neutral (heat BREADTH_UP)",
+   "industrials": "neutral (heat BREADTH_UP; heating until 12-04)",
+   "internet": "neutral",
+   "health": "neutral",
+   "energy": "neutral",
+   "power": "neutral",
+   "lights": "breadth lit at the 12-07 close"
+  }
+ },
+ "sniper": {
+  "symbol": "AMAT",
+  "direction": "call",
+  "class": "upgrade",
+  "confidence": 0.25,
+  "catalyst": "New Street Research upgrades Applied Materials to Buy and raises its target (Benzinga via Alpaca, 12-07 16:32 ET). AMAT 316.33 at 08:30 (+1.4% pre-market), inside T7's weak line, but LRCX is +1.8% with no upgrade: most of the gap is the equipment group's rebound. $316 against a median target of $570 (Webull); reported 11-12 (outside R3); chips neutral. R4: no edge after 09:32; named for catalyst_open's shadow record only (S2). Nearest expiry Friday 12-11.",
+  "wrong_if": "AMAT is below its open at 10:00."
+ },
+ "opportunities": [],
+ "zh": {
+  "summary": "今天不下注。8:30 盘前标普 +0.34%：芯片反弹（芯片 ETF +1.4%，AMD、美光和设备股涨 1.4% 到 1.8%，英伟达 +1.3%），Meta 在周一涨 4% 后又涨 2.5%（个人 AI 助手 Muse 在欧洲上线）；特斯拉、优步被下调、小跌。明天下午两点联储议息，预计加息 0.25%。昨晚的数：高开 0.3%–1% 这一档收在开盘价上方 0.53，平开 0.52；现在正好在两档中间，夜里只是前几天跌多了的股票反弹，没有数据，不改，写 0.53。",
+  "sniper": "狙击：应用材料看涨（只记影子，信心低）。新街研究（New Street）收盘后把它上调到买入并提高目标价，盘前 +1.4%，在弱消息 1.5% 的线以内；但没被上调的泛林也涨了 1.8%，涨幅大部分是整个设备板块的反弹。昨天 Salesforce 也是盘前 +1.4%，开盘却跳空 2.3%、之后下跌，所以这一单主要是攒样本。科磊同样被上调，但盘前已超过 1.5%，不选。",
+  "heating": "互联网大票（Meta、微软、苹果、谷歌周一领涨，Meta 盘前又涨 2.4%）；今早芯片和设备反弹",
+  "cooling": "软件（主题转弱）；上周最强的存储、硬盘、光模块周一跌了 3% 到 11%；今早必需消费、医疗小跌"
+ },
+ "generated_at": "2026-12-08T08:31:13-05:00"
+}
