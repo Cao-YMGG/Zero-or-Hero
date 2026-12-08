@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-08",
+ "picks": [],
+ "check_1016": {
+  "time": "10:17",
+  "pick": null,
+  "note": "No pick, no idea. Scan by Alpaca IEX snapshots of 129 large caps and 11 ETFs at 10:16 (140 of 141 with a bar today). The index is flat on its open: SPY gap +0.24% / -0.02% from the open, QQQ +0.33% / +0.16%, IWM +0.18% / -0.72%. The morning's chip rebound has reversed: SMH gap +1.02% / -0.79%, AMD -3.20%, ARM -2.89%, INTC -2.86%, LRCX -2.49%, KLAC -2.12%, MU -1.58%, with optical and AI-build-out names lower still (CIEN -5.20% at 0.15% over its low, COHR -4.40%, SMCI -4.21%, GEV -2.11%, CAT -2.19% at its low); NVDA +0.39%, AMAT (sniper) +0.24%. Money moved into software: IGV +2.23% (gap +0.43%), DDOG +7.03%, CRWD +4.55%, TEAM +3.80%, RBLX +3.62% (at its high), SNOW +3.56%, NOW +3.19%, NET +3.09%, ZS +2.97%, IBM +2.88%, WDAY +2.40%, ADBE +2.31%, PLTR +2.24%. Headlines since 09:30 ET (Alpaca news) give no cause for either side: on the software names only small items (Cloudflare-Nebius partnership 09:32, BofA target raise on IBM 09:31, Intuit's expanded Anthropic/Claude integration 09:33, with INTU +1.60%, behind its own ETF), nothing on DDOG, SNOW, TEAM or CRWD in 24 hours; RBLX's exclusion from a UK under-16 ban is pre-market (07:31) and RBLX sits at its high (T3). Software is a turning theme (S3): a bounce or relative strength with no same-day catalyst of its own is not a call pick. On the down side the only items are B. Riley's CIEN target cut (09:32, a target cut on one name, and CIEN is at its low, T3) and Chevron's CEO saying its data-center involvement will likely slow (09:32), too thin to carry a put on the AI build-out names already 2-5% off their open near their lows. A rotation with no news behind it: the list is empty (T6).",
+  "note_zh": "今天不选股，也不列观察想法。开盘后资金从芯片和光模块转进软件：软件 ETF 涨 2.2%，Datadog 涨 7%，CrowdStrike、Snowflake 等涨 3% 到 5%；Ciena、AMD 等跌 3% 到 5%。两边开盘后都找不到像样的消息，只是板块轮动，而且软件目前处在转弱阶段、跌得多的股票都贴着当天最低点，按规定都不做。",
+  "by": "fresh-session"
+ },
+ "opportunities": []
+}
