@@ -1,9 +1,11 @@
-# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 13:46 ET)
+# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-08 14:03 | GS | upgrade | Goldman Sachs Upgrades Burberry to Buy Rating |
+| 12-08 14:03 | GS | target down | Goldman Sachs Lowers Price Target for Glencore |
 | 12-08 11:02 | GEV | rating | BMO Capital Adjusts GE Vernova Price Target to $1,075 From $1,200 |
 | 12-08 10:01 | PDD | upgrade | PDD Holdings Upgrades Merchant Payment Services |
 | 12-08 07:31 | TSLA | downgrade | BNP Paribas Downgrades Tesla to Underperform |
@@ -16,6 +18,19 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-07 16:32 | AAPL | rating | Morgan Stanley Adjusts Apple Price Target to $373 |
 | 12-07 16:32 | AMAT | upgrade | New Street Research Upgrades Applied Materials to Buy and Raises Price Target |
 | 12-07 16:31 | SNDK | target down | Bernstein Analyst Cuts Target Prices Across Storage Sector |
+| 12-08 14:03 | GS |  | Goldman Sachs Adjusts Price Target on Eli Lilly |
+| 12-08 14:02 | COIN |  | Oppenheimer Adjusts Price Target on Coinbase Global |
+| 12-08 14:02 | SMCI |  | Justice Department Charges Executive in Illegal China Trade Conspiracy |
+| 12-08 14:02 | NVDA |  | DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China |
+| 12-08 14:01 | JPM |  | JPMorgan Chase Investigates Alleged Dark Web Data Leak |
+| 12-08 14:01 | CVX |  | Chevron CEO Discusses U.S. Shale Outlook and Data Center Construction |
+| 12-08 14:01 | CAT |  | Caterpillar Commits $3 Million to Georgia Workforce Development |
+| 12-08 14:01 | V |  | Visa Philippines Announces Workforce Expansion Plans |
+| 12-08 14:01 | ORCL |  | Stellar Cyber Joins Oracle Cloud Infrastructure (OCI) Security Solution Alliance |
+| 12-08 14:01 | COST |  | My Arcade Launches NAMCO LEGENDARY Micro Player Max Exclusively at Costco |
+| 12-08 14:01 | TSLA |  | Tesla Shanghai Gigafactory Reaches 5 Million Vehicle Production Milestone |
+| 12-08 14:01 | TSLA |  | Departure of Tesla's Battery Production Chief |
+| 12-08 14:01 | AAPL |  | Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware |
 | 12-08 11:32 | ASML |  | Dutch Trade Minister Travels to US to Oppose Bill Tightening ASML Export Restrictions |
 | 12-08 11:03 | HOOD |  | BofA Adjusts Price Target on Robinhood Markets |
 | 12-08 11:01 | CVX |  | SLB Awarded Contracts to Support Chevron Joint Ventures' Drilling Program in Venezuela |

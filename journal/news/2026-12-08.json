@@ -1,7 +1,157 @@
 {
- "as_of": "2026-12-08T13:46-05:00",
+ "as_of": "2026-12-08T14:16-05:00",
  "since": "2026-12-07T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-08 14:03",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "upgrade",
+   "headline": "Goldman Sachs Upgrades Burberry to Buy Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-burberry-to-buy-rating-lifts-pt-ce7850dadb8ff62c"
+  },
+  {
+   "time": "12-08 14:03",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "target down",
+   "headline": "Goldman Sachs Lowers Price Target for Glencore",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006995977/goldman-sachs-cuts-glencore-pt-keeps-at-buy"
+  },
+  {
+   "time": "12-08 14:03",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Eli Lilly",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-eli-lilly-to-1-665-from-1-573-ce7850dad880f327"
+  },
+  {
+   "time": "12-08 14:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Oppenheimer Adjusts Price Target on Coinbase Global",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-coinbase-global-to-136-from-207-maintains-outperform-rating-ce7850dada89f423"
+  },
+  {
+   "time": "12-08 14:02",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Justice Department Charges Executive in Illegal China Trade Conspiracy",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/dow-jones/202612086206/super-micro-shares-fall-after-executive-added-to-illegal-china-trade-charges"
+  },
+  {
+   "time": "12-08 14:02",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/three-defendants-charged-by-doj-with-conspiring-to-divert-nvidia-technology-to-china-in-superseding-ce7850dadd8df12c"
+  },
+  {
+   "time": "12-08 14:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Investigates Alleged Dark Web Data Leak",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-probes-alleged-dark-web-data-leak-finds-no-evidence-of-breach-ce7850dadd8dfe23"
+  },
+  {
+   "time": "12-08 14:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron CEO Discusses U.S. Shale Outlook and Data Center Construction",
+   "source": "fiscal.ai",
+   "url": "https://pluang.com/en/news-feed/ceo-chevron-lihat-peluang-serpih-amerika-puluhan-tahun"
+  },
+  {
+   "time": "12-08 14:01",
+   "symbols": [
+    "CAT"
+   ],
+   "rating": "",
+   "headline": "Caterpillar Commits $3 Million to Georgia Workforce Development",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/caterpillar-invests-in-georgias-manufacturing-workforce-302960734.html"
+  },
+  {
+   "time": "12-08 14:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Philippines Announces Workforce Expansion Plans",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/09/business/corporate-news/visa-ph-sees-jobs-growth-despite-ai-rise/2486160"
+  },
+  {
+   "time": "12-08 14:01",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Stellar Cyber Joins Oracle Cloud Infrastructure (OCI) Security Solution Alliance",
+   "source": "fiscal.ai",
+   "url": "https://www.fidelity.com/news/article/technology/202612080800BIZWIRE_USPR_____20261208_BW772659"
+  },
+  {
+   "time": "12-08 14:01",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "My Arcade Launches NAMCO LEGENDARY Micro Player Max Exclusively at Costco",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/961202630/my-arcade-launches-namco-legendary-micro-player-max-exclusively-at-costco"
+  },
+  {
+   "time": "12-08 14:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Shanghai Gigafactory Reaches 5 Million Vehicle Production Milestone",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/09/business/foreign-business/tesla-shanghai-plant-rolls-out-5-millionth-ev/2486127"
+  },
+  {
+   "time": "12-08 14:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Departure of Tesla's Battery Production Chief",
+   "source": "fiscal.ai",
+   "url": "https://www.newsnow.com/us/Business/Automotive/US+Manufacturers/Tesla"
+  },
+  {
+   "time": "12-08 14:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/t9qox0t/"
+  },
   {
    "time": "12-08 11:32",
    "symbols": [
