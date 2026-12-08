@@ -1,7 +1,87 @@
 {
- "as_of": "2026-12-08T10:32-05:00",
+ "as_of": "2026-12-08T11:03-05:00",
  "since": "2026-12-07T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-08 11:01",
+   "symbols": [
+    "INTC"
+   ],
+   "rating": "",
+   "headline": "Duality Technologies Collaborates with Intel and Red Hat on Sovereign AI",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261208ln14677/duality-collaborates-with-intel-and-red-hat-to-enable-customer-controlled-sovereign-ai-across-hybrid-environments"
+  },
+  {
+   "time": "12-08 11:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Reco Announces Integration with NVIDIA OpenShell",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417345/0/en/reco-builds-agent-runtime-security-integration-for-nvidia-openshell.html"
+  },
+  {
+   "time": "12-08 11:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027",
+   "source": "fiscal.ai",
+   "url": "https://af.net/zh/realtime/microsoft-urges-congress-to-pass-5-point-ai-safety-law-by-mid-2027/"
+  },
+  {
+   "time": "12-08 11:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "2026 Bank of America Chicago Marathon Sets New Charity Record",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261208ny14786/2026-bank-of-america-chicago-marathon-sets-new-charity-record-with-nearly-60-million-raised"
+  },
+  {
+   "time": "12-08 11:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta to End Nondisclosure Agreements With Government Officials for Data Center Projects",
+   "source": "fiscal.ai",
+   "url": "https://bigstocks.com/release/58182"
+  },
+  {
+   "time": "12-08 11:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Lithic Launches 'Lithic Strata' Using Visa Intelligent Commerce for AI Agent Payments",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/newswire-announcements/lithic-enables-ai-agent-payments-powered-by-visa-intelligent-commerce/"
+  },
+  {
+   "time": "12-08 11:01",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Oregon Health Authority Reports on Insurer Primary Care Spending",
+   "source": "fiscal.ai",
+   "url": "https://insurancenewsnet.com/oarticle/oregon-pushes-insurers-to-spend-more-on-primary-care-as-patients-struggle-to-find-doctors"
+  },
+  {
+   "time": "12-08 11:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Loacker Launches Strawberry Quadratini at Walmart",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/from-the-italian-alps-to-walmart-aisles-loacker-debuts-new-award-winning-strawberry-quadratini-with-chef-giada-de-laurentiis-302959732.html"
+  },
   {
    "time": "12-08 10:01",
    "symbols": [

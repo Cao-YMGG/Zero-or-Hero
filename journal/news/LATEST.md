@@ -1,4 +1,4 @@
-# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 10:32 ET)
+# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 11:03 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -15,6 +15,14 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-07 16:32 | AAPL | rating | Morgan Stanley Adjusts Apple Price Target to $373 |
 | 12-07 16:32 | AMAT | upgrade | New Street Research Upgrades Applied Materials to Buy and Raises Price Target |
 | 12-07 16:31 | SNDK | target down | Bernstein Analyst Cuts Target Prices Across Storage Sector |
+| 12-08 11:01 | INTC |  | Duality Technologies Collaborates with Intel and Red Hat on Sovereign AI |
+| 12-08 11:01 | NVDA |  | Reco Announces Integration with NVIDIA OpenShell |
+| 12-08 11:01 | MSFT |  | Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027 |
+| 12-08 11:01 | BAC |  | 2026 Bank of America Chicago Marathon Sets New Charity Record |
+| 12-08 11:01 | META |  | Meta to End Nondisclosure Agreements With Government Officials for Data Center Projects |
+| 12-08 11:01 | V |  | Lithic Launches 'Lithic Strata' Using Visa Intelligent Commerce for AI Agent Payments |
+| 12-08 11:01 | UNH |  | Oregon Health Authority Reports on Insurer Primary Care Spending |
+| 12-08 11:01 | WMT |  | Loacker Launches Strawberry Quadratini at Walmart |
 | 12-08 09:32 | CIEN |  | B. Riley Cuts Price Target on Ciena to $289 From $347, Keeps Neutral Rating |
 | 12-08 09:32 | COIN |  | Coinbase Participates in Collaborative Anti-Fraud Sprint with UK Law Enforcement and Financial Institutions |
 | 12-08 09:32 | CVX |  | Chevron CEO Signals Potential Slowdown in Data Center Development |
