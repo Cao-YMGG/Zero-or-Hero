@@ -1,9 +1,14 @@
-# Headlines since 2026-12-04 16:00 ET (as of 2026-12-07 15:17 ET)
+# Headlines since 2026-12-04 16:00 ET (as of 2026-12-07 21:34 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-07 20:02 | KLAC | upgrade | New Street Research Upgrades KLA Corporation to Buy |
+| 12-07 18:01 | CIEN | target down | Stifel Lowers Ciena Price Target to $425 |
+| 12-07 16:32 | AAPL | rating | Morgan Stanley Adjusts Apple Price Target to $373 |
+| 12-07 16:32 | AMAT | upgrade | New Street Research Upgrades Applied Materials to Buy and Raises Price Target |
+| 12-07 16:31 | SNDK | target down | Bernstein Analyst Cuts Target Prices Across Storage Sector |
 | 12-07 14:02 | AVGO | target down | StoneX Lowers Broadcom Price Target to $425 |
 | 12-07 09:31 | GE | rating | Analyst Maintains Buy Rating for GE Aerospace |
 | 12-07 07:32 | CRM | upgrade | Phillip Securities Upgrades Salesforce to Buy |
@@ -21,6 +26,21 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-04 20:01 | CVX | target up | Jefferies Maintains Buy Rating and Raises Chevron Price Target |
 | 12-04 19:01 | MRVL | upgrade | Marvell Technology Receives Analyst Upgrade |
 | 12-04 18:02 | COIN | upgrade | Monness Crespi & Hardt Upgrades Coinbase to Neutral |
+| 12-07 20:03 | META |  | Meta Integrates Muse AI with ALL Accor Booking Platform |
+| 12-07 20:02 | CRM |  | Salesforce Confirms End of Sale for Legacy CPQ Product |
+| 12-07 20:02 | COST |  | Truist Securities Updates Costco Fiscal Q1 Sales Estimates |
+| 12-07 19:01 | PLTR |  | Palantir Executive Participates in 2026 Army War College Industry Day |
+| 12-07 18:01 | SMCI |  | Taiwan and US Authorities Investigate Potential Illegal AI Server Transshipment to China |
+| 12-07 17:32 | HOOD |  | Robinhood Markets Insider Sells Shares |
+| 12-07 17:31 | WDC |  | Hypercall Launches Options Markets for Western Digital and Other Tech Companies |
+| 12-07 17:31 | JPM |  | JPMorgan Chase Elects Former Speaker Paul Ryan to Board of Directors |
+| 12-07 17:31 | BAC |  | Bank of America Awards $500,000 Grant to Agricultural Institute of Marin |
+| 12-07 16:31 | HOOD |  | Optimum Launches 'Signal' Low-Latency Data Product for Robinhood Chain |
+| 12-07 16:31 | CVX |  | Mike Wirth to Assume Role of National Petroleum Council Chair |
+| 12-07 16:31 | UNH |  | Washington Supreme Court Allows Lawsuit Against Optum Care to Proceed |
+| 12-07 16:31 | ORCL |  | Myers-Holum Named 2026 Oracle NetSuite North America Alliance Partner of the Year |
+| 12-07 16:31 | NVDA |  | NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting |
+| 12-07 16:31 | LLY |  | Eli Lilly Increases Quarterly Dividend and Expands Stock Buyback Authorization |
 | 12-07 15:01 | META |  | Meta Launches Muse AI Agent in the European Union |
 | 12-07 15:01 | GS |  | Goldman Sachs Global Institute Releases 'The AI Swing States' Report |
 | 12-07 15:01 | UNH |  | UnitedHealthcare Wins Gold in 11th Annual Health Plan Monitor Awards |
