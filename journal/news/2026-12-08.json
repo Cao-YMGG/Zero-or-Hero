@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-08T11:03-05:00",
+ "as_of": "2026-12-08T11:33-05:00",
  "since": "2026-12-07T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-08 11:32",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "Dutch Trade Minister Travels to US to Oppose Bill Tightening ASML Export Restrictions",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/dutch-trade-minister-heads-to-us-to-oppose-bill-further-tightening-asml-export-to-china-ce7850dada81f427"
+  },
+  {
+   "time": "12-08 11:03",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "BofA Adjusts Price Target on Robinhood Markets",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-robinhood-markets-to-144-from-151-ce7850dadb8ff622"
+  },
+  {
+   "time": "12-08 11:02",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "rating",
+   "headline": "BMO Capital Adjusts GE Vernova Price Target to $1,075 From $1,200",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-ge-vernova-price-target-to-1-075-from-1-200-ce7850dada88f423"
+  },
+  {
+   "time": "12-08 11:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "SLB Awarded Contracts to Support Chevron Joint Ventures' Drilling Program in Venezuela",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/energy"
+  },
   {
    "time": "12-08 11:01",
    "symbols": [

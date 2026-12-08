@@ -1,9 +1,10 @@
-# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 11:03 ET)
+# Headlines since 2026-12-07 16:00 ET (as of 2026-12-08 11:33 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-08 11:02 | GEV | rating | BMO Capital Adjusts GE Vernova Price Target to $1,075 From $1,200 |
 | 12-08 10:01 | PDD | upgrade | PDD Holdings Upgrades Merchant Payment Services |
 | 12-08 07:31 | TSLA | downgrade | BNP Paribas Downgrades Tesla to Underperform |
 | 12-08 06:32 | HOOD | upgrade | Rothschild & Co Redburn Upgrades Robinhood Markets to Neutral |
@@ -15,6 +16,9 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-07 16:32 | AAPL | rating | Morgan Stanley Adjusts Apple Price Target to $373 |
 | 12-07 16:32 | AMAT | upgrade | New Street Research Upgrades Applied Materials to Buy and Raises Price Target |
 | 12-07 16:31 | SNDK | target down | Bernstein Analyst Cuts Target Prices Across Storage Sector |
+| 12-08 11:32 | ASML |  | Dutch Trade Minister Travels to US to Oppose Bill Tightening ASML Export Restrictions |
+| 12-08 11:03 | HOOD |  | BofA Adjusts Price Target on Robinhood Markets |
+| 12-08 11:01 | CVX |  | SLB Awarded Contracts to Support Chevron Joint Ventures' Drilling Program in Venezuela |
 | 12-08 11:01 | INTC |  | Duality Technologies Collaborates with Intel and Red Hat on Sovereign AI |
 | 12-08 11:01 | NVDA |  | Reco Announces Integration with NVIDIA OpenShell |
 | 12-08 11:01 | MSFT |  | Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027 |
