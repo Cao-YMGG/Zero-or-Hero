@@ -1,0 +1,556 @@
+{
+ "as_of": "2026-12-08T07:57-05:00",
+ "since": "2026-12-07T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-08 07:33",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "TotalEnergies Signs Long-Term LNG Supply Agreement for Papua LNG Project",
+   "source": "fiscal.ai",
+   "url": "https://www.abcbourse.com/marches/totalenergies-signe-un-contrat-cle-pour-sa-future-usine-papua-lng_707290"
+  },
+  {
+   "time": "12-08 07:32",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Expands Operations in Germany with New Berlin Developer Center and Munich Investment",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/apple-aktie-tiefer-erstes-europaisches-entwicklerzentrum-entsteht-in-berlin-1036831129"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Analysts Adjust Price Targets for Micron Technology",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/stifel-adjusts-price-target-on-micron-technology-to-1-000-from-1-500-ce7850dad88bf223"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Exits 'Crucial' Consumer Business",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/Micron-exits-%E2%80%98Crucial%E2%80%99-consumer-business-as-AI-memory-demand-grows"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "downgrade",
+   "headline": "BNP Paribas Downgrades Tesla to Underperform",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bnp-paribas-downgrades-tesla-to-underperform-from-neutral-price-target-is-268-ce7850dad888f421"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Nvidia Reportedly Blocks Commercial Agreements with Supermicro",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/mfnewswires/punto-del-mattino-americano-8-dicembre-2026-202612081300025932"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "BNP Paribas Adjusts Price Target on GE Aerospace to $245 From $280",
+   "source": "fiscal.ai",
+   "url": "https://news.futunn.com/post/1006783089/bnp-paribas-adjusts-price-target-on-ge-aerospace-to-245"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "AMD Expands into Physical AI with Robotec Deal",
+   "source": "fiscal.ai",
+   "url": "https://www.sakustocks.com/stocks/amd"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Reports Surge in Late-Night Visitor Spending During Singapore Grand Prix",
+   "source": "fiscal.ai",
+   "url": "https://www.thailand-business-news.com/pr-news/lights-out-spendings-up-late-night-visitor-spending-at-grand-prix-week-nearly-doubled1-visa"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "RBC Cuts Price Target on Oracle to $100 From $165",
+   "source": "fiscal.ai",
+   "url": "https://traderzeitung.de/newsticker/mtnewswires/rbc-senkt-kursziel-fuer-oracle-von-165-auf-100-belaesst-einstufung-auf-sector-perform-178975.html"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Analyst Price Target Adjustments for Costco Wholesale Corporation",
+   "source": "fiscal.ai",
+   "url": "https://news.futunn.com/post/1006783993/oppenheimer-adjusts-price-target-on-costco-wholesale-to-1200-from"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon expands same-day fresh grocery delivery to over 3,000 US cities",
+   "source": "fiscal.ai",
+   "url": "https://stockhouse.com/news/newswire/2026/12/08/amazon-expands-same-day-fresh-grocery-delivery-to-3-000-us-cities"
+  },
+  {
+   "time": "12-08 07:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft, Nvidia, and OpenAI Collaborate on AI Agent Data Interoperability",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/nvidia-microsoft-and-openai-team-up-to-help-ai-agents-share-data"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Wells Fargo Adjusts Price Target on Bank of America to $58 From $64",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-bank-of-america-to-58-from-64-ce7850dad889f521"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Collaborates with AICTE to Upskill Students",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/the-future-belongs-to-those-who-collaborate-and-grow-together-"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Daiwa Securities Adjusts Price Target on Salesforce",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/daiwa-securities-adjusts-price-target-on-salesforce-to-263-from-315-ce7850dad889f62d"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Platforms Unveils 'Scam Alert' to Protect WhatsApp Users",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-platforms-unveils-scam-alert-to-protect-mobile-phone-whatsapp-users-ce7850dad98bf52c"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Weighs India Launch for AI Agent Muse",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/meta-likely-to-bring-muse-to-india-in-december"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-investor-accuses-board-of-breaching-duties-in-reinstating-ceo-jensen-huang-ce7850dad98cf621"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Discloses Change in Voting Rights in Adtran Holdings, Inc.",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-adtran-holdings-inc-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036831450"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Wells Fargo Adjusts Price Target on The Goldman Sachs Group, Inc.",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-wells-fargo-adjusts-price-target-on-goldman-sachs-to-990-from-1-175-ce7850dad889f627"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "upgrade",
+   "headline": "Rothschild & Co Redburn Upgrades Robinhood Markets to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rothschild-co-redburn-upgrades-robinhood-markets-to-neutral-from-sell-price-target-is-70-ce7850dad98ef422"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "upgrade",
+   "headline": "Morgan Stanley Upgrades Elanco Animal Health to Overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-elanco-animal-health-to-overweight-from-equalweight-ce7850dad981f42c"
+  },
+  {
+   "time": "12-08 06:32",
+   "symbols": [
+    "UBER"
+   ],
+   "rating": "downgrade",
+   "headline": "MoffetNathanson Downgrades Uber Technologies to Neutral From Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/moffetnathanson-downgrades-uber-technologies-to-neutral-from-buy-ce7850dad981f025"
+  },
+  {
+   "time": "12-08 06:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "initiate",
+   "headline": "Stifel Initiates Coverage of Netflix with 'Hold' Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fcitigroup-saljstamplar-h-m-2026-12-08"
+  },
+  {
+   "time": "12-08 06:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Announces Season 3 of 'Culinary Class Wars'",
+   "source": "fiscal.ai",
+   "url": "https://www.koreaherald.com/article/10963012"
+  },
+  {
+   "time": "12-08 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Legal Proceedings Resume in Amazon Quebec Warehouse Closures Case",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/fr/news-releases/fermetures-sauvages-le-proces-d-amazon-reprend-aujourd-hui-866958635.html"
+  },
+  {
+   "time": "12-08 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "EU Designates Amazon Cloud Services as Gatekeeper Under Digital Markets Act",
+   "source": "fiscal.ai",
+   "url": "https://www.eureporter.co/computing/2026/12/08/brussels-takes-aim-at-amazon-and-microsofts-cloud-dominance-labelling-them-as-gatekeepers/"
+  },
+  {
+   "time": "12-08 06:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Citigroup Adjusts Oracle Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/flash/1006974193/oracle-corporation-citigroup-cuts-target-price-to-270-from-330"
+  },
+  {
+   "time": "12-08 06:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Updates AI Shopping Strategy and Membership Bundling",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/"
+  },
+  {
+   "time": "12-08 06:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "European Commission Designates Microsoft Azure as a Gatekeeper Under the Digital Markets Act",
+   "source": "fiscal.ai",
+   "url": "https://www.eureporter.co/computing/2026/12/08/brussels-takes-aim-at-amazon-and-microsofts-cloud-dominance-labelling-them-as-gatekeepers/"
+  },
+  {
+   "time": "12-07 22:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta to Implement New Online Safety Measures for Teenagers in the UK",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-to-launch-anti-grooming-measures-on-facebook-instagram-in-uk-ce7851d3db88f224"
+  },
+  {
+   "time": "12-07 22:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Veeva Systems",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-veeva-systems-to-190-from-180-ce7851d3dd8dfe23"
+  },
+  {
+   "time": "12-07 22:01",
+   "symbols": [
+    "HD"
+   ],
+   "rating": "",
+   "headline": "Construction Resources Opens New Design Center in Charleston",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416614/0/en/construction-resources-opens-new-design-center-in-charleston.html"
+  },
+  {
+   "time": "12-07 22:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Releases Release Candidate Versions for iOS 27.3 and Related Software",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/07/apple-rolls-out-rc-versions-of-ios-27-3-watchos-27-3-macos-27-3-and-more/"
+  },
+  {
+   "time": "12-07 20:03",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Integrates Muse AI with ALL Accor Booking Platform",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/META-US?chain_id=Name1K9-3FXPhg.1lhe7ig&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fdadacai-101774928%22%7D"
+  },
+  {
+   "time": "12-07 20:02",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Confirms End of Sale for Legacy CPQ Product",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/961127197/peeklogic-launches-salesforce-cpq-to-revenue-cloud-advanced-migration-service"
+  },
+  {
+   "time": "12-07 20:02",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Truist Securities Updates Costco Fiscal Q1 Sales Estimates",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006888841/costco-sales-momentum-seen-supporting-strong-quarter-truist-says"
+  },
+  {
+   "time": "12-07 20:02",
+   "symbols": [
+    "KLAC"
+   ],
+   "rating": "upgrade",
+   "headline": "New Street Research Upgrades KLA Corporation to Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.quantisnow.com/insight/kla-corporation-upgraded-by-new-street-with-a-new-price-6818787"
+  },
+  {
+   "time": "12-07 19:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Executive Participates in 2026 Army War College Industry Day",
+   "source": "fiscal.ai",
+   "url": "https://www.dvidshub.net/news/580880/army-war-college-industry-day-strengthens-government-industry-collaboration"
+  },
+  {
+   "time": "12-07 18:01",
+   "symbols": [
+    "CIEN"
+   ],
+   "rating": "target down",
+   "headline": "Stifel Lowers Ciena Price Target to $425",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006835546"
+  },
+  {
+   "time": "12-07 18:01",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Taiwan and US Authorities Investigate Potential Illegal AI Server Transshipment to China",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/07/business/foreign-business/taiwan-us-to-probe-ai-server-shipment-to-china/2485183/amp"
+  },
+  {
+   "time": "12-07 17:32",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Markets Insider Sells Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/robinhood-markets-insider-sold-shares-worth-363-609-according-to-a-recent-sec-filing-ce7851d3df8ff52d"
+  },
+  {
+   "time": "12-07 17:31",
+   "symbols": [
+    "WDC"
+   ],
+   "rating": "",
+   "headline": "Hypercall Launches Options Markets for Western Digital and Other Tech Companies",
+   "source": "fiscal.ai",
+   "url": "https://www.newmediawire.com/news/hypercall-brings-24-7-options-trading-to-36-new-markets-spanning-wall-street-s-leading-stocks-and-etfs-7091782"
+  },
+  {
+   "time": "12-07 17:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Elects Former Speaker Paul Ryan to Board of Directors",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/jpmorganchase-elects-former-speaker-paul-ryan-to-its-board-1036830574"
+  },
+  {
+   "time": "12-07 17:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Awards $500,000 Grant to Agricultural Institute of Marin",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/bofa-awards-500-000-grant-to-agricultural-institute-of-marin-to-support-small-mid-size-agribusinesses-and-create-permanent-home-for-farmers-and-ranchers-302959227.html"
+  },
+  {
+   "time": "12-07 16:32",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "rating",
+   "headline": "Morgan Stanley Adjusts Apple Price Target to $373",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-apple-to-373-from-350-ce7851d3da8af027"
+  },
+  {
+   "time": "12-07 16:32",
+   "symbols": [
+    "AMAT"
+   ],
+   "rating": "upgrade",
+   "headline": "New Street Research Upgrades Applied Materials to Buy and Raises Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/new-street-research-adjusts-price-target-on-applied-materials-to-463-from-425-ce7851d3dd8dfe26"
+  },
+  {
+   "time": "12-07 16:31",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Optimum Launches 'Signal' Low-Latency Data Product for Robinhood Chain",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416704/0/en/optimum-launches-signal-bringing-institutional-speed-to-trading-firms-of-all-sizes-on-hyperliquid-robinhood.html"
+  },
+  {
+   "time": "12-07 16:31",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "target down",
+   "headline": "Bernstein Analyst Cuts Target Prices Across Storage Sector",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006865002/us-stock-market-moves-losses-in-the-memory-chip-sector"
+  },
+  {
+   "time": "12-07 16:31",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Mike Wirth to Assume Role of National Petroleum Council Chair",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/national-petroleum-council-announces-leadership-transition-mike-wirth-to-chair-the-council-as-ryan-lance-steps-down-302959115.html"
+  },
+  {
+   "time": "12-07 16:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Washington Supreme Court Allows Lawsuit Against Optum Care to Proceed",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416793/0/en/seattle-woman-s-medical-malpractice-suit-one-of-first-to-test-a-key-legal-question-according-to-luvera-law-firm-are-corporate-clinics-accountable-for-patient-safety.html"
+  },
+  {
+   "time": "12-07 16:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Myers-Holum Named 2026 Oracle NetSuite North America Alliance Partner of the Year",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/961137538/myers-holum-named-2026-oracle-netsuite-north-america-alliance-partner-of-the-year-products"
+  },
+  {
+   "time": "12-07 16:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416767/0/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-as-company-discloses-material-weaknesses-and-delays-form-10-q-filing-amid-securities-class-action.html"
+  },
+  {
+   "time": "12-07 16:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly Increases Quarterly Dividend and Expands Stock Buyback Authorization",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/dow-jones/202612075845/eli-lilly-raises-dividend-by-15-adds-30-billion-to-stock-buyback"
+  }
+ ]
+}
