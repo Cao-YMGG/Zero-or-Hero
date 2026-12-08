@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|
 | premarket | 106 | 52% | 29% | +0.04% | -0.03% | +0.13% | 53% |
 | intraday | 99 | 47% | 20% | -0.09% | -0.18% | -0.06% | 42% |
-| sniper | 19 | 58% | 37% | +0.14% | -0.05% | +0.24% | 63% |
+| sniper | 19 | 58% | 37% | +0.13% | -0.06% | +0.24% | 63% |
 | review | 6 | 67% | 17% | -0.15% | -0.40% | -0.21% | 50% |
 
 ## By direction
@@ -29,7 +29,7 @@
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
 | none | 199 | 50% | 26% | -0.00% | -0.05% | +0.04% | 47% |
-| shadow | 17 | 53% | 24% | +0.01% | -0.21% | -0.01% | 59% |
+| shadow | 17 | 53% | 24% | +0.00% | -0.22% | -0.01% | 59% |
 | real | 13 | 54% | 23% | -0.22% | -0.44% | +0.12% | 62% |
 | bot | 1 | 100% | 0% | +0.10% | - | +0.76% | 100% |
 
@@ -38,7 +38,7 @@
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
 | not stated | 150 | 52% | 26% | +0.04% | -0.01% | +0.04% | 47% |
-| yes | 30 | 53% | 23% | -0.09% | -0.21% | +0.05% | 60% |
+| yes | 30 | 53% | 23% | -0.09% | -0.22% | +0.04% | 60% |
 | no | 27 | 52% | 30% | -0.07% | -0.31% | +0.03% | 52% |
 | maybe | 23 | 39% | 22% | -0.23% | -0.61% | +0.13% | 48% |
 
@@ -48,7 +48,7 @@ How far the stock was from its session high (a call) or low (a put) before the l
 
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
-| at the day's extreme (under 0.25%) | 58 | 45% | 14% | -0.40% | -0.48% | -0.48% | 40% |
+| at the day's extreme (under 0.25%) | 58 | 45% | 14% | -0.41% | -0.48% | -0.48% | 40% |
 | 0.25% to 1% from it | 93 | 58% | 34% | +0.48% | +0.40% | +0.47% | 56% |
 | 1% or more from it | 79 | 47% | 24% | -0.32% | -0.42% | -0.07% | 48% |
 
@@ -60,7 +60,7 @@ The stock's open against the prior close, signed the idea's way: how much of the
 |---|---|---|---|---|---|---|---|
 | opened against it | 82 | 52% | 22% | -0.04% | -0.14% | +0.05% | 49% |
 | under 1.5% its way | 58 | 47% | 21% | -0.34% | -0.45% | -0.11% | 53% |
-| 1.5% to 3% its way | 40 | 48% | 30% | +0.10% | -0.07% | +0.29% | 48% |
+| 1.5% to 3% its way | 40 | 48% | 30% | +0.10% | -0.07% | +0.28% | 48% |
 | 3% or more its way | 50 | 56% | 34% | +0.31% | +0.16% | +0.03% | 46% |
 
 ## After the market (since 2026-11-18, all rows)
@@ -87,7 +87,7 @@ The move with beta times SPY's move over the same minutes taken out (60-day beta
 | rotation_laggard | 9 | 33% | -0.77% | -1.16% | -1.38% |
 | sympathy | 9 | 33% | +0.15% | -0.31% | -0.51% |
 | financing_fade | 8 | 25% | -0.92% | -1.21% | +0.53% |
-| sniper | 7 | 71% | +0.11% | -0.14% | +0.29% |
+| sniper | 7 | 71% | +0.11% | -0.14% | +0.26% |
 | sell_the_news | 6 | 50% | -1.38% | -1.88% | -1.64% |
 | earnings_reaction | 6 | 67% | +0.23% | -0.17% | +1.72% |
 | relative_strength | 6 | 50% | +0.31% | -0.14% | +0.80% |
@@ -116,7 +116,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 | rotation_laggard | 9 | 33% | 11% | -1.38% | -1.83% | -0.59% | 33% |
 | sympathy | 9 | 56% | 22% | -0.51% | -0.86% | -0.14% | 44% |
 | financing_fade | 8 | 62% | 38% | +0.53% | +0.22% | -0.13% | 50% |
-| sniper | 7 | 57% | 29% | +0.29% | -0.02% | -0.18% | 57% |
+| sniper | 7 | 57% | 29% | +0.26% | -0.05% | -0.20% | 57% |
 | sell_the_news | 6 | 50% | 17% | -1.64% | -2.87% | -1.67% | 50% |
 | earnings_reaction | 6 | 83% | 33% | +1.72% | +0.92% | +1.18% | 67% |
 | relative_strength | 6 | 83% | 50% | +0.80% | +0.62% | +0.40% | 50% |
@@ -128,7 +128,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
-| sniper | 7 | 57% | 29% | +0.29% | -0.02% | -0.18% | 57% |
+| sniper | 7 | 57% | 29% | +0.26% | -0.05% | -0.20% | 57% |
 | company_news | 6 | 50% | 33% | -1.59% | -2.20% | -0.47% | 50% |
 | sector_intraday | 5 | 40% | 40% | +2.11% | +0.61% | +1.13% | 40% |
 | analyst | 4 | 50% | 25% | +0.45% | -0.22% | +0.27% | 50% |
@@ -136,15 +136,15 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 
 ## Why the wrong ones were wrong
 
-39 of 113 wrong ideas have a post-mortem (journal/opportunity_reviews.csv, written each evening since 2026-11-13). One cause each; a cause that keeps coming back is a habit to change.
+40 of 113 wrong ideas have a post-mortem (journal/opportunity_reviews.csv, written each evening since 2026-11-13). One cause each; a cause that keeps coming back is a habit to change.
 
 | cause | 中文 | wrong ideas | share | avg move | types it shows up in |
 |---|---|---|---|---|---|
-| chased | 追在延伸处 | 10 | 26% | -1.76% | sector_intraday 4, company_news 3, relative_weakness 2 |
-| priced_in | 已经在价格里 | 9 | 23% | -2.29% | company_news 4, analyst 2, sniper 2 |
+| priced_in | 已经在价格里 | 10 | 25% | -2.10% | company_news 4, sniper 3, analyst 2 |
+| chased | 追在延伸处 | 10 | 25% | -1.76% | sector_intraday 4, company_news 3, relative_weakness 2 |
 | tide | 被大盘带走 | 7 | 18% | -2.02% | analyst 4, company_news 2, sector_move 1 |
 | noise | 没有可学的 | 4 | 10% | -0.23% | gapdown_rebound 1, sector_move 1, analyst 1 |
 | no_catalyst | 没有自己的消息 | 3 | 8% | -1.25% | relative_weakness 2, company_news 1 |
 | timing | 时间不对 | 3 | 8% | -1.07% | company_news 1, gapdown_rebound 1, sector_intraday 1 |
 | reversal | 逆势 | 2 | 5% | -1.91% | gapdown_rebound 1, sector_intraday 1 |
-| misread_news | 消息读反了 | 1 | 3% | -2.22% | company_news 1 |
+| misread_news | 消息读反了 | 1 | 2% | -2.22% | company_news 1 |

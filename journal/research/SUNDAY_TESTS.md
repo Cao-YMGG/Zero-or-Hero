@@ -975,6 +975,17 @@ in EVOLUTION.md.
    deeper in rising and in falling months at both costs, and its per-trade average without the best three is no worse;
    otherwise the rule stays and the skipped signals are recorded as such (they are not losses). Raising risk above the
    phase table is not on offer: (a) is tested to see the cost of the skips, not to adopt it without the owner.
+91. **T7's gap line measured at the open, not at 08:30 (2026-12-08).** Two snipers running were inside T7's weak line at
+   08:30 and past it at the open, then fell: CRM 12-07 (+1.4% at 08:31, +2.3% gap, -2.2% open to close) and AMAT 12-08
+   (+1.4% at 08:30, +1.9% gap, -0.5%; its peers without an upgrade -2% to -3%). The bias file is written before the open and
+   catalyst_open buys at 09:31 whatever the open gap was. Test on the stored rating events with real option prices
+   (exits.json strict upgrades and the WEEK47 sample of 260 upgrades): the 0.10-delta call bought at 09:31, the live exits,
+   split by the opening gap (under 1.5%, 1.5-3%, over 3%) and by the gap net of the stock's sector ETF over the same
+   open; last 3 months first, rising and falling months, without the best one and two, at 10% a side. Bar written now:
+   catalyst_open skips an entry whose opening gap is past T7's line (1.5% for a target or small-broker change, 3% for a
+   major broker's upgrade) only if the past-the-line group is worse than the inside group by 10 points or more without
+   its best two in rising and in falling months, with 30 or more events in each group; otherwise T7 stays as written and
+   the gap column in the opportunity record (since 12-07) keeps counting. Shadow-only variant: nothing touches real money.
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,
