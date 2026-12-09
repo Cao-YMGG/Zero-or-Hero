@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-09T11:03-05:00",
+ "as_of": "2026-12-09T11:33-05:00",
  "since": "2026-12-08T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-09 11:02",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Piper Sandler Adjusts Robinhood Markets Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-robinhood-markets-price-target-to-110-from-145-ce7850dbd981f422"
+  },
+  {
+   "time": "12-09 11:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-under-investigation-in-uk-over-possibly-blocking-usage-of-rival-ai-agents-on-whatsapp-ce7850dbdb89f024"
+  },
+  {
+   "time": "12-09 11:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Simply Launches 'Simply Sing' App for Meta Ray-Ban Smart Glasses",
+   "source": "fiscal.ai",
+   "url": "https://www.fidelity.com/news/article/technology/202612090300ACCESSWRNAPR_____1549722"
+  },
   {
    "time": "12-09 11:01",
    "symbols": [
