@@ -1,0 +1,184 @@
+{
+ "target_date": "2026-12-10",
+ "written": "2026-12-09T16:38:00-05:00",
+ "by": "long-session",
+ "note": "Next-trading-day forecast for Thursday 12-10 (November CPI at 08:30), by opening gap (if_gap): only the bucket that happens is scored, the others are void. The morning reads the bucket after the 08:30 print and revises only for news. Base rates from 2016 (Alpaca daily bars).",
+ "environment": {
+  "as_of": "2026-12-09 close (journal/environment/2026-12-09.json)",
+  "label": "No clear direction, very bumpy: SPY 724.75, 1.1% under its 200-day average, -3.7% on the month, -7.0% from its one-year high; realized volatility 26% over 20 days against 15% over a year, 8 days of 1%+ in the last 20; 48% of large caps above their 20-day average (43% Tuesday); AI names move together (0.87); stocks and bonds against each other.",
+  "near": "65 days in 6 episodes since 2016 sat this close to today: six sessions later SPY was up on 32% (80% between -7.1% and +2.9%), 24 sessions later 44%. Six episodes: context only."
+ },
+ "movement": {
+  "seen": "The Fed hiked 25 bp to 4.00-4.25% (12-0) with at least two more hikes in its 2027 projections; SPY fell 1.1% from its open after 14:00 (low 714.55) and bought all of it back to close +0.35% open to close. Chips led again (SMH +3.0%, MU +11%, AMD +4.5%), software fell (IGV -1.4%, MSFT -4.0%, ADBE -5.7%), long bonds rose (TLT +0.9%). After the close AVGO beat and guided Q1 revenue to $38.7B against about $37.0B; +2.9% after hours (early reports).",
+  "turn_if": "A turn down shows as SPY under 714.55 (today's low) and then 716.70 failing on a close; a turn up as SPY back over its 200-day (about 733) with chips and software rising together.",
+  "watch": "Thursday: November CPI 08:30 (consensus -0.1% headline, +0.2% core per Benzinga's preview), jobless claims 08:30, the 30-year auction 13:00, Huang's classified House session; AVGO's reaction day for chips; ADBE and COST reports this week (dates not checked). Friday: none big on the calendar page read."
+ },
+ "forecast": {
+  "expected_gap": "Unknown until the 08:30 print; hence the buckets.",
+  "by_gap": "SPY close above its open with 20-day volatility of 22% or more, 2016-2026 (379 days): 57%, 49%, 55%, 56%, 59% by gap bucket; volatile Thursdays alone (73): 57% (14), 65% (20), 36% (14), 53% (17), 50% (8), small and noisy; every Thursday since 2016 (508): 46%, 60%, 47%, 57%, 47%. CPI days are not split out (no list of release dates checked here). -> 0.53, 0.50, 0.52, 0.54, 0.55. None carries a call (pre-market step 3).",
+  "size": "Open to close under 1%, the volatile days: 38%, 60%, 75%, 64%, 56%; volatile Thursdays 36%, 60%, 64%, 71%, 75%; the volatility arithmetic (vol_model) 0.59 at every gap. A CPI morning puts its surprise into the gap, and a big gap leaves room for a big day: 0.38, 0.55, 0.68, 0.60, 0.50.",
+  "level": "Close above today's 724.75: 0.51 (53% of the volatile days closed above the prior close; 0.50 at a flat open in the arithmetic).",
+  "range": "80% range for Thursday's close 710-740: one day at 26% volatility is about 1.65%, times 1.28 either side.",
+  "wrong_if": "The CPI print far from consensus (0.3% or more on core) moves the gap past a bucket and the day with it; a one-sided night (AVGO's after-hours move spreading to the chain by 1% or more, NVDA's 10-Q with new findings) sends a revision before 09:30."
+ },
+ "overnight": "Nothing directional is held into a CPI morning: the print decides the gap and the gap is priced at the open (R1). The carried AMAT and CRM call shadows (sniper rule, expiring Friday) are not a forecast.",
+ "scoring": "At the 12-10 evening round: the bucket that happened, the level and the range; the rest void.",
+ "vol_model": {
+  "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-09 as a normal spread (not a claim; set beside the size claims, CLAUDE.md Forecasts)",
+  "p_quiet_under_1pct": 0.59,
+  "p_above_prev_by_gap": {
+   "-1.0": 0.2,
+   "-0.5": 0.34,
+   "0.0": 0.5,
+   "+0.5": 0.66,
+   "+1.0": 0.8
+  }
+ },
+ "claims": [
+  {
+   "id": "oc_up_gap_dn_big",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-10",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-12-09T16:38:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_dn",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "close_above_open",
+   "date": "2026-12-10",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-12-09T16:38:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_flat",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "close_above_open",
+   "date": "2026-12-10",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-12-09T16:38:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up",
+   "horizon": "day",
+   "p": 0.54,
+   "kind": "close_above_open",
+   "date": "2026-12-10",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-12-09T16:38:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up_big",
+   "horizon": "day",
+   "p": 0.55,
+   "kind": "close_above_open",
+   "date": "2026-12-10",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-12-09T16:38:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn_big",
+   "horizon": "day",
+   "p": 0.38,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-10",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-12-09T16:38:00-05:00",
+   "pct": 1.0
+  },
+  {
+   "id": "quiet_gap_dn",
+   "horizon": "day",
+   "p": 0.55,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-10",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-12-09T16:38:00-05:00",
+   "pct": 1.0
+  },
+  {
+   "id": "quiet_gap_flat",
+   "horizon": "day",
+   "p": 0.68,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-10",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-12-09T16:38:00-05:00",
+   "pct": 1.0
+  },
+  {
+   "id": "quiet_gap_up",
+   "horizon": "day",
+   "p": 0.6,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-10",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-12-09T16:38:00-05:00",
+   "pct": 1.0
+  },
+  {
+   "id": "quiet_gap_up_big",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-10",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-12-09T16:38:00-05:00",
+   "pct": 1.0
+  },
+  {
+   "id": "above_prev",
+   "horizon": "day",
+   "p": 0.51,
+   "kind": "close_above",
+   "date": "2026-12-10",
+   "level": 724.75,
+   "written": "2026-12-09T16:38:00-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "day",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-10",
+   "low": 710.0,
+   "high": 740.0,
+   "written": "2026-12-09T16:38:00-05:00"
+  }
+ ],
+ "zh": "周四（12-10）：今天联储加息 0.25% 到 4%-4.25%，还暗示明年至少再加两次；标普决议后一度跌 1.1%，收盘全部收回，收 724.75。博通盘后财报超预期、下季指引高于预期，盘后约涨 3%。明早 8:30 公布 11 月 CPI。按开盘跳空分档：低开超过 1% 收在开盘价上方 0.53；低开 0.3%-1% 0.50；平开 0.52；高开 0.3%-1% 0.54；高开超过 1% 0.55。开到收在 1% 以内：大幅低开 0.38、平开 0.68、大幅高开 0.50。收在 724.75 上方 0.51；80% 区间 710-740。CPI 早上不留方向单，不下注。"
+}
