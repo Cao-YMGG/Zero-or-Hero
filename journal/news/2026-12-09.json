@@ -1,7 +1,147 @@
 {
- "as_of": "2026-12-09T07:57-05:00",
+ "as_of": "2026-12-09T10:02-05:00",
  "since": "2026-12-08T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-09 09:33",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oppenheimer Adjusts Price Target on Oracle to $225",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-oracle-to-225-from-275-maintains-outperform-rating-ce7850dbd88bf220"
+  },
+  {
+   "time": "12-09 09:31",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Bruce Markets Launches Continuous Weekend U.S. Equities Trading with Robinhood Support",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261209ny15904/markets-go-seven-days-a-week-starting-december-11-in-historic-shift"
+  },
+  {
+   "time": "12-09 09:31",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Joins Tempo's Post-Quantum Readiness Group",
+   "source": "fiscal.ai",
+   "url": "https://glenbrook.com/payments-news/all-payments-news/"
+  },
+  {
+   "time": "12-09 09:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Partners with HopeGoo for Travel Benefits in Hong Kong and Macau",
+   "source": "fiscal.ai",
+   "url": "https://www.thehubnews.net/archives/693809"
+  },
+  {
+   "time": "12-09 09:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "M&M'S POP'd Brownie Crunch Launch at Walmart",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/mms-brings-two-new-twists-to-the-candy-aisle-with-dark-chocolate-pretzel-and-popd-brownie-crunch-302962098.html"
+  },
+  {
+   "time": "12-09 09:05",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Commodity Holding Corp. Receives TSX Venture Exchange Approval for Amended Royalty Agreement",
+   "source": "fiscal.ai",
+   "url": "https://www.newsfilecorp.com/news/mining-metals"
+  },
+  {
+   "time": "12-09 09:05",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "BacTech Environmental Corporation Signs Letter of Intent with Taurus Metals for Potential Offtake of Dor\u00e9",
+   "source": "fiscal.ai",
+   "url": "https://www.thenewswire.com/press-releases/1k6WF5GRm-bactech-signs-letter-of-intent-with-taurus-metals-for-potential-offtake-of-dore-from-its-tenguel-facility-in-ecuador.html"
+  },
+  {
+   "time": "12-09 08:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "rating",
+   "headline": "Goldman Sachs Adjusts Johnson & Johnson Price Target to $300 From $282",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-johnson-johnson-price-target-to-300-from-282-ce7850dbd98cff21"
+  },
+  {
+   "time": "12-09 08:02",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Piper Sandler Adjusts Price Target on Robinhood Markets",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-robinhood-markets-to-110-from-145-maintains-overweight-rati-ce7850dbd988f125"
+  },
+  {
+   "time": "12-09 08:02",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "initiate",
+   "headline": "Evercore ISI Initiates Coverage of GE Aerospace",
+   "source": "fiscal.ai",
+   "url": "https://www.quantisnow.com/insight/evercore-isi-initiated-coverage-on-ge-aerospace-with-a-new-6821852"
+  },
+  {
+   "time": "12-09 08:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "initiate",
+   "headline": "Arete Initiates Coverage on Tesla with Neutral Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/arete-initiates-coverage-on-tesla-with-neutral-rating-340-price-target-ce7850dbd98df02d"
+  },
+  {
+   "time": "12-09 08:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA and Nokia Advance Distributed Intelligence Networks",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html"
+  },
+  {
+   "time": "12-09 08:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Launches New Instagram Parental Alerts to Combat Sextortion",
+   "source": "fiscal.ai",
+   "url": "https://wjno.iheart.com/content/2026-12-09-meta-adds-parents-alerts-to-fight-sextortion/"
+  },
+  {
+   "time": "12-09 08:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart-Backed PhonePe Reports First Consolidated Net Profit",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/PhonePe-posts-first-consolidated-net-profit-of-%E2%82%B9201.2-crore-ahead-of-IPO"
+  },
   {
    "time": "12-09 07:32",
    "symbols": [

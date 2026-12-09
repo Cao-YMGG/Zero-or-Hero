@@ -1,9 +1,12 @@
-# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 07:57 ET)
+# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-09 08:02 | GS | rating | Goldman Sachs Adjusts Johnson & Johnson Price Target to $300 From $282 |
+| 12-09 08:02 | GE | initiate | Evercore ISI Initiates Coverage of GE Aerospace |
+| 12-09 08:01 | TSLA | initiate | Arete Initiates Coverage on Tesla with Neutral Rating |
 | 12-09 06:33 | UBER | downgrade | Arete Research Downgrades Uber Technologies to Sell |
 | 12-09 06:32 | GS | downgrade | Goldman Sachs Downgrades Hormel Foods to Neutral |
 | 12-09 06:32 | BAC | upgrade | Bank of America Upgrades Neste to 'Buy' |
@@ -11,6 +14,17 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-09 06:32 | VZ | downgrade | BNP Paribas Downgrades Verizon Communications to Underperform |
 | 12-09 06:31 | ORCL | initiate | Truist Initiates Oracle at Buy With $150 Price Target |
 | 12-08 17:31 | GS | upgrade | Goldman Sachs Partners with Templum to Upgrade Private Wealth Secondaries Platform |
+| 12-09 09:33 | ORCL |  | Oppenheimer Adjusts Price Target on Oracle to $225 |
+| 12-09 09:31 | HOOD |  | Bruce Markets Launches Continuous Weekend U.S. Equities Trading with Robinhood Support |
+| 12-09 09:31 | COIN |  | Coinbase Joins Tempo's Post-Quantum Readiness Group |
+| 12-09 09:31 | V |  | Visa Partners with HopeGoo for Travel Benefits in Hong Kong and Macau |
+| 12-09 09:31 | WMT |  | M&M'S POP'd Brownie Crunch Launch at Walmart |
+| 12-09 09:05 | ORCL |  | Oracle Commodity Holding Corp. Receives TSX Venture Exchange Approval for Amended Royalty Agreement |
+| 12-09 09:05 | BAC |  | BacTech Environmental Corporation Signs Letter of Intent with Taurus Metals for Potential Offtake of Doré |
+| 12-09 08:02 | HOOD |  | Piper Sandler Adjusts Price Target on Robinhood Markets |
+| 12-09 08:01 | NVDA |  | NVIDIA and Nokia Advance Distributed Intelligence Networks |
+| 12-09 08:01 | META |  | Meta Launches New Instagram Parental Alerts to Combat Sextortion |
+| 12-09 08:01 | WMT |  | Walmart-Backed PhonePe Reports First Consolidated Net Profit |
 | 12-09 07:32 | MU |  | RBC Cuts Price Target on Micron Technology to $1,000 From $1,500 |
 | 12-09 07:31 | MSFT |  | Nvidia, OpenAI, and Microsoft Form Consortium for AI Agents |
 | 12-09 07:31 | CVX |  | Chevron Commences Second 3D Seismic Campaign Offshore Uruguay |
