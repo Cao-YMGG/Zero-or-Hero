@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-09",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.48,
+ "summary": "No SPY bet on the Fed's decision day: a -0.26% gap at 08:30 (QQQ -0.5%, software -1.2% after Tuesday's +3.9%, MSFT -2.9% on an unconfirmed report that the US is examining AWS's and Microsoft's role in Chinese access to AI chips and models) with NVDA +1.7% before its 10-Q deadline today and long bonds up. The gap sits in last night's flat bucket (0.48 close above the open, Fed days leaning a point or two below the open); the decision lands at 14:00 and the night's news is single-name: no revision, 0.48.",
+ "reasons": [
+  "Pre-market (Webull, 08:30 ET, against Tuesday's close 724.36): SPY 722.50 (-0.26%; -0.35% at 07:58), QQQ -0.51%, IGV -1.17%, IWM -0.10%, SMH +0.01%; XLF +0.03%, XLV +0.02%, XLE -0.19%, XLP flat; TLT +0.56%, USO +0.34%, UUP -0.17%, VIXY +0.48%. Futures (Webull, 10 minutes delayed, about 08:20): ES -0.21%, NQ -0.42%, 10-year note +0.19% (yields 2-3 bp lower), WTI +0.2%. Stocks: MSFT 462.82 (-2.9%), CRM -1.8%, UBER -1.6% (Arete downgrade to Sell), TSLA -1.4%, AMAT -1.4%, VZ -1.3% (BNP Paribas downgrade), META -0.8% (lost its EU court challenge on the behavioral-advertising ban), AVGO -0.75% (reports tonight), AMD -0.7%, ORCL -0.65%, AMZN -0.3%, AAPL -0.25%; NVDA 132.06 (+1.7%), TSM +0.8%, JPM +0.5%.",
+  "Why: Tuesday's software run gives some back (IGV +3.9% on the day). MSFT: a report (Culpium Substack via Benzinga, 07:45 ET) that the US is examining AWS's and Microsoft's role in Chinese access to advanced AI chips and models; not confirmed by a second source by 08:30; AMZN, named in the same report, is -0.3% (and Stifel initiated it at Buy). A WSJ piece says OpenAI and Anthropic face a shift to cheap Chinese models. NVDA must file its 10-Q today within the extension (board probe, material weaknesses). Fed: a 25 bp hike to 4.00-4.25% priced about 95% (CME FedWatch per several outlets); the decision 14:00, Warsh's press conference 14:30, new projections.",
+  "Overnight: S&P futures -0.55% to -0.65% and Nasdaq 100 -1.0% in the early hours (several outlets), narrowing to -0.21% / -0.42% by 08:20 (Webull). Asia and Europe closes not read this morning.",
+  "Rates and data: no 08:30 release. Existing home sales 10:00, EIA crude 10:30, the Fed 14:00. Yields a little lower before the decision (TLT +0.6%). CPI Thursday 08:30, 30-year auction Thursday 13:00.",
+  "Day forecast (journal/forecasts/2026-12-09.json, written last night with gap buckets): a flat open (-0.3% to +0.3%) reads close above open 0.48 and under 1% open to close 0.62; -1% to -0.3% reads 0.49 and 0.55. At -0.26% the open decides the bucket. The night's news is single-name (MSFT's unconfirmed report, NVDA's filing, META's court loss) and the day's move comes at 14:00: no revision is added. Light at the 12-08 close: breadth (R6: described, not a reason).",
+  "Sniper: none. The morning's rating changes on large caps are initiations (Stifel on AMZN at Buy, Truist on ORCL at Buy with a $150 target: an initiation is neither an upgrade nor a target change) and downgrades (Arete on UBER to Sell, BNP Paribas on VZ to Underperform, RBC's MU target cut to $1,000 from $1,500): a put sniper needs a put day (S4), and this is not one (0.48, the macro evidence quiet before the Fed). AVGO reports tonight (R3: inside its window); ORCL reports 12-14 (Webull).",
+  "Ideas (T6): none. MSFT's drop rests on one unconfirmed report and is a put case off a put day; the software give-back after Tuesday's run has no news of its own.",
+  "Report window (R3): AVGO tonight after the close (no AVGO sniper 12-08 to 12-10); ORCL 12-14 (Webull; Truist initiated it today); ADBE and COST later this week (from a weekly preview, not checked); MU 12-17.",
+  "Theme states at the 12-08 close: every theme neutral; health shows heat (REL_STRONG, BREADTH_UP), internet (RATIO_HIGH), industrials (BREADTH_UP); chips (turn REL_WEAK, BREADTH), optical (turn REL_WEAK, BREADTH; heat PERIPH_UP), banks (turn BREADTH, RATIO_LOW), software (turn BREADTH, no longer turning). Tuesday: software and the internet names led, chips faded. Described, not forecast (R6).",
+  "Variants today (Wednesday; the Fed decision makes it an event day in config/macro_events.json; not an expiry week, monthly expiry 12-18): spy_open_drive, spy_open_drive_put and stock_open_drive skip event days (days: non_event); nvda_gapdown_put only on an NVDA gap down of 1% or more (NVDA is +1.7%: no); meta_follow2 (META 2% from its open after 10:00, Wednesday); no sniper. Carried shadows: AMAT 362.5 calls (catalyst_open_hero) and CRM 202.5 calls (catalyst_open and its hero), all expiring Friday."
+ ],
+ "events": [
+  "Fed decision 14:00 (25 bp hike to 4.00-4.25% priced about 95%), Warsh's press conference 14:30, projections; existing home sales 10:00; EIA crude 10:30",
+  "AVGO reports after the close; NVDA's 10-Q due today; Huang's classified House session 12-10; CPI Thursday 08:30; 30-year auction Thursday 13:00; ORCL 12-14"
+ ],
+ "inputs": {
+  "spy_premarket_pct": -0.26,
+  "qqq_premarket_pct": -0.51,
+  "es_futures_pct": -0.21,
+  "vix": null,
+  "vixy_premarket_pct": 0.48,
+  "wti_pct": 0.2,
+  "uso_premarket_pct": 0.34,
+  "us10y": null,
+  "us10y_change_bp": -2,
+  "us2y_change_bp": null,
+  "tlt_premarket_pct": 0.56,
+  "dxy_pct": null,
+  "uup_premarket_pct": -0.17,
+  "overnight": "S&P futures -0.55% to -0.65%, Nasdaq 100 about -1.0% in the early hours (several outlets); ES -0.27% / NQ -0.47% at about 07:48 and -0.21% / -0.42% at about 08:20 (Webull, 10 minutes delayed); 10-year note future +0.19%. Asia and Europe not read. VIX, DXY and yield levels not read."
+ },
+ "rotation": {
+  "heating": [
+   "software and the internet names led Tuesday (IGV +3.9%, MSFT +4.0%), health shows heat flags",
+   "NVDA and TSM green this morning"
+  ],
+  "cooling": [
+   "chips faded Tuesday's pre-market rebound (SMH -1.0% open to close)",
+   "software and MSFT give back this morning"
+  ],
+  "note": "Every theme is neutral at the 12-08 close; the money has rotated daily (chips Monday morning, software Tuesday). R6: describes, does not forecast.",
+  "theme_state": {
+   "health": "neutral (heat REL_STRONG, BREADTH_UP)",
+   "internet": "neutral (heat RATIO_HIGH)",
+   "industrials": "neutral (heat BREADTH_UP)",
+   "chips": "neutral (turn REL_WEAK, BREADTH)",
+   "optical": "neutral (turn REL_WEAK, BREADTH; heat PERIPH_UP)",
+   "banks": "neutral (turn BREADTH, RATIO_LOW)",
+   "software": "neutral (turn BREADTH; turning until 12-07)",
+   "energy": "neutral",
+   "consumer": "neutral",
+   "power": "neutral",
+   "lights": "breadth lit at the 12-08 close"
+  }
+ },
+ "sniper": null,
+ "opportunities": [],
+ "zh": {
+  "summary": "今天议息，不下注。8:30 盘前标普 −0.26%：软件在周二大涨后回吐（−1.2%），微软 −2.9%（有一篇未经证实的报道说美国在查亚马逊云和微软是否让中国拿到了先进 AI 芯片和模型）；英伟达 +1.7%（今天要交拖了的季报）；长债涨。昨晚的数：平开这一档收在开盘价上方 0.48（议息日历来略偏弱）；下午两点公布决议，夜里都是个股消息，不改，写 0.48。",
+  "sniper": "今天没有狙击：早上大票的评级变化只有首次覆盖（亚马逊、甲骨文）和下调（优步、威瑞森、美光目标价），首次覆盖不算，看跌狙击只在看跌日做。博通今晚财报，在窗口里。",
+  "heating": "周二软件和互联网大票领涨，医疗有升温信号；今早英伟达、台积电在涨",
+  "cooling": "周二芯片把盘前反弹吐回；今早软件和微软回吐"
+ },
+ "generated_at": "2026-12-09T08:31:09-05:00"
+}
