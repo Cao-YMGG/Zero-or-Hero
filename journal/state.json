@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "done": false,
+  "done": true,
   "variants": {
     "catalyst_open@2026-12-07": {
       "entered": true,
@@ -14,8 +14,9 @@
         "peak": 0.53,
         "qty": 1,
         "last": 0,
-        "last_time": "2026-12-09T15:16:28-05:00"
-      }
+        "last_time": "2026-12-09T15:45:07-05:00"
+      },
+      "hold": true
     },
     "catalyst_open_hero@2026-12-07": {
       "entered": true,
@@ -29,8 +30,9 @@
         "peak": 0.57,
         "qty": 6,
         "last": 0,
-        "last_time": "2026-12-09T15:16:28-05:00"
-      }
+        "last_time": "2026-12-09T15:45:07-05:00"
+      },
+      "hold": true
     },
     "catalyst_open_hero@2026-12-08": {
       "entered": true,
@@ -44,8 +46,9 @@
         "peak": 1.27,
         "qty": 3,
         "last": 0.31,
-        "last_time": "2026-12-09T15:16:28-05:00"
-      }
+        "last_time": "2026-12-09T15:45:07-05:00"
+      },
+      "hold": true
     },
     "claude_bias": {},
     "meta_follow2": {
