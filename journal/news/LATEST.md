@@ -1,4 +1,4 @@
-# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 10:32 ET)
+# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 11:03 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -14,6 +14,8 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-09 06:32 | VZ | downgrade | BNP Paribas Downgrades Verizon Communications to Underperform |
 | 12-09 06:31 | ORCL | initiate | Truist Initiates Oracle at Buy With $150 Price Target |
 | 12-08 17:31 | GS | upgrade | Goldman Sachs Partners with Templum to Upgrade Private Wealth Secondaries Platform |
+| 12-09 11:01 | JPM |  | JPMorgan Chase Reduces Voting Interest in Irish Residential Properties REIT |
+| 12-09 11:01 | AMZN |  | IBM and Amazon Web Services Announce IBM AWS Transformation Group |
 | 12-09 09:33 | ORCL |  | Oppenheimer Adjusts Price Target on Oracle to $225 |
 | 12-09 09:31 | HOOD |  | Bruce Markets Launches Continuous Weekend U.S. Equities Trading with Robinhood Support |
 | 12-09 09:31 | COIN |  | Coinbase Joins Tempo's Post-Quantum Readiness Group |

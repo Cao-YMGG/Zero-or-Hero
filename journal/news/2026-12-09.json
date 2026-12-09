@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-09T10:32-05:00",
+ "as_of": "2026-12-09T11:03-05:00",
  "since": "2026-12-08T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-09 11:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Reduces Voting Interest in Irish Residential Properties REIT",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/eqs/irish-residential-properties-reit-p-irish-residential-properties-ord-shs--0qt8/holding-s-in-company/9916595"
+  },
+  {
+   "time": "12-09 11:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "IBM and Amazon Web Services Announce IBM AWS Transformation Group",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks-302962002.html"
+  },
   {
    "time": "12-09 09:33",
    "symbols": [
