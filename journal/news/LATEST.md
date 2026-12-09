@@ -1,4 +1,4 @@
-# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 12:03 ET)
+# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 12:33 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -14,6 +14,7 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-09 06:32 | VZ | downgrade | BNP Paribas Downgrades Verizon Communications to Underperform |
 | 12-09 06:31 | ORCL | initiate | Truist Initiates Oracle at Buy With $150 Price Target |
 | 12-08 17:31 | GS | upgrade | Goldman Sachs Partners with Templum to Upgrade Private Wealth Secondaries Platform |
+| 12-09 12:31 | COST |  | Costain Appoints Jonathan Wareham as Rail Sector Director |
 | 12-09 11:02 | HOOD |  | Piper Sandler Adjusts Robinhood Markets Price Target |
 | 12-09 11:02 | META |  | UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access |
 | 12-09 11:02 | META |  | Simply Launches 'Simply Sing' App for Meta Ray-Ban Smart Glasses |
