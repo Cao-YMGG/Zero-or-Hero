@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-09",
+ "picks": [],
+ "check_1016": {
+  "time": "10:16",
+  "pick": null,
+  "note": "No pick, no idea. Scan by Alpaca IEX snapshots of 130 large caps and 11 ETFs at 10:16 (140 of 141 with a bar today). The flat-to-red gap was bought: SPY gap -0.28% / +0.62% from the open (0.08% under its high), QQQ -0.52% / +1.25%, IWM +0.02% / +0.97%, IGV -0.88% / +0.46%, TLT +0.10%. Chips and storage lead: SMH -0.29% / +2.40%, MU +9.36% (0.41% under its high, after RBC's target cut to $1,000 from $1,500 at 07:32), COHR +5.99%, LITE +4.07%, DELL +3.88%, AMD +3.87%, MRVL +3.77%, WDC +3.49%, ARM +3.40%, INTC +3.34%, AMAT +3.31%, NVDA +1.79%; crypto names too: COIN gap +5.37% / +6.47%, MSTR +3.73%, HOOD +2.95%. Down side: RIVN gap +2.49% / -3.83% around its Autonomy & AI Day (09:31), ADBE -3.25% (0.23% over its low; reports this week, R3), CRM -1.24% (reported last night), MSFT gap -2.29% / -0.60% at its low. Headlines since 09:30 ET (Alpaca news, LATEST.md as of 10:02) give no cause for the chip or crypto move: nothing on MU, COHR, AMD or SMH after the pre-market RBC cut, only a Coinbase post-quantum group item (09:31) and a Robinhood weekend-trading item (09:31). A broad rally with no news behind it, the leaders 2-9% from their open and near their highs (T3), on a Fed decision day: no pick. MU is the biggest mover and fails on all three (no in-session news, at its high, above $700). RIVN's fade is a sell-the-news move already 3.8% from its open on an event that is not news of the session's making; ADBE sits in its report window and at its low. The list is empty (T6).",
+  "note_zh": "今天不选股，也不列观察想法。开盘后大盘被买起来，芯片和存储领涨（美光涨 9%，半导体 ETF 涨 2.4%），加密货币相关股也大涨，但开盘后找不到任何新消息，而且领涨的票都贴着当天最高点。跌的一边，Rivian 开 AI 日后回落近 4%、Adobe 临近财报又在最低点，按规定都不做。",
+  "by": "fresh-session"
+ },
+ "opportunities": []
+}
