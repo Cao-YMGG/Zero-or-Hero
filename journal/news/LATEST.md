@@ -1,4 +1,4 @@
-# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 14:46 ET)
+# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 15:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -15,6 +15,15 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-09 06:32 | VZ | downgrade | BNP Paribas Downgrades Verizon Communications to Underperform |
 | 12-09 06:31 | ORCL | initiate | Truist Initiates Oracle at Buy With $150 Price Target |
 | 12-08 17:31 | GS | upgrade | Goldman Sachs Partners with Templum to Upgrade Private Wealth Secondaries Platform |
+| 12-09 15:03 | GS |  | Goldman Sachs Adjusts Price Target on AutoZone |
+| 12-09 15:03 | GS |  | Goldman Sachs Asset Management Releases Market Commentary on Gold Trends |
+| 12-09 15:03 | GS |  | The Goldman Sachs Group, Inc. Files Voting Rights Notification for Adtran Holdings, Inc. |
+| 12-09 15:02 | TSLA |  | German Transport Minister Signals Potential EU Approval for Tesla's Full Self-Driving System |
+| 12-09 15:02 | SNDK |  | SanDisk Shares Decline Following MiniMax's Open-Source Storage Launch |
+| 12-09 15:01 | BAC |  | Bank of America Facilitates $200 Million Refinancing for Allegiant Stadium |
+| 12-09 15:01 | CRM |  | Salesforce Releases Seventh Edition of Small and Medium Business Trends Report |
+| 12-09 15:01 | V |  | Visa Partners with Karta to Launch Visa Infinite Card for Affluent Consumers |
+| 12-09 15:01 | ORCL |  | Oracle Collaborates with NATO DIANA on AI-Enabled Defense Innovation |
 | 12-09 14:03 | SMCI |  | Supermicro Clarifies Position Regarding DOJ Superseding Indictment |
 | 12-09 14:03 | MU |  | Micron Technology Share Repurchase Restrictions Expire |
 | 12-09 14:02 | CRM |  | Google Cloud and Salesforce Announce 'Geminiforce' Strategic Partnership |

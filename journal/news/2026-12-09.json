@@ -1,7 +1,97 @@
 {
- "as_of": "2026-12-09T14:46-05:00",
+ "as_of": "2026-12-09T15:16-05:00",
  "since": "2026-12-08T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-09 15:03",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on AutoZone",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-autozone-to-3-670-from-3-917-ce7850dbd981f326"
+  },
+  {
+   "time": "12-09 15:03",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Asset Management Releases Market Commentary on Gold Trends",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007095428/goldman-sachs-analysis-of-gold-trends-the-federal-reserve-emerges"
+  },
+  {
+   "time": "12-09 15:03",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Files Voting Rights Notification for Adtran Holdings, Inc.",
+   "source": "fiscal.ai",
+   "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/85d4c3a6-2e9c-4ebd-bf6f-003c7e276c04_en"
+  },
+  {
+   "time": "12-09 15:02",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "German Transport Minister Signals Potential EU Approval for Tesla's Full Self-Driving System",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/tesla-s-full-self-driving-system-has-good-chance-of-eu-approval-german-transport-minister-says-ce7850dbdb89f42d"
+  },
+  {
+   "time": "12-09 15:02",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "SanDisk Shares Decline Following MiniMax's Open-Source Storage Launch",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/news/la-diretta-da-wall-street-futures-sulle-borse-usa-in-calo-nasdaq-0-4-in-attesa-della-riunione-della-202612091500363217"
+  },
+  {
+   "time": "12-09 15:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Facilitates $200 Million Refinancing for Allegiant Stadium",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/961442903/redemption-bank-joins-28-million-financing-deal-for-raiders-allegiant-stadium"
+  },
+  {
+   "time": "12-09 15:01",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Releases Seventh Edition of Small and Medium Business Trends Report",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/961442743/mike-koenigs-urges-founders-to-build-ai-agents-with-their-teams-as-salesforce-survey-finds-expertise-gap"
+  },
+  {
+   "time": "12-09 15:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Partners with Karta to Launch Visa Infinite Card for Affluent Consumers",
+   "source": "fiscal.ai",
+   "url": "https://www.fidelity.com/news/article/default/202612091100BIZWIRE_USPR_____20261209_BW974918"
+  },
+  {
+   "time": "12-09 15:01",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Collaborates with NATO DIANA on AI-Enabled Defense Innovation",
+   "source": "fiscal.ai",
+   "url": "https://www.newswiretoday.com/news/187380/Oracle-and-Palantir-Accelerate-NATO-Warfighting-Innovation/"
+  },
   {
    "time": "12-09 14:03",
    "symbols": [
