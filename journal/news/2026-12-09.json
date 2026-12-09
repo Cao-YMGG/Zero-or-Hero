@@ -1,0 +1,496 @@
+{
+ "as_of": "2026-12-09T07:57-05:00",
+ "since": "2026-12-08T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-09 07:32",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "RBC Cuts Price Target on Micron Technology to $1,000 From $1,500",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rbc-cuts-price-target-on-micron-technology-to-1-000-from-1-500-keeps-outperform-rating-ce7850dad08efe2c"
+  },
+  {
+   "time": "12-09 07:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Nvidia, OpenAI, and Microsoft Form Consortium for AI Agents",
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_6b4ec2aa-3305-45dd-8504-e1862dd14388"
+  },
+  {
+   "time": "12-09 07:31",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron Commences Second 3D Seismic Campaign Offshore Uruguay",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007087105/sintana-energy-kicks-off-second-seismic-campaign-at-flagship-asset"
+  },
+  {
+   "time": "12-09 07:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Nokia and SK Telecom Advance AI-RAN Collaboration Using NVIDIA Technology",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html"
+  },
+  {
+   "time": "12-09 07:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "BlindPay Integrates Visa for Stablecoin Funding",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/futures/SV0002706-US"
+  },
+  {
+   "time": "12-09 07:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "BETA Technologies Appoints GE Aerospace Executive to Board of Directors",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/business-wire/20261209143971/beta-technologies-appoints-ge-aerospace-executive-chris-pereira-to-board-of-directors"
+  },
+  {
+   "time": "12-09 07:01",
+   "symbols": [
+    "TSM"
+   ],
+   "rating": "",
+   "headline": "TSMC Executive Reports Insider Share Purchase",
+   "source": "fiscal.ai",
+   "url": "https://www.quantisnow.com/insight/vp-chue-san-yoo-bought-3788-worth-of-shares-54-units-6821676"
+  },
+  {
+   "time": "12-09 06:33",
+   "symbols": [
+    "UBER"
+   ],
+   "rating": "downgrade",
+   "headline": "Arete Research Downgrades Uber Technologies to Sell",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/arete-downgrades-uber-technologies-to-sell-from-neutral-price-target-is-46-ce7850dad08ff520"
+  },
+  {
+   "time": "12-09 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs & Co. LLC Acts as Financial Advisor to Ares Management",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/ares-and-copenhagen-infrastructure-partners-form-long-term-strategic-partnership-facilitated-by-vestas-302961768.html"
+  },
+  {
+   "time": "12-09 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "downgrade",
+   "headline": "Goldman Sachs Downgrades Hormel Foods to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-downgrades-hormel-foods-to-neutral-from-buy-price-target-21-ce7850dad08df621"
+  },
+  {
+   "time": "12-09 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Private Bank Provides Financing for Southgate Student Housing",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/subject/funding"
+  },
+  {
+   "time": "12-09 06:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "upgrade",
+   "headline": "Bank of America Upgrades Neste to 'Buy'",
+   "source": "fiscal.ai",
+   "url": "https://it.marketscreener.com/notizie/secondo-bofa-i-rischi-di-breve-termine-sono-gia-scontati-dal-crollo-del-titolo-neste-ce7850dad18ff521"
+  },
+  {
+   "time": "12-09 06:32",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "initiate",
+   "headline": "Stifel Initiates Coverage on Amazon with Buy Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_6b4ec2aa-3305-45dd-8504-e1862dd14388"
+  },
+  {
+   "time": "12-09 06:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-platforms-loses-eu-court-challenge-to-ban-on-behavioral-advertising-ce7850dad180f726"
+  },
+  {
+   "time": "12-09 06:32",
+   "symbols": [
+    "VZ"
+   ],
+   "rating": "downgrade",
+   "headline": "BNP Paribas Downgrades Verizon Communications to Underperform",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bnp-paribas-downgrades-verizon-communications-to-underperform-from-neutral-price-target-40-ce7850dad08af322"
+  },
+  {
+   "time": "12-09 06:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "initiate",
+   "headline": "Truist Initiates Oracle at Buy With $150 Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/truist-initiates-oracle-at-buy-with-150-price-target-ce7850dad08af32c"
+  },
+  {
+   "time": "12-09 06:31",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "GE Vernova to Supply Gas Turbines for Shin-Oita Power Plant",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/ge-vernova-to-supply-gas-turbines-for-kyushu-electric-power-plant-1036834499"
+  },
+  {
+   "time": "12-09 06:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Restores Services Following Brief Outage",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007098324/apple-restores-certain-services-following-brief-outage"
+  },
+  {
+   "time": "12-09 06:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Challenges EU's $2 Billion Antitrust Fine",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/dow-jones/202612092088/apple-challenges-eus-2-billion-antitrust-fine"
+  },
+  {
+   "time": "12-09 06:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Appoints Lu Donghui as Senior Vice President of Global Manufacturing Expansion",
+   "source": "fiscal.ai",
+   "url": "https://news.pchome.com.tw/cat/finance"
+  },
+  {
+   "time": "12-09 06:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla CFO Vaibhav Taneja Sells Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/futures/XTSLA2706-US"
+  },
+  {
+   "time": "12-09 05:01",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "ASML Expresses Concern Over Potential Tightening of US Export Controls",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/asml-besorgt-ueber-moegliche-verscharfung-der-exportkontrollen-durch-die-usa-1036834372"
+  },
+  {
+   "time": "12-08 22:02",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Launches 'Private Client' Service for High-Net-Worth Investors",
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/robinhood-targets-millionaire-investors-new-growth-avenue"
+  },
+  {
+   "time": "12-08 22:01",
+   "symbols": [
+    "WDC"
+   ],
+   "rating": "",
+   "headline": "Western Digital Updates HDD Demand Outlook and Product Roadmap",
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/western-digitals-neocloud-opportunity-can-it-fuel-hdd-growth"
+  },
+  {
+   "time": "12-08 22:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Board Updates Officer Designation for CTO Andrew Bosworth",
+   "source": "fiscal.ai",
+   "url": "https://www.quantisnow.com/insight/meta-platforms-inc-filed-sec-form-8-k-leadership-update-6821078"
+  },
+  {
+   "time": "12-08 20:02",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Reports Third-Quarter Fiscal 2027 Financial Results",
+   "source": "fiscal.ai",
+   "url": "https://www.cantechletter.com/2026/12/salesforce-nysecrm-buy-sell-or-hold/"
+  },
+  {
+   "time": "12-08 20:01",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "ExxonMobil Assumes Control of Roraima Block Offshore Guyana",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/exxon-mobil-takes-over-roraima-block-off-guyana-ce7850dadf88ff23"
+  },
+  {
+   "time": "12-08 20:01",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Analysts Adjust Price Targets for Eli Lilly and Company",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006979096/jpmorgan-adjusts-price-target-on-eli-lilly-and-company-to"
+  },
+  {
+   "time": "12-08 20:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Developing Robotic Smart Display Device",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007026378/market-chatter-apple-pushing-to-introduce-robotic-homeview-next-year"
+  },
+  {
+   "time": "12-08 19:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Files Voting Rights Notification for Nagarro SE",
+   "source": "fiscal.ai",
+   "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/12c54484-569e-46e0-b5de-4a43a6179fc3_en"
+  },
+  {
+   "time": "12-08 19:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Tests New Delivery Robots in Austin, Texas",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/delivery/2026/amazon-deploys-robots-alongside-delivery-associates-in-austin/"
+  },
+  {
+   "time": "12-08 19:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Announces 2026 Holiday Update Featuring FSD v15 and Grok Integration",
+   "source": "fiscal.ai",
+   "url": "https://www.basenor.com/blogs/news/tesla-update-2026-44-25"
+  },
+  {
+   "time": "12-08 18:01",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "NASA Awards Rocket Lab $36.8 Million Contract for Geospace Dynamics Constellation Mission",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/9892351/nasa-selects-rocket-lab-to-build-launch-and-operate-gdc-spacecraft-first-step-toward-pioneering-heliophysics-constellation"
+  },
+  {
+   "time": "12-08 17:32",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Declares Quarterly Dividend",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-chase-keeps-quarterly-dividend-at-1-65-a-share-payable-jan-31-to-holders-of-record-jan-ce7850dadc8cf127"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "SanDisk Executives Sell Shares in SEC-Reported Transactions",
+   "source": "fiscal.ai",
+   "url": "https://pluang.com/en/news-feed/saham-sandisk-turun-usai-penjualan-saham-eksekutif"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Introduces Muse Ember 1.1 AI Model",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America to Expand Scam and Fraud Education Program in 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/bank-of-america-hosts-2-700-scaminars-in-2026--will-expand-nationwide-scam-and-fraud-education-program-in-2027--302960832.html"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Cooperating with Law Enforcement and US Government",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007020795/nvidia-says-it-s-cooperating-with-law-enforcement-us-government"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "upgrade",
+   "headline": "Goldman Sachs Partners with Templum to Upgrade Private Wealth Secondaries Platform",
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/gs-expand-secondaries-platform-can-it-drive-wealth-management-growth"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "AMD Announces Executive Appointments and Organizational Changes",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417771/0/en/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth.html"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Releases Research on 'AI Builders' Entrepreneurial Trend",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/press-releases/9185315/the-ai-builder-boom-how-1-2-million-entrepreneurs-are-turning-ideas-into-businesses"
+  },
+  {
+   "time": "12-08 17:31",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "Fortinet to Host Investor Webcast on OT Security with ExxonMobil",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417769/0/en/fortinet-to-host-ot-security-deep-dive-webcast-for-investors.html"
+  },
+  {
+   "time": "12-08 16:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs CFO Projects Constructive 2027 Outlook at Financial Services Conference",
+   "source": "fiscal.ai",
+   "url": "https://tradersunion.com/news/institutions/show/4618502-goldman-sachs-deal-pipeline-2027-outlook/"
+  },
+  {
+   "time": "12-08 16:32",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "Geneva Trader Pleads Guilty to Insider Trading Ahead of 2014 GE-Alstom Deal",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/geneva-trader-pleads-guilty-to-insider-trading-ahead-of-ge-alstom-deal-ce7850dadd89f121"
+  },
+  {
+   "time": "12-08 16:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Reputation Shows Recovery in Western Europe",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.co.uk/news-releases/reputation-and-trust-analytics-study-exceptionally-strong-reputation-for-nationwide--teslas-reputation-on-the-rise-across-western-europe-302960684.html"
+  },
+  {
+   "time": "12-08 16:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Reports Increased Conversion Rates from AI Shopping Agents",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/"
+  },
+  {
+   "time": "12-08 16:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Co-CEO Discusses AI Strategy and Political Climate",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/dow-jones/202612086865/oracle-co-ceo-isnt-concerned-about-political-shifts-around-ai"
+  },
+  {
+   "time": "12-08 16:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Banks Under Regulatory Scrutiny Over AI Agent Liability",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/legal/2026/california-scrutinizes-bank-terms-that-put-ai-agent-losses-on-customers/"
+  },
+  {
+   "time": "12-08 16:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Secures $300 Million AI Software Contract with Poland",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9190751/this-is-why-palantir-stock-could-easily-retest-200-before-the-year-ends"
+  }
+ ]
+}
