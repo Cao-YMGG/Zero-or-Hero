@@ -1,9 +1,10 @@
-# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 13:45 ET)
+# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-09 14:02 | CAT | rating | Baird Adjusts Caterpillar Price Target to $614 From $729 |
 | 12-09 08:02 | GS | rating | Goldman Sachs Adjusts Johnson & Johnson Price Target to $300 From $282 |
 | 12-09 08:02 | GE | initiate | Evercore ISI Initiates Coverage of GE Aerospace |
 | 12-09 08:01 | TSLA | initiate | Arete Initiates Coverage on Tesla with Neutral Rating |
@@ -14,6 +15,14 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-09 06:32 | VZ | downgrade | BNP Paribas Downgrades Verizon Communications to Underperform |
 | 12-09 06:31 | ORCL | initiate | Truist Initiates Oracle at Buy With $150 Price Target |
 | 12-08 17:31 | GS | upgrade | Goldman Sachs Partners with Templum to Upgrade Private Wealth Secondaries Platform |
+| 12-09 14:03 | SMCI |  | Supermicro Clarifies Position Regarding DOJ Superseding Indictment |
+| 12-09 14:03 | MU |  | Micron Technology Share Repurchase Restrictions Expire |
+| 12-09 14:02 | CRM |  | Google Cloud and Salesforce Announce 'Geminiforce' Strategic Partnership |
+| 12-09 14:02 | PLTR |  | Oracle and Palantir Collaborate on NATO AI Defense Solutions |
+| 12-09 14:02 | COIN |  | Coinbase Expands Coinbase One Credit Card Rewards Program |
+| 12-09 14:01 | GE |  | GE Aerospace Signs Multiple Engine Procurement and Maintenance Agreements at Zhuhai Airshow |
+| 12-09 14:01 | COST |  | Hypershell Launches AI-Powered Exoskeletons at Costco |
+| 12-09 14:01 | MSFT |  | Optimizely Integrates Microsoft AI Model to Enhance Marketing Workflows |
 | 12-09 12:31 | COST |  | Costain Appoints Jonathan Wareham as Rail Sector Director |
 | 12-09 11:02 | HOOD |  | Piper Sandler Adjusts Robinhood Markets Price Target |
 | 12-09 11:02 | META |  | UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access |

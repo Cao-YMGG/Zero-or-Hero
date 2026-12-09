@@ -1,7 +1,97 @@
 {
- "as_of": "2026-12-09T13:45-05:00",
+ "as_of": "2026-12-09T14:16-05:00",
  "since": "2026-12-08T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-09 14:03",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Supermicro Clarifies Position Regarding DOJ Superseding Indictment",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/SMCI-US?chain_id=Name1K9-3FXPhg.1lhir7g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FMOH-US%22%7D"
+  },
+  {
+   "time": "12-09 14:03",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Technology Share Repurchase Restrictions Expire",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1lhj28g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A109%2C%22f%22%3A%22www.moomoo.com%2Fsectors%2FByteDance-Ecosystem-BK1266%22%7D"
+  },
+  {
+   "time": "12-09 14:02",
+   "symbols": [
+    "CAT"
+   ],
+   "rating": "rating",
+   "headline": "Baird Adjusts Caterpillar Price Target to $614 From $729",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/baird-adjusts-caterpillar-price-target-to-614-from-729-ce7850dbdb8ef52c"
+  },
+  {
+   "time": "12-09 14:02",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Google Cloud and Salesforce Announce 'Geminiforce' Strategic Partnership",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/google-cloud-and-salesforce-launch-geminiforce-so-sellers-can-prep-pitch-and-follow-up-without-switching-apps-302962210.html"
+  },
+  {
+   "time": "12-09 14:02",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Oracle and Palantir Collaborate on NATO AI Defense Solutions",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/oracle-palantir-collaborate-with-nato-programs-on-ai-defense-solutions-ce7850dbda89f426"
+  },
+  {
+   "time": "12-09 14:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Expands Coinbase One Credit Card Rewards Program",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/cryptocurrency/2026/coinbase-intros-expanded-rewards-for-coinbase-one-card/"
+  },
+  {
+   "time": "12-09 14:01",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "GE Aerospace Signs Multiple Engine Procurement and Maintenance Agreements at Zhuhai Airshow",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007134606/intensive-contract-signings-in-civil-aircraft-industry-chain-at-zhuhai"
+  },
+  {
+   "time": "12-09 14:01",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Hypershell Launches AI-Powered Exoskeletons at Costco",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/news-releases/hypershell-launches-at-costco-as-its-north-american-retail-network-expands-802212927.html"
+  },
+  {
+   "time": "12-09 14:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Optimizely Integrates Microsoft AI Model to Enhance Marketing Workflows",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/shaping-ai-for-marketing-optimizely-tunes-microsoft-ai-model-to-deliver-frontier-quality-at-15x-lower-cost-302962245.html"
+  },
   {
    "time": "12-09 12:31",
    "symbols": [
