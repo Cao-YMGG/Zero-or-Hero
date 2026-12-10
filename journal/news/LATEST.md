@@ -1,4 +1,4 @@
-# Headlines since 2026-12-09 16:00 ET (as of 2026-12-10 10:32 ET)
+# Headlines since 2026-12-09 16:00 ET (as of 2026-12-10 11:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,6 +11,11 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-10 06:32 | PFE | upgrade | HSBC Upgrades Pfizer to Buy |
 | 12-09 17:32 | LMT | upgrade | Lockheed Martin Faces Continued Delays in F-35 Software Upgrades |
 | 12-09 16:31 | MS | upgrade | Morgan Stanley Upgrades Saia to Equal Weight |
+| 12-10 11:01 | AAPL |  | Apple Pay Support Returns to Walmart App and Website |
+| 12-10 11:01 | CVX |  | Chevron Announces Refreshed Delo® Heavy-Duty Engine Oil Lineup |
+| 12-10 11:01 | AMZN |  | BillingPlatform Launches AI-Native Billing Solution on AWS Marketplace |
+| 12-10 11:01 | MSFT |  | Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability |
+| 12-10 11:01 | TSLA |  | Matthews International and Tesla Resolve Legal Dispute Over Battery Technology |
 | 12-10 09:32 | CRM |  | Salesforce Invests in Pulse Platform LLC |
 | 12-10 09:31 | JPM |  | JPMorgan Chase & Co. Increases Stake in GB Group PLC |
 | 12-10 09:31 | NVDA |  | NVIDIA Discloses CEO Jensen Huang's Compensation Terms Following Reinstatement |

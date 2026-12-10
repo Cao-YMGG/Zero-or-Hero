@@ -1,7 +1,57 @@
 {
- "as_of": "2026-12-10T10:32-05:00",
+ "as_of": "2026-12-10T11:02-05:00",
  "since": "2026-12-09T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-10 11:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Pay Support Returns to Walmart App and Website",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/"
+  },
+  {
+   "time": "12-10 11:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron Announces Refreshed Delo\u00ae Heavy-Duty Engine Oil Lineup",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/energy"
+  },
+  {
+   "time": "12-10 11:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "BillingPlatform Launches AI-Native Billing Solution on AWS Marketplace",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261210la16120/the-hybrid-economy-runs-on-billingplatform-now-on-aws-marketplace"
+  },
+  {
+   "time": "12-10 11:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/microsoft-nemesiis-flaw-sparks-urgent-cybersecurity-alert"
+  },
+  {
+   "time": "12-10 11:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Matthews International and Tesla Resolve Legal Dispute Over Battery Technology",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/matthews-international-shares-gain-on-agreement-with-tesla-to-resolve-legal-fight-ce7850d8d980f02d"
+  },
   {
    "time": "12-10 09:32",
    "symbols": [
