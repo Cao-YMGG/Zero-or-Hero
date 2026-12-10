@@ -1,9 +1,11 @@
-# Headlines since 2026-12-09 16:00 ET (as of 2026-12-10 13:46 ET)
+# Headlines since 2026-12-09 16:00 ET (as of 2026-12-10 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-10 14:02 | COIN | initiate | Coinbase Initiates Quantum-Resistant Migration for Custodial Assets |
+| 12-10 14:01 | GE | rating | Analyst Maintains Buy Rating on GE Aerospace |
 | 12-10 11:02 | GS | rating | Goldman Sachs Adjusts Adobe Price Target to $180 |
 | 12-10 11:02 | MS | upgrade | Morgan Stanley Upgrades Verisk Analytics to Overweight |
 | 12-10 09:32 | GS | upgrade | Goldman Sachs Upgrades Clorox to Neutral |
@@ -13,6 +15,13 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-10 06:32 | PFE | upgrade | HSBC Upgrades Pfizer to Buy |
 | 12-09 17:32 | LMT | upgrade | Lockheed Martin Faces Continued Delays in F-35 Software Upgrades |
 | 12-09 16:31 | MS | upgrade | Morgan Stanley Upgrades Saia to Equal Weight |
+| 12-10 14:02 | JPM |  | Infleqtion and JPMorgan Chase Test Quantum Computing for Mortgage Pooling |
+| 12-10 14:02 | CIEN |  | Ciena Corporation Reports Fiscal Fourth Quarter 2026 Financial Results and Announces $5 Billion Share Repurchase Authorization |
+| 12-10 14:01 | GS |  | Goldman Sachs Hits $750 Billion Sustainable Finance Target |
+| 12-10 14:01 | WMT |  | Walmart and Walmart Foundation Commit $500,000 for Storm Response |
+| 12-10 14:01 | V |  | Visa Unveils Global Art Collection Celebrating Women's Football |
+| 12-10 14:01 | V |  | Visa Enters Professional Cycling Through Global Partnership with Red Bull – BORA – hansgrohe |
+| 12-10 14:01 | AMZN |  | New York City Council to Vote on Delivery Protection Act Affecting Amazon |
 | 12-10 11:02 | JPM |  | JPMorgan Chase to Construct New London Headquarters in Canary Wharf |
 | 12-10 11:02 | ORCL |  | Brilliant Integrates Hiring Intelligence with Oracle Fusion Cloud Recruiting |
 | 12-10 11:01 | AAPL |  | Apple Pay Support Returns to Walmart App and Website |

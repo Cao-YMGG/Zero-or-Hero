@@ -1,7 +1,97 @@
 {
- "as_of": "2026-12-10T13:46-05:00",
+ "as_of": "2026-12-10T14:16-05:00",
  "since": "2026-12-09T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-10 14:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "initiate",
+   "headline": "Coinbase Initiates Quantum-Resistant Migration for Custodial Assets",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007257889"
+  },
+  {
+   "time": "12-10 14:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "Infleqtion and JPMorgan Chase Test Quantum Computing for Mortgage Pooling",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/JPM-US?chain_id=Name1K9-3FXPhg.1lhh6g0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FTSYY-US%2Fcommunity%22%7D"
+  },
+  {
+   "time": "12-10 14:02",
+   "symbols": [
+    "CIEN"
+   ],
+   "rating": "",
+   "headline": "Ciena Corporation Reports Fiscal Fourth Quarter 2026 Financial Results and Announces $5 Billion Share Repurchase Authorization",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/press-releases/9222749/ciena-reports-fiscal-fourth-quarter-2026-and-year-end-financial-results"
+  },
+  {
+   "time": "12-10 14:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Hits $750 Billion Sustainable Finance Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/flash/1007260939/goldman-sachs-says-surpasses-750-billion-sustainable-finance-target-four"
+  },
+  {
+   "time": "12-10 14:01",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "rating",
+   "headline": "Analyst Maintains Buy Rating on GE Aerospace",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007264962/rbc-capital-maintains-ge-aerospace-geus-with-buy-rating-maintains"
+  },
+  {
+   "time": "12-10 14:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart and Walmart Foundation Commit $500,000 for Storm Response",
+   "source": "fiscal.ai",
+   "url": "https://ayondo.com/en/bwr/US9311421039/walmart/walmart-and-the-walmart-foundation-commit-500000-for-weekend-storm-response-20261210524712r1"
+  },
+  {
+   "time": "12-10 14:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Unveils Global Art Collection Celebrating Women's Football",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/press-releases/9227822/visa-launches-new-art-collection-to-celebrate-women-creators-ahead-of-the-fifa-womens-world-cup-brazil-2027"
+  },
+  {
+   "time": "12-10 14:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Enters Professional Cycling Through Global Partnership with Red Bull \u2013 BORA \u2013 hansgrohe",
+   "source": "fiscal.ai",
+   "url": "https://news.europawire.eu/visa-expands-global-sports-sponsorship-portfolio-with-red-bull-bora-hansgrohe-cycling-partnership/2026/12/10/17/58/03/193664/"
+  },
+  {
+   "time": "12-10 14:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "New York City Council to Vote on Delivery Protection Act Affecting Amazon",
+   "source": "fiscal.ai",
+   "url": "https://www.commondreams.org/news/amazon-jobs-nyc-drivers"
+  },
   {
    "time": "12-10 11:02",
    "symbols": [
