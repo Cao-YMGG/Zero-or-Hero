@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-10",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.5,
+ "summary": "No SPY bet: November CPI came in line (-0.1% headline, +0.2% core on the month; 3.7% and 2.9% on the year) and SPY slid anyway, from -0.43% at 08:30 to -0.85% at 08:44 (QQQ -1.0%, SMH -1.2%; yields and the dollar up), a day after the Fed's hike and its projections of two more. AVGO +2.7% on its beat; ADBE -5.9% on its guide. Last night's bucket for a -1% to -0.3% gap reads 0.50 close above the open (0.53 if it opens below -1%); the print was no surprise, so no revision: 0.50.",
+ "reasons": [
+  "Pre-market (Webull, 08:44 ET, against Wednesday's close 724.75): SPY 718.59 (-0.85%; -0.43% at 08:30 right after the print), QQQ -1.03%, SMH -1.18%, IWM -0.89%, IGV -0.9%, XLF -0.82%; TLT +0.21%, UUP +0.43%, VIXY +2.1%. At 07:58, before the print: SPY -0.57%, QQQ -0.86%, SMH -1.19%. Futures (Webull, 10 minutes delayed): ES -0.77%, NQ -0.98%, 10-year note -0.23% (yields a few bp higher), WTI +1.1% (about 08:34). Stocks: ADBE 195.75 (-5.9%), CIEN -6.4% (report), AMAT -1.8%, AMD -2.2%, INTC -2.4%, MU -1.4%, AMZN -0.9%, AAPL -0.8%, MSFT -0.6%, GOOGL -0.5%, ORCL -0.5%, JPM -0.6%, LLY -0.2%; AVGO 324.84 (+2.7%), META +1.4%, TSLA +0.8%, NVDA flat, PFE +0.17% (08:30 snapshot for the single names).",
+  "CPI: November CPI -0.1% on the month and 3.7% on the year; core +0.2% on the month and 2.9% on the year (CNBC and StockAnalysis, read at 08:45; BLS refuses automated requests). In line with consensus, core at the soft end of the +0.2% to +0.3% range. The reaction: SPY went from -0.57% at 07:58 to -0.43% at 08:30 and -0.85% by 08:44, yields up a few bp and the dollar up (UUP +0.4%): no relief bid on an in-line print a day after a hawkish Fed.",
+  "Why the night: futures fell after the Fed's hike and its projections of at least two more hikes in 2027 (Jan hike odds about 77% per CME, several outlets) and gave back Wednesday's late recovery; chips sold off with AVGO the exception (beat, Q1 revenue guide $38.7B against about $37.0B, +2-3% pre-market); ADBE -5.9% after its results (fiscal 2027 sales guide below estimates, several outlets; reported Wednesday after the close: inside its window, not our name); CIEN -6.4% after its Q4 report (07:34). Nscale, an NVDA-backed builder, paused a West Virginia data center (07:35). Huang's classified House session is today.",
+  "Rates and data: November CPI 08:30 (consensus about -0.1% headline, core +0.2% to +0.3% by source, 3.7% year on year), jobless claims 08:30, the 30-year auction 13:00 (prior high yield 5.441%). TLT +0.2% before the print; WTI about +0.5%; the dollar about flat (UUP +0.2%).",
+  "Day forecast (journal/forecasts/2026-12-10.json, written last night with gap buckets): a gap of -1% to -0.3% reads close above open 0.50 and under 1% open to close 0.55; below -1% reads 0.53 and 0.38. At -0.85% the open decides the bucket. The print came in line: no surprise to revise for, and the further slide after 08:30 is the gap itself (R1). No revision is added. Light at the 12-09 close: breadth (R6: described, not a reason).",
+  "Sniper: PFE call, class upgrade, confidence 0.3, on HSBC's upgrade to Buy with a $35 target (Benzinga via Alpaca 06:32 ET and via Webull 07:47 ET). A major broker, so T7's heavy line (about 3%) applies; PFE +0.17% pre-market, far inside it. $28.42 against a median target of $30 (Webull, range $25-37); reported 11-03, next report late January (outside R3); health neutral. PFE is a large cap (about $160B) rather than a mega cap; its Friday options are liquid. R4: no edge after 09:32; named for catalyst_open's shadow record only (S2). Nearest expiry Friday 12-11. Not named: INTC (Citigroup target to $90, but INTC -2.4% pre-market, against it), SOFI (not a large cap), the downgrades and target cuts (not a put day, S4).",
+  "Ideas (T6): none. AVGO's beat is a report-window reaction (R3: no AVGO pick on 12-10); the chip sell-off and ADBE/CIEN drops are reports or macro, no morning put idea off a put day.",
+  "Report window (R3): AVGO (reported 12-09 after the close: today is its first day after), ADBE (12-09 after the close), CIEN (this morning); ORCL 12-14 (expected), COST later this week (not checked), MU 12-17.",
+  "Theme states at the 12-09 close: all neutral; industrials (heat BREADTH_UP, RATIO_HIGH), consumer (heat BREADTH_UP); chips, software, optical (turn BREADTH). Wednesday: chips led (SMH +3.0%, MU +11%), software fell (IGV -1.4%). Described, not forecast (R6).",
+  "Variants today (Thursday; CPI makes it an event day in config/macro_events.json; not an expiry week, monthly expiry 12-18): spy_open_drive, spy_open_drive_put and stock_open_drive skip event days; nvda_gapdown_put only on an NVDA gap down of 1% or more (NVDA is flat: no); meta_follow2 trades Monday, Wednesday and Friday only; catalyst_open and its hero on PFE (shadow). Carried shadows: AMAT 362.5 calls and CRM 202.5 calls, expiring Friday."
+ ],
+ "events": [
+  "November CPI and jobless claims 08:30; 30-year auction 13:00; Huang's classified House session",
+  "AVGO, ADBE and CIEN report reactions; ORCL 12-14; Fed's next meeting January (hike odds about 77%)"
+ ],
+ "inputs": {
+  "spy_premarket_pct": -0.85,
+  "qqq_premarket_pct": -1.03,
+  "es_futures_pct": -0.77,
+  "vix": null,
+  "vixy_premarket_pct": 2.1,
+  "wti_pct": 1.1,
+  "uso_premarket_pct": 0.9,
+  "us10y": null,
+  "us10y_change_bp": 3,
+  "us2y_change_bp": null,
+  "tlt_premarket_pct": 0.21,
+  "dxy_pct": null,
+  "uup_premarket_pct": 0.43,
+  "overnight": "S&P futures -0.6% and Nasdaq 100 -0.9% to -1.0% before the print (several outlets); ES -0.58% / NQ -0.86% at about 07:48 and -0.77% / -0.98% at about 08:34 (Webull, 10 minutes delayed). European indices lower (Benzinga). VIX and yield levels not read; the 10-year note future -0.23% after the print."
+ },
+ "rotation": {
+  "heating": [
+   "chips led Wednesday (SMH +3.0%, MU +11%, WDC +5.6%); AVGO up after its report this morning",
+   "industrials and consumer show breadth heat"
+  ],
+  "cooling": [
+   "software (IGV -1.4% Wednesday; ADBE -5.9% and CRM -1% pre-market)",
+   "chips give back this morning after the Fed's hawkish projections"
+  ],
+  "note": "Every theme is neutral at the 12-09 close; the leadership has changed daily for a week. R6: describes, does not forecast.",
+  "theme_state": {
+   "industrials": "neutral (heat BREADTH_UP, RATIO_HIGH)",
+   "consumer": "neutral (heat BREADTH_UP)",
+   "chips": "neutral (turn BREADTH)",
+   "software": "neutral (turn BREADTH)",
+   "optical": "neutral (turn BREADTH)",
+   "internet": "neutral",
+   "banks": "neutral",
+   "health": "neutral",
+   "energy": "neutral",
+   "power": "neutral",
+   "lights": "breadth lit at the 12-09 close"
+  }
+ },
+ "sniper": {
+  "symbol": "PFE",
+  "direction": "call",
+  "class": "upgrade",
+  "confidence": 0.3,
+  "catalyst": "HSBC upgrades Pfizer to Buy and raises its target to $35 (Benzinga via Alpaca 06:32 ET; Webull 07:47 ET). PFE 28.42 at 08:30 (+0.17% pre-market), inside T7's heavy line; $28.42 against a median target of $30 (Webull). Reported 11-03 (outside R3); health neutral. R4: no edge after 09:32; named for catalyst_open's shadow record only (S2). Nearest expiry Friday 12-11.",
+  "wrong_if": "PFE is below its open at 10:00."
+ },
+ "opportunities": [],
+ "zh": {
+  "summary": "今天不下注。11 月 CPI 和预期一样（整体环比 −0.1%、核心 +0.2%；同比 3.7%、2.9%），但标普还是往下走：8:30 −0.43%，8:44 −0.85%，纳指 −1%、芯片 −1.2%，债券收益率和美元在涨——前一天联储加息并暗示明年再加两次。博通财报后 +2.7%，Adobe 指引差 −5.9%。昨晚的数：低开 0.3%-1% 这一档收在开盘价上方 0.50（如果低开超过 1% 是 0.53）；CPI 没有意外，不改，写 0.50。",
+  "sniper": "狙击：辉瑞看涨（只记影子，信心 0.3）。汇丰把它上调到买入、目标价提到 35 美元（现价约 28.4），大券商，盘前几乎没涨，在跳空线以内。按规则评级消息开盘两分钟就进价格，这一单只是攒样本。",
+  "heating": "周三芯片领涨（美光 +11%）；今早博通财报后上涨；工业、消费有升温信号",
+  "cooling": "软件（周三 −1.4%，今早 Adobe 财报后 −6%）；今早芯片在联储鹰派之后回吐"
+ },
+ "generated_at": "2026-12-10T08:45:01-05:00"
+}
