@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-10T11:02-05:00",
+ "as_of": "2026-12-10T11:32-05:00",
  "since": "2026-12-09T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-10 11:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase to Construct New London Headquarters in Canary Wharf",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-chase-to-build-london-hq-in-canary-wharf-ce7850d8d88cf721"
+  },
+  {
+   "time": "12-10 11:02",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Brilliant Integrates Hiring Intelligence with Oracle Fusion Cloud Recruiting",
+   "source": "fiscal.ai",
+   "url": "https://www.einnews.com/pr_news/961477975/brilliant-extends-hiring-intelligence-to-oracle-fusion-cloud-recruiting-with-applicantx-fraud-defense-integration"
+  },
+  {
+   "time": "12-10 11:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "rating",
+   "headline": "Goldman Sachs Adjusts Adobe Price Target to $180",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-adobe-to-180-from-200-ce7850d8d88cf126"
+  },
+  {
+   "time": "12-10 11:02",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "upgrade",
+   "headline": "Morgan Stanley Upgrades Verisk Analytics to Overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-verisk-analytics-to-overweight-from-equalweight-price-target-is-242-ce7850dbd18cf521"
+  },
   {
    "time": "12-10 11:01",
    "symbols": [
