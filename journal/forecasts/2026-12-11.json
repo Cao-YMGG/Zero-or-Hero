@@ -1,0 +1,185 @@
+{
+ "target_date": "2026-12-11",
+ "written": "2026-12-10T16:42:00-05:00",
+ "by": "claude-b (evening round)",
+ "note": "Day forecast for Friday 2026-12-11, written before the window opens; never edited after 09:30. Claims by opening gap (CLAUDE.md Forecasts).",
+ "environment": {
+  "as_of": "2026-12-10 close (journal/environment/2026-12-10.json)",
+  "label": "Pulling back, very bumpy: SPY 703.50, 4.0% under its 200-day average, -6.2% on the month, -9.7% from its one-year high; realized volatility 27% over 20 days against 15% over a year, 8 days of 1%+ in the last 20; 30% of large caps above their 20-day average (48% on 12-09); AI names move together (0.85, 0.68 before); stocks and long bonds against each other (-0.37).",
+  "near": "37 days in 8 episodes since 2016 sat this close to today: six sessions later SPY was up 56% of the time (80% between -6.9% and +4.8%), 24 sessions later 59% (-4.2% to +6.5%); a close 3% lower within six sessions 42%. Base rates, not rules."
+ },
+ "movement": {
+  "seen": "CPI came in line (core 2.9% on the year, the highest in about a year); SPY gapped -0.94%, ran to 725.58 at 09:41, then fell all day: -2.01% open to close, -2.93% on the day, close 703.50 near the low (702.75). Every sector fell: chips -5.1% (NVDA -5.5%, AMD -6.9%, MU -4.0%), the AI-funding group hardest (NBIS -9.9%, CRWV -6.4%) after Nscale paused a $45B build for lack of funding; software -3.5%, industrials -3.6%, banks -2.7%, health -2.3%. Long bonds +0.6%, the dollar +1.2%, oil -0.7%. AVGO kept +2.0% on the day but gave back its +6.8% morning high; ADBE closed +3.2% from a -5% open. After the close COST beat (EPS $5.66 against $4.94, comparable sales +11%), +0.9% after hours.",
+  "crossed": "SPY closed under Wednesday's post-Fed low (714.55) and under the week-forecast line (706.24); breadth fell from 48% to 30% above the 20-day in one session.",
+  "turn_if": "A turn up shows as SPY back over 714.55 and then today's open 717.96 on a close; further down as a close under 700 with breadth under 25%. A Friday after a -2% day often bounces at the open and the bounce is in the gap (R1)."
+ },
+ "forecast": {
+  "expected_gap": "Unknown tonight; futures and the night session decide it.",
+  "by_gap": "SPY close above its open with 20-day volatility of 22% or more, 2016-2026 (380 days): 57%, 49%, 55%, 56%, 59% by gap bucket (gap down over 1%, -1% to -0.3%, flat, +0.3% to +1%, over +1%). Volatile Fridays alone (79): 55% (11), 50% (16), 71% (21), 39% (18), 69% (13), small and noisy. The day after an open to close of -2% or worse in a falling month (46 since 2016, the on-file base rate): 59% overall; by bucket 83% (6), 50% (12), 38% (13), 57% (7), 88% (8), too small to lean on; on 11-20 this rate was quoted and SPY fell 3.2% from its open. -> 0.54, 0.50, 0.52, 0.53, 0.56. None carries a call (pre-market step 3).",
+  "size": "Open to close under 1%, the volatile days: 38%, 60%, 75%, 64%, 56%; volatile Fridays 45%, 44%, 67%, 56%, 54%; after a -2% day in a falling month 17%, 50%, 77%, 86%, 50%; the volatility arithmetic 0.56 at every gap. Today's 80% range missed at the low end, the first miss in nine; I shade the quiet claims toward the arithmetic: 0.36, 0.52, 0.64, 0.58, 0.50.",
+  "level": "Close above today's 703.50: 0.51 (53% of the volatile days closed above the prior close, 48% after a -2% day in a falling month; 0.50 at a flat open in the arithmetic).",
+  "range": "80% range for Friday's close 688-719: one day at 28% volatility is about 1.76%, times 1.28 either side.",
+  "events": "No data release. Fed speakers: Goolsbee 09:40, Waller 14:00, Cook 14:15 (after a hike with two more projected, a hawkish line is the expected one). COST's first day after its report (R3: not our name). Friday expiry of the week's options. Report window next week: ORCL 12-14 (expected), MU 12-17.",
+  "wrong_if": "A one-sided night (another AI financing headline, or a reversal of the Nscale story) moves the gap past a bucket; a close under 700 with breadth under 25% would say the selling has not finished, a close over 714.55 that it has."
+ },
+ "overnight": "Nothing directional is held into Friday: the gap is priced at the open (R1). The carried shadows (PFE 30 call, AMAT 362.5 call, CRM 202.5 calls, all expiring Friday, near zero) are the sniper rule's record, not a forecast.",
+ "scoring": "python -m zoh.research.forecasts --score after Friday's close; the bucket that matches the official open is scored, the others are void.",
+ "vol_model": {
+  "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-10 as a normal spread (not a claim; set beside the size claims, CLAUDE.md Forecasts)",
+  "p_quiet_under_1pct": 0.56,
+  "p_above_prev_by_gap": {
+   "-1.0": 0.22,
+   "-0.5": 0.35,
+   "0.0": 0.5,
+   "+0.5": 0.65,
+   "+1.0": 0.78
+  }
+ },
+ "claims": [
+  {
+   "id": "oc_up_gap_dn_big",
+   "horizon": "day",
+   "p": 0.54,
+   "kind": "close_above_open",
+   "date": "2026-12-11",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_dn",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "close_above_open",
+   "date": "2026-12-11",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_flat",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "close_above_open",
+   "date": "2026-12-11",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-11",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up_big",
+   "horizon": "day",
+   "p": 0.56,
+   "kind": "close_above_open",
+   "date": "2026-12-11",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn_big",
+   "horizon": "day",
+   "p": 0.36,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-11",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-11",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "pct": 1.0,
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "quiet_gap_flat",
+   "horizon": "day",
+   "p": 0.64,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-11",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "pct": 1.0,
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "quiet_gap_up",
+   "horizon": "day",
+   "p": 0.58,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-11",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "quiet_gap_up_big",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-11",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "above_prev",
+   "horizon": "day",
+   "p": 0.51,
+   "kind": "close_above",
+   "date": "2026-12-11",
+   "level": 703.5,
+   "written": "2026-12-10T16:42:00-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "day",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-11",
+   "low": 688.0,
+   "high": 719.0,
+   "written": "2026-12-10T16:42:00-05:00"
+  }
+ ],
+ "zh": "周五（12-11）：今天 CPI 符合预期，但标普开盘冲高后一路跌，开到收 −2.0%，全天 −2.9%，收 703.50，所有板块都跌，芯片和靠借债建算力的一组最重（Nscale 因为融资没落实暂停建数据中心）。Costco 盘后财报超预期，盘后涨约 1%。明天没有数据，只有几位联储官员讲话。按开盘跳空分档，收在开盘价上方：低开超过 1% 0.54；低开 0.3%-1% 0.50；平开 0.52；高开 0.3%-1% 0.53；高开超过 1% 0.56。开到收在 1% 以内：大幅低开 0.36、平开 0.64、大幅高开 0.50。收在 703.50 上方 0.51；80% 区间 688-719。都在一半附近，不下注，不留过夜方向单。"
+}
