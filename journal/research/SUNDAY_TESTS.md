@@ -986,6 +986,8 @@ in EVOLUTION.md.
    major broker's upgrade) only if the past-the-line group is worse than the inside group by 10 points or more without
    its best two in rising and in falling months, with 30 or more events in each group; otherwise T7 stays as written and
    the gap column in the opportunity record (since 12-07) keeps counting. Shadow-only variant: nothing touches real money.
+   A third case on 12-10, inside the line at both readings: PFE (HSBC upgrade) +0.2% at 08:30, +1.2% at the open, -2.3%
+   open to close on a -2.0% SPY day. Also report the 08:30-to-open change itself (CRM +0.9, AMAT +0.5, PFE +1.0 points) as a split.
 92. **What the gates keep out (2026-12-10, owner: "你好像什么都没买").** From 11-16 to 12-10 (19 sessions) the real
    ledgers bought 5 times, all lost (-$490 across ledgers: TSLA call 11-23, SPY call 11-24, NVDA puts 12-02, 12-04,
    12-07); 12-08 to 12-10 none. Next week is December's expiry week, so the three open-drive ledgers sit out 12-14 to
