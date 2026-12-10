@@ -1,14 +1,25 @@
-# Headlines since 2026-12-09 16:00 ET (as of 2026-12-10 07:57 ET)
+# Headlines since 2026-12-09 16:00 ET (as of 2026-12-10 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-10 09:32 | GS | upgrade | Goldman Sachs Upgrades Clorox to Neutral |
+| 12-10 08:02 | UPS | downgrade | JPMorgan Downgrades United Parcel Service to Underweight |
 | 12-10 07:32 | INTC | rating | Citigroup Adjusts Intel Price Target to $90 |
 | 12-10 07:32 | SOFI | upgrade | BofA Securities Upgrades SoFi Technologies to Neutral From Outperform |
 | 12-10 06:32 | PFE | upgrade | HSBC Upgrades Pfizer to Buy |
 | 12-09 17:32 | LMT | upgrade | Lockheed Martin Faces Continued Delays in F-35 Software Upgrades |
 | 12-09 16:31 | MS | upgrade | Morgan Stanley Upgrades Saia to Equal Weight |
+| 12-10 09:32 | CRM |  | Salesforce Invests in Pulse Platform LLC |
+| 12-10 09:31 | JPM |  | JPMorgan Chase & Co. Increases Stake in GB Group PLC |
+| 12-10 09:31 | NVDA |  | NVIDIA Discloses CEO Jensen Huang's Compensation Terms Following Reinstatement |
+| 12-10 09:31 | AMZN |  | Displai Integrates POS-Powered Menu Boards with Amazon Signage Devices |
+| 12-10 09:31 | ORCL |  | Oracle Named a Leader in 2026 Gartner Magic Quadrant for CSP AI-Enabled Marketing and Sales Solutions |
+| 12-10 08:02 | NVDA |  | NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks |
+| 12-10 08:02 | PLTR |  | Palantir Technologies Adds Thinking Machines Products to AI Platform |
+| 12-10 08:01 | ORCL |  | WEKA Validates AI Inference Performance on Oracle Cloud Infrastructure |
+| 12-10 08:01 | UNH |  | Cerenome Expands CSF Diagnostic Testing Coverage with UnitedHealthcare |
 | 12-10 07:35 | NVDA |  | NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia |
 | 12-10 07:34 | CIEN |  | Ciena Corporation Reports Fiscal Q4 2026 Financial Results |
 | 12-10 07:32 | HD |  | Bernstein Adjusts Price Target on Home Depot to $345 From $360 |

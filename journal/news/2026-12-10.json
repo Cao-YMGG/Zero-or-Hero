@@ -1,7 +1,117 @@
 {
- "as_of": "2026-12-10T07:57-05:00",
+ "as_of": "2026-12-10T10:02-05:00",
  "since": "2026-12-09T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-10 09:32",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Invests in Pulse Platform LLC",
+   "source": "fiscal.ai",
+   "url": "https://www.einnews.com/pr_news/961307289/pulse-announces-investment-from-salesforce-to-bring-agentic-ai-and-modern-operations-to-home-based-care"
+  },
+  {
+   "time": "12-10 09:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "upgrade",
+   "headline": "Goldman Sachs Upgrades Clorox to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-clorox-to-neutral-from-sell-price-target-is-102-ce7850dbd08fff24"
+  },
+  {
+   "time": "12-10 09:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase & Co. Increases Stake in GB Group PLC",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/gb-group--gbg/holding-s-in-company/9919098"
+  },
+  {
+   "time": "12-10 09:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Discloses CEO Jensen Huang's Compensation Terms Following Reinstatement",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210159/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on"
+  },
+  {
+   "time": "12-10 09:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Displai Integrates POS-Powered Menu Boards with Amazon Signage Devices",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/displai-brings-pos-powered-menu-boards-to-amazon-signage-devices-making-it-simple-for-restaurants-to-keep-menus-and-prices-up-to-date-on-every-screen-with-a-free-amazon-signage-stick-to-get-started-302963370.html"
+  },
+  {
+   "time": "12-10 09:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Named a Leader in 2026 Gartner Magic Quadrant for CSP AI-Enabled Marketing and Sales Solutions",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/oracle-named-a-leader-in-the-2026-gartner-magic-quadrant-for-csp-ai-enabled-marketing-and-sales-solutions-302962748.html"
+  },
+  {
+   "time": "12-10 08:02",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-faces-increased-regulatory-litigation-risks-as-chip-giant-reviews-certain-taiwanese-deliveri-ce7850dbd08afe26"
+  },
+  {
+   "time": "12-10 08:02",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Technologies Adds Thinking Machines Products to AI Platform",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/palantir-technologies-adds-thinking-machines-products-to-ai-platform-ce7850dbd08ef227"
+  },
+  {
+   "time": "12-10 08:02",
+   "symbols": [
+    "UPS"
+   ],
+   "rating": "downgrade",
+   "headline": "JPMorgan Downgrades United Parcel Service to Underweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-downgrades-united-parcel-service-to-underweight-from-neutral-price-target-is-102-ce7850dbd08cfe25"
+  },
+  {
+   "time": "12-10 08:01",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "WEKA Validates AI Inference Performance on Oracle Cloud Infrastructure",
+   "source": "fiscal.ai",
+   "url": "https://www.ilganjeju.com/news/articleView.html?idxno=147351"
+  },
+  {
+   "time": "12-10 08:01",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Cerenome Expands CSF Diagnostic Testing Coverage with UnitedHealthcare",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire"
+  },
   {
    "time": "12-10 07:35",
    "symbols": [
