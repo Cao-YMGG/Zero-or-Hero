@@ -1,9 +1,11 @@
-# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 15:16 ET)
+# Headlines since 2026-12-08 16:00 ET (as of 2026-12-09 22:38 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-09 17:32 | LMT | upgrade | Lockheed Martin Faces Continued Delays in F-35 Software Upgrades |
+| 12-09 16:31 | MS | upgrade | Morgan Stanley Upgrades Saia to Equal Weight |
 | 12-09 14:02 | CAT | rating | Baird Adjusts Caterpillar Price Target to $614 From $729 |
 | 12-09 08:02 | GS | rating | Goldman Sachs Adjusts Johnson & Johnson Price Target to $300 From $282 |
 | 12-09 08:02 | GE | initiate | Evercore ISI Initiates Coverage of GE Aerospace |
@@ -15,6 +17,21 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-09 06:32 | VZ | downgrade | BNP Paribas Downgrades Verizon Communications to Underperform |
 | 12-09 06:31 | ORCL | initiate | Truist Initiates Oracle at Buy With $150 Price Target |
 | 12-08 17:31 | GS | upgrade | Goldman Sachs Partners with Templum to Upgrade Private Wealth Secondaries Platform |
+| 12-09 22:02 | SNDK |  | SanDisk Director Reports Insider Share Disposal |
+| 12-09 22:01 | NFLX |  | Alden Ehrenreich Cast in Netflix Adaptation of 'The Corrections' |
+| 12-09 22:01 | NFLX |  | Netflix Confirms Release Date and Production Details for 'The One Piece' Anime Remake |
+| 12-09 22:01 | AMD |  | Fei-Fei Li Appointed as AMD Executive Vice President and Chief Scientist |
+| 12-09 22:01 | MU |  | RBC Capital Markets Analyst Highlights DRAM Upcycle Durability for Micron |
+| 12-09 20:02 | JPM |  | JPMorgan CEO Jamie Dimon Discusses Infrastructure Protection with President-Elect Trump |
+| 12-09 20:01 | INTC |  | Intel Warns of Prolonged PC Industry Downturn |
+| 12-09 20:01 | WMT |  | Base Power Announces $500 Million Tax Equity Investment With Walmart |
+| 12-09 19:03 | JPM |  | JPMorgan Chase Reduces Stake in Nextdc |
+| 12-09 17:31 | UNH |  | UnitedHealthcare Grants Prior Authorization for ReWalk 7 Robotic Exoskeleton |
+| 12-09 17:31 | NVDA |  | NVIDIA Files Quarterly Report with New Disclosures on Governance and Controls |
+| 12-09 17:31 | AVGO |  | Broadcom Reports Fiscal Fourth-Quarter 2026 Financial Results and Announces $20 Billion Buyback Authorization |
+| 12-09 16:32 | AVGO |  | Broadcom Reports Fiscal Q4 2026 Financial Results and Increases Dividend |
+| 12-09 16:31 | AMZN |  | FINTECH.TV Launches Programming on Amazon Fire TV |
+| 12-09 16:31 | AMZN |  | University of Arizona Signs Multiyear Broadcasting Agreement with Amazon |
 | 12-09 15:03 | GS |  | Goldman Sachs Adjusts Price Target on AutoZone |
 | 12-09 15:03 | GS |  | Goldman Sachs Asset Management Releases Market Commentary on Gold Trends |
 | 12-09 15:03 | GS |  | The Goldman Sachs Group, Inc. Files Voting Rights Notification for Adtran Holdings, Inc. |
