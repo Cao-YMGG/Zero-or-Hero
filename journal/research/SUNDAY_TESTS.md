@@ -986,6 +986,15 @@ in EVOLUTION.md.
    major broker's upgrade) only if the past-the-line group is worse than the inside group by 10 points or more without
    its best two in rising and in falling months, with 30 or more events in each group; otherwise T7 stays as written and
    the gap column in the opportunity record (since 12-07) keeps counting. Shadow-only variant: nothing touches real money.
+92. **What the gates keep out (2026-12-10, owner: "你好像什么都没买").** From 11-16 to 12-10 (19 sessions) the real
+   ledgers bought 5 times, all lost (-$490 across ledgers: TSLA call 11-23, SPY call 11-24, NVDA puts 12-02, 12-04,
+   12-07); 12-08 to 12-10 none. Next week is December's expiry week, so the three open-drive ledgers sit out 12-14 to
+   12-18 too. Count, per real ledger over its whole history and the last 3 months, the sessions each gate kept it out
+   (no signal, event day, expiry week, `real_when` off, price over half the ledger, MAX_OVER_LAST, unfilled) and what
+   the trade would have made on real option prices on those days (the shadow where one exists, else the 10:00 replay
+   on stored prices), without the best one and two. Descriptive: no bar to pass, nothing changes from it alone. If a
+   gate's kept-out days came out above the days it let through in both rising and falling months, that gate gets its
+   own test item with a bar written before the run.
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,
