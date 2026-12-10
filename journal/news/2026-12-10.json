@@ -1,7 +1,57 @@
 {
- "as_of": "2026-12-10T14:47-05:00",
+ "as_of": "2026-12-10T15:17-05:00",
  "since": "2026-12-09T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-10 15:02",
+   "symbols": [
+    "CAT"
+   ],
+   "rating": "",
+   "headline": "Caterpillar Shares Decline Following Nscale Data Center Project Delay",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/caterpillar-shares-fall-as-nscale-ramps-down-monarch-data-center-work-ce7850d8db80fe2d"
+  },
+  {
+   "time": "12-10 15:02",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Wholesale Corporation Scheduled to Release First-Quarter Earnings",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/COST-US?chain_id=Name1K9-3FXPhg.1lhlfjg&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Ffrogoracletrading-72897422%22%7D"
+  },
+  {
+   "time": "12-10 15:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Discloses Transparency Declarations Regarding Ontex Group NV",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419523/0/en/transparency-declaration-notification.html"
+  },
+  {
+   "time": "12-10 15:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Unifor Files Unfair Labour Practice Complaint Against Amazon in Toronto",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/news-releases/unifor-takes-legal-action-to-block-amazon-policy-change-that-silences-workers-883750890.html"
+  },
+  {
+   "time": "12-10 15:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Aleria Adopts NVIDIA OpenShell Reference Architecture for AI Agent Security",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzwire.com/press-release/aleria-to-adopt-nvidia-openshell-reference-architecture-to-advance-ai-agent-security-across-the-gcc-8PdpUCvKZBj"
+  },
   {
    "time": "12-10 14:02",
    "symbols": [

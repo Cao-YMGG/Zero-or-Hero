@@ -1,4 +1,4 @@
-# Headlines since 2026-12-09 16:00 ET (as of 2026-12-10 14:47 ET)
+# Headlines since 2026-12-09 16:00 ET (as of 2026-12-10 15:17 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -15,6 +15,11 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-10 06:32 | PFE | upgrade | HSBC Upgrades Pfizer to Buy |
 | 12-09 17:32 | LMT | upgrade | Lockheed Martin Faces Continued Delays in F-35 Software Upgrades |
 | 12-09 16:31 | MS | upgrade | Morgan Stanley Upgrades Saia to Equal Weight |
+| 12-10 15:02 | CAT |  | Caterpillar Shares Decline Following Nscale Data Center Project Delay |
+| 12-10 15:02 | COST |  | Costco Wholesale Corporation Scheduled to Release First-Quarter Earnings |
+| 12-10 15:01 | GS |  | The Goldman Sachs Group, Inc. Discloses Transparency Declarations Regarding Ontex Group NV |
+| 12-10 15:01 | AMZN |  | Unifor Files Unfair Labour Practice Complaint Against Amazon in Toronto |
+| 12-10 15:01 | NVDA |  | Aleria Adopts NVIDIA OpenShell Reference Architecture for AI Agent Security |
 | 12-10 14:02 | JPM |  | Infleqtion and JPMorgan Chase Test Quantum Computing for Mortgage Pooling |
 | 12-10 14:02 | CIEN |  | Ciena Corporation Reports Fiscal Fourth Quarter 2026 Financial Results and Announces $5 Billion Share Repurchase Authorization |
 | 12-10 14:01 | GS |  | Goldman Sachs Hits $750 Billion Sustainable Finance Target |
