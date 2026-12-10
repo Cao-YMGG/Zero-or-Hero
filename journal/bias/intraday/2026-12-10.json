@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-10",
+ "picks": [],
+ "check_1016": {
+  "time": "10:17",
+  "pick": null,
+  "note": "No pick, no idea. Scan by Alpaca IEX snapshots at 10:16 (140 of 141 symbols with a bar today). The CPI-day gap down is not being bought: SPY gap -0.90% / -0.15% from the open and 0.01% over its low, IWM -0.99% / -0.60%, SMH -1.67% / -0.41% at its low, XLE -1.05% at its low, XLV -0.61%; QQQ -1.03% / +0.16% and IGV +0.17% hold a little. Up side: ADBE gap -5.01% / +3.38% (reported last night, R3), MU gap -1.64% / +2.83% (3.9% under its high; only Citigroup's pre-market target change, R4, and above $700), APP +3.15% (1.1% under its high, no headline in 24 hours), SNOW +2.54% (Mistral partnership at 06:31 ET, pre-market, nothing in the session), AVGO +2.51% (first day after its report, R3), NFLX +2.01%, ORCL +1.95% (reports 12-14; only a Gartner listing at 09:31), TSLA +1.86%. Down side: CIEN -5.39% after its report (R3), CAT gap -4.04% / -2.14% with no headline found in 24 hours, ZS -2.43% and NET -2.11% at their lows, UNH -1.65%. Headlines since 09:30 ET (Alpaca news, LATEST.md as of 10:02): target changes on CMG, CRWD and CLX (rating/target, R4), small company items on NOW, NET, UBER, ORCL, CRM, NVDA (Huang's pay terms), AMZN; nothing that broke in the session behind any big mover. No session news, leaders on relative strength alone, the index at its low: no pick, and the list is empty (T6). ADBE is the biggest mover and fails on R3 (its report reaction).",
+  "note_zh": "今天不选股，也不列观察想法。CPI 公布后大盘低开、开盘后没被买起来，标普贴着当天最低点；涨得多的 Adobe 和博通是财报后的反应（按规定财报窗口不做），美光、AppLovin 等上涨开盘后没有任何新消息。跌的一边 Ciena 是财报、卡特彼勒低开 4% 找不到原因，都不够条件。",
+  "by": "fresh-session"
+ },
+ "opportunities": []
+}
