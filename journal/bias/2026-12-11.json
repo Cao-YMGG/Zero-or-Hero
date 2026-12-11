@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-11",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.52,
+ "summary": "No SPY bet: after Thursday's -2.9% (-2.0% open to close, the close at the low) SPY is flat before the open (+0.14% at 08:30), QQQ +0.4%, SMH +1.2%. Oil fell about 5% overnight on political news that lowered the Iran war premium, energy is -2.8% pre-market, the dollar is a little lower and long bonds are flat. No data today, three Fed speakers. Last night's bucket for a flat open reads 0.52 close above the open; the night's news is in the gap (R1) and does not change it.",
+ "reasons": [
+  "Pre-market (Webull, 08:30 ET, against Thursday's close 703.50): SPY 704.52 (+0.14%; +0.05% at 07:57; overnight range 697.81-706.85), QQQ +0.44%, SMH +1.19%, IWM +0.05%, IGV -0.1%, XLF +0.13%, XLE -2.8%; TLT -0.10%, UUP -0.5%, USO -4.3%, VIXY -0.7%. Futures (Webull, 10 minutes delayed, 07:57): ES +0.01%, NQ +0.14%, 10-year note +0.23% (yields a few bp lower), WTI -5.0% (77.79). Stocks at 08:30: META +2.2%, MU +2.9%, AVGO +1.4%, NVDA +0.7%, AMZN +0.6%, MSFT -0.4%, AAPL 0.0%, GOOGL -1.7%, TSLA 0.0%, COST +0.3% (first day after its report), XOM -3.1%, CVX -3.1%, UAL +5.0%, DAL +3.9%.",
+  "Why the night: oil fell 4-5% (Brent about $86-88, WTI about $78-80) after the US House passed a non-binding measure to limit military action against Iran and Israel's parliament removed Netanyahu (CNBC, ActionForex, ADVFN): the war premium in crude shrank. Winners named: airlines, consumers of fuel, the inflation and rates story; losers: energy producers and oil services (XOM, CVX, SLB, BKR -2% to -4%), defence barely moved (LMT -0.5%). Equity futures recovered an overnight low near 697.8 to flat. Thursday's causes (Nscale's paused data-centre build and the cost of financing AI, core inflation at 2.9%, the Fed's two more hikes) have no new headline this morning.",
+  "JPMorgan's 2027 internet outlook this morning (Investing.com, Seeking Alpha, The Fly): upgrades of ABNB (target $225 from $202), APP ($525 from $400), RBLX ($80 from $46) and DUOL to Overweight, META, AMZN and GOOGL named top picks; Piper Sandler also upgraded ABNB and RBLX, Jefferies upgraded NET; Wells Fargo downgraded UBER, Goldman downgraded TGT to Sell (Benzinga via Alpaca). GOOGL is -1.7% with no Alphabet headline found (searched its own news: only Thursday's sell-off coverage); MU +2.9% with LPDDR6 samples (06:32) and the chip bounce.",
+  "Sniper: none. Every upgrade of the morning is past T7's heavy line (about 3%) at 08:30: ABNB +3.5%, APP +4.8%, RBLX +3.4%, NET +5.0%. The target changes do not qualify either: Goldman on VST ($189 from $183) with VST +3.1% against the 1.5% line, Morgan Stanley on CVX with oil down 5%, HSBC's LLY target ($1,100) is below the price. The downgrades (UBER, TGT) are not put snipers on a day that is not a put day (S4). META's +2.2% is a top-pick note and its Muse launch in the EU (12-10 19:01), neither a rating nor a target change.",
+  "Ideas (T6): none. The upgrades are priced in the gap (R4: nothing after 09:32); the airlines' and energy's moves are the oil gap (R1); META's news is company news with a 2% gap and that type is 0 paid of 4 in the record; no morning put idea off a put day. Listing any of these would be a control.",
+  "Base rates (context, last night's file): close above the open with 20-day volatility of 22% or more, flat-gap bucket: 55% of 99 days; the day after an open to close of -2% or worse in a falling month 59% of 46 (38% of the 13 with a flat gap, too few to lean on); quoted on 11-20, SPY then fell 3.2% from its open. Open to close under 1%: 75% of the 99, 0.56 by the volatility arithmetic; last night's claim 0.64 stands. The other side's day book: gap-down volatile days moved a median 0.70% open to close, 80% of them under 1.53%.",
+  "Themes at the 12-10 close (zoh.research.themes): every theme neutral; chips, power and optical carry two turn flags each (REL_WEAK, BREADTH), software and banks one or two, health one heat flag (REL_STRONG). Drop lights: breadth only. SMH is 18.9% below its 20-day high but SPY is down 4.8% over five sessions, so `stretched` is not lit. SMH closed 7.5% under its 20-day average (S1's condition holds, but stock_open_drive does not trade on Fridays).",
+  "What can fire today (config, a Friday, not an event day): meta_follow2 (shadow); nvda_gapdown_put only on an NVDA gap of -3% or more (NVDA +0.7%); catalyst_open has no sniper. spy_open_drive, spy_open_drive_put (Monday to Thursday) and stock_open_drive (Monday, Wednesday) do not trade Fridays. The carried shadows (PFE 30 call, AMAT 362.5 call, CRM 202.5 calls) expire today near zero.",
+  "Report window (R3): COST reported 12-10 after the close (beat: EPS $5.66 against $4.94, comparable sales +11%), today is its first day after; AVGO and ADBE are two days past; ORCL 12-14 (expected), MU 12-17."
+ ],
+ "events": [
+  "No data release. Fed speakers: Goolsbee 09:40, Waller 14:00, Cook 14:15",
+  "Friday expiry of the week's options; monthly expiry is next Friday (12-18)"
+ ],
+ "inputs": {
+  "spy_premarket_pct": 0.14,
+  "qqq_premarket_pct": 0.44,
+  "es_futures_pct": 0.01,
+  "vix": null,
+  "vixy_premarket_pct": -0.7,
+  "wti_pct": -5.0,
+  "uso_premarket_pct": -4.3,
+  "us10y": null,
+  "us10y_change_bp": -3,
+  "us2y_change_bp": null,
+  "tlt_premarket_pct": -0.1,
+  "dxy_pct": null,
+  "uup_premarket_pct": -0.5,
+  "overnight": "ES 6990.50-7083.25 overnight, 7053.50 at 07:57 against a settle of 7053.00 (Webull, 10 minutes delayed); SPY's extended range 697.81-706.85. Asia fell with Thursday's US close (Korea and Taiwan futures more than 2% lower, Australia -1.7% at its open, one report); Europe not read. VIX and yield levels not read: the 10-year was 4.911% and the dollar index 105.75 at Thursday's close (one report); the 10-year note future is +0.23% this morning."
+ },
+ "rotation": {
+  "heating": [
+   "nothing by the model; this morning chips bounce (SMH +1.2%, MU +2.9%) and the internet names JPMorgan upgraded or named (ABNB, APP, RBLX, META) gap up",
+   "airlines on the oil drop (UAL +5%, DAL +3.9%)"
+  ],
+  "cooling": [
+   "chips and their satellites over the week: GPU -16.6%, CPU -15.9%, optical -15.1%, SMH -11.9%, disk -11.6%, memory -11.1%, power -9.7%",
+   "software over the month (-18%); energy this morning (XLE -2.8%) on oil"
+  ],
+  "note": "One-week returns to the 12-10 close: energy -0.6%, consumer -2.2%, internet -2.7%, health -2.8%, SPY -4.8%, banks -5.2%, QQQ -5.9%, industrials -6.2%, software -8.2%. Everything fell Thursday; the least bad were the defensives. R6: describes, does not forecast.",
+  "theme_state": {
+   "chips": "neutral (turn REL_WEAK, BREADTH)",
+   "power": "neutral (turn REL_WEAK, BREADTH)",
+   "optical": "neutral (turn REL_WEAK, BREADTH; heat PERIPH_UP)",
+   "software": "neutral (turn BREADTH)",
+   "banks": "neutral (turn BREADTH, RATIO_LOW)",
+   "health": "neutral (heat REL_STRONG)",
+   "internet": "neutral",
+   "energy": "neutral",
+   "consumer": "neutral",
+   "industrials": "neutral",
+   "lights": "breadth lit at the 12-10 close"
+  }
+ },
+ "sniper": null,
+ "opportunities": [],
+ "zh": {
+  "summary": "今天不下注。昨天标普全天跌 2.9%、收在最低；今早盘前基本平开（8:30 +0.14%），纳指 +0.4%，芯片 +1.2%。隔夜油价跌约 5%（美国众议院通过限制对伊朗动武的议案、以色列议会罢免内塔尼亚胡，战争风险降温），能源股盘前跌近 3%，航空股涨 4%-5%。今天没有数据，只有三位联储官员讲话。昨晚的数：平开这一档收在开盘价上方 0.52；夜里的消息已经在开盘价里，不改。",
+  "sniper": "今天没有狙击。摩根大通发布 2027 年互联网展望，升级了 Airbnb、AppLovin、Roblox，另有券商升级 Cloudflare，但 8:30 时这几只都已涨 3.4%-5%，超过 3% 的线；几条目标价调整也不合格。",
+  "heating": "模型里没有升温的板块；今早芯片反弹，被升级的互联网股和航空股高开",
+  "cooling": "一周来芯片及周边跌 10%-17%，软件一个月跌 18%；今早能源股随油价下跌"
+ },
+ "generated_at": "2026-12-11T08:32:03-05:00"
+}
