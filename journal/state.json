@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "done": true,
+  "date": "2026-12-11",
+  "done": false,
   "variants": {
     "catalyst_open@2026-12-07": {
       "entered": true,
@@ -14,9 +14,8 @@
         "peak": 0.53,
         "qty": 1,
         "last": 0,
-        "last_time": "2026-12-10T15:45:19-05:00"
-      },
-      "hold": true
+        "last_time": "2026-12-11T10:02:26-05:00"
+      }
     },
     "catalyst_open_hero@2026-12-07": {
       "entered": true,
@@ -30,9 +29,8 @@
         "peak": 0.57,
         "qty": 6,
         "last": 0,
-        "last_time": "2026-12-10T15:45:19-05:00"
-      },
-      "hold": true
+        "last_time": "2026-12-11T10:02:26-05:00"
+      }
     },
     "catalyst_open_hero@2026-12-08": {
       "entered": true,
@@ -45,22 +43,14 @@
         "entry_price": 1.27,
         "peak": 1.27,
         "qty": 3,
-        "last": 0.03,
-        "last_time": "2026-12-10T15:45:19-05:00"
-      },
-      "hold": true
+        "last": 0,
+        "last_time": "2026-12-11T10:02:26-05:00"
+      }
     },
-    "claude_bias": {},
-    "meta_follow2": {},
-    "nvda_gapdown_put": {},
-    "catalyst_open": {
-      "attempts": 1,
+    "catalyst_open_hero@2026-12-10": {
       "entered": true,
-      "closed": true
-    },
-    "catalyst_open_hero": {
-      "attempts": 1,
-      "entered": true,
+      "carried": true,
+      "of": "catalyst_open_hero",
       "shadow": {
         "contract": "PFE261211C00030000",
         "direction": "call",
@@ -69,10 +59,34 @@
         "peak": 0.03,
         "qty": 192,
         "last": 0,
-        "last_time": "2026-12-10T15:45:19-05:00"
-      },
-      "hold": true
+        "last_time": "2026-12-11T10:02:26-05:00"
+      }
     },
+    "claude_bias": {},
+    "meta_follow2": {},
+    "nvda_gapdown_put": {
+      "attempts": 1,
+      "entered": true,
+      "shadow": {
+        "contract": "NVDA261211P00124000",
+        "direction": "put",
+        "entry_time": "2026-12-11T10:01:14-05:00",
+        "entry_price": 1.04,
+        "peak": 1.1,
+        "qty": 1,
+        "last": 0.9,
+        "last_time": "2026-12-11T10:02:26-05:00"
+      },
+      "real": {
+        "contract": "NVDA261211P00124000",
+        "qty": 1,
+        "underlying": "NVDA",
+        "entry_price": 1.04,
+        "entry_time": "2026-12-11T10:01:25-05:00"
+      }
+    },
+    "catalyst_open": {},
+    "catalyst_open_hero": {},
     "catalyst_intraday": {},
     "catalyst_intraday_hero": {},
     "spy_open_drive": {},

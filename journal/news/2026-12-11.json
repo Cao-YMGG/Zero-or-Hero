@@ -1,7 +1,137 @@
 {
- "as_of": "2026-12-11T07:57-05:00",
+ "as_of": "2026-12-11T10:02-05:00",
  "since": "2026-12-10T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-11 09:33",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "rating",
+   "headline": "Wells Fargo Adjusts Coinbase Global Price Target to $105 From $174",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-coinbase-global-price-target-to-105-from-174-ce7850d8d18af127"
+  },
+  {
+   "time": "12-11 09:32",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-linked-megaspeed-carried-out-business-dealings-with-shuwei-shao-despite-rejecting-involvement-ce7850d8df80f42c"
+  },
+  {
+   "time": "12-11 09:32",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Adjusts Price Target on Exxon Mobil",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-exxon-mobil-to-182-from-187-ce7850d8de80f121"
+  },
+  {
+   "time": "12-11 09:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Considers Significant Reduction in Junior Banker Hiring",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-mulls-big-reduction-of-junior-banker-hires-ce7850d8d18ff32d"
+  },
+  {
+   "time": "12-11 09:31",
+   "symbols": [
+    "CIEN"
+   ],
+   "rating": "",
+   "headline": "Multiple Financial Institutions Adjust Ciena Corporation Price Targets",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-ciena-price-target-to-305-from-450-ce7850d8d18ef12c"
+  },
+  {
+   "time": "12-11 09:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "Hunterbrook Investigation Identifies Potential Compliance Concerns in Servers Using AMD Chips",
+   "source": "fiscal.ai",
+   "url": "https://natlawreview.com/press-releases/kaplan-fox-kilsheimer-llp-alerts-investors-advanced-micro-devices-inc-amd"
+  },
+  {
+   "time": "12-11 09:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa to Establish New Payments Data Centre in Paris",
+   "source": "fiscal.ai",
+   "url": "https://news.europawire.eu/visa-to-establish-greater-paris-payments-data-centre-as-part-of-e500-million-european-investment/2026/12/11/14/47/03/193970/"
+  },
+  {
+   "time": "12-11 08:02",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "rating",
+   "headline": "President Capital Adjusts NVIDIA Price Target to $185",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/president-capital-adjusts-price-target-on-nvidia-to-185-from-220-ce7850d8de81f32d"
+  },
+  {
+   "time": "12-11 08:02",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "rating",
+   "headline": "Wells Fargo Adjusts Robinhood Markets Price Target to $78 From $100",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-robinhood-markets-price-target-to-78-from-100-ce7850d8d18aff2d"
+  },
+  {
+   "time": "12-11 08:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "upgrade",
+   "headline": "JPMorgan Chase Upgrades Roblox Corporation to Buy",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/roblox-corporation-von-jpmorgan-chase-zum-kaufen-aufgeruestet-ce7850d8de8df522"
+  },
+  {
+   "time": "12-11 08:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Lowe's and Walmart Announce Partnership for Appliance Sales",
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fanalys%2Fstillfront-dyr-nota-for-gamla-synder-2026-12-11"
+  },
+  {
+   "time": "12-11 08:01",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "rating",
+   "headline": "Barclays Maintains Buy Rating on SanDisk",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007371734/barclays-maintains-sandisk-sndkus-with-buy-rating-maintains-target-price"
+  },
+  {
+   "time": "12-11 08:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Launches 'Alexa for Shopping' AI Assistant on Amazon.in",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/amazon-launches-ai-shopping-and-seller-tools-plans-to-train-3-lakh-indians"
+  },
   {
    "time": "12-11 07:33",
    "symbols": [

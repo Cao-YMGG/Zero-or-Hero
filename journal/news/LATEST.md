@@ -1,9 +1,14 @@
-# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 07:57 ET)
+# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-11 09:33 | COIN | rating | Wells Fargo Adjusts Coinbase Global Price Target to $105 From $174 |
+| 12-11 08:02 | NVDA | rating | President Capital Adjusts NVIDIA Price Target to $185 |
+| 12-11 08:02 | HOOD | rating | Wells Fargo Adjusts Robinhood Markets Price Target to $78 From $100 |
+| 12-11 08:02 | JPM | upgrade | JPMorgan Chase Upgrades Roblox Corporation to Buy |
+| 12-11 08:01 | SNDK | rating | Barclays Maintains Buy Rating on SanDisk |
 | 12-11 07:33 | CVX | rating | Morgan Stanley Adjusts Chevron Price Target to $223 |
 | 12-11 07:32 | NET | upgrade | Jefferies Upgrades Cloudflare to Buy |
 | 12-11 07:31 | ORCL | rating | Wells Fargo Maintains Oracle Buy Rating and $250 Price Target |
@@ -14,6 +19,14 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-10 22:01 | TGT | downgrade | Goldman Sachs Downgrades Target to Sell |
 | 12-10 19:01 | GS | downgrade | Goldman Sachs Downgrades Target Corporation to Sell |
 | 12-10 16:31 | LLY | target up | HSBC Raises Eli Lilly Price Target to $1,100 |
+| 12-11 09:32 | NVDA |  | Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao |
+| 12-11 09:32 | XOM |  | Morgan Stanley Adjusts Price Target on Exxon Mobil |
+| 12-11 09:32 | GS |  | Goldman Sachs Considers Significant Reduction in Junior Banker Hiring |
+| 12-11 09:31 | CIEN |  | Multiple Financial Institutions Adjust Ciena Corporation Price Targets |
+| 12-11 09:31 | AMD |  | Hunterbrook Investigation Identifies Potential Compliance Concerns in Servers Using AMD Chips |
+| 12-11 09:31 | V |  | Visa to Establish New Payments Data Centre in Paris |
+| 12-11 08:01 | WMT |  | Lowe's and Walmart Announce Partnership for Appliance Sales |
+| 12-11 08:01 | AMZN |  | Amazon Launches 'Alexa for Shopping' AI Assistant on Amazon.in |
 | 12-11 07:33 | GS |  | Goldman Sachs Adjusts Price Target on Vistra Corp. |
 | 12-11 07:33 | GS |  | Goldman Sachs Adjusts Price Target on SLB |
 | 12-11 07:33 | GS |  | Goldman Sachs Adjusts Price Target on Baker Hughes |
