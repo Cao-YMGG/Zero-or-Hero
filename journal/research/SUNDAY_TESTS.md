@@ -1009,6 +1009,10 @@ in EVOLUTION.md.
    written now: a shadow challenger only if the option result is above zero at a cent a leg without its best two in
    rising and in falling months and over the last 3 months, with 60 or more trades; otherwise it is an observation and
    the note says the effect is too small to buy with an option. Nothing touches real money either way.
+   Cuts added 2026-12-11 after reading Gao et al. in full (LEARNING.md), before any run: the signal also as the move
+   from the previous close to 10:00 (their predictor) beside the move to 15:30; the days in thirds by the first half
+   hour's range; event days (config/macro_events.json) against the rest; and the average signed 15:30-15:55 stock
+   move in basis points beside each option row, so the cost can be set against it. The bar is unchanged.
 94. **A threshold scaled to the usual move, and a stop, against the fixed 0.5% (2026-12-11, from LITERATURE.md).**
    Zarattini, Aziz, Barbon (2024) trade SPY shares from 10:00 when price is beyond max(open, prior close) x (1 + m) or
    min(open, prior close) x (1 - m), m the 14-day average absolute move from the open to that clock time, checked each
