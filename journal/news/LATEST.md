@@ -1,4 +1,4 @@
-# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 14:46 ET)
+# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 15:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -20,6 +20,11 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-10 22:01 | TGT | downgrade | Goldman Sachs Downgrades Target to Sell |
 | 12-10 19:01 | GS | downgrade | Goldman Sachs Downgrades Target Corporation to Sell |
 | 12-10 16:31 | LLY | target up | HSBC Raises Eli Lilly Price Target to $1,100 |
+| 12-11 15:02 | AMZN |  | Amazon Announces AI-Powered Initiatives at Amazon Smbhav in India |
+| 12-11 15:02 | AMZN |  | Amazon to Invest $3 Billion in Sidney, Ohio Data Center Campus |
+| 12-11 15:02 | ORCL |  | Mizuho Adjusts Price Target for Oracle |
+| 12-11 15:01 | TSLA |  | Tesla Recruiting Semiconductor Engineers from Samsung for Terafab Project |
+| 12-11 15:01 | JPM |  | JPMorgan Chase & Co. Increases Stake in Mitie Group PLC |
 | 12-11 14:02 | CIEN |  | Multiple Analysts Adjust Price Targets for Ciena Corporation |
 | 12-11 14:02 | AMD |  | AMD and Sabi Announce Collaboration for Brain-AI Interface |
 | 12-11 14:01 | LITE |  | Marvell Technology CEO Defends Proposed Acquisition of Lumentum Holdings |
