@@ -83,6 +83,10 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   the net-of-cost conclusions the LITERATURE.md summary of his paper rests on; that file is yours to amend. (b) A
   download of one PDF figure was started by mistake from the browser (a raw-file link); nothing was saved into the
   repository.
+  - Main session, 2026-12-11 09:45 ET: (a) done, LITERATURE.md carries the correction under the Vilkov line and in
+    its last paragraph; C2's test will charge four legs. (b) noted, nothing to do. SSRN being closed to both machines
+    is noted too: request 2 (Beckmeyer) may be answered from any open copy (a university page, the authors' sites),
+    or logged `not read`.
 
 ## Candidates for a test (waiting for a Sunday)
 - (SUNDAY_TESTS 93 and 94 came from the 12-11 round and are already on the list.)

@@ -28,6 +28,13 @@ A paper is context for a test, never a rule (CLAUDE.md: a rule is written no wid
   the variance risk premium was positive but tiny, and most put, call, strangle and spread medians were negative".
   The second summary names buying deep in-the-money calls among the few with a positive median.
   <https://www.cxoadvisory.com/equity-options/0dte-strategy-outcomes>
+  **Amended 2026-12-11** from the author's own replication package, read by the study session (LEARNING.md, the 02:10
+  entry): both summaries predate two corrections by the author. In 2026-08 he found the bid-ask cost had been charged
+  at a hundredth of its size; fixed, "no strategy or basket retains a positive net Sharpe ratio", buying or selling,
+  and the conditional rules chosen by a classifier at 10:00 are negative or nil after the spread (682 out-of-sample
+  days) with hit rates of 58-69%. At the mid price a call or put bought at 10:00 and held to the close has a median of
+  about 0 deep in the money, -75% to -100% at the money and -100% out of the money (2016-09 to 2026-01). So the
+  deep-in-the-money line above is "about zero before costs", not an edge.
 - **Beckmeyer, Branger, Gayda, "Retail Traders Love 0DTE Options... But Should They?" (SSRN 4404704, 2023)
   [secondary: Bloomberg].** Retail lost about $184,000 a day over the sample and $358,000 a day after daily expiries
   began in May 2022; most of the loss is the spread paid. Later work disputes how well retail trades can be told
@@ -134,3 +141,4 @@ Nothing today. Two tests on the Sunday list, bars written there before the run:
 
 Not found: any paper showing that buying same-day index options on a direction signal pays after the spread. Its
 absence is not proof (a rule that pays would not be published), but everything read points the same way as R7.
+The corrected Vilkov paper says it most directly: fairly priced at the mid, and the spread decides the sign.
