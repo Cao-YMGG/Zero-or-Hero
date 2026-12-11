@@ -1,9 +1,10 @@
-# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 11:02 ET)
+# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 11:33 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-11 11:03 | CAT | rating | JPMorgan Adjusts Caterpillar Price Target to $880 From $1,000 |
 | 12-11 09:33 | COIN | rating | Wells Fargo Adjusts Coinbase Global Price Target to $105 From $174 |
 | 12-11 08:02 | NVDA | rating | President Capital Adjusts NVIDIA Price Target to $185 |
 | 12-11 08:02 | HOOD | rating | Wells Fargo Adjusts Robinhood Markets Price Target to $78 From $100 |
@@ -19,6 +20,8 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-10 22:01 | TGT | downgrade | Goldman Sachs Downgrades Target to Sell |
 | 12-10 19:01 | GS | downgrade | Goldman Sachs Downgrades Target Corporation to Sell |
 | 12-10 16:31 | LLY | target up | HSBC Raises Eli Lilly Price Target to $1,100 |
+| 12-11 11:02 | GE |  | General Electric Insider Sold Shares Worth $3.5 Million |
+| 12-11 11:02 | JPM |  | JPMorgan Chase Identified as Potential Suitor for Auxmoney |
 | 12-11 11:01 | AMZN |  | OLEHENRIKSEN Skincare Launches on Amazon Beauty |
 | 12-11 11:01 | BAC |  | Bank of America Charlotte President Kieth Cockrell Elected UNCF Board Chair |
 | 12-11 11:01 | ORCL |  | Oracle Named a Leader in 2026 Gartner Magic Quadrant for CRM Customer Engagement Center |

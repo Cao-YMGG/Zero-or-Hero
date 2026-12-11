@@ -14,7 +14,7 @@
         "peak": 0.53,
         "qty": 1,
         "last": 0,
-        "last_time": "2026-12-11T11:02:35-05:00"
+        "last_time": "2026-12-11T11:33:03-05:00"
       }
     },
     "catalyst_open_hero@2026-12-07": {
@@ -29,7 +29,7 @@
         "peak": 0.57,
         "qty": 6,
         "last": 0,
-        "last_time": "2026-12-11T11:02:35-05:00"
+        "last_time": "2026-12-11T11:33:03-05:00"
       }
     },
     "catalyst_open_hero@2026-12-08": {
@@ -44,7 +44,7 @@
         "peak": 1.27,
         "qty": 3,
         "last": 0,
-        "last_time": "2026-12-11T11:02:35-05:00"
+        "last_time": "2026-12-11T11:33:03-05:00"
       }
     },
     "catalyst_open_hero@2026-12-10": {
@@ -59,11 +59,24 @@
         "peak": 0.03,
         "qty": 192,
         "last": 0,
-        "last_time": "2026-12-11T11:02:35-05:00"
+        "last_time": "2026-12-11T11:33:03-05:00"
       }
     },
     "claude_bias": {},
-    "meta_follow2": {},
+    "meta_follow2": {
+      "attempts": 1,
+      "entered": true,
+      "shadow": {
+        "contract": "META261211C00695000",
+        "direction": "call",
+        "entry_time": "2026-12-11T11:03:10-05:00",
+        "entry_price": 0.68,
+        "peak": 1.04,
+        "qty": 1,
+        "last": 1.04,
+        "last_time": "2026-12-11T11:33:03-05:00"
+      }
+    },
     "nvda_gapdown_put": {
       "attempts": 1,
       "entered": true,
@@ -74,8 +87,8 @@
         "entry_price": 1.04,
         "peak": 1.1,
         "qty": 1,
-        "last": 0.51,
-        "last_time": "2026-12-11T11:02:35-05:00"
+        "last": 0.21,
+        "last_time": "2026-12-11T11:33:03-05:00"
       },
       "real": {
         "contract": "NVDA261211P00124000",

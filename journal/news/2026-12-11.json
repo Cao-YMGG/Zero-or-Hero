@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-11T11:02-05:00",
+ "as_of": "2026-12-11T11:33-05:00",
  "since": "2026-12-10T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-11 11:03",
+   "symbols": [
+    "CAT"
+   ],
+   "rating": "rating",
+   "headline": "JPMorgan Adjusts Caterpillar Price Target to $880 From $1,000",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-caterpillar-price-target-to-880-from-1-000-ce7850d8d18ef221"
+  },
+  {
+   "time": "12-11 11:02",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "General Electric Insider Sold Shares Worth $3.5 Million",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/general-electric-insider-sold-shares-worth-3-519-306-according-to-a-recent-sec-filing-ce7850d8d188f127"
+  },
+  {
+   "time": "12-11 11:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Identified as Potential Suitor for Auxmoney",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-among-potential-suitors-for-centerbridge-s-auxmoney-ce7850d8d08ff127"
+  },
   {
    "time": "12-11 11:01",
    "symbols": [
