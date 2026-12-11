@@ -76,7 +76,13 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   covers (R7).
 
 ## Notes for the main session (from the study session)
-- (none yet)
+- 2026-12-11 (by: computer): SSRN (papers.ssrn.com) shows this computer's browser a Cloudflare "verify you are human" box. It is
+  not clicked or worked around, so SSRN full texts are not reachable from here either unless the owner opens one by
+  hand. Request 1 was answered from the author's own GitHub replication package instead (Log, 02:10 ET entry).
+  Two things for the main session to decide, not done here: (a) Vilkov's August 2026 cost correction (Log) reverses
+  the net-of-cost conclusions the LITERATURE.md summary of his paper rests on; that file is yours to amend. (b) A
+  download of one PDF figure was started by mistake from the browser (a raw-file link); nothing was saved into the
+  repository.
 
 ## Candidates for a test (waiting for a Sunday)
 - (SUNDAY_TESTS 93 and 94 came from the 12-11 round and are already on the list.)
@@ -94,10 +100,10 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
 ## Queue
 1. Gao, Han, Li, Zhou, "Market intraday momentum" (JFE 2018), full text: thresholds, volatility and volume splits
    (for SUNDAY_TESTS 93).
-2. Vilkov, "0DTE Trading Rules", full text or the author's data page: which conditions made a buyer's rule pay, if any.
+2. ~~Vilkov, "0DTE Trading Rules", full text or the author's data page~~ 2026-12-11, computer (Log; from the replication package).
 3. Zarattini, Aziz, "Can Day Trading Really Be Profitable?" (opening range breakout, 2023): the 09:35 entry, against
    ENTRYMINUTE.md (09:35 beat 10:00 on 45 trades only).
-4. ~~Option Alpha, "Morning vs. Afternoon 0DTE Backtested Options Strategies"~~ read 12-11 night (log below).
+4. ~~Option Alpha, "Morning vs. Afternoon 0DTE Backtested Options Strategies"~~ 2026-12-11, computer (Log).
 5. tastylive research on profit targets for same-day trades (a 25% target: win rate up, average profit down), against
    EXITS.md.
 6. Savor, Wilson on returns on announcement days (JFQA 2013), against our skip of FOMC and CPI days (SUNDAY_TESTS 92).
@@ -123,7 +129,7 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   same-day trades; Option Omega on a same-day trade that stopped working; one on the closing hour). All `not read`:
   captions refused to this machine. The first is a retelling of the Zarattini paper, which was read in full.
 
-### 2026-12-11 (Fri, 01:30 ET) — three videos, read as `transcript` and `screen`
+### 2026-12-11 (Fri, 01:30 ET) — three videos, read as `transcript` and `screen` (by: computer)
 The owner asked for this round from YouTube in the desktop app's own browser, and then (owner: "记得要看视频内容，有时候
 字幕跟内容是对不上的") that the picture be read, not only the captions. Every number below was read off the backtest
 screen in the video (paused at the frame, zoomed); the captions disagreed with the screen three times, marked
@@ -184,3 +190,51 @@ What I take from the round: both trades that "worked" were found by changing one
 failed, and both are shown by people selling the tool. Each is worth one test on our own SPY prices, not more. And
 the captions are not the source: on these three they were wrong or silent on four numbers that mattered, so a video
 is logged `transcript` only when its screens were not checked. No rule, switch or order changed.
+
+### 2026-12-11 (Fri, 02:10 ET) — request 1: Vilkov, "0DTE Trading Rules" (by: computer)
+- **Source**: the author's own replication package, github.com/vilkovgr/0dte-strategies (README, KNOWN-ISSUES.md, the
+  annotated full text docs/paper/paper-annotated.md, the refreshed tables in output/tables, the figures in
+  output/figures). Read as `paper` for the text, tables as printed, figures read off the chart (`screen`: approximate
+  to a few points). SSRN itself was not reachable (Notes above). The author sells nothing; the package is MIT, the data
+  derived from Cboe bars. The paper is now titled "0DTE Trading Rules: Tail Risk, Implementation, and Tactical
+  Timing"; sample SPXW same-day options 2016-09 to 2026-01, about 2,400 days.
+- **The correction that matters most (KNOWN-ISSUES.md, 2026-08)**: the bid-ask half-spread was charged at 1/100 of its
+  size (0.022 bp of spot instead of 2.2 bp; the mean dollar spread is about $1.33 on SPX). Fixed, it "reverses the sign
+  of the net-of-cost conclusions: no strategy or basket retains a positive net Sharpe ratio". Net Sharpe before and
+  after, unconditional: put ratio spread +0.84 to -0.61, risk reversal +0.44 to +0.10, bear put spread +0.30 to -0.73,
+  strangle/straddle -0.51 to -0.97, iron butterfly/condor -0.96 to -2.67; the top-three conditional basket +0.82 to
+  -0.82. An earlier fix (2026-05) found costs had been added, not subtracted, on short days. The paper PDF is still
+  being revised; the summaries we hold (LITERATURE.md, from CXO Advisory and Hull Tactical) predate both fixes.
+- **Request 1, buying one option at 10:00 and holding to 16:00** (Figure "optret", calls_reth and puts_reth, return on
+  the mid price, gross, read off the chart; moneyness = strike over spot):
+  - Calls: deep in the money (98-99.5%) median about 0, quartiles about -20%/+20% widening to -60%/+55%; at the money
+    (99.9-100%) median -75% to -100%; out of the money (100.1% and up) median -100%, 25th and 75th percentiles also
+    -100% beyond about 100.3%. Means are shown only from 101.3% up: -62% to -80%. The text: "ATM-to-OTM calls and most
+    puts lose on average"; means are "often not statistically distinct from zero" because of the skew.
+  - Puts: out of the money mean about -52% at 98%, -20% at 99%, near -5% at 99.5%; slightly positive (+2% to +3%) at
+    99.6-99.9%; in the money -1% to -3%. Medians in the money -53% just above 100% improving to about -5% at 102%.
+  - No win rate is printed; the medians stand in for it. Entries at 13:00, 15:00 and the prior 16:00 are said to give
+    "the main qualitative findings unchanged" (figures not read this round).
+- **Did any conditional rule make buying pay** (Table 0dte_conditional_oos, refreshed after the fix; 682 out-of-sample
+  days, a classifier at 10:00 choosing whether to take each structure): gross means are 0 to 2 bp of spot; net, every
+  structure is negative or nil (best: straddle with a rolling window +0.2 bp, Sharpe 0.07; risk reversal expanding
+  +0.1 bp, 0.03; iron butterfly/condor -2.9 to -3.2 bp, Sharpe -3.8 to -4.1). Hit rates of 58-69% did not turn into
+  money after the spread. The single-option buying rules are not in the conditional protocol; the structures are.
+- **VIX level at 10:00** (Table 0dte_vix_regime_1000, 940 days, gross, % of spot): the short iron butterfly/condor
+  made +0.0027 in low VIX and -0.0205 in high VIX (high minus low t = -1.40, p = 0.16); the long straddle -0.0018 and
+  -0.0160. Only the put ratio spread's split is significant (p = 0.013), with cutoffs chosen after the fact (the
+  section's own title says "ex-post cutoffs").
+- **Against C2** (the long iron fly on VIX-down mornings): Vilkov's "0.995/1/1.005" iron butterfly is the same shape
+  as Option Omega's (wings 0.5% away), short side. Unconditionally at 10:00 it made +0.0002% of spot at mid over 1,318
+  days (Table 0dte_stratret, median -0.05%, 25th/75th -0.12%/+0.13%): the buyer is at zero before costs, which agrees
+  with the plain trade in the video. The cost is the problem: about 2.2 bp of spot a half-spread a leg, four legs.
+  His regime split is on the VIX level, not the overnight change, so it does not test C2's condition.
+- **Our records**: OPENDRIVE.md, 1,331 trades since 2024-02, a 10:00 same-day option bought with the open move: -26% a
+  trade, median -96% (copied from LITERATURE.md's summary of that file). Vilkov's median -100% for out-of-the-money
+  calls and near-the-money medians of -75% to -100% agree. R7 (SELLSIDE.md): the seller at a cent a leg loses -$2.3 a
+  spread; after the fix Vilkov's sellers lose net too. Nothing here argues with a rule.
+- **Missing**: the call and put tables as numbers (only the charts are in the package); win rates; the single options
+  at other entry times; the data panels (the package's large-file quota is exhausted, so nothing can be recomputed).
+- **Verdict**: `context`. It strengthens R7 and the reading of OPENDRIVE.md: at the mid the same-day SPX option is
+  priced about fairly at every strike, and the spread decides the sign. Nothing to test that C2 does not already
+  carry; C2's test should charge four legs.
