@@ -1,4 +1,4 @@
-# Review — 2026-12-10
+# Review — 2026-12-11
 
 - Champion: **nvda_gapdown_put**
 - Equity: **$384.80** (phase zero-or-hero)
