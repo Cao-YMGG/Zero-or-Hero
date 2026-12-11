@@ -1,0 +1,196 @@
+{
+ "as_of": "2026-12-11T01:09-05:00",
+ "since": "2026-12-10T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-10 22:01",
+   "symbols": [
+    "TGT"
+   ],
+   "rating": "downgrade",
+   "headline": "Goldman Sachs Downgrades Target to Sell",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9232952/why-goldman-sachs-thinks-target-stock-is-set-to-fall-20-from-here"
+  },
+  {
+   "time": "12-10 20:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "CEO Jensen Huang Testifies Before House Intelligence Committee",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007285737/nvidia-ceo-jensen-huang-scheduled-to-testify-before-house-intelligence"
+  },
+  {
+   "time": "12-10 20:01",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210126/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-as-analyst-says-spacex-is-mystery-client"
+  },
+  {
+   "time": "12-10 20:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Study Reports Increase in Microsoft 365 to Google Mail Switches During November Outage",
+   "source": "fiscal.ai",
+   "url": "https://www.abnewswire.com/pressreleases/switches-from-microsoft-365-to-google-hit-nearly-25-times-a-typical-weekday-on-the-final-day-of-the-exchange-online-outage_854408.html"
+  },
+  {
+   "time": "12-10 19:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir and Quicknode Collaborate to Unify Blockchain Records With Off-Chain Data",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/palantir-quicknode-collaborate-to-unify-blockchain-records-with-off-chain-data-ce7850d8da80f122"
+  },
+  {
+   "time": "12-10 19:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "downgrade",
+   "headline": "Goldman Sachs Downgrades Target Corporation to Sell",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9232952/why-goldman-sachs-thinks-target-stock-is-set-to-fall-20-from-here"
+  },
+  {
+   "time": "12-10 19:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Expands Muse AI Agent to European Union",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9225982/wall-street-is-bullish-on-meta-stock-as-muse-ai-gains-traction"
+  },
+  {
+   "time": "12-10 19:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Restores Apple Pay Support to App and Website",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/"
+  },
+  {
+   "time": "12-10 18:01",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "Rocket Lab to Launch Lockheed Martin Missile Defense Demonstration",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/9894059/rocket-lab-to-launch-haste-mission-for-lockheed-martin-demonstration"
+  },
+  {
+   "time": "12-10 17:33",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "SanDisk Corporation Presents at Barclays 24th Annual Global Technology Conference",
+   "source": "fiscal.ai",
+   "url": "https://ch.marketscreener.com/kurs/aktie/SANDISK-CORPORATION-182801077/news/Transcript-Sandisk-Corporation-Presents-at-Barclays-24th-Annual-Global-Technology-Conference-Dec-54922720/"
+  },
+  {
+   "time": "12-10 17:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-to-retain-ownership-of-computers-supplied-to-regional-cloud-service-providers-ce7850d8db81f323"
+  },
+  {
+   "time": "12-10 17:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "New York State Murder Case Against Luigi Mangione to Proceed",
+   "source": "fiscal.ai",
+   "url": "https://wjno.iheart.com/content/2026-12-10-judge-allows-state-case-against-mangione-to-move-forward/"
+  },
+  {
+   "time": "12-10 17:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "UnitedHealthcare Expands Ancillary Provider Agreement with CNSide Diagnostics",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418986/0/en/cerenome-expands-csf-diagnostic-testing-coverage-with-unitedhealthcare.html"
+  },
+  {
+   "time": "12-10 16:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Implements Reach Limits for Unlabeled AI Content",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.com/newsroom"
+  },
+  {
+   "time": "12-10 16:31",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Markets, Inc. Reports November 2026 Monthly Operating Data",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419619/0/en/robinhood-markets-inc-reports-november-2026-operating-data.html"
+  },
+  {
+   "time": "12-10 16:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Wholesale Corporation Reports Fiscal 2027 First Quarter Operating Results",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419636/0/en/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-operating-results.html"
+  },
+  {
+   "time": "12-10 16:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Developing New Mobile AI Devices for 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-plans-mobile-devices-for-alexa-agent-starting-in-2027/"
+  },
+  {
+   "time": "12-10 16:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "target up",
+   "headline": "HSBC Raises Eli Lilly Price Target to $1,100",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007277282/eli-lilly-price-target-raised-to-1100-00-share-from"
+  },
+  {
+   "time": "12-10 16:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Emergent Software Achieves Microsoft Frontier Partner Specialization",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.com/newsroom"
+  }
+ ]
+}
