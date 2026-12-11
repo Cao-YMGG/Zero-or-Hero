@@ -18,9 +18,12 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   log, chosen at the Sunday review with its bar written before the run; the rest wait in the queue of candidates.
 - A video or a post from someone who sells courses, signals or software is read for its testable claim only. A
   result shown without costs, without the losing years or without the number of trades is logged as such.
-- YouTube from this machine (checked 2026-12-11): pages, titles and channel feeds load; the captions are refused to
-  this cloud address ("IpBlocked" from the standard transcript reader). Until that changes, a video is studied through
-  its written version when one exists, and logged `not read` when none does.
+- YouTube from this machine (checked 2026-12-11): titles and channel feeds load; the captions are refused to this
+  cloud address ("IpBlocked" from the standard transcript reader), and the machine's own browser gets Google's
+  "I'm not a robot" check instead of the video (not solved, not worked around). A paid connector (VideoDB: $10 of
+  free credit, then per minute) was looked at and turned down by the owner. The owner's computer is listed for Remote
+  Control but is not offered to cloud sessions. Until one of these changes, a video is studied through its written
+  version when one exists, and logged `not read` when none does.
 
 ## Candidates for a test (waiting for a Sunday)
 - (none yet beyond SUNDAY_TESTS 93 and 94, which came from the 12-11 round)
