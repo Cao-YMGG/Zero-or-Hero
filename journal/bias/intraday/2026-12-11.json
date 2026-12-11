@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-11",
+ "picks": [],
+ "check_1016": {
+  "time": "10:19",
+  "pick": null,
+  "note": "No pick, no idea. Scan by Alpaca IEX snapshots at 10:16 (140 of 141 symbols with a bar today). The index is flat and has no side: SPY gap -0.08% / +0.01% from the open (0.45% under its high, 0.16% over its low), QQQ +0.25% / +0.05%, IWM -0.09% / -0.13%, SMH +0.62% / +0.04%, IGV -0.67% / +0.11%, XLF +0.39%, XLV +0.37%, XLY +0.70%, TLT +0.21%; XLE gap -3.50% / -1.16% (the oil gap, R1 and R2). Up side: COHR gap -1.02% / +4.14% (1.6% under its high) and CIEN +3.95% (optical; CIEN is on the first day after its report, R3; COHR has no headline in 24 hours: relative strength, and already past 3%), SHOP +4.12% (only a discontinued tax-filing service at 07:31 ET and a maintained rating: no cause), RIVN +3.94%, GM +2.10% and F +1.74% (no headline since the open; cheaper fuel is the night's oil news), ADBE gap -1.81% / +2.40% (two days after its report, no news), PANW +1.61%, JPM +1.48% at its high. Down side: MSTR -4.91% (0.3% over its low, no headline; Wells Fargo cut its COIN and HOOD targets, a broker's target change, R4), SMCI -4.23% at its low and DELL gap -8.08% / -1.24% (the Nvidia supply-model report, out before the open: DELL's fall is the gap, R2; SMCI is at the day's extreme, T3, and past 3%), the morning's upgrades sold from the open as R4 says (NET gap +3.65% / -4.13%, APP +3.69% / -3.22%, RBLX -0.92%, ABNB +0.05%), VST gap +2.36% / -3.54%, DDOG -3.47% and NOW -2.53% at their lows with no headline. Headlines since 09:30 ET (Alpaca news, LATEST.md as of 10:02): target changes (COIN, CRWD, FTNT, CVNA, CEG, EQIX, energy names by Morgan Stanley), a Hunterbrook report on servers using AMD chips (AMD +0.06% from its open, not a mover), the Megaspeed item on NVDA (-0.40%), Goldman on junior hiring, Visa's Paris data centre; nothing that broke in the session behind any big mover. No session news, the leaders on relative strength alone, the laggards at their lows or on a pre-market gap: no pick, and the list is empty (T6). MSTR is the biggest mover from the open and fails on no cause of its own and on sitting near its low; COHR is the biggest on the up side and fails on relative strength with no news.",
+  "note_zh": "今天不选股，也不列观察想法。大盘开盘后基本没动，标普、纳指都在开盘价附近，只有能源股随油价继续走低。涨得多的 Coherent、Shopify、通用汽车开盘后都没有新消息，Ciena 还在财报后的第一天（按规定不做）；跌得多的 MicroStrategy、超微电脑贴着当天最低点，戴尔的下跌是盘前消息造成的低开，今早被券商升级的 Cloudflare、AppLovin 高开后回落，都不够条件。",
+  "by": "fresh-session"
+ },
+ "opportunities": []
+}
