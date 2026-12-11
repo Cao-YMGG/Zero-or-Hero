@@ -35,6 +35,14 @@ git clone -c core.autocrlf=false https://github.com/Cao-YMGG/Zero-or-Hero.git
 
 装好后验证：在文件夹里运行 `python -m unittest`，应该是 250 个测试全部通过。
 
+克隆后先在这个文件夹里设好提交身份（仓库是公开的，不设的话提交会带上电脑里配置的个人邮箱；12-11 凌晨电脑上的
+第一次提交就带了）：
+
+```
+git config user.name "Cao-YMGG"
+git config user.email "183154081+Cao-YMGG@users.noreply.github.com"
+```
+
 ## 3. 不跟着仓库走的五样
 
 **(1) 定时任务。** 现在有七个，存在 claude.ai 上；除了 10:16 那个每次新开云端会话，其余都发给现在这个云端长对话：
@@ -104,7 +112,9 @@ git clone -c core.autocrlf=false https://github.com/Cao-YMGG/Zero-or-Hero.git
 - 11-16 以来真单 5 笔全亏（合计 −$490）；12-08 起没有真单。下周（12-14 到 12-18）是 12 月期权到期周，
   三个开盘方向账本按规则停一周。
 - 今晚（周五）要写下周的周预测。周日要跑的测试：第 90、91、92、93、94 项，并读一遍 `LEARNING.md`。
-- 每日学习从 12-11 中午开始；YouTube 在云端读不到（字幕被拒、浏览器被要求验证）。
+- 每日学习从 12-11 中午开始；YouTube 在云端读不到（字幕被拒、浏览器被要求验证）。12-11 凌晨起，主人电脑上的
+  会话用桌面应用自带的浏览器能读 YouTube 字幕，第一批三个视频的笔记已在 `journal/research/LEARNING.md`。
+  分工：云端长对话照常接全部定时任务；电脑上的会话只看视频、只写 `LEARNING.md`。
 
 ## 8. 一个更省事的办法
 
