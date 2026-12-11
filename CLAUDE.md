@@ -275,6 +275,13 @@ fresh session's check-in.
   costs, what the author sells), what our records say, and a verdict (`context`, `observation`, `test`). A source's
   claim is never executed and never moves a rule; at most one new SUNDAY_TESTS item a week comes from the log, chosen
   at the Sunday review with its bar written first. The first round is journal/research/LITERATURE.md (items 93, 94).
+  Two sessions since 2026-12-11 (owner: "我想让他们知道谁是干什么的，他们各自的职责是什么"). The **main session** is
+  the cloud long conversation: every scheduled routine, the bot's start, and every file but one are its own. The
+  **study session** runs on the owner's computer and reads what the cloud cannot (YouTube captions and screens, pages
+  that refuse the cloud machine); it writes only journal/research/LEARNING.md. It edits no other file, opens no pull
+  request, starts no workflow, takes no routine, holds no keys, and touches no brokerage tool, connector, login or
+  other project on that computer; what needs any of these goes into that file's notes for the main session. The two
+  meet only in that file: its "Two sessions" section has the hand-over, the requests and the notes.
 - Weekdays 16:35 ET: the evening round, one wake for three jobs (before, three wakes at 16:35, 17:10 and 17:43): the
   daily review, the evening exchange file for the other Claude (on main by 17:15), the opportunity post-mortem.
   First the daily post-market review and light evolution. Grade every closed trade
