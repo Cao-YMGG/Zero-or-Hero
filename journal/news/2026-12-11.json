@@ -1,7 +1,67 @@
 {
- "as_of": "2026-12-11T13:45-05:00",
+ "as_of": "2026-12-11T14:15-05:00",
  "since": "2026-12-10T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-11 14:02",
+   "symbols": [
+    "CIEN"
+   ],
+   "rating": "",
+   "headline": "Multiple Analysts Adjust Price Targets for Ciena Corporation",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/argus-research-adjusts-ciena-price-target-to-450-from-550-ce7850d8d08bf52d"
+  },
+  {
+   "time": "12-11 14:02",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "AMD and Sabi Announce Collaboration for Brain-AI Interface",
+   "source": "fiscal.ai",
+   "url": "https://www.quantisnow.com/insight/sabi-builds-on-device-ai-models-for-brain-computer-interfaces-powered-by-6825477"
+  },
+  {
+   "time": "12-11 14:01",
+   "symbols": [
+    "LITE"
+   ],
+   "rating": "",
+   "headline": "Marvell Technology CEO Defends Proposed Acquisition of Lumentum Holdings",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/etfs/MRVQ-US/news"
+  },
+  {
+   "time": "12-11 14:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Humanitarian Organizations Call for World Food Programme to End Palantir Partnership",
+   "source": "fiscal.ai",
+   "url": "https://www.devex.com/news/wfp-under-renewed-pressure-over-palantir-contract-114074"
+  },
+  {
+   "time": "12-11 14:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Broadcasts Live Anthony Joshua vs. Tyson Fury Boxing Match",
+   "source": "fiscal.ai",
+   "url": "https://www.prfire.co.uk/news-releases/joshua-vs-fury-meet-the-production-company-behind-anthony-joshua/"
+  },
+  {
+   "time": "12-11 14:01",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "GE Aerospace Board of Directors Declares Quarterly Dividend",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420212/0/en/ge-aerospace-board-of-directors-authorizes-quarterly-dividend.html"
+  },
   {
    "time": "12-11 11:03",
    "symbols": [

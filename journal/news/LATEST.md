@@ -1,4 +1,4 @@
-# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 13:45 ET)
+# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 14:15 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -20,6 +20,12 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-10 22:01 | TGT | downgrade | Goldman Sachs Downgrades Target to Sell |
 | 12-10 19:01 | GS | downgrade | Goldman Sachs Downgrades Target Corporation to Sell |
 | 12-10 16:31 | LLY | target up | HSBC Raises Eli Lilly Price Target to $1,100 |
+| 12-11 14:02 | CIEN |  | Multiple Analysts Adjust Price Targets for Ciena Corporation |
+| 12-11 14:02 | AMD |  | AMD and Sabi Announce Collaboration for Brain-AI Interface |
+| 12-11 14:01 | LITE |  | Marvell Technology CEO Defends Proposed Acquisition of Lumentum Holdings |
+| 12-11 14:01 | PLTR |  | Humanitarian Organizations Call for World Food Programme to End Palantir Partnership |
+| 12-11 14:01 | NFLX |  | Netflix Broadcasts Live Anthony Joshua vs. Tyson Fury Boxing Match |
+| 12-11 14:01 | GE |  | GE Aerospace Board of Directors Declares Quarterly Dividend |
 | 12-11 11:02 | GE |  | General Electric Insider Sold Shares Worth $3.5 Million |
 | 12-11 11:02 | JPM |  | JPMorgan Chase Identified as Potential Suitor for Auxmoney |
 | 12-11 11:01 | AMZN |  | OLEHENRIKSEN Skincare Launches on Amazon Beauty |
