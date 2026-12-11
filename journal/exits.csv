@@ -154,3 +154,10 @@ date,variant,mode,contract,entry_price,exit_price,peak,exit_reason
 2026-12-07,nvda_gapdown_put,real,NVDA261207P00128000,0.83,0.03,0.85,time
 2026-12-09,meta_follow2,shadow,META261209P00637500,0.73,1.22,2.22,trail
 2026-12-10,catalyst_open,shadow,PFE261211C00030000,0.02,0.01,0.03,trail
+2026-12-11,meta_follow2,shadow,META261211C00695000,0.68,0.12,1.17,time
+2026-12-11,nvda_gapdown_put,shadow,NVDA261211P00124000,1.04,0.04,1.1,time
+2026-12-11,nvda_gapdown_put,real,NVDA261211P00124000,1.04,0.02,1.1,time
+2026-12-11,catalyst_open,shadow,CRM261211C00202500,0.53,0,0.53,time
+2026-12-11,catalyst_open_hero,shadow,CRM261211C00202500,0.57,0,0.57,time
+2026-12-11,catalyst_open_hero,shadow,AMAT261211C00362500,1.27,0,1.27,time
+2026-12-11,catalyst_open_hero,shadow,PFE261211C00030000,0.02,0,0.03,time

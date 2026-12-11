@@ -163,3 +163,7 @@ date,variant,generation,equity,real_trades,paused
 2026-12-10,spy_open_drive,1,238.0,2,0
 2026-12-10,spy_open_drive_put,1,500.0,0,0
 2026-12-10,stock_open_drive,1,211.0,6,0
+2026-12-11,nvda_gapdown_put,1,393.0,5,0
+2026-12-11,spy_open_drive,1,238.0,2,0
+2026-12-11,spy_open_drive_put,1,500.0,0,0
+2026-12-11,stock_open_drive,1,211.0,6,0
