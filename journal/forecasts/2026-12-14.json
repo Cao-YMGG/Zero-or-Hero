@@ -1,0 +1,186 @@
+{
+ "target_date": "2026-12-14",
+ "written": "2026-12-11T18:00:00-05:00",
+ "by": "claude-b (evening round)",
+ "note": "Day forecast for Monday 2026-12-14, written before the window opens; never edited after 09:30. Claims by opening gap (CLAUDE.md Forecasts).",
+ "environment": {
+  "as_of": "2026-12-11 close (journal/environment/2026-12-11.json)",
+  "label": "Pulling back, very bumpy: SPY 705.29, 3.8% under its 200-day average, -7.2% on the month, -9.5% from its one-year high; realized volatility 27% over 20 days against 15% over a year, 8 days of 1%+ in the last 20; 34% of large caps above their 20-day average (30% Thursday); AI names move together (0.85, 0.69 before); stocks and long bonds against each other.",
+  "near": "32 days in 8 episodes since 2016 sat this close to today: six sessions later SPY was up 61% of the time (80% between -6.9% and +4.9%), though only 3 of the 8 episodes were up; 24 sessions later 62% (-4.2% to +6.5%); a close 3% lower within six sessions 39%. Base rates, not rules.",
+  "changed": "No longer true this week: defensives ahead of technology (chips and the internet names led Friday)."
+ },
+ "movement": {
+  "seen": "A half bounce. SPY opened flat (702.84, -0.09%), reached 711.43 at 11:33 and gave most of it back: +0.35% open to close, +0.25% on the day, close 705.29. The gain was narrow: chips +3.3% (AVGO +8.7%, MU +6.6%, AMD +3.2%), META +5.9% on JPMorgan's 2027 internet call, QQQ +1.3%; IWM -0.3%, banks -0.7%, COST -1.6% after its report. Oil fell 5.5% on political news that lowered the Iran war premium and energy lost 4.8%. The debt-funded AI builders fell again (CoreWeave about -7%, Nebius about -7%, per the other side's close) while chips rose: the AI trade split in two. Long bonds +0.3%, the dollar -0.3%.",
+  "crossed": "Nothing on the way up: SPY is still under Wednesday's post-Fed low (714.55) and Thursday's open (717.96). Breadth rose from 30% to 34% above the 20-day.",
+  "turn_if": "A turn up shows as a close over 714.55 and then 717.96 with breadth past 40%; further down as a close under 700 with breadth under 25%."
+ },
+ "forecast": {
+  "expected_gap": "Unknown: a weekend of Middle East politics (Israel's new government, the Iran measure) and Monday's ORCL report after the close.",
+  "by_gap": "SPY close above its open with 20-day volatility of 22% or more, 2016-2026 (381 days, python -m zoh.research.dayrates): 57%, 49%, 55%, 56%, 59% by gap bucket (gap down over 1%, -1% to -0.3%, flat, +0.3% to +1%, over +1%). Volatile Mondays alone (72): 57% (7), 35% (20), 67% (15), 83% (18), 55% (11), small and jumpy; every Monday since 2016 (473): 62%, 59%, 54%, 61%, 62%. -> 0.53, 0.48, 0.53, 0.55, 0.55. None carries a call (pre-market step 3).",
+  "size": "Open to close under 1%, the volatile days: 38%, 60%, 75%, 64%, 56%; volatile Mondays 29%, 60%, 100% (15), 67%, 64%; the volatility arithmetic 0.56 at every gap. Friday's flat-gap claim (0.64) held with a 1.4% range inside the day. -> 0.36, 0.55, 0.66, 0.60, 0.52.",
+  "level": "Close above Friday's 705.29: 0.52 (53% of the volatile days, 57% of volatile Mondays; 0.50 at a flat open in the arithmetic).",
+  "range": "80% range for Monday's close 689-721: one day at 28% volatility is about 1.76%, times 1.28 either side.",
+  "events": "No first-tier data read for Monday. ORCL reports after Monday's close (expected): the largest debt-funded AI build-out, the day after the split described above. Monthly expiry is Friday 12-18: the three open-drive ledgers sit the week out (S5). MU reports 12-17.",
+  "wrong_if": "A weekend headline that reverses the oil move or the Iran measure; another financing scare in the AI builders before ORCL. A close under 700 would say Thursday's selling has not finished; over 714.55 that the bounce has legs."
+ },
+ "overnight": "Nothing directional is held over the weekend: the gap is priced at the open (R1), and the week's snipers (CRM, AMAT, PFE) expired worthless today.",
+ "scoring": "python -m zoh.research.forecasts --score after Monday's close; the bucket that matches the official open is scored, the others are void.",
+ "vol_model": {
+  "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-11 as a normal spread (not a claim; set beside the size claims, CLAUDE.md Forecasts)",
+  "p_quiet_under_1pct": 0.56,
+  "p_above_prev_by_gap": {
+   "-1.0": 0.22,
+   "-0.5": 0.35,
+   "0.0": 0.5,
+   "+0.5": 0.65,
+   "+1.0": 0.78
+  }
+ },
+ "claims": [
+  {
+   "id": "oc_up_gap_dn_big",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-14",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_dn",
+   "horizon": "day",
+   "p": 0.48,
+   "kind": "close_above_open",
+   "date": "2026-12-14",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_flat",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-14",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up",
+   "horizon": "day",
+   "p": 0.55,
+   "kind": "close_above_open",
+   "date": "2026-12-14",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "oc_up_gap_up_big",
+   "horizon": "day",
+   "p": 0.55,
+   "kind": "close_above_open",
+   "date": "2026-12-14",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn_big",
+   "horizon": "day",
+   "p": 0.36,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-14",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "quiet_gap_dn",
+   "horizon": "day",
+   "p": 0.55,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-14",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "pct": 1.0,
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "quiet_gap_flat",
+   "horizon": "day",
+   "p": 0.66,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-14",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "pct": 1.0,
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "quiet_gap_up",
+   "horizon": "day",
+   "p": 0.6,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-14",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "quiet_gap_up_big",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-14",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "above_prev",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "close_above",
+   "date": "2026-12-14",
+   "level": 705.29,
+   "written": "2026-12-11T18:00:00-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "day",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-14",
+   "low": 689.0,
+   "high": 721.0,
+   "written": "2026-12-11T18:00:00-05:00"
+  }
+ ],
+ "zh": "周一（12-14）：今天标普平开，上午冲到 711，下午回落，开到收 +0.35%，收 705.29。反弹很窄：芯片 +3.3%（博通 +8.7%）、Meta +5.9%，小盘股、银行、能源都跌；油价跌 5.5%（中东降温）。靠借债建算力的那几只还在跌，AI 板块内部分成了两半。周一没有重要数据，甲骨文盘后发财报（借债建 AI 最多的一家）。按开盘跳空分档，收在开盘价上方：低开超过 1% 0.53；低开 0.3%-1% 0.48；平开 0.53；高开 0.3%-1% 0.55；高开超过 1% 0.55。开到收在 1% 以内：大幅低开 0.36、平开 0.66、大幅高开 0.52。收在 705.29 上方 0.52；80% 区间 689-721。都在一半附近，不下注，周末不留方向单。"
+}
