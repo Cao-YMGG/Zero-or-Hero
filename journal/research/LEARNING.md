@@ -28,7 +28,12 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   session running in the desktop app on the owner's computer, the app's built-in browser opens YouTube with no robot
   check, and a video's own "Show transcript" panel (expand the description, then the button under Transcript) gives
   the full captions, which are read as page text. The caption file fetched directly comes back empty, so the panel is
-  the route. Videos read this way are logged `transcript`. A cloud session still cannot do this.
+  the route. A cloud session still cannot do this.
+- The captions are not enough (owner, 2026-12-11: "不要只读字幕，要看视频画面本身"). Automatic captions mishear numbers
+  and skip what is only on screen: on the first three videos they gave "$115,000" for a $15,251 gap, "just over
+  50/50" for 58.2%, and left out a -56% drawdown that was on screen. So: read the captions for the argument, then
+  pause the video at every results screen (theater mode, the frame zoomed) and take the numbers from the picture.
+  The entry says which timestamps were read (`screen` at ...). A number heard but not seen is marked as such.
 
 ## Candidates for a test (waiting for a Sunday)
 - (SUNDAY_TESTS 93 and 94 came from the 12-11 round and are already on the list.)
@@ -75,54 +80,64 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   same-day trades; Option Omega on a same-day trade that stopped working; one on the closing hour). All `not read`:
   captions refused to this machine. The first is a retelling of the Zarattini paper, which was read in full.
 
-### 2026-12-11 (Fri, 01:30 ET) — three videos, read as `transcript`
-The owner asked for this round from YouTube in the desktop app's own browser. All three come from companies that sell
-the backtester shown; none shows a losing year in full, a per-trade table or a test on data the condition was not
-found on.
+### 2026-12-11 (Fri, 01:30 ET) — three videos, read as `transcript` and `screen`
+The owner asked for this round from YouTube in the desktop app's own browser, and then (owner: "记得要看视频内容，有时候
+字幕跟内容是对不上的") that the picture be read, not only the captions. Every number below was read off the backtest
+screen in the video (paused at the frame, zoomed); the captions disagreed with the screen three times, marked
+**captions wrong**. All three come from companies that sell the backtester shown; none tests its condition on data
+it was not found on, apart from 35 trades in 3.
 
-**1. Option Alpha (Kirk), "Morning vs. Afternoon 0DTE Backtested Options Strategies"** (16 min, about 2024;
-youtube.com/watch?v=Iy__R2cWrrI). `transcript`.
-- **Claim**: an SPX same-day iron condor, short strikes nearest 0.30 delta, $5 wings, one contract, held to expiry
-  with no stop or target, FOMC days skipped, 5 cents slippage a side: entered at 10:30 it lost (profit factor 0.98,
-  win 48%, average about -$3, max drawdown about $4,600); entered at 14:30 it won (profit factor about 1.20, win "just
-  over 50%", about $25 less credit, max drawdown about $2,500, most capital at risk $1,500 against $3,100).
-- **Evidence**: about three years of SPX, close to 700 trades a version. No table by year; the dollar gap between the
-  two is garbled in the captions and is not quoted here. One time each, no other times shown. He notes that six
-  months in (June 2022) the afternoon version was $1,200 down and the morning one ahead.
+**1. Option Alpha (Kirk), "Morning vs. Afternoon 0DTE Backtested Options Strategies"** (16 min, early 2025;
+youtube.com/watch?v=Iy__R2cWrrI). `transcript`, `screen` at 5:00, 8:02, 8:50, 9:25.
+- **Setup on screen**: SPX iron condor, short legs 0.30 delta, $5 wings, one contract, "3Y" (the chart runs about
+  2022-04 to 2025-01), Mon-Fri, FOMC skipped, $0.05 slippage each way, held to expiry, no stop or target.
+- **Screen**: 10:30 entry (A) 699 trades, 338 won / 360 lost (48.4%), total -$1,790, profit factor 0.98, average
+  -$3 on $246 at risk (-1.0%), credit $2.54, average win $240 / loss -$230, max drawdown -$4,636, max loss on 45.6%
+  of trades. 14:30 entry (B) 696 trades, 405 / 291 (58.2%), total +$13,461, profit factor 1.2, average +$19 on $276
+  at risk (+7.0%), credit $2.24, average win $198 / loss -$229, max drawdown -$2,530, max loss on 29.9%.
+- **Captions wrong**: they give the gap between A and B as "$115,000" (the screen: $15,251) and B's win rate as
+  "just over 50/50" (the screen: 58.2%). They also say B risked less per trade; the screen's average risk is higher
+  for B ($276 against $246); only B's largest capital at risk was lower ($1,580 against $3,146).
+- **Shape**: B's curve made most of its gain from mid-2022 to mid-2023, went sideways into 2024 and rose again in
+  2024. He shows that six months in (June 2022) B was $1,200 down and A ahead.
 - **Our records**: R7 (SELLSIDE.md: SPY at 10:00, 0.30 delta, 5-point wing, out at 15:45 or twice the credit) found
-  the seller with no edge after a cent a leg; his 10:30 result agrees. We never tested a later entry. His six-months
-  remark is CLAUDE.md's point that one quarter against the next says little.
+  the seller with no edge after a cent a leg; his 10:30 result agrees. We never tested a later entry.
 - **Verdict**: `test` (C1 above). Not a reason to sell anything: R7 stands until C1 runs.
 
 **2. Option Omega (Matt), "The 0 DTE Options Trade Nobody Talks About (Option Omega 5 year backtest)"**
-(11 min, 2024-11-19; youtube.com/watch?v=yJsu9PaWS7M). `transcript`.
-- **Claim**: selling the at-the-money SPX straddle at 09:32 every day has a tiny edge with ugly drawdowns; buying it
-  is a little worse; buying it with wings sold 0.5% away (a "reverse iron condor", really a long iron fly) is about
-  break-even; the same trade only on mornings when VIX opens at least a cent below its 16:15 close "changes
-  everything". 2.5% of the account a trade, commissions and 10 cents entry slippage.
-- **Evidence**: equity curves only, from 2022 (daily expiries) and from 2020 (fewer expiries); no win rate or average
-  read out in this video. The condition was picked on screen after the plain trade failed. The name and idea are
-  credited to another trading community.
+(11 min, 2024-11-19; youtube.com/watch?v=yJsu9PaWS7M). `transcript`, `screen` at 5:45, 7:00, 9:20.
+- **Setup on screen**: SPX, 09:32, buy the at-the-money call and put, sell a call and a put 0.5% away (a long iron
+  fly), same-day expiry, 2.5% of the account a trade, held to expiry; fees $1.78 to open and $0.78 to close, $0.10
+  entry slippage. Condition: "VIX O/N move down, min 0.01" (16:15 VIX close against the first print after 09:30).
+- **Screen, every day** (2022-05-16 to 2024-11-14): 627 trades, 362 won (57.7%), -$1,052 on $100,000, -$2 a trade,
+  average win $555 / loss -$763, max drawdown -12.8%; each year near zero or below.
+- **Screen, VIX down only**, same dates: 249 trades, 168 won (67.5%), +$60,506, CAGR 20.8%, max drawdown -5.4%,
+  +$142 a trade, average win $573 / loss -$753, worst -$1,767. From 2020-01-01: 430 trades, 282 won (65.6%),
+  +$95,554, CAGR 14.7%, max drawdown -9.7%, +$119 a trade.
+- **What the screens imply** (not shown in the video): the plain trade is flat and the VIX-down days make +$60k, so
+  the other 378 days lost about as much. If true, the condition splits the days both ways, which is a stronger and
+  more checkable claim than "it works on VIX-down days".
 - **Our records**: R7 says SPY's same-day options are priced about right, so a buyer needs a reason worth more than
-  the quote; a volatility-down open is a candidate reason we have not looked at. STRADDLE.md (single stocks, 09:45,
-  0.3-delta strangles) lost 20-39% a trade on every kind of day, but that is a different trade. R1: the gap is in the
-  price at the open, and a lower VIX open mostly comes with a higher SPY open, so this may be a gap condition in
-  disguise.
-- **Verdict**: `test` (C2 above), the data question first.
+  the quote; a volatility-down open is a candidate we have not looked at. STRADDLE.md (single stocks, 09:45,
+  0.3-delta strangles) lost 20-39% a trade on every kind of day, a different trade. R1: a lower VIX open mostly comes
+  with a higher SPY open, so this may be a gap condition in disguise. The condition was chosen on screen after the
+  plain trade failed.
+- **Verdict**: `test` (C2 above), the data question first; the test reports the VIX-up days as well.
 
 **3. Option Omega (Matt), "0DTE Isn't Only for Credit Selling (SPX 0DTE Backtest on Option Omega)"** (9 min,
-2025-03-01; youtube.com/watch?v=TAG7gDSKsM0). `transcript`.
-- **Claim**: the follow-up of 2. After the first video (2024-11-14 to 2025-02-20): 35 trades, still positive, capture
-  rate 5.9% (4.3% for 2025 to date). From 2020: 464 trades, about two thirds won, debit $15-24 against a top value of
-  about $30, average loss bigger than average win, 2020 a small down year. Leaving out Mondays raised the
-  return-to-drawdown ratio from 1.7 to 1.9 (less end capital).
-- **Evidence**: the 35 trades after the first video are the only out-of-sample part, and they are few. "Capture rate"
-  and the ratio are the tool's own measures; no costs beyond the first video's are mentioned. Monday was dropped after
-  looking.
-- **Our records**: nothing on SPX/SPY long flies. Winning two thirds of the time on a debit of about two thirds of the
-  top value is near break-even before costs unless the wins sit near the top; the video does not show that split.
+2025-03-01; youtube.com/watch?v=TAG7gDSKsM0). `transcript`, `screen` at 1:23, 3:20, 8:10, 8:25.
+- **Screen, after the first video** (2024-11-14 to 2025-02-20, the only out-of-sample part): 35 trades, 23 won
+  (65.7%), +$4,002 on $100,000, max drawdown -2.7%, average loss -$957, worst -$1,945.
+- **Screen, 2020-01-01 to 2025-02-20**: 464 trades, 304 won (65.5%), ending $203,426, max drawdown -8.7%, average
+  loss -$699, worst -$1,945 (2025-02-14: paid $19.75, worth $0.27 at the close). Without Mondays: 423 trades, 281
+  won (66.4%), +$95,016, max drawdown -7.3%, return-to-drawdown 1.9 against 1.7.
+- **Captions wrong (by leaving out)**: he raises the stake to 15% of the account and says the ratio "went up a
+  little"; the screen's run list shows that run's max drawdown at **-56.1%** (CAGR 123%). The captions never say it.
+- **Our records**: nothing on SPX/SPY long flies. The 15% run is the account point in CLAUDE.md (a test runs the rule
+  as an account): a 2.5% stake is what keeps the drawdown at -9%.
 - **Verdict**: folded into C2; the Monday cut is an `observation` only (chosen after looking).
 
 What I take from the round: both trades that "worked" were found by changing one setting after the plain version
-failed, and both are shown by people selling the tool. Each is worth one test on our own SPY prices, not more. No
-rule, switch or order changed.
+failed, and both are shown by people selling the tool. Each is worth one test on our own SPY prices, not more. And
+the captions are not the source: on these three they were wrong or silent on four numbers that mattered, so a video
+is logged `transcript` only when its screens were not checked. No rule, switch or order changed.
