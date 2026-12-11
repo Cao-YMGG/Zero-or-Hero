@@ -38,6 +38,9 @@ Webull order/instruction/account tool. All trading goes through Alpaca paper onl
   days): no skill on direction (0.251 against 0.250), worse than the arithmetic on the size of the day (0.103 against 0.073).
 - `journal/`: written by GitHub Actions — `trades.csv`, `equity.csv`, `REVIEW.md`,
   `BACKTEST.md`, `state.json`. Do not hand-edit trade history.
+- `HANDOVER.md` (2026-12-11): what a session starting somewhere else needs: how to get the repo, what to install, what
+  does not travel with it (routines, keys, connectors, the long conversation's memory) and the working habits that
+  were only in that conversation. `zoh/research/dayrates.py`: the base rates the evening forecast quotes, by gap bucket.
 - API keys live only in GitHub Secrets; this container usually has none, so anything that
   needs Alpaca runs through the workflows (push to a `claude/**` branch triggers
   Diagnostics & backtest; read the run logs).
