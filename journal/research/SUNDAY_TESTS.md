@@ -997,6 +997,30 @@ in EVOLUTION.md.
    on stored prices), without the best one and two. Descriptive: no bar to pass, nothing changes from it alone. If a
    gate's kept-out days came out above the days it let through in both rising and falling months, that gate gets its
    own test item with a bar written before the run.
+93. **The last half hour on real option prices (2026-12-11, from LITERATURE.md).** Baltussen, Da, Lammers, Martens (JFE
+   2021) and Gao et al. (JFE 2018) put market intraday momentum in 15:30-16:00, predicted by the move from the previous
+   close to 15:30, present only on short-gamma days, 55% right, 6.9% a year on futures before costs. spy_open_drive
+   holds from 10:00 to 15:45 and is not in that window. Test on SPY same-day options with stored minute prices since
+   2024-02: at 15:30, when SPY is 0.5% or more (also 0.3%, 0.8%, and one 20-day average absolute move) from the
+   previous close, buy the option nearest 0.35 delta (also 0.50) in that direction and sell at 15:55. Separately with
+   the open as the reference. Report the stock move first (15:30 to 15:55, right or wrong, average), then the option at
+   the trade price, a cent a leg and 5% a side; last 3 months first; rising and falling months; without the best one
+   and two; as a $500 account next to SPY held. Split by the evening's SMH state as a stand-in for short gamma. Bar
+   written now: a shadow challenger only if the option result is above zero at a cent a leg without its best two in
+   rising and in falling months and over the last 3 months, with 60 or more trades; otherwise it is an observation and
+   the note says the effect is too small to buy with an option. Nothing touches real money either way.
+94. **A threshold scaled to the usual move, and a stop, against the fixed 0.5% (2026-12-11, from LITERATURE.md).**
+   Zarattini, Aziz, Barbon (2024) trade SPY shares from 10:00 when price is beyond max(open, prior close) x (1 + m) or
+   min(open, prior close) x (1 - m), m the 14-day average absolute move from the open to that clock time, checked each
+   half hour, out when price comes back through the band or VWAP: 9.7% a year unlevered with the stop, 6.2% without
+   it, at a share cost we do not have. Test on the same SPY option prices as item 88: (a) entry at 10:00 on their band
+   against our 0.5% from the open (trades taken, overlap, result); (b) their later entries (10:30 to 14:00) as a
+   separate row; (c) exit on the VWAP or band cross against holding to 15:45 and against the live half_at and trail;
+   0.35 delta, the trade price, a cent a leg and 5% a side; last 3 months first; rising and falling months; without the
+   best one and two; as a $500 account. Bar written now: the band entry or the VWAP exit replaces the live one on the
+   shadow ledger only if it is better by 10 points or more without its best two in rising and in falling months with
+   60 or more trades in each arm; the real ledger changes only after 20 shadow trades agree. Otherwise the live rule
+   stays and the note says so.
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,
