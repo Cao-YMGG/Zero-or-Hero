@@ -235,7 +235,8 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
 
 ## Cadence
 Three wakes of the long conversation on a weekday since 2026-11-21 (owner: "tidy up the scheduled tasks"; seven
-before): 07:57, 12:10 (the midday exchange file) and 16:35, plus the 10:26 hand-over of the fresh session's check-in.
+before): 07:57, 12:10 (the midday exchange file, then the daily study) and 16:35, plus the 10:26 hand-over of the
+fresh session's check-in.
 - Weekdays 07:57 ET: the pre-market round, one wake (before, 07:40 and again at 08:30): research first; after 08:30
   start the bot and re-read the live pre-market numbers (on 08:30 release days read the print before the SPY call);
   then the bias (procedure below) and the morning exchange file. It stays before 08:00 because the routine fired 41
@@ -263,6 +264,14 @@ before): 07:57, 12:10 (the midday exchange file) and 16:35, plus the 10:26 hand-
     floor): say so in the pick and prefer a sub-$700 name when one carries the same news.
   - Ideas that do not clear the bar go into the file's `opportunities` (T6: at most three, `yes` or `maybe`; no orders;
     scored at the close). Picks carry `catalyst_zh` and opportunities `why_zh`.
+- Weekdays after the 12:10 exchange file: the daily study (owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下
+  比较好"). One source a day, about fifteen minutes: a paper, a talk or video (YouTube included), exchange or broker
+  research; taken from the queue in journal/research/LEARNING.md, a question from the post-mortem or the owner first.
+  One entry in that log: how it was read (paper, abstract, transcript, written version, secondary; a video whose words
+  could not be read is `not read`, never summarised from its title), the claim, the source's own evidence (sample,
+  costs, what the author sells), what our records say, and a verdict (`context`, `observation`, `test`). A source's
+  claim is never executed and never moves a rule; at most one new SUNDAY_TESTS item a week comes from the log, chosen
+  at the Sunday review with its bar written first. The first round is journal/research/LITERATURE.md (items 93, 94).
 - Weekdays 16:35 ET: the evening round, one wake for three jobs (before, three wakes at 16:35, 17:10 and 17:43): the
   daily review, the evening exchange file for the other Claude (on main by 17:15), the opportunity post-mortem.
   First the daily post-market review and light evolution. Grade every closed trade
@@ -300,6 +309,7 @@ before): 07:57, 12:10 (the midday exchange file) and 16:35, plus the 10:26 hand-
 - Sundays 09:52 ET: weekly deep review (full protocol below, population cleanup, backtests). It also walks the
   shelves: runs the owed tests, moves what passed or failed, and reads OBSERVATIONS.md for patterns worth a test.
   It also reports the forecasts by horizon (`python -m zoh.research.forecasts --summary`) and what the misses had in common.
+  It reads the week's entries in journal/research/LEARNING.md and takes at most one of its `test` candidates onto the list.
 
 ## Noise gate (applies to the daily review)
 One trade per variant per day is mostly luck, so daily changes are limited to additive ones:
