@@ -1,4 +1,4 @@
-# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 10:32 ET)
+# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 11:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -19,6 +19,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-10 22:01 | TGT | downgrade | Goldman Sachs Downgrades Target to Sell |
 | 12-10 19:01 | GS | downgrade | Goldman Sachs Downgrades Target Corporation to Sell |
 | 12-10 16:31 | LLY | target up | HSBC Raises Eli Lilly Price Target to $1,100 |
+| 12-11 11:01 | AMZN |  | OLEHENRIKSEN Skincare Launches on Amazon Beauty |
+| 12-11 11:01 | BAC |  | Bank of America Charlotte President Kieth Cockrell Elected UNCF Board Chair |
+| 12-11 11:01 | ORCL |  | Oracle Named a Leader in 2026 Gartner Magic Quadrant for CRM Customer Engagement Center |
+| 12-11 11:01 | META |  | Meta Launches 'Edits Plus' Subscription for Video Editing App |
 | 12-11 09:32 | NVDA |  | Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao |
 | 12-11 09:32 | XOM |  | Morgan Stanley Adjusts Price Target on Exxon Mobil |
 | 12-11 09:32 | GS |  | Goldman Sachs Considers Significant Reduction in Junior Banker Hiring |

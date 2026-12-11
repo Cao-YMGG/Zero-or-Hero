@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-11T10:32-05:00",
+ "as_of": "2026-12-11T11:02-05:00",
  "since": "2026-12-10T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-11 11:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "OLEHENRIKSEN Skincare Launches on Amazon Beauty",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261211la17392/olehenriksen-makes-its-amazon-debut"
+  },
+  {
+   "time": "12-11 11:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Charlotte President Kieth Cockrell Elected UNCF Board Chair",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419951/0/en/uncf-board-of-directors-elects-kieth-cockrell-president-bank-of-america-charlotte-as-new-board-chair.html"
+  },
+  {
+   "time": "12-11 11:01",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Named a Leader in 2026 Gartner Magic Quadrant for CRM Customer Engagement Center",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/oracle-named-a-leader-in-the-2026-gartner-magic-quadrant-for-the-crm-customer-engagement-center-302964634.html"
+  },
+  {
+   "time": "12-11 11:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Launches 'Edits Plus' Subscription for Video Editing App",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/meta-launches-paid-subscription-for-edits-video-editing-app-with-enhanced-ai-features"
+  },
   {
    "time": "12-11 09:33",
    "symbols": [
