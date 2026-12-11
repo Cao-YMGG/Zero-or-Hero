@@ -1,12 +1,36 @@
-# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 01:30 ET)
+# Headlines since 2026-12-10 16:00 ET (as of 2026-12-11 07:57 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-11 07:33 | CVX | rating | Morgan Stanley Adjusts Chevron Price Target to $223 |
+| 12-11 07:32 | NET | upgrade | Jefferies Upgrades Cloudflare to Buy |
+| 12-11 07:31 | ORCL | rating | Wells Fargo Maintains Oracle Buy Rating and $250 Price Target |
+| 12-11 07:31 | RBLX | upgrade | Piper Sandler and JPMorgan Upgrade Roblox to Overweight |
+| 12-11 06:33 | UBER | downgrade | Wells Fargo Downgrades Uber Technologies to Equalweight |
+| 12-11 06:32 | APP | upgrade | JPMorgan Upgrades AppLovin to Overweight From Neutral |
+| 12-11 06:32 | ABNB | upgrade | JPMorgan and Piper Sandler Upgrade Airbnb to Overweight |
 | 12-10 22:01 | TGT | downgrade | Goldman Sachs Downgrades Target to Sell |
 | 12-10 19:01 | GS | downgrade | Goldman Sachs Downgrades Target Corporation to Sell |
 | 12-10 16:31 | LLY | target up | HSBC Raises Eli Lilly Price Target to $1,100 |
+| 12-11 07:33 | GS |  | Goldman Sachs Adjusts Price Target on Vistra Corp. |
+| 12-11 07:33 | GS |  | Goldman Sachs Adjusts Price Target on SLB |
+| 12-11 07:33 | GS |  | Goldman Sachs Adjusts Price Target on Baker Hughes |
+| 12-11 07:32 | COST |  | Analysts Adjust Price Targets for Costco Wholesale |
+| 12-11 07:32 | VST |  | Goldman Sachs Adjusts Price Target on Vistra to $189 From $183 |
+| 12-11 07:31 | COIN |  | Coinbase Increases Loan Limits for Crypto-Backed Lending |
+| 12-11 07:31 | JPM |  | JPMorgan Chase Advising Albemarle on Potential China Refinery Divestment |
+| 12-11 06:34 | CVX |  | Chevron Acquires Lukoil's Stake in Iraq's West Qurna 2 Oilfield |
+| 12-11 06:33 | META |  | Meta to Restrict Personal Assistant Access to WhatsApp |
+| 12-11 06:32 | NFLX |  | Bernstein Adjusts Netflix Price Target |
+| 12-11 06:32 | MU |  | Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory |
+| 12-11 06:32 | COST |  | Costco Intends to Open 33 New Warehouses in Fiscal 2027 |
+| 12-11 06:31 | PLTR |  | Palantir's NHS Contract Value Increases to £570 Million |
+| 12-11 06:31 | NVDA |  | NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal |
+| 12-11 06:31 | MSFT |  | Microsoft Releases Emergency Security Update for Critical IIS Vulnerability |
+| 12-11 06:31 | GS |  | Innovator Capital Management, Subsidiary of Goldman Sachs, Announces Liquidation of ETFs |
+| 12-11 06:31 | BAC |  | Bank of America Strategists Warn of Recession Risks for 'Cloud Nine' Stocks |
 | 12-10 20:01 | NVDA |  | CEO Jensen Huang Testifies Before House Intelligence Committee |
 | 12-10 20:01 | AVGO |  | Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance |
 | 12-10 20:01 | MSFT |  | Study Reports Increase in Microsoft 365 to Google Mail Switches During November Outage |

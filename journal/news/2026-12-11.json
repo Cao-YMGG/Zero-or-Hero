@@ -1,7 +1,247 @@
 {
- "as_of": "2026-12-11T01:30-05:00",
+ "as_of": "2026-12-11T07:57-05:00",
  "since": "2026-12-10T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-11 07:33",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Vistra Corp.",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-vistra-to-189-from-183-ce7850d8d18bf626"
+  },
+  {
+   "time": "12-11 07:33",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on SLB",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-slb-to-61-from-63-ce7850d8d188f526"
+  },
+  {
+   "time": "12-11 07:33",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Baker Hughes",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-baker-hughes-to-61-from-65-ce7850d8d188f525"
+  },
+  {
+   "time": "12-11 07:33",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "rating",
+   "headline": "Morgan Stanley Adjusts Chevron Price Target to $223",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-chevron-to-223-from-230-ce7850d8de80fe24"
+  },
+  {
+   "time": "12-11 07:32",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Analysts Adjust Price Targets for Costco Wholesale",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-costco-wholesale-to-1-120-from-1-020-ce7850d8de81f321"
+  },
+  {
+   "time": "12-11 07:32",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Vistra to $189 From $183",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-vistra-to-189-from-183-ce7850d8d18bf626"
+  },
+  {
+   "time": "12-11 07:32",
+   "symbols": [
+    "NET"
+   ],
+   "rating": "upgrade",
+   "headline": "Jefferies Upgrades Cloudflare to Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jefferies-upgrades-cloudflare-to-buy-from-hold-price-target-is-500-ce7850d8d188f520"
+  },
+  {
+   "time": "12-11 07:31",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Increases Loan Limits for Crypto-Backed Lending",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/th/crypto/BTCUSD-CC/news"
+  },
+  {
+   "time": "12-11 07:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "rating",
+   "headline": "Wells Fargo Maintains Oracle Buy Rating and $250 Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007364522/wells-fargo-maintains-oracle-orclus-with-buy-rating-maintains-target"
+  },
+  {
+   "time": "12-11 07:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Advising Albemarle on Potential China Refinery Divestment",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007360636/market-chatter-albemarle-explores-sale-of-4-china-refineries"
+  },
+  {
+   "time": "12-11 07:31",
+   "symbols": [
+    "RBLX"
+   ],
+   "rating": "upgrade",
+   "headline": "Piper Sandler and JPMorgan Upgrade Roblox to Overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/flash/1007363264/roblox-corporation-jp-morgan-raises-to-overweight-from-neutral-raises"
+  },
+  {
+   "time": "12-11 06:34",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron Acquires Lukoil's Stake in Iraq's West Qurna 2 Oilfield",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/chevron-buys-lukoil-s-stake-in-iraq-s-west-qurna-2-oilfield-ce7850d8de89f220"
+  },
+  {
+   "time": "12-11 06:33",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta to Restrict Personal Assistant Access to WhatsApp",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-to-impose-restrictions-on-personal-assistants-access-to-whatsapp-ce7850d8df8ef321"
+  },
+  {
+   "time": "12-11 06:33",
+   "symbols": [
+    "UBER"
+   ],
+   "rating": "downgrade",
+   "headline": "Wells Fargo Downgrades Uber Technologies to Equalweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-uber-technologies-to-equalweight-from-overweight-price-target-is-64-ce7850d8de8af124"
+  },
+  {
+   "time": "12-11 06:32",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Bernstein Adjusts Netflix Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fstigande-elpriser-driver-inflationen-2026-12-11"
+  },
+  {
+   "time": "12-11 06:32",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/micron-technology-to-dispatch-qualified-samples-of-lpddr6-memory-ce7850d8df8df324"
+  },
+  {
+   "time": "12-11 06:32",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Intends to Open 33 New Warehouses in Fiscal 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/costco-intends-to-open-33-new-warehouses-in-fiscal-2027-ce7850d8df8ef42d"
+  },
+  {
+   "time": "12-11 06:32",
+   "symbols": [
+    "APP"
+   ],
+   "rating": "upgrade",
+   "headline": "JPMorgan Upgrades AppLovin to Overweight From Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-upgrades-applovin-to-overweight-from-neutral-price-target-is-525-ce7850d8de88f624"
+  },
+  {
+   "time": "12-11 06:32",
+   "symbols": [
+    "ABNB"
+   ],
+   "rating": "upgrade",
+   "headline": "JPMorgan and Piper Sandler Upgrade Airbnb to Overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-upgrades-airbnb-to-overweight-from-neutral-price-target-is-225-ce7850d8de89f321"
+  },
+  {
+   "time": "12-11 06:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir's NHS Contract Value Increases to \u00a3570 Million",
+   "source": "fiscal.ai",
+   "url": "https://europeanbusinessmagazine.com/palantirs-nhs-bill-triples-to-570mn/"
+  },
+  {
+   "time": "12-11 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal",
+   "source": "fiscal.ai",
+   "url": "https://michaelwest.com.au/nvidia-boss-apologises-for-poor-judgment-about-security/"
+  },
+  {
+   "time": "12-11 06:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Releases Emergency Security Update for Critical IIS Vulnerability",
+   "source": "fiscal.ai",
+   "url": "https://www.chinadailyasia.com/article/644144"
+  },
+  {
+   "time": "12-11 06:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Innovator Capital Management, Subsidiary of Goldman Sachs, Announces Liquidation of ETFs",
+   "source": "fiscal.ai",
+   "url": "https://natlawreview.com/press-releases/innovator-etfsr-announces-liquidation-15-exchange-traded-funds"
+  },
+  {
+   "time": "12-11 06:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Strategists Warn of Recession Risks for 'Cloud Nine' Stocks",
+   "source": "fiscal.ai",
+   "url": "https://news.futunn.com/post/1007148062/investors-hiding-out-in-walmart-apple-and-costco-could-be"
+  },
   {
    "time": "12-10 22:01",
    "symbols": [
