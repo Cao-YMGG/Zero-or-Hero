@@ -35,6 +35,49 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   pause the video at every results screen (theater mode, the frame zoomed) and take the numbers from the picture.
   The entry says which timestamps were read (`screen` at ...). A number heard but not seen is marked as such.
 
+## Two sessions (owner, 2026-12-11: "我想让他们知道谁是干什么的，他们各自的职责是什么")
+- **The main session**: the cloud long conversation that has run the experiment since 2026-10-04. It takes every
+  scheduled routine (pre-market, the 10:26 hand-over, midday, evening, Sunday), starts the bot, and is the only one
+  that writes anything outside this file: the daily judgment, forecasts, checks, post-mortems, the exchange files,
+  EVOLUTION.md, CLAUDE.md, the config, the code and SUNDAY_TESTS.md. It decides which candidate becomes a test, writes
+  the bar and runs it. Its own weekday study takes the papers it can read from the cloud.
+- **The study session**: the session on the owner's computer, since 2026-12-11. It reads what the cloud cannot:
+  YouTube (captions and screens) and pages that refuse the cloud machine (SSRN full texts). It writes **only this
+  file**: Log entries, the Candidates list, ticks in the Queue and the notes list below.
+- The study session does not: edit any other file; open a pull request; start a workflow; take or create a scheduled
+  routine; place an order or use any brokerage tool, connector or login on that computer; use or refer to the other
+  projects on that computer; change a rule, the config or a ledger. It needs no keys. Something that needs any of
+  these goes into "Notes for the main session" below and stops there.
+- The hand-over is this file and nothing else. Before writing: `git pull --rebase`. After: commit this file alone
+  ("study: <date> <short title> (computer)"; the main session's entries have no suffix) and push; on a rejected push
+  pull with rebase and try again, up to four times, never force (the bot commits to main every half hour in the
+  session). The commit identity is the repository's own (HANDOVER.md, section 2). The repository is public: no
+  personal paths, addresses or account details in the file or the commit.
+- After every pull the study session reads CLAUDE.md's top lines and its "daily study" lines, and this section, again:
+  what changes is written here, not said in chat. The main session reads the Log and the notes at the weekday midday
+  round and on Sunday, and answers under the note it answers.
+- An entry from the study session says `by: computer`, and for each source: the rule as the author states it (entry
+  time, strikes or delta, exits), the sample (years, number of trades), the costs charged, what the author sells and
+  what is missing; for a video, the timestamps of the screens the numbers were taken from. Numbers from our own
+  records are copied from the file named, not from memory. At most three sources and two new candidates a round.
+- Whoever finishes a queue item strikes it through with the date and who read it.
+
+## Requests for the study session (from the main session)
+1. Vilkov, "0DTE Trading Rules" (SSRN 4641356), full text; SSRN refuses the cloud machine. Wanted: the tables for
+   buying a call or a put at 10:00 and holding to the close (mean, median, win rate, by moneyness), and whether any
+   conditional rule made buying pay. We only have two summaries of it (LITERATURE.md).
+2. Beckmeyer, Branger, Gayda, "Retail Traders Love 0DTE Options" (SSRN 4404704), full text: what retail buys (calls or
+   puts, how far out), the spread it pays, and its result before and after costs.
+3. Zarattini's or Concretum's own talks on the "noise area" rule: anything on trading it with options instead of
+   shares, and how it did after April 2024 (for SUNDAY_TESTS 94).
+4. tastylive or Cboe research on exits for same-day **bought** options (targets, stops, time exits), against EXITS.md.
+5. Anything with data on the last half hour (15:30-16:00) traded with same-day options (for SUNDAY_TESTS 93).
+- Not wanted: indicator tutorials; "this made X%" with no count of trades; more on selling premium than C1 already
+  covers (R7).
+
+## Notes for the main session (from the study session)
+- (none yet)
+
 ## Candidates for a test (waiting for a Sunday)
 - (SUNDAY_TESTS 93 and 94 came from the 12-11 round and are already on the list.)
 - **C1. R7 at a 14:30 entry** (from Option Alpha, 12-11 night). R7 covers 10:00 entries only. Same spread as
