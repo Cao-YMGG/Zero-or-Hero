@@ -102,8 +102,7 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   "a short record that looks good"); the test has to be on SPY's real option prices, by year and month type.
 
 ## Queue
-1. Gao, Han, Li, Zhou, "Market intraday momentum" (JFE 2018), full text: thresholds, volatility and volume splits
-   (for SUNDAY_TESTS 93).
+1. ~~Gao, Han, Li, Zhou, "Market intraday momentum" (JFE 2018), full text~~ 2026-12-11, main session (Log).
 2. ~~Vilkov, "0DTE Trading Rules", full text or the author's data page~~ 2026-12-11, computer (Log; from the replication package).
 3. Zarattini, Aziz, "Can Day Trading Really Be Profitable?" (opening range breakout, 2023): the 09:35 entry, against
    ENTRYMINUTE.md (09:35 beat 10:00 on 45 trades only).
@@ -242,3 +241,34 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
 - **Verdict**: `context`. It strengthens R7 and the reading of OPENDRIVE.md: at the mid the same-day SPX option is
   priced about fairly at every strike, and the spread decides the sign. Nothing to test that C2 does not already
   carry; C2's test should charge four legs.
+
+### 2026-12-11 (Fri, 12:20 ET) — Gao, Han, Li, Zhou, the paper behind "Market intraday momentum" (by: main session)
+- **Source**: "Intraday Momentum: The First Half-Hour Return Predicts the Last Half-Hour Return", working paper,
+  version of December 2015 (published as "Market intraday momentum", JFE 2018); a mirror of the PDF at
+  c.mql5.com/forextsd/forum/173/. Read as `paper` (the text and the numbers it quotes; the appendix tables not read).
+  Academic authors, nothing for sale. SPY, 1993-2013.
+- **Claim**: the return from the **previous day's close** to 10:00 (the gap is inside it) predicts the return of the
+  last half hour, 15:30-16:00: R-squared 1.6% alone, 2.6% together with the 15:00-15:30 return, 1.2% out of sample.
+  Of the ten half hours in between, "none ... can significantly and consistently predict" the last one across eleven
+  ETFs. So the effect is two ends of the day, with nothing claimed for the middle.
+- **Evidence**: long or short for the last half hour on the sign of that first return: 6.67% a year at 6.19%
+  volatility, right on 54.37% of days (always long: 50.42%; a coin: -0.68% a year). After the quoted spread: 4.46% a
+  year since 2001, and 6.52% against 7.96% since 2005, when the spread settled near 1.2 bp. It is not even over time:
+  16.79% a year in recessions against 2.35% in expansions; R-squared 0.6% (not significant) when the first half hour
+  is quiet and 3.3% when it is volatile; 1.1% to 3.1% from low to high opening volume; on FOMC-minutes days 11.0%
+  against 2.5% and 20% a year, on CPI and consumer-sentiment days about three times the other days.
+- **Missing**: anything after 2013. Rosa (JFM 2022, abstract only) says the out-of-sample predictability went away and
+  that thresholds help; Baltussen et al. (LITERATURE.md) find it only on short-gamma days.
+- **Our records**: spy_open_drive's signal is the open to 10:00 (the gap left out) and its hold is 10:00 to 15:45: by
+  this paper that is the stretch with no effect, entered on half the signal. OPENDRIVE.md's nearest rows: when the
+  gap and the 10:00 move agreed the 10:00 option lost 24% a trade (673), when they disagreed 28% (648); last 3 months
+  -4% against -31%. Our macro-day rows in the same file are the worst (-42%, 195 trades), the opposite of the paper's
+  news-day result, but on our window (10:00-15:30), not its.
+- **Arithmetic of mine, not evidence**: 6.67% a year is about 2.6 bp a day, 18 cents on SPY at 700. An at-the-money
+  option at 15:30 costs about $1.30 on a 1.7% day; half a delta of 18 cents is 9 cents, about 7% of the premium
+  before a spread of 2-3 cents. At the expansion rate (2.35% a year) the same sum is about 2.5%, which the spread
+  eats. So if the effect is still there, an option can only carry it in volatile stretches like this one.
+- **Verdict**: `context`, and it changes how SUNDAY_TESTS 93 is cut, not whether it runs: the signal also measured from
+  the previous close to 10:00; the days split by how wide the first half hour was and by event days; the size of the
+  last-half-hour move printed beside the option result. Written into item 93 today. No rule changed.
+
