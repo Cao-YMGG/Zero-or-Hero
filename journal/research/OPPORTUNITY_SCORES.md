@@ -130,7 +130,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 |---|---|---|---|---|---|---|---|
 | sniper | 8 | 50% | 25% | -0.05% | -0.37% | -0.17% | 62% |
 | company_news | 4 | 25% | 0% | -3.06% | -4.23% | -1.61% | 25% |
-| other types (fewer than 3 ideas each) | 6 | 50% | 50% | +1.27% | -0.09% | +1.07% | 50% |
+| other types (fewer than 3 ideas each) | 6 | 50% | 50% | +1.28% | -0.09% | +1.07% | 50% |
 
 ## Why the wrong ones were wrong
 
