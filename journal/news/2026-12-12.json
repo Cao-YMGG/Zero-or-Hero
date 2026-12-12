@@ -1,0 +1,166 @@
+{
+ "as_of": "2026-12-12T01:08-05:00",
+ "since": "2026-12-11T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-11 20:01",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Rothschild & Co Redburn Adjusts Broadcom Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-broadcom-price-target-to-403-34-from-398-47-ce7850d9d98bf226"
+  },
+  {
+   "time": "12-11 20:01",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "Plexus Receives Lean Manufacturing Excellence Award from GE Vernova",
+   "source": "fiscal.ai",
+   "url": "https://iconnect007.com/landing/smt/news"
+  },
+  {
+   "time": "12-11 20:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Faces Securities Class Action Lawsuits",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html"
+  },
+  {
+   "time": "12-11 20:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla launches public Cybercab rides in Miami",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/961929159/volk-consulting-s-ilya-movshovich-outlines-miami-business-opportunities-as-tesla-launches-cybercab-rides"
+  },
+  {
+   "time": "12-11 19:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "NHS Federated Data Platform Contract Value Increases to \u00a3570 Million",
+   "source": "fiscal.ai",
+   "url": "https://europeanbusinessmagazine.com/palantirs-nhs-bill-triples-to-570mn/"
+  },
+  {
+   "time": "12-11 18:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Reports Potential Service Delays for Wire Transfers and Direct Deposits",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/COIN-US?chain_id=Name1K9-3FXPhg.1lho7g0&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fwychen-104762706%22%7D"
+  },
+  {
+   "time": "12-11 18:01",
+   "symbols": [
+    "CIEN"
+   ],
+   "rating": "initiate",
+   "headline": "Shareholder Rights Firms Initiate Investigations into Ciena Corporation",
+   "source": "fiscal.ai",
+   "url": "https://natlawreview.com/press-releases/ciena-corporation-investigation-notice-levi-korsinsky-notifies-investors"
+  },
+  {
+   "time": "12-11 18:01",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Supermicro Integrates AI Infrastructure Management Services and Expands Cooling Portfolio",
+   "source": "fiscal.ai",
+   "url": "https://finviz.com/news/432716/supermicro-integrates-ai-infrastructure-management-services-with-target-of-999-guaranteed-uptime"
+  },
+  {
+   "time": "12-11 17:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/GS-US?chain_id=Name1K9-3FXPhg.1lhmf80&global_content=%7B%22promote_id%22%3A13643%2C%22sub_promote_id%22%3A47%2C%22f%22%3A%22mm%2Fsg%2Fhans%2Flearn%2Fhow-to-buy-crypto-in-singapore%22%7D"
+  },
+  {
+   "time": "12-11 17:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Thomas Cavanagh Construction to Replace ERP System with Palantir Foundry",
+   "source": "fiscal.ai",
+   "url": "https://foundrynews.org/posts/palantir-foundry-to-replace-thomas-cavanagh-constructions-erp-by-end-of-2027"
+  },
+  {
+   "time": "12-11 17:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Files Delayed Q3 FY2027 Form 10-Q Disclosing Internal Control and Regulatory Risks",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html"
+  },
+  {
+   "time": "12-11 17:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Device Tree Updates Submitted for Linux Kernel",
+   "source": "fiscal.ai",
+   "url": "https://lxer.com/module/newswire/view/370142/index.html"
+  },
+  {
+   "time": "12-11 17:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "rating",
+   "headline": "KeyBanc Maintains Sell Rating on Apple",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007371477/keybanc-maintains-apple-aaplus-with-sell-rating-announces-target-price"
+  },
+  {
+   "time": "12-11 16:32",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "AWS CEO Matt Garman Comments on Nvidia Chip Competition",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/AMZN-US?chain_id=Name1K9-3FXPhg.1lhbto0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A59%2C%22f%22%3A%22www.moomoo.com%2Foptions%2FNBIS261211P86000-US%22%7D"
+  },
+  {
+   "time": "12-11 16:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "FDA Approves Lilly's Foundayo (orforglipron) for Type 2 Diabetes",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+  },
+  {
+   "time": "12-11 16:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Secures US Broadcasting Rights for 2030 and 2034 FIFA World Cups",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/12/world/netflix-wins-us-broadcasting-rights-for-world-cup/2488759"
+  }
+ ]
+}
