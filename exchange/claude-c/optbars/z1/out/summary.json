@@ -1,10 +1,10 @@
 {
- "jobs": 4,
- "OK": 4,
+ "jobs": 1625,
+ "OK": 1625,
  "ERR": 0,
  "truncated": 0,
- "symbolsWithBars": 156,
- "bars": 5752,
- "started": "2026-12-12T23:43:07+00:00",
- "finished": "2026-12-12T23:43:09+00:00"
+ "symbolsWithBars": 51216,
+ "bars": 1934704,
+ "started": "2026-12-12T23:44:20+00:00",
+ "finished": "2026-12-13T00:00:48+00:00"
 }
