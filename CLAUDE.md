@@ -143,7 +143,7 @@ How a thing moves between shelves:
   reason for direction that is worth more than the quote. Covered: SPY only, 10:00 entries only. The last half hour
   is no such reason (LASTHALF.md, 2026-12-13; 711 sessions): after 0.5% from the previous close at 15:30 SPY went on
   to 15:55 on 46% of 348 days, and the 0.35-delta option bought there lost 22% a trade at a cent a leg (15% at the
-  trade price), in rising and falling months, on every one of 22 signal-and-delta pairs.
+  trade price), in rising and falling months; none of 22 signal-and-delta pairs was above zero without its best two.
 
 ## Switches (on only while the condition holds)
 - **S1. stock_open_drive places real orders only after an evening with SMH below its 20-day average** (`real_when` in
