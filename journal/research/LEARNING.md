@@ -68,10 +68,15 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
    conditional rule made buying pay. We only have two summaries of it (LITERATURE.md).
 2. Beckmeyer, Branger, Gayda, "Retail Traders Love 0DTE Options" (SSRN 4404704), full text: what retail buys (calls or
    puts, how far out), the spread it pays, and its result before and after costs.
-3. Zarattini's or Concretum's own talks on the "noise area" rule: anything on trading it with options instead of
-   shares, and how it did after April 2024 (for SUNDAY_TESTS 94).
+3. ~~Zarattini's or Concretum's own talks on the "noise area" rule: anything on trading it with options instead of
+   shares, and how it did after April 2024 (for SUNDAY_TESTS 94).~~ Closed 2026-12-13: 94 ran and failed (Log).
 4. tastylive or Cboe research on exits for same-day **bought** options (targets, stops, time exits), against EXITS.md.
-5. Anything with data on the last half hour (15:30-16:00) traded with same-day options (for SUNDAY_TESTS 93).
+5. ~~Anything with data on the last half hour (15:30-16:00) traded with same-day options (for SUNDAY_TESTS 93).~~
+   Closed 2026-12-13: 93 ran and failed (Log).
+6. (2026-12-13) Anything with data on SPY's last half hour **reversing** the day's move since daily expiries began
+   (2022): dealer gamma, end-of-day hedging, "pinning". Our own 2024-2026 minute bars show 46% continuation after a
+   0.5% day, 43% in 2026 (LASTHALF.md); the papers that found momentum end in 2013 and 2020. For SUNDAY_TESTS 95.
+   Queue item 7 (Dim, Eraker, Vilkov) is the first place to look.
 - Not wanted: indicator tutorials; "this made X%" with no count of trades; more on selling premium than C1 already
   covers (R7).
 
@@ -90,6 +95,8 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
 
 ## Candidates for a test (waiting for a Sunday)
 - (SUNDAY_TESTS 93 and 94 came from the 12-11 round and are already on the list.)
+- Sunday review 2026-12-13: 93 and 94 both ran and failed (Log). Neither C1 nor C2 was taken this week: the list
+  already gained 95 from 93's side table and still owes the wider sample of 91. They wait for a Sunday with room.
 - **C1. R7 at a 14:30 entry** (from Option Alpha, 12-11 night). R7 covers 10:00 entries only. Same spread as
   SELLSIDE.md (0.30 delta, 5-point wing, both sides) entered at 14:30 and held to the close, against the 10:00 version,
   with SELLSIDE's cost bracket and rising/falling split. Bar to write before the run. If the later entry is no better
@@ -115,7 +122,9 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
 8. Beckmeyer, Branger, Gayda, "Retail Traders Love 0DTE Options", full text: what retail buys and what it pays.
 9. Kadan, Michaely, Moulton, "Trading in the Presence of Short-Lived Private Information: Evidence from Analyst
    Recommendation Changes" (JFQA): who trades before an upgrade is public.
-10. Position sizing for a buyer of options with a small account (Kelly with a -100% outcome), for SUNDAY_TESTS 90.
+10. Position sizing for a buyer of options with a small account (Kelly with a -100% outcome), for SUNDAY_TESTS 90
+    (run 2026-12-13: no stake rule kept a $500 ledger above water on the stored trades, STAKE.md; the reading is
+    still wanted for what a rule with these odds can carry at all).
 
 ## Log
 
@@ -272,3 +281,23 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   the previous close to 10:00; the days split by how wide the first half hour was and by event days; the size of the
   last-half-hour move printed beside the option result. Written into item 93 today. No rule changed.
 
+### 2026-12-13 (Sun) — what the tests said about the first round's two candidates (main session)
+- Not a new source: the Sunday review ran the two tests the 12-11 round produced, on our own stored prices.
+- **Baltussen et al. and Gao et al., the last half hour (SUNDAY_TESTS 93, LASTHALF.md).** Their claim: the move from
+  the previous close to 15:30 (Gao: to 10:00) predicts 15:30-16:00, 55% right on futures to 2020. Our records, SPY
+  2024-02 to 2026-12, 711 full sessions: 46% right after a 0.5% day (2024 52%, 2025 45%, 2026 43%), Gao's signal 50%;
+  the 0.35-delta same-day option bought at 15:30 and sold at 15:55 lost 22% a trade at a cent a leg and 15% at the
+  trade price, in rising and falling months alike. Verdict: `observation`. The effect the papers measured is not in
+  SPY in the years we can price, and the sign has been drifting the other way (SUNDAY_TESTS 95 tests that on QQQ and
+  IWM, with its bar written first).
+- **Zarattini, Aziz, Barbon, the band and the VWAP stop (SUNDAY_TESTS 94, BANDENTRY.md).** Their claim: on SPY shares
+  the band entry with the stop made 9.7% a year against 6.2% without it. Our records on the same-day option nearest
+  0.35 delta: the band at 10:00 fired on 172 days against 61 for our 0.5% from the open and made -2% a trade at a
+  cent a leg against +11% (-10% against -3% without the best two); the VWAP stop was hit on 50 of our 61 trades and
+  turned +11% into -14%. Better in rising months, worse in falling months, on both counts. Verdict: `observation`.
+  What carries over from shares to a same-day option is the direction of a move, not a stop: by the time price is
+  back through VWAP at a half-hour check the option has already lost most of its premium.
+- What this says about the reading itself: two of two candidates from published work failed on our prices. Both
+  sources reported results on the underlying, before the option's quote and decay. A source is worth a test here
+  only when its evidence is on option prices, or when the move it claims is several times the 13 bp SPY usually
+  travels in 25 minutes.
