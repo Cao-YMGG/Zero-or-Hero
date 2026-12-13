@@ -41,6 +41,9 @@ Webull order/instruction/account tool. All trading goes through Alpaca paper onl
 - `HANDOVER.md` (2026-12-11): what a session starting somewhere else needs: how to get the repo, what to install, what
   does not travel with it (routines, keys, connectors, the long conversation's memory) and the working habits that
   were only in that conversation. `zoh/research/dayrates.py`: the base rates the evening forecast quotes, by gap bucket.
+- A study on minute bars takes SPY's from `zoh/research/lasthalf.py` (`spy_minutes`, kept outside the repo in ZOH_CACHE)
+  and leaves out half days with `full_session`: on the seven since 2024-02 the tape after 13:00 is after-hours prints
+  (2026-12-13).
 - API keys live only in GitHub Secrets; this container usually has none, so anything that
   needs Alpaca runs through the workflows (push to a `claude/**` branch triggers
   Diagnostics & backtest; read the run logs).
@@ -70,7 +73,9 @@ How a thing moves between shelves:
   2026-11-19). Every option rule here has under three years of real prices, too few quarters for its last three
   months to say much either way. A state switch counts only once it holds on years it was not found on. A short
   record that looks good is the usual way in: rating_open came from ten picks (+17%) and made -17% on 260 events it
-  was not found on; the overnight call read +7.8% a night after 31 nights and -5% after 63 (WEEK47.md).
+  was not found on; the overnight call read +7.8% a night after 31 nights and -5% after 63 (WEEK47.md). On option
+  prices since 2024 spy_open_drive's entry paid in falling months only and nvda_gapdown_put in rising months only
+  (17 and 12 trades on the losing side); on 2016-2023 stock moves neither split was there (MONTHTYPE.md, 2026-12-13).
 - Prefer a rule that reacts to what the market does today (an entry gate, a state switch) to one that forecasts from
   last week.
 - A test says which sectors it covered, and a rule is written no wider than its test. Most of what was tested here
@@ -135,7 +140,10 @@ How a thing moves between shelves:
   price both ways (about $445 at risk), -$2.3 at a cent a leg, -$15 at 10% a side; only against the 10:00 move, only
   with it, only on flat days and without the stop are no different, and at no cost the last 3 months and the falling
   months are still below zero. So the seller has no edge either: no selling variant, and a buying rule needs a
-  reason for direction that is worth more than the quote. Covered: SPY only, 10:00 entries only.
+  reason for direction that is worth more than the quote. Covered: SPY only, 10:00 entries only. The last half hour
+  is no such reason (LASTHALF.md, 2026-12-13; 711 sessions): after 0.5% from the previous close at 15:30 SPY went on
+  to 15:55 on 46% of 348 days, and the 0.35-delta option bought there lost 22% a trade at a cent a leg (15% at the
+  trade price), in rising and falling months, on every one of 22 signal-and-delta pairs.
 
 ## Switches (on only while the condition holds)
 - **S1. stock_open_drive places real orders only after an evening with SMH below its 20-day average** (`real_when` in
@@ -183,7 +191,9 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
   while I predicted to the other side that it would close below its open, AMZN call with "the listing may be the day
   the news is sold"; both lost 5% from 10:00.)
 - **T7. Sniper gap limits**: a heavy catalyst (an upgrade by a major broker) qualifies with a pre-market gap up to
-  ~3%, a weak one (a target raise) up to ~1.5%. From a handful of mornings.
+  ~3%, a weak one (a target raise) up to ~1.5%. From a handful of mornings. Measured at the open on 60 stored upgrades
+  (SUNDAY_TESTS 91, 2026-12-13; the 0.10-delta call, 10% a side): 1.5% to 3% was the worst group (none of 9 above zero)
+  and over 3% (18) no worse than under 1.5% (33); no group reaches the 30 the bar asked, so the lines stay as written.
 
 ## Reading habits (about my own misses, not the market: these do not expire)
 - Read journal/news/LATEST.md first (Benzinga via Alpaca, refreshed 08:40 ET and every 30 minutes in the session;

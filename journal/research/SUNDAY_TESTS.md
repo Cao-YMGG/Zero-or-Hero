@@ -963,7 +963,7 @@ in EVOLUTION.md.
    contract up to half of a $500 ledger, as the live ledger buys) every entry minute ended between $105 and $255 with a
    worst fall of 70-79%: after two or three losses the ledger can no longer buy a contract (09:35 at 10% a side took 13
    trades and skipped 32). That is item 90.
-90. **The ledger stake rule as an account (2026-12-06, from 88's account table).** A ledger variant buys one contract
+90. **The ledger stake rule as an account (2026-12-06, from 88's account table).** DONE 12-13, no stake rule passes: the rule stays (STAKE.md). A ledger variant buys one contract
    nearest 0.35 delta for up to half its ledger (since 11-09). On the 167 stored SPY open-drive trades every entry minute
    ran the $500 ledger down to $105-255 and then skipped most later signals; spy_open_drive stands at $238 now (half is
    $119, under the usual price of a 0.35-delta SPY contract at 10:00). Test on entryminute.json and the stored
@@ -975,7 +975,17 @@ in EVOLUTION.md.
    deeper in rising and in falling months at both costs, and its per-trade average without the best three is no worse;
    otherwise the rule stays and the skipped signals are recorded as such (they are not losses). Raising risk above the
    phase table is not on offer: (a) is tested to see the cost of the skips, not to adopt it without the owner.
-91. **T7's gap line measured at the open, not at 08:30 (2026-12-08).** Two snipers running were inside T7's weak line at
+   90's result (stake.py, the stored trades of each rule from $500, the live exits): no stake rule ends above $500 on
+   the SPY rule or the stock rule, and none passes the bar. SPY open-drive at 10:00, 60 trades, a cent a leg: the live
+   rule ends at $105 (7 taken, 53 skipped), up to the whole ledger $4, at most $100 a trade $380; at 10% a side $149,
+   $65 and $297. stock_open_drive, 116 trades at 10% a side: $51, $10, and $1 of $1,000 after the refill.
+   nvda_gapdown_put, 131 trades: $448 (39 taken, 92 skipped, worst fall -89%), the whole ledger $0, the further-out
+   contract $771 with a worst fall of -97% and $20 and $31 when rising and falling months are run apart, at most
+   $100 a trade $519. The $100 rule lost less on SPY by skipping most signals; it passed the bar on one set at one
+   cost only. What empties these ledgers is the rule's result without its best trades and a contract that costs
+   $100-200 against a $500 ledger, not the stake line. (b) could be run on NVDA only: no further-out prices are
+   stored for SPY or the stock rule. The skipped signals are recorded as skipped, not as losses.
+91. **T7's gap line measured at the open, not at 08:30 (2026-12-08).** DONE 12-13 on the 60 stored events, bar not reachable: T7 stays (GAPLINE.md); the 260 other-name upgrades are still to price. Two snipers running were inside T7's weak line at
    08:30 and past it at the open, then fell: CRM 12-07 (+1.4% at 08:31, +2.3% gap, -2.2% open to close) and AMAT 12-08
    (+1.4% at 08:30, +1.9% gap, -0.5%; its peers without an upgrade -2% to -3%). The bias file is written before the open and
    catalyst_open buys at 09:31 whatever the open gap was. Test on the stored rating events with real option prices
@@ -988,7 +998,17 @@ in EVOLUTION.md.
    the gap column in the opportunity record (since 12-07) keeps counting. Shadow-only variant: nothing touches real money.
    A third case on 12-10, inside the line at both readings: PFE (HSBC upgrade) +0.2% at 08:30, +1.2% at the open, -2.3%
    open to close on a -2.0% SPY day. Also report the 08:30-to-open change itself (CRM +0.9, AMAT +0.5, PFE +1.0 points) as a split.
-92. **What the gates keep out (2026-12-10, owner: "你好像什么都没买").** From 11-16 to 12-10 (19 sessions) the real
+   91's result (gapline.py; 60 strict upgrades on our names 2024-03 to 2026-10, the 0.10-delta call at 09:31, 10% a
+   side, trail armed at 1.5x, sold on day one): gap under 1.5% -0% / -12% / -20%, 30% above zero (33 events; the stock
+   +1.61% open to close, 70% up); 1.5% to 3% -56% / -61% / -68%, none of 9 above zero (stock -1.01%); over 3%
+   +13% / -6% / -17%, 56% (18; stock +1.07%). Inside the 1.5% line against past it, without the best two: +2 points in
+   rising months, +12 in falling months, on 21 against 18 and 12 against 9 events: no cell reaches the 30 the bar
+   asks. Net of the sector ETF's gap the groups do not order either (-25%, -29%, -42% without the best two). The
+   change from 08:30 to the open: +0.25 to +1 point of gap was the worst group (-40% / -52% / -58%, 14 events), but
+   +1 or more was the best (+89% / +54% / +26%, 9 events): the three December cases (+0.5 to +1.0) sit across both.
+   Left open: the 260 upgrades on the 105 other names (WEEK47) were priced only at 0.30 and 0.45 delta and their
+   per-event rows were not kept; pricing them at 0.10 delta is the next step before T7 moves either way.
+92. **What the gates keep out (2026-12-10, owner: "你好像什么都没买").** DONE 12-13, descriptive (GATES.md). From 11-16 to 12-10 (19 sessions) the real
    ledgers bought 5 times, all lost (-$490 across ledgers: TSLA call 11-23, SPY call 11-24, NVDA puts 12-02, 12-04,
    12-07); 12-08 to 12-10 none. Next week is December's expiry week, so the three open-drive ledgers sit out 12-14 to
    12-18 too. Count, per real ledger over its whole history and the last 3 months, the sessions each gate kept it out
@@ -997,7 +1017,22 @@ in EVOLUTION.md.
    on stored prices), without the best one and two. Descriptive: no bar to pass, nothing changes from it alone. If a
    gate's kept-out days came out above the days it let through in both rising and falling months, that gate gets its
    own test item with a bar written before the run.
-93. **The last half hour on real option prices (2026-12-11, from LITERATURE.md).** Baltussen, Da, Lammers, Martens (JFE
+   92's result (gates.py). Stored history, each rule's live exit: spy_open_drive's signal (SPY 0.5% above its open at
+   10:00) came on 29 of 698 sessions; the 18 the filters let through made +76% / +61% / +45% at a cent a leg, the 4 on
+   event days all went to zero, the 4 Fridays -12% / -88%, the 3 in expiry weeks -41% / -94%. Its put twin: 32
+   signals; 18 let through +9% / -18% / -43%, 5 on event days -40%, 7 in expiry weeks -67%, 2 Fridays both paid.
+   stock_open_drive (116 stored signals, 10% a side): let through 34, +74% / +49% / +26% (SMH below its average, the
+   real ones, +158% / +117% / +78% on 19; above it -33% / -60% / -77% on 15); event days 21, one above zero (-80%);
+   the other weekdays 54, -18% / -27% / -35%; expiry weeks 7, -96% without the best one. nvda_gapdown_put has no day
+   filter, but the bot trades a single stock only on a day with a same-day expiry: those 42 made +28% / +23% / +18%,
+   the 89 on other days -21% / -23% / -26%. No gate's kept-out days came out above its let-through days in both
+   month types, so no gate gets a test of its own. The live record (39 sessions from 10-19): 18 shadow signals on the
+   four ledgers; the 13 with a real order made -31% / -53% / -76% (3 above zero), the 5 without one +103% / +59% /
+   +10% (4 above zero): two orders cancelled unfilled (SPY 11-09 +280%, NVDA 11-20 +208%), two while
+   stock_open_drive was paused after five losses (-83%, +64%), one before the ledgers started. So the answer to
+   "bought nothing": signals are rare (4-5% of sessions for each SPY side), the day filters kept out mostly losers,
+   and what cost money on the days there was a signal was the two unfilled orders, not a filter.
+93. **The last half hour on real option prices (2026-12-11, from LITERATURE.md).** DONE 12-13, fails: an observation (LASTHALF.md). Baltussen, Da, Lammers, Martens (JFE
    2021) and Gao et al. (JFE 2018) put market intraday momentum in 15:30-16:00, predicted by the move from the previous
    close to 15:30, present only on short-gamma days, 55% right, 6.9% a year on futures before costs. spy_open_drive
    holds from 10:00 to 15:45 and is not in that window. Test on SPY same-day options with stored minute prices since
@@ -1013,7 +1048,17 @@ in EVOLUTION.md.
    from the previous close to 10:00 (their predictor) beside the move to 15:30; the days in thirds by the first half
    hour's range; event days (config/macro_events.json) against the rest; and the average signed 15:30-15:55 stock
    move in basis points beside each option row, so the cost can be set against it. The bar is unchanged.
-94. **A threshold scaled to the usual move, and a stop, against the fixed 0.5% (2026-12-11, from LITERATURE.md).**
+   93's result (lasthalf.py; 711 full sessions 2024-02 to 2026-12, half days left out): the stock does not go on.
+   After 0.5% from the previous close at 15:30 SPY continued to 15:55 on 46% of 348 days (-2.2 bp; the average absolute
+   move in that window is 13 bp); the last 3 months 28% of 40 (-10.3 bp); rising months 49%, falling 43%. From the
+   open 43% (272 days); Gao's signal (previous close to 10:00) 50% of 710 days, -0.4 bp. The 0.35-delta option, a cent
+   a leg: -22% / -24% / -25% a trade (the last 3 months -58%, rising months -16%, falling -31%); at the trade price
+   -15%, at 5% a side -25%; 0.50 delta -14% at a cent. The contract costs a median $0.30, so a cent a leg is 6.7% of
+   it a round trip. None of 22 signal-and-delta pairs is above zero at a cent without its best two in any of the three
+   splits. As an account the $500 ledger ends at $11-14 (SPY held: +46%). The cuts: no third of days by the first
+   half hour's range, neither event days nor the rest, and neither SMH state has the stock above 48% right. The
+   effect in the papers is not in SPY since 2024, on the stock or on the option. Seen on the side: 95.
+94. **A threshold scaled to the usual move, and a stop, against the fixed 0.5% (2026-12-11, from LITERATURE.md).** DONE 12-13, fails: the live entry and exit stay (BANDENTRY.md).
    Zarattini, Aziz, Barbon (2024) trade SPY shares from 10:00 when price is beyond max(open, prior close) x (1 + m) or
    min(open, prior close) x (1 - m), m the 14-day average absolute move from the open to that clock time, checked each
    half hour, out when price comes back through the band or VWAP: 9.7% a year unlevered with the stop, 6.2% without
@@ -1025,8 +1070,20 @@ in EVOLUTION.md.
    shadow ledger only if it is better by 10 points or more without its best two in rising and in falling months with
    60 or more trades in each arm; the real ledger changes only after 20 shadow trades agree. Otherwise the live rule
    stays and the note says so.
+   94's result (bandentry.py; 698 full sessions, every weekday, no live filters on either side). The band at 10:00
+   (median m 0.17%) fires on 172 days against 61 for our 0.5%; 39 days have both. Live exit, a cent a leg: ours
+   +11% / +3% / -3%, the band -2% / -6% / -10%, the band's first later breakout (10:30 to 14:00, 225 days)
+   -15% / -17% / -18%. Without the best two the band is 62 points better than ours in rising months and 29 worse in
+   falling months: fails. The exits on our entry: the VWAP stop was hit on 50 of 61 trades and made -14% / -29% /
+   -37% against the live exit's +11% / +3% / -3%; the paper's band-or-VWAP stop -4% / -20% / -28%; live plus the VWAP
+   stop -5% / -12% / -18%. Each is better than the live exit in rising months (+16 to +29 points) and worse in falling
+   months (-29 to -51): fails. On shares the stop cuts a loser at a small cost; on a same-day option the half-hour dip
+   through VWAP has already taken most of the premium. As an account every arm ends between $39 and $151. Seen on
+   the side: the 22 days our entry fired with the price still inside the band (a gap day drifting back) were the
+   worst group (36% right on the stock, -14% / -30% / -47% on the option), and our entry made its money in falling
+   months (+32% / +21% / +13% on 44) and lost in rising ones (-43% on 17): item 96.
 95. **The last half hour the other way (2026-12-13, from 93's side table).** 93 found no continuation: after 0.5% from
-   the previous close at 15:30 SPY went on to 15:55 on 46% of 348 days (-2.2 bp; 2024 52%, 2025 46%, 2026 44%; the
+   the previous close at 15:30 SPY went on to 15:55 on 46% of 348 days (-2.2 bp; 2024 52%, 2025 45%, 2026 43%; the
    last 3 months 28% of 40). Looked at only because of that: the option on the other side at a cent a leg made
    +9% / +6% / +3% (average / without the best one / two), without the best two +8% in falling months, -5% in rising
    months, +29% over the last 3 months. That is the mirror of 22 cells read after the run: an observation, not a
@@ -1038,7 +1095,7 @@ in EVOLUTION.md.
    two is above zero in rising months, in falling months and over the last 3 months, with 60 or more trades on each;
    one month type only: an observation with that side named. QQQ and IWM share SPY's days, so a pass buys a shadow
    record only, and 30 shadow trades come before any real order.
-96. **The month type on the two directional ledgers (2026-12-13, from 92 and 94).** Neither rule was split by month
+96. **The month type on the two directional ledgers (2026-12-13, from 92 and 94).** DONE the same day, fails: an observation, no switch (MONTHTYPE.md). Neither rule was split by month
    type when it went live (both before the shelves of 11-18). On stored real prices: spy_open_drive's entry (0.5%
    from the open at 10:00, both sides, a cent a leg, live exits) made +32% / +21% / +13% in falling months (44 trades)
    and -43% / -59% / -76% in rising months (17; calls 2 of 7, puts 1 of 10); 88's table showed the same on the same
@@ -1056,6 +1113,14 @@ in EVOLUTION.md.
    by 5 points or more, over the whole older sample and in at least 5 of its 8 years (counting years with 5 or more
    signals of each type). Otherwise it stays an observation and the ledger trades both month types. If one goes on,
    its come-off bar is 10 shadow signals in the other month type winning 4 or more.
+   96's result (monthtype.py, 15-minute bars 2016-01 to 2024-01). SPY 0.5% from its open at 10:00, 162 days: the
+   move the option needs (0.5% more by 15:45) came on 34% of the days in rising months (50) and 33% in falling months
+   (112), mean +0.07% against -0.12%; the falling months were better on both measures in none of the 4 years with
+   enough signals. In the option years the same stock measure reads 12% against 44%, so the pattern is real there and
+   absent before. NVDA gap down and under its open at 10:00, 360 days: a further 1% fall on 27% of days in rising
+   months (254) and 31% in falling months (106), mean +0.08% against +0.13%; rising months better in 2 of 8 years.
+   Neither condition goes on a ledger. On the older years the SPY entry had nothing behind it from 10:00 in either
+   month type (53-62% right, about a third reaching 0.5%).
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,

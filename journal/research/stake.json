@@ -1,0 +1,387 @@
+{
+ "spy_open_drive and its put twin, 10:00, a cent a leg": {
+  "current": {
+   "all": {
+    "end": 105.01,
+    "put_in": 500.0,
+    "worst": -0.79,
+    "taken": 7,
+    "skipped": 53,
+    "avg": -0.4093,
+    "no_best3": -0.9119
+   },
+   "rising months": {
+    "end": 108.02,
+    "put_in": 500.0,
+    "worst": -0.789,
+    "taken": 12,
+    "skipped": 5,
+    "avg": -0.268,
+    "no_best3": -0.6576
+   },
+   "falling months": {
+    "end": 181.01,
+    "put_in": 500.0,
+    "worst": -0.668,
+    "taken": 3,
+    "skipped": 40,
+    "avg": -0.6016,
+    "no_best3": NaN
+   }
+  },
+  "whole": {
+   "all": {
+    "end": 4.01,
+    "put_in": 500.0,
+    "worst": -0.992,
+    "taken": 5,
+    "skipped": 55,
+    "avg": -0.7005,
+    "no_best3": -1.0
+   },
+   "rising months": {
+    "end": 34.02,
+    "put_in": 500.0,
+    "worst": -0.9336,
+    "taken": 13,
+    "skipped": 4,
+    "avg": -0.2964,
+    "no_best3": -0.6556
+   },
+   "falling months": {
+    "end": 41.01,
+    "put_in": 500.0,
+    "worst": -0.918,
+    "taken": 3,
+    "skipped": 40,
+    "avg": -0.9864,
+    "no_best3": NaN
+   }
+  },
+  "fixed100": {
+   "all": {
+    "end": 380.01,
+    "put_in": 500.0,
+    "worst": -0.462,
+    "taken": 13,
+    "skipped": 47,
+    "avg": -0.0404,
+    "no_best3": -0.4954
+   },
+   "rising months": {
+    "end": 395.0,
+    "put_in": 500.0,
+    "worst": -0.506,
+    "taken": 9,
+    "skipped": 8,
+    "avg": -0.0481,
+    "no_best3": -0.7923
+   },
+   "falling months": {
+    "end": 485.0,
+    "put_in": 500.0,
+    "worst": -0.1609,
+    "taken": 4,
+    "skipped": 39,
+    "avg": -0.0232,
+    "no_best3": -0.93
+   }
+  }
+ },
+ "spy_open_drive and its put twin, 10:00, 10% a side": {
+  "current": {
+   "all": {
+    "end": 148.8,
+    "put_in": 500.0,
+    "worst": -0.7024,
+    "taken": 3,
+    "skipped": 57,
+    "avg": -0.9039,
+    "no_best3": NaN
+   },
+   "rising months": {
+    "end": 140.7,
+    "put_in": 500.0,
+    "worst": -0.7186,
+    "taken": 6,
+    "skipped": 11,
+    "avg": -0.5007,
+    "no_best3": -0.8987
+   },
+   "falling months": {
+    "end": 151.5,
+    "put_in": 500.0,
+    "worst": -0.697,
+    "taken": 3,
+    "skipped": 40,
+    "avg": -0.6663,
+    "no_best3": NaN
+   }
+  },
+  "whole": {
+   "all": {
+    "end": 65.4,
+    "put_in": 500.0,
+    "worst": -0.8692,
+    "taken": 3,
+    "skipped": 57,
+    "avg": -0.9104,
+    "no_best3": NaN
+   },
+   "rising months": {
+    "end": 78.01,
+    "put_in": 500.0,
+    "worst": -0.844,
+    "taken": 5,
+    "skipped": 12,
+    "avg": -0.7024,
+    "no_best3": -0.9814
+   },
+   "falling months": {
+    "end": 6.3,
+    "put_in": 500.0,
+    "worst": -0.9874,
+    "taken": 4,
+    "skipped": 39,
+    "avg": -0.7498,
+    "no_best3": -1.0
+   }
+  },
+  "fixed100": {
+   "all": {
+    "end": 296.6,
+    "put_in": 500.0,
+    "worst": -0.7358,
+    "taken": 8,
+    "skipped": 52,
+    "avg": -0.2436,
+    "no_best3": -0.7991
+   },
+   "rising months": {
+    "end": 297.3,
+    "put_in": 500.0,
+    "worst": -0.7344,
+    "taken": 7,
+    "skipped": 10,
+    "avg": -0.2773,
+    "no_best3": -0.8836
+   },
+   "falling months": {
+    "end": 499.3,
+    "put_in": 500.0,
+    "worst": -0.0014,
+    "taken": 1,
+    "skipped": 42,
+    "avg": -0.008,
+    "no_best3": NaN
+   }
+  }
+ },
+ "stock_open_drive (NVDA, TSLA calls), 10% a side": {
+  "current": {
+   "all": {
+    "end": 51.3,
+    "put_in": 500.0,
+    "worst": -0.8974,
+    "taken": 7,
+    "skipped": 109,
+    "avg": -0.8874,
+    "no_best3": -1.0
+   },
+   "rising months": {
+    "end": 41.7,
+    "put_in": 500.0,
+    "worst": -0.9166,
+    "taken": 8,
+    "skipped": 69,
+    "avg": -0.8702,
+    "no_best3": -0.9907
+   },
+   "falling months": {
+    "end": 53.8,
+    "put_in": 500.0,
+    "worst": -0.8924,
+    "taken": 10,
+    "skipped": 29,
+    "avg": -0.098,
+    "no_best3": -0.9955
+   }
+  },
+  "whole": {
+   "all": {
+    "end": 10.0,
+    "put_in": 500.0,
+    "worst": -0.98,
+    "taken": 3,
+    "skipped": 113,
+    "avg": -0.7705,
+    "no_best3": NaN
+   },
+   "rising months": {
+    "end": 8.7,
+    "put_in": 500.0,
+    "worst": -0.9826,
+    "taken": 7,
+    "skipped": 70,
+    "avg": -0.8529,
+    "no_best3": -0.9884
+   },
+   "falling months": {
+    "end": 23.6,
+    "put_in": 500.0,
+    "worst": -0.9528,
+    "taken": 2,
+    "skipped": 37,
+    "avg": -0.9987,
+    "no_best3": NaN
+   }
+  },
+  "fixed100": {
+   "all": {
+    "end": 0.69,
+    "put_in": 1000.0,
+    "worst": -0.9986,
+    "taken": 16,
+    "skipped": 100,
+    "avg": -0.9304,
+    "no_best3": -0.987
+   },
+   "rising months": {
+    "end": 756.61,
+    "put_in": 1000.0,
+    "worst": -0.9588,
+    "taken": 27,
+    "skipped": 50,
+    "avg": -0.0778,
+    "no_best3": -0.6948
+   },
+   "falling months": {
+    "end": 449.89,
+    "put_in": 500.0,
+    "worst": -0.7362,
+    "taken": 11,
+    "skipped": 28,
+    "avg": 0.1101,
+    "no_best3": -0.9667
+   }
+  }
+ },
+ "nvda_gapdown_put, 10% a side": {
+  "current": {
+   "all": {
+    "end": 448.31,
+    "put_in": 500.0,
+    "worst": -0.8928,
+    "taken": 39,
+    "skipped": 92,
+    "avg": 0.11,
+    "no_best3": -0.0761
+   },
+   "rising months": {
+    "end": 534.58,
+    "put_in": 500.0,
+    "worst": -0.8672,
+    "taken": 46,
+    "skipped": 47,
+    "avg": 0.1859,
+    "no_best3": 0.0355
+   },
+   "falling months": {
+    "end": 147.3,
+    "put_in": 500.0,
+    "worst": -0.7107,
+    "taken": 11,
+    "skipped": 27,
+    "avg": -0.3079,
+    "no_best3": -0.8246
+   }
+  },
+  "whole": {
+   "all": {
+    "end": 0.35,
+    "put_in": 500.0,
+    "worst": -0.9998,
+    "taken": 6,
+    "skipped": 125,
+    "avg": -0.189,
+    "no_best3": -0.9187
+   },
+   "rising months": {
+    "end": 18.87,
+    "put_in": 500.0,
+    "worst": -0.9873,
+    "taken": 40,
+    "skipped": 53,
+    "avg": 0.0352,
+    "no_best3": -0.1519
+   },
+   "falling months": {
+    "end": 64.58,
+    "put_in": 500.0,
+    "worst": -0.9062,
+    "taken": 23,
+    "skipped": 15,
+    "avg": -0.1053,
+    "no_best3": -0.4152
+   }
+  },
+  "further": {
+   "all": {
+    "end": 770.79,
+    "put_in": 500.0,
+    "worst": -0.972,
+    "taken": 70,
+    "skipped": 61,
+    "avg": 0.2449,
+    "no_best3": 0.1249
+   },
+   "rising months": {
+    "end": 19.75,
+    "put_in": 500.0,
+    "worst": -0.9825,
+    "taken": 46,
+    "skipped": 47,
+    "avg": 0.0092,
+    "no_best3": -0.1643
+   },
+   "falling months": {
+    "end": 31.11,
+    "put_in": 500.0,
+    "worst": -0.9516,
+    "taken": 27,
+    "skipped": 11,
+    "avg": -0.1117,
+    "no_best3": -0.3961
+   }
+  },
+  "fixed100": {
+   "all": {
+    "end": 519.31,
+    "put_in": 500.0,
+    "worst": -0.7067,
+    "taken": 26,
+    "skipped": 105,
+    "avg": 0.1546,
+    "no_best3": -0.1291
+   },
+   "rising months": {
+    "end": 899.6,
+    "put_in": 500.0,
+    "worst": -0.3524,
+    "taken": 17,
+    "skipped": 76,
+    "avg": 0.4936,
+    "no_best3": 0.1001
+   },
+   "falling months": {
+    "end": 119.71,
+    "put_in": 500.0,
+    "worst": -0.7606,
+    "taken": 9,
+    "skipped": 29,
+    "avg": -0.4856,
+    "no_best3": -0.9519
+   }
+  }
+ }
+}

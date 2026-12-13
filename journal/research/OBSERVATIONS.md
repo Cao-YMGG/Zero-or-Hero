@@ -156,3 +156,19 @@ each part, one line each: the date, what happened, what it suggested, where it s
   oversold-ETF rule's small edge reaches an in-the-money SPY or QQQ call only when the quote is cheap (+5.9% without the best
   two at 1% a side, negative at 10%), and the last 3 months lost on the stock too. On the stored open-drive days the 10:00
   minute was the rest of the day's extreme on 10% of days (18% in the last 3 months), and those trades went to zero.
+- 2026-12-13 (weekly review, WEEK50.md): four things seen in this week's tests, none of them a rule.
+  (1) SPY's last half hour has gone against the day since 2024, not with it: after 0.5% from the previous close at 15:30 it
+  continued to 15:55 on 46% of 348 days (2024 52%, 2025 45%, 2026 43%; the last 3 months 28% of 40). The option on the other
+  side was above zero at a cent a leg in falling months and the last 3 months and not in rising months, read after the run
+  from the mirror of 22 cells. SUNDAY_TESTS 95 tests it on QQQ and IWM.
+  (2) On option prices spy_open_drive's entry paid in falling months only (+13% without the best two on 44 trades against
+  -76% on 17) and nvda_gapdown_put in rising months only (+34% on 30 against -69% on 12). On 2016-2023 stock moves neither
+  split is there (SPY 34% against 33% of days reaching the needed move, NVDA 27% against 31%; SUNDAY_TESTS 96, MONTHTYPE.md).
+  A month-type switch on either ledger would have been a rule from 12 and 17 trades.
+  (3) An upgrade that opens 1.5% to 3% up was the worst gap group (none of 9 calls above zero, the stock -1.0% open to
+  close) while over 3% was not worse than under 1.5%; 60 events on our names, no group near 30 (GAPLINE.md).
+  (4) The 22 days SPY was 0.5% from its open at 10:00 but still inside the band around the prior close (a gap day drifting
+  back) were the worst of the open-drive entries: 36% right on the stock, -47% on the option without the best two; the last
+  four all went to zero (BANDENTRY.md).
+  Also: seven sessions since 2024-02 were half days; after 13:00 the minute tape there is after-hours prints. A study on
+  minute bars must leave them out (lasthalf.full_session); the earlier studies that used every 09:30-16:00 bar did not.
