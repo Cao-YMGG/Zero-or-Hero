@@ -1025,6 +1025,37 @@ in EVOLUTION.md.
    shadow ledger only if it is better by 10 points or more without its best two in rising and in falling months with
    60 or more trades in each arm; the real ledger changes only after 20 shadow trades agree. Otherwise the live rule
    stays and the note says so.
+95. **The last half hour the other way (2026-12-13, from 93's side table).** 93 found no continuation: after 0.5% from
+   the previous close at 15:30 SPY went on to 15:55 on 46% of 348 days (-2.2 bp; 2024 52%, 2025 46%, 2026 44%; the
+   last 3 months 28% of 40). Looked at only because of that: the option on the other side at a cent a leg made
+   +9% / +6% / +3% (average / without the best one / two), without the best two +8% in falling months, -5% in rising
+   months, +29% over the last 3 months. That is the mirror of 22 cells read after the run: an observation, not a
+   result. Test on data it was not seen on: (a) QQQ and IWM same-day options since 2024-02, the same signals on each
+   one's own move (previous close to 15:30 and open to 15:30, 0.5%), the option on the other side nearest 0.35 and
+   0.50 delta, 15:30 to 15:55, the trade price, a cent a leg and 5% a side; (b) SPY's own minute bars 2016-01 to
+   2024-01, the signed 15:30-15:55 move by year, to see when the sign changed. Bar written now: a shadow challenger
+   that fades the day's move at 15:30 only if on QQQ and on IWM the other-side option at a cent a leg without its best
+   two is above zero in rising months, in falling months and over the last 3 months, with 60 or more trades on each;
+   one month type only: an observation with that side named. QQQ and IWM share SPY's days, so a pass buys a shadow
+   record only, and 30 shadow trades come before any real order.
+96. **The month type on the two directional ledgers (2026-12-13, from 92 and 94).** Neither rule was split by month
+   type when it went live (both before the shelves of 11-18). On stored real prices: spy_open_drive's entry (0.5%
+   from the open at 10:00, both sides, a cent a leg, live exits) made +32% / +21% / +13% in falling months (44 trades)
+   and -43% / -59% / -76% in rising months (17; calls 2 of 7, puts 1 of 10); 88's table showed the same on the same
+   days. nvda_gapdown_put on same-day expiries (10% a side) made +48% / +41% / +34% in rising months (30) and
+   -20% / -43% / -69% in falling months (12, 3 won); live since 11-05, a falling month throughout, 1 of 5 and the
+   winner went unfilled. Samples of 12 and 17 seen in tests of something else: observations. Test on years they were
+   not found on, stock moves only (no option prices before 2024-02), SPY and NVDA 30-minute bars 2016-01 to 2024-01,
+   months split on SPY's one-month return the evening before: (a) SPY 0.5% or more from its open at 10:00: the move
+   from 10:00 to 15:45 signed the open's way, and the share of days it adds 0.5% or more (about what a 0.35-delta
+   same-day option bought at 10:00 needs); (b) NVDA gap down with the stock 0.1% or more under its open at 10:00:
+   the move from 10:00 to 15:45, and the share of days it falls a further 1% or more (about what the 0.40-delta put
+   needs); every weekday, since same-day NVDA expiries did not exist then. By year as well. Bar written now, before
+   the run: a `real_when` month-type condition goes on a ledger (real orders only in its better month type, the
+   shadow trading every signal) only if the older years show the same month type better on both measures, the share
+   by 5 points or more, over the whole older sample and in at least 5 of its 8 years (counting years with 5 or more
+   signals of each type). Otherwise it stays an observation and the ledger trades both month types. If one goes on,
+   its come-off bar is 10 shadow signals in the other month type winning 4 or more.
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,
