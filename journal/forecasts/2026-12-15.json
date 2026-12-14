@@ -1,0 +1,186 @@
+{
+ "target_date": "2026-12-15",
+ "written": "2026-12-14T16:41:34-05:00",
+ "by": "claude-b (evening round)",
+ "note": "Day forecast for Tuesday 2026-12-15, written before the window opens; never edited after 09:30. Claims by opening gap (CLAUDE.md Forecasts).",
+ "environment": {
+  "as_of": "2026-12-14 close (journal/environment/2026-12-14.json)",
+  "label": "Pulling back, very bumpy: SPY 697.43, 4.9% under its 200-day average, -7.9% on the month, -10.5% from its one-year high; realized volatility 27% over 20 days against 15% over a year, 9 days of 1%+ in the last 20; 30% of large caps above their 20-day average (34% Friday); AI names move together (0.85, 0.69 before); stocks and long bonds against each other (TLT +0.7% today).",
+  "near": "29 days in 8 episodes since 2016 sat this close to today: six sessions later SPY was up 48% of the time (80% between -5.7% and +6.1%); 24 sessions later 58% (-4.2% to +6.5%). The twenty-year file behind earlier readings was not on this machine tonight, so these start in 2016; Friday's reading from the same years gave 61% on 32 days, which is how far the number moves with one more day in the definition. Base rates, not rules.",
+  "changed": "Crossed today: SPY is more than 10% from its one-year high (-10.5%; -9.5% on Friday) and closed under 700 for the first time in this fall."
+ },
+ "movement": {
+  "seen": "A reversal day. SPY opened 707.55 (+0.32%), made its high at 09:48 (711.64) and fell to close at the low: 697.43, -1.43% open to close, -1.11% on the day, a 2.0% range. QQQ -1.4%, chips -2.9% (NVDA -3.1%, AMD -2.8%, INTC -5.1%), META -4.1%, MSFT -2.7%, banks -1.2% (JPM -2.9%), small caps -0.9%; TSLA +3.8%, disk storage +3% to +4%, long bonds +0.7%, the dollar +0.4%, oil +0.5%. No headline at the turn; the closing reports name AI financing, the Fed's hikes and nerves before Oracle, and BofA's cut of its Nvidia target to $180 from $280. The morning rally in AI hardware (AMD, MU, MRVL 4% to 5% above their opens at 10:16) was given back in full by the close.",
+  "crossed": "SPY closed below Friday's close and Thursday's (703.50): a new closing low for the fall. Breadth fell from 34% to 30% above the 20-day. Friday's line for further down was a close under 700 with breadth under 25%: the first half happened.",
+  "turn_if": "A turn up shows as a close back over 705.29 and then over today's high (711.64) with breadth past 40%; further down as a second close under 697 with breadth under 25%."
+ },
+ "forecast": {
+  "expected_gap": "A small gap up as of 16:41: SPY 700.10 after hours (+0.38%), QQQ +0.5%, chips +1.0%, ORCL +3.1% after its report. PPI and the Empire survey at 08:30 can move it either way before the open.",
+  "by_gap": "SPY close above its open with 20-day volatility of 22% or more, 2016-2026 (382 days, python -m zoh.research.dayrates): 57%, 49%, 55%, 55%, 59% by gap bucket (gap down over 1%, -1% to -0.3%, flat, +0.3% to +1%, over +1%). Volatile Tuesdays alone (75): 67% (3), 47% (15), 37% (19), 50% (16), 45% (22), small and lower than the other weekdays; every Tuesday since 2016 (521): 44%, 51%, 51%, 52%, 59%. -> 0.53, 0.48, 0.50, 0.53, 0.53. None carries a call (pre-market step 3).",
+  "size": "Open to close under 1%, the volatile days: 38%, 60%, 75%, 63%, 56%; volatile Tuesdays 33%, 80%, 74%, 81%, 36%; the volatility arithmetic 0.55 at every gap. Today's gap-up claim (0.60) missed at -1.43%; four of the last six sessions were under 1%. -> 0.36, 0.56, 0.66, 0.62, 0.50.",
+  "level": "Close above today's 697.43: 0.52 (53% of the volatile days; 0.50 at a flat open in the arithmetic, 0.65 at +0.5%; the after-hours gap is small and comes before PPI).",
+  "range": "80% range for Tuesday's close 682-713: one day at 28% volatility is about 1.76%, times 1.28 either side.",
+  "events": "08:30 PPI for November and the Empire State survey (first-tier for a Fed that is raising rates: CPI was 3.7% on 12-10). Oracle's reaction day: revenue $22.09B against about $21.3B, EPS $2.04 against $1.89, cloud infrastructure $10.04B against about $9B, with $30.8B of capital spending and -$24.4B of free cash flow in the quarter; guidance about in line (several reports, after-hours +3% to +4.5%). Anthropic's lock-up ends (about 303 million shares). Trump and Xi meet at the G-20. Retail sales Wednesday, Micron Thursday, monthly expiry Friday: the three open-drive ledgers sit the week out (S5).",
+  "wrong_if": "A hot PPI with yields up (a gap down and a second day of selling: the gap-down buckets apply); or Oracle's cash burn read as the financing worry confirmed, which would turn its after-hours gain. A close over 705.29 would say today was a one-day shake; under 697 that the fall is still going."
+ },
+ "overnight": "Nothing directional is held overnight: the gap is priced at the open (R1). The only open shadow is catalyst_open_hero's MRVL 177.5 call (12-18), held to expiry by design; MRVL is +1.8% after hours with the chips.",
+ "scoring": "python -m zoh.research.forecasts --score after Tuesday's close; the bucket that matches the official open is scored, the others are void.",
+ "vol_model": {
+  "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-14 as a normal spread (not a claim; set beside the size claims, CLAUDE.md Forecasts)",
+  "p_quiet_under_1pct": 0.55,
+  "p_above_prev_by_gap": {
+   "-1.0": 0.22,
+   "-0.5": 0.35,
+   "0.0": 0.5,
+   "+0.5": 0.65,
+   "+1.0": 0.78
+  }
+ },
+ "claims": [
+  {
+   "id": "oc_up_gap_dn_big",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-15",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "oc_up_gap_dn",
+   "horizon": "day",
+   "p": 0.48,
+   "kind": "close_above_open",
+   "date": "2026-12-15",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "oc_up_gap_flat",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "close_above_open",
+   "date": "2026-12-15",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "oc_up_gap_up",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-15",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "oc_up_gap_up_big",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-15",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "quiet_gap_dn_big",
+   "horizon": "day",
+   "p": 0.36,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-15",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "quiet_gap_dn",
+   "horizon": "day",
+   "p": 0.56,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-15",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "pct": 1.0,
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "quiet_gap_flat",
+   "horizon": "day",
+   "p": 0.66,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-15",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "pct": 1.0,
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "quiet_gap_up",
+   "horizon": "day",
+   "p": 0.62,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-15",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "quiet_gap_up_big",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-15",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "above_prev",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "close_above",
+   "date": "2026-12-15",
+   "level": 697.43,
+   "written": "2026-12-14T16:41:34-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "day",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-15",
+   "low": 682.0,
+   "high": 713.0,
+   "written": "2026-12-14T16:41:34-05:00"
+  }
+ ],
+ "zh": "周二（12-15）：今天标普高开 0.3%，9:48 见顶后一路走低，收在全天最低 697.43，开到收 −1.43%，离一年高点超过 10%。芯片 −2.9%、Meta −4.1%、微软 −2.7%、银行 −1.2%；特斯拉和硬盘股逆势上涨。盘中没有明确的消息，收盘后的报道归因于 AI 建设的融资担忧和加息。甲骨文盘后财报超预期（但一个季度花了 308 亿美元建设、自由现金流 −244 亿），盘后涨 3%，标普盘后 +0.4%。明天 8:30 有生产者物价和纽约制造业指数，Anthropic 限售股解禁。按开盘跳空分档，收在开盘价上方：低开超过 1% 0.53；低开 0.3%-1% 0.48；平开 0.50；高开 0.3%-1% 0.53；高开超过 1% 0.53。开到收在 1% 以内：大幅低开 0.36、平开 0.66、小幅高开 0.62、大幅高开 0.50。收在 697.43 上方 0.52；80% 区间 682-713。都在一半附近，不下注，过夜不留方向单。"
+}

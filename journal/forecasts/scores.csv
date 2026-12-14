@@ -136,3 +136,15 @@ scored_on,file,claim,horizon,kind,p,outcome,brier,detail
 2026-12-11,2026-12-11.json,range80,day,close_between,0.8,1,0.04,close 705.29 against 688.0-719.0
 2026-12-11,week_2026-12-11.json,up,week,close_above,0.53,0,0.2809,close 705.29 against 728.08
 2026-12-11,week_2026-12-11.json,range80,week,close_between,0.8,1,0.04,close 705.29 against 700.0-760.0
+2026-12-14,2026-12-14.json,oc_up_gap_dn_big,day,close_above_open,0.53,void,,gap +0.32% outside -9.0..-1.0
+2026-12-14,2026-12-14.json,oc_up_gap_dn,day,close_above_open,0.48,void,,gap +0.32% outside -1.0..-0.3
+2026-12-14,2026-12-14.json,oc_up_gap_flat,day,close_above_open,0.53,void,,gap +0.32% outside -0.3..0.3
+2026-12-14,2026-12-14.json,oc_up_gap_up,day,close_above_open,0.55,0,0.3025,open 707.55 close 697.43
+2026-12-14,2026-12-14.json,oc_up_gap_up_big,day,close_above_open,0.55,void,,gap +0.32% outside 1.0..9.0
+2026-12-14,2026-12-14.json,quiet_gap_dn_big,day,abs_open_close_under,0.36,void,,gap +0.32% outside -9.0..-1.0
+2026-12-14,2026-12-14.json,quiet_gap_dn,day,abs_open_close_under,0.55,void,,gap +0.32% outside -1.0..-0.3
+2026-12-14,2026-12-14.json,quiet_gap_flat,day,abs_open_close_under,0.66,void,,gap +0.32% outside -0.3..0.3
+2026-12-14,2026-12-14.json,quiet_gap_up,day,abs_open_close_under,0.6,0,0.36,open to close -1.43%
+2026-12-14,2026-12-14.json,quiet_gap_up_big,day,abs_open_close_under,0.52,void,,gap +0.32% outside 1.0..9.0
+2026-12-14,2026-12-14.json,above_prev,day,close_above,0.52,0,0.2704,close 697.43 against 705.29
+2026-12-14,2026-12-14.json,range80,day,close_between,0.8,1,0.04,close 697.43 against 689.0-721.0
