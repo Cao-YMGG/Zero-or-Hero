@@ -1,4 +1,4 @@
-# Headlines since 2026-12-11 16:00 ET (as of 2026-12-14 10:32 ET)
+# Headlines since 2026-12-11 16:00 ET (as of 2026-12-14 11:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -15,6 +15,8 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-14 06:31 | COST | downgrade | Jefferies Downgrades Costco Wholesale to Hold From Buy |
 | 12-11 18:01 | CIEN | initiate | Shareholder Rights Firms Initiate Investigations into Ciena Corporation |
 | 12-11 17:31 | AAPL | rating | KeyBanc Maintains Sell Rating on Apple |
+| 12-14 11:01 | MSFT |  | Haven Expands Security Capabilities Across Microsoft 365 Ecosystem |
+| 12-14 11:01 | NVDA |  | Exascale Labs Announces $59 Million GPU Compute Agreements Utilizing NVIDIA Hardware |
 | 12-14 09:32 | CIEN |  | Rothschild & Co Redburn Adjusts Ciena Price Target |
 | 12-14 09:32 | CAT |  | Truist Securities Adjusts Caterpillar Price Target |
 | 12-14 09:31 | RKLB |  | Rocket Lab Successfully Launches 23rd Electron Mission of 2026 |

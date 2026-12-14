@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-14T10:32-05:00",
+ "as_of": "2026-12-14T11:02-05:00",
  "since": "2026-12-11T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-14 11:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Haven Expands Security Capabilities Across Microsoft 365 Ecosystem",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/haven-expands-ai-powered-security-across-microsoft-edge-outlook-and-security-copilot-302966743.html"
+  },
+  {
+   "time": "12-14 11:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Exascale Labs Announces $59 Million GPU Compute Agreements Utilizing NVIDIA Hardware",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/9895156/exascale-announces-approximately-59-million-in-three-year-gpu-compute-agreements-with-fluxion-ai"
+  },
   {
    "time": "12-14 09:32",
    "symbols": [
