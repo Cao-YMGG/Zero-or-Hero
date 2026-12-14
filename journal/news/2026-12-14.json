@@ -1,0 +1,526 @@
+{
+ "as_of": "2026-12-14T07:57-05:00",
+ "since": "2026-12-11T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-14 07:32",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "upgrade",
+   "headline": "Citigroup Upgrades GE Vernova to Buy From Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/citigroup-upgrades-ge-vernova-to-buy-from-neutral-price-target-is-988-ce7850ded981f123"
+  },
+  {
+   "time": "12-14 07:32",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "Vietnam National Industry-Energy Group Signs Deal with GE Vernova International",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007503683/vietnam-us-exchange-commercial-contracts"
+  },
+  {
+   "time": "12-14 07:32",
+   "symbols": [
+    "WFC"
+   ],
+   "rating": "downgrade",
+   "headline": "Wells Fargo Downgrades Southern Copper Corporation",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-southern-copper-to-underweight-from-equalweight-price-target-is-146-ce7850ded988f421"
+  },
+  {
+   "time": "12-14 07:32",
+   "symbols": [
+    "WFC"
+   ],
+   "rating": "upgrade",
+   "headline": "Wells Fargo Upgrades Kaiser Aluminum",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-upgrades-kaiser-aluminum-to-overweight-from-equalweight-price-target-is-122-ce7850ded988f122"
+  },
+  {
+   "time": "12-14 07:32",
+   "symbols": [
+    "MRVL"
+   ],
+   "rating": "upgrade",
+   "headline": "BofA Securities Upgrades Marvell Technology to Buy From Hold",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-upgrades-marvell-technology-to-buy-from-hold-ce7850ded981f624"
+  },
+  {
+   "time": "12-14 07:31",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "ENEOS Holdings Subsidiary Receives Regulatory Approval for Acquisition of Chevron Singapore",
+   "source": "fiscal.ai",
+   "url": "https://ch.marketscreener.com/boerse-nachrichten/tochtergesellschaft-von-eneos-holdings-erhaelt-behoerdliche-genehmigung-fuer-uebernahme-von-chevron-sing-ce7850ded98ef120"
+  },
+  {
+   "time": "12-14 07:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "target up",
+   "headline": "Citigroup Raises Apple Price Target to $400",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/citigroup-raises-apple-price-target-to-400-from-365-buy-rating-kept-ce7850ded98cf524"
+  },
+  {
+   "time": "12-14 07:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Wedbush Cuts Price Target on Micron Technology to $1,200 From $1,400",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wedbush-cuts-price-target-on-micron-technology-to-1-200-from-1-400-keeps-outperform-rating-ce7850ded98bf121"
+  },
+  {
+   "time": "12-14 07:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "BofA Global Research Adjusts AMD Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/flash/1007519053/advanced-micro-devices-bofa-global-research-cuts-price-objective-to"
+  },
+  {
+   "time": "12-14 07:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Investor Gary Black Urges Tesla to Shift Marketing Strategy for FSD",
+   "source": "fiscal.ai",
+   "url": "https://bigstocks.com/release/71021"
+  },
+  {
+   "time": "12-14 06:35",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Platforms Services Experience Global Outage",
+   "source": "fiscal.ai",
+   "url": "https://themalaysianreserve.com/2026/12/14/instagram-facebook-whatsapp-recovering-from-global-outage/"
+  },
+  {
+   "time": "12-14 06:33",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "initiate",
+   "headline": "Goldman Sachs Initiates Coverage of Anthropic",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-initiates-anthropic-at-buy-with-164-price-target-ce7850ded989f726"
+  },
+  {
+   "time": "12-14 06:33",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "upgrade",
+   "headline": "Goldman Sachs Upgrades Savers Value Village to Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-savers-value-village-to-buy-from-neutral-price-target-is-12-ce7850d9d08ef626"
+  },
+  {
+   "time": "12-14 06:32",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "upgrade",
+   "headline": "Morgan Stanley Upgrades Slide Insurance to Overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-slide-insurance-to-overweight-from-equalweight-price-target-is-28-ce7850d9d08ffe21"
+  },
+  {
+   "time": "12-14 06:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "downgrade",
+   "headline": "Jefferies Downgrades Costco Wholesale to Hold From Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jefferies-downgrades-costco-wholesale-to-hold-from-buy-price-target-is-1-100-ce7850ded989fe20"
+  },
+  {
+   "time": "12-14 06:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "GE Aerospace Engine Fix Fails Validation for Boeing 777X",
+   "source": "fiscal.ai",
+   "url": "https://www.bigstocks.com/release/71036"
+  },
+  {
+   "time": "12-14 06:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Reportedly Planning Extensive 2027 Product Lineup",
+   "source": "fiscal.ai",
+   "url": "https://www.bigstocks.com/release/70991"
+  },
+  {
+   "time": "12-14 06:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Releases 'Global Macro Watch' Report with Economic Forecasts",
+   "source": "fiscal.ai",
+   "url": "https://www.euro2day.gr/news/world/article/2384655/bofa-anevazei-ta-epitokia-h-ekt-anoihto-endehomeno.html"
+  },
+  {
+   "time": "12-14 06:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Broadcom-Backed Venture Plans Glass Substrate Pilot Line in Singapore",
+   "source": "fiscal.ai",
+   "url": "https://www.koreaherald.com/article/10969134"
+  },
+  {
+   "time": "12-14 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "AWS and Singapore Economic Development Board Sign MOU for Data Center Capacity",
+   "source": "fiscal.ai",
+   "url": "https://themalaysianreserve.com/2026/12/14/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore/"
+  },
+  {
+   "time": "12-14 06:31",
+   "symbols": [
+    "CAT"
+   ],
+   "rating": "",
+   "headline": "Nscale Pauses Monarch Compute Campus Construction",
+   "source": "fiscal.ai",
+   "url": "https://www.monitordaily.com/equipment-finance-weekly-stalled-ai-campus-puts-project-funding-in-the-spotlight/"
+  },
+  {
+   "time": "12-14 06:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Azure Experiences Major Service Outage",
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/microsoft-azure-suffers-global-outage-majority-issue-resolved"
+  },
+  {
+   "time": "12-13 21:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "UK National Lottery Integrates Apple Pay",
+   "source": "fiscal.ai",
+   "url": "https://cdcgaming.com/brief/allwyn-offers-apple-pay-for-the-first-time-in-uk-national-lottery-history/"
+  },
+  {
+   "time": "12-13 21:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Expands Operations in Ireland",
+   "source": "fiscal.ai",
+   "url": "https://stocknewslive.com/stock/aapl/"
+  },
+  {
+   "time": "12-13 21:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Technologies Unveils Sovereign AI Tools at AIPCon 12",
+   "source": "fiscal.ai",
+   "url": "https://stocknewslive.com/topic/product-launch/"
+  },
+  {
+   "time": "12-13 21:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Faces Regulatory Impasse for FSD in South Korea",
+   "source": "fiscal.ai",
+   "url": "https://www.basenor.com/blogs/news/south-korea-stalls-fsd-approval-for-china-built-teslas-over-missing-nhtsa-data"
+  },
+  {
+   "time": "12-13 21:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Releases Assisted Driving Safety Data in Europe",
+   "source": "fiscal.ai",
+   "url": "https://www.basenor.com/blogs/news/tesla-europe-claims-fsd-is-3x-safer-than-manual-driving-in-eu-data"
+  },
+  {
+   "time": "12-13 09:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Files Major Holdings Notification for Adtran Holdings, Inc.",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-adtran-holdings-inc-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036839045"
+  },
+  {
+   "time": "12-13 09:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Joins Tech Industry Lobbying Against Proposed AI Restrictions",
+   "source": "fiscal.ai",
+   "url": "https://bigstocks.com/release/69843"
+  },
+  {
+   "time": "12-13 09:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Restricts Journalist's Accounts in India",
+   "source": "fiscal.ai",
+   "url": "https://www.radiofree.org/2026/12/13/meta-restricts-journalist-dilnawaz-pashas-facebook-instagram-accounts-in-india/"
+  },
+  {
+   "time": "12-13 09:01",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "AMD Joins Tech Industry Lobbying Effort Against AI Model Restrictions",
+   "source": "fiscal.ai",
+   "url": "https://bigstocks.com/release/69843"
+  },
+  {
+   "time": "12-12 21:01",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly Announces Plans for Phase 3 Development of Myelofibrosis Drug LY5830966",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/lilly-to-present-phase-1-findings-for-its-investigational-first-in-class-type-ii-jak2-inhibitor-in-patients-with-previously-treated-myelofibrosis-at-the-2026-ash-annual-meeting-302964966.html"
+  },
+  {
+   "time": "12-12 21:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Reportedly Planning Four High-End iPhone 20 Models with Varied Screen Designs",
+   "source": "fiscal.ai",
+   "url": "https://beritawire.com/apple-dikabarkan-siapkan-empat-model-pro-untuk-iphone-20/"
+  },
+  {
+   "time": "12-12 21:01",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Wall Street Analysts Update Ratings and Price Targets for Costco Wholesale Corporation",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007451450/a-quick-look-at-today-s-ratings-for-costco-costus"
+  },
+  {
+   "time": "12-12 09:01",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Platform Subject to Mechanism Vulnerability Involving Bitcoin Fork",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/post/1007446164"
+  },
+  {
+   "time": "12-12 09:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Releases App Version 4.63.5 with Unreal Engine 3D Visuals",
+   "source": "fiscal.ai",
+   "url": "https://theelectricviking.com/tesla-app-update-adds-interactive-3d-car-view-said-use-unreal-engine/"
+  },
+  {
+   "time": "12-11 20:01",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Rothschild & Co Redburn Adjusts Broadcom Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-broadcom-price-target-to-403-34-from-398-47-ce7850d9d98bf226"
+  },
+  {
+   "time": "12-11 20:01",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "Plexus Receives Lean Manufacturing Excellence Award from GE Vernova",
+   "source": "fiscal.ai",
+   "url": "https://iconnect007.com/landing/smt/news"
+  },
+  {
+   "time": "12-11 20:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Faces Securities Class Action Lawsuits",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html"
+  },
+  {
+   "time": "12-11 20:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla launches public Cybercab rides in Miami",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/961929159/volk-consulting-s-ilya-movshovich-outlines-miami-business-opportunities-as-tesla-launches-cybercab-rides"
+  },
+  {
+   "time": "12-11 19:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "NHS Federated Data Platform Contract Value Increases to \u00a3570 Million",
+   "source": "fiscal.ai",
+   "url": "https://europeanbusinessmagazine.com/palantirs-nhs-bill-triples-to-570mn/"
+  },
+  {
+   "time": "12-11 18:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Reports Potential Service Delays for Wire Transfers and Direct Deposits",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/COIN-US?chain_id=Name1K9-3FXPhg.1lho7g0&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fwychen-104762706%22%7D"
+  },
+  {
+   "time": "12-11 18:01",
+   "symbols": [
+    "CIEN"
+   ],
+   "rating": "initiate",
+   "headline": "Shareholder Rights Firms Initiate Investigations into Ciena Corporation",
+   "source": "fiscal.ai",
+   "url": "https://natlawreview.com/press-releases/ciena-corporation-investigation-notice-levi-korsinsky-notifies-investors"
+  },
+  {
+   "time": "12-11 18:01",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Supermicro Integrates AI Infrastructure Management Services and Expands Cooling Portfolio",
+   "source": "fiscal.ai",
+   "url": "https://finviz.com/news/432716/supermicro-integrates-ai-infrastructure-management-services-with-target-of-999-guaranteed-uptime"
+  },
+  {
+   "time": "12-11 17:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/GS-US?chain_id=Name1K9-3FXPhg.1lhmf80&global_content=%7B%22promote_id%22%3A13643%2C%22sub_promote_id%22%3A47%2C%22f%22%3A%22mm%2Fsg%2Fhans%2Flearn%2Fhow-to-buy-crypto-in-singapore%22%7D"
+  },
+  {
+   "time": "12-11 17:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Thomas Cavanagh Construction to Replace ERP System with Palantir Foundry",
+   "source": "fiscal.ai",
+   "url": "https://foundrynews.org/posts/palantir-foundry-to-replace-thomas-cavanagh-constructions-erp-by-end-of-2027"
+  },
+  {
+   "time": "12-11 17:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Files Delayed Q3 FY2027 Form 10-Q Disclosing Internal Control and Regulatory Risks",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html"
+  },
+  {
+   "time": "12-11 17:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Device Tree Updates Submitted for Linux Kernel",
+   "source": "fiscal.ai",
+   "url": "https://lxer.com/module/newswire/view/370142/index.html"
+  },
+  {
+   "time": "12-11 17:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "rating",
+   "headline": "KeyBanc Maintains Sell Rating on Apple",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007371477/keybanc-maintains-apple-aaplus-with-sell-rating-announces-target-price"
+  },
+  {
+   "time": "12-11 16:32",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "AWS CEO Matt Garman Comments on Nvidia Chip Competition",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/AMZN-US?chain_id=Name1K9-3FXPhg.1lhbto0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A59%2C%22f%22%3A%22www.moomoo.com%2Foptions%2FNBIS261211P86000-US%22%7D"
+  },
+  {
+   "time": "12-11 16:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "FDA Approves Lilly's Foundayo (orforglipron) for Type 2 Diabetes",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+  },
+  {
+   "time": "12-11 16:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Secures US Broadcasting Rights for 2030 and 2034 FIFA World Cups",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/12/world/netflix-wins-us-broadcasting-rights-for-world-cup/2488759"
+  }
+ ]
+}

@@ -1,11 +1,47 @@
-# Headlines since 2026-12-11 16:00 ET (as of 2026-12-12 01:28 ET)
+# Headlines since 2026-12-11 16:00 ET (as of 2026-12-14 07:57 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-14 07:32 | GEV | upgrade | Citigroup Upgrades GE Vernova to Buy From Neutral |
+| 12-14 07:32 | WFC | downgrade | Wells Fargo Downgrades Southern Copper Corporation |
+| 12-14 07:32 | WFC | upgrade | Wells Fargo Upgrades Kaiser Aluminum |
+| 12-14 07:32 | MRVL | upgrade | BofA Securities Upgrades Marvell Technology to Buy From Hold |
+| 12-14 07:31 | AAPL | target up | Citigroup Raises Apple Price Target to $400 |
+| 12-14 06:33 | GS | initiate | Goldman Sachs Initiates Coverage of Anthropic |
+| 12-14 06:33 | GS | upgrade | Goldman Sachs Upgrades Savers Value Village to Buy |
+| 12-14 06:32 | MS | upgrade | Morgan Stanley Upgrades Slide Insurance to Overweight |
+| 12-14 06:31 | COST | downgrade | Jefferies Downgrades Costco Wholesale to Hold From Buy |
 | 12-11 18:01 | CIEN | initiate | Shareholder Rights Firms Initiate Investigations into Ciena Corporation |
 | 12-11 17:31 | AAPL | rating | KeyBanc Maintains Sell Rating on Apple |
+| 12-14 07:32 | GEV |  | Vietnam National Industry-Energy Group Signs Deal with GE Vernova International |
+| 12-14 07:31 | CVX |  | ENEOS Holdings Subsidiary Receives Regulatory Approval for Acquisition of Chevron Singapore |
+| 12-14 07:31 | MU |  | Wedbush Cuts Price Target on Micron Technology to $1,200 From $1,400 |
+| 12-14 07:31 | AMD |  | BofA Global Research Adjusts AMD Price Target |
+| 12-14 07:31 | TSLA |  | Investor Gary Black Urges Tesla to Shift Marketing Strategy for FSD |
+| 12-14 06:35 | META |  | Meta Platforms Services Experience Global Outage |
+| 12-14 06:31 | GE |  | GE Aerospace Engine Fix Fails Validation for Boeing 777X |
+| 12-14 06:31 | AAPL |  | Apple Reportedly Planning Extensive 2027 Product Lineup |
+| 12-14 06:31 | BAC |  | Bank of America Releases 'Global Macro Watch' Report with Economic Forecasts |
+| 12-14 06:31 | AVGO |  | Broadcom-Backed Venture Plans Glass Substrate Pilot Line in Singapore |
+| 12-14 06:31 | AMZN |  | AWS and Singapore Economic Development Board Sign MOU for Data Center Capacity |
+| 12-14 06:31 | CAT |  | Nscale Pauses Monarch Compute Campus Construction |
+| 12-14 06:31 | MSFT |  | Microsoft Azure Experiences Major Service Outage |
+| 12-13 21:01 | AAPL |  | UK National Lottery Integrates Apple Pay |
+| 12-13 21:01 | AAPL |  | Apple Expands Operations in Ireland |
+| 12-13 21:01 | PLTR |  | Palantir Technologies Unveils Sovereign AI Tools at AIPCon 12 |
+| 12-13 21:01 | TSLA |  | Tesla Faces Regulatory Impasse for FSD in South Korea |
+| 12-13 21:01 | TSLA |  | Tesla Releases Assisted Driving Safety Data in Europe |
+| 12-13 09:01 | GS |  | The Goldman Sachs Group, Inc. Files Major Holdings Notification for Adtran Holdings, Inc. |
+| 12-13 09:01 | META |  | Meta Joins Tech Industry Lobbying Against Proposed AI Restrictions |
+| 12-13 09:01 | META |  | Meta Restricts Journalist's Accounts in India |
+| 12-13 09:01 | AMD |  | AMD Joins Tech Industry Lobbying Effort Against AI Model Restrictions |
+| 12-12 21:01 | LLY |  | Eli Lilly Announces Plans for Phase 3 Development of Myelofibrosis Drug LY5830966 |
+| 12-12 21:01 | AAPL |  | Apple Reportedly Planning Four High-End iPhone 20 Models with Varied Screen Designs |
+| 12-12 21:01 | COST |  | Wall Street Analysts Update Ratings and Price Targets for Costco Wholesale Corporation |
+| 12-12 09:01 | COIN |  | Coinbase Platform Subject to Mechanism Vulnerability Involving Bitcoin Fork |
+| 12-12 09:01 | TSLA |  | Tesla Releases App Version 4.63.5 with Unreal Engine 3D Visuals |
 | 12-11 20:01 | AVGO |  | Rothschild & Co Redburn Adjusts Broadcom Price Target |
 | 12-11 20:01 | GEV |  | Plexus Receives Lean Manufacturing Excellence Award from GE Vernova |
 | 12-11 20:01 | NVDA |  | NVIDIA Faces Securities Class Action Lawsuits |
