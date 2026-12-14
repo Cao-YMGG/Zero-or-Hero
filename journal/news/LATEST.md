@@ -1,4 +1,4 @@
-# Headlines since 2026-12-11 16:00 ET (as of 2026-12-14 07:57 ET)
+# Headlines since 2026-12-11 16:00 ET (as of 2026-12-14 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -15,6 +15,17 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-14 06:31 | COST | downgrade | Jefferies Downgrades Costco Wholesale to Hold From Buy |
 | 12-11 18:01 | CIEN | initiate | Shareholder Rights Firms Initiate Investigations into Ciena Corporation |
 | 12-11 17:31 | AAPL | rating | KeyBanc Maintains Sell Rating on Apple |
+| 12-14 09:32 | CIEN |  | Rothschild & Co Redburn Adjusts Ciena Price Target |
+| 12-14 09:32 | CAT |  | Truist Securities Adjusts Caterpillar Price Target |
+| 12-14 09:31 | RKLB |  | Rocket Lab Successfully Launches 23rd Electron Mission of 2026 |
+| 12-14 09:31 | INTC |  | QuickLogic Announces Contract for eFPGA IP on Intel 18A-P Process |
+| 12-14 09:31 | UNH |  | UnitedHealth Group to Host 2026 Enterprise Summit |
+| 12-14 09:31 | AMZN |  | Merry Maids Partners with Amazon MGM Studios for Holiday Campaign |
+| 12-14 09:31 | WMT |  | Walmart de México Reports Holiday Season Consumer Trends and Omnichannel Growth |
+| 12-14 09:31 | GE |  | CFM International to Supply Leap-1B Engines to Vietnam Airlines |
+| 12-14 08:01 | GS |  | Goldman Sachs Adjusts HP Inc. Price Target |
+| 12-14 08:01 | SNDK |  | Analyst Adjusts SanDisk Price Target |
+| 12-14 08:01 | ASML |  | ASML Supplier Sindhauser Materials Removed From China Sanctions List |
 | 12-14 07:32 | GEV |  | Vietnam National Industry-Energy Group Signs Deal with GE Vernova International |
 | 12-14 07:31 | CVX |  | ENEOS Holdings Subsidiary Receives Regulatory Approval for Acquisition of Chevron Singapore |
 | 12-14 07:31 | MU |  | Wedbush Cuts Price Target on Micron Technology to $1,200 From $1,400 |

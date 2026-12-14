@@ -1,7 +1,117 @@
 {
- "as_of": "2026-12-14T07:57-05:00",
+ "as_of": "2026-12-14T10:02-05:00",
  "since": "2026-12-11T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-14 09:32",
+   "symbols": [
+    "CIEN"
+   ],
+   "rating": "",
+   "headline": "Rothschild & Co Redburn Adjusts Ciena Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rothschield-co-redburn-adjusts-ciena-price-target-to-285-49-from-406-81-ce7850ded88ef121"
+  },
+  {
+   "time": "12-14 09:32",
+   "symbols": [
+    "CAT"
+   ],
+   "rating": "",
+   "headline": "Truist Securities Adjusts Caterpillar Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/truist-cuts-price-target-on-caterpillar-to-781-from-1-027-keeps-buy-rating-ce7850ded980f321"
+  },
+  {
+   "time": "12-14 09:31",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "Rocket Lab Successfully Launches 23rd Electron Mission of 2026",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420764/0/en/mission-success-rocket-lab-launches-102nd-electron-mission-and-23rd-launch-in-2026.html"
+  },
+  {
+   "time": "12-14 09:31",
+   "symbols": [
+    "INTC"
+   ],
+   "rating": "",
+   "headline": "QuickLogic Announces Contract for eFPGA IP on Intel 18A-P Process",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/quicklogic-announces-new-contract-for-signal-processing-ip-supporting-its-efpga-on-intel-18a-p-302966352.html"
+  },
+  {
+   "time": "12-14 09:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "UnitedHealth Group to Host 2026 Enterprise Summit",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance"
+  },
+  {
+   "time": "12-14 09:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Merry Maids Partners with Amazon MGM Studios for Holiday Campaign",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/merry-maids-collaborates-with-amazon-mgm-studios-for-holiday-campaign-tied-to-the-man-with-the-bag-302966064.html"
+  },
+  {
+   "time": "12-14 09:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart de M\u00e9xico Reports Holiday Season Consumer Trends and Omnichannel Growth",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/mx/comunicados-de-prensa/76-de-los-mexicanos-compara-precios-y-58-combina-canales-fisicos-y-digitales-durante-la-temporada--asi-walmart-de-mexico-acompana-a-las-familias-a-celebrar-302964924.html"
+  },
+  {
+   "time": "12-14 09:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "CFM International to Supply Leap-1B Engines to Vietnam Airlines",
+   "source": "fiscal.ai",
+   "url": "https://www.abcbourse.com/marches/safran-et-ge-aerospace-vont-motoriser-69-avions-boeing-de-la-compagnie-vietnam-a_707590"
+  },
+  {
+   "time": "12-14 08:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts HP Inc. Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-hp-price-target-to-24-from-22-ce7850ded889f620"
+  },
+  {
+   "time": "12-14 08:01",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "Analyst Adjusts SanDisk Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007522462/sig-maintains-sandisk-sndkus-with-buy-rating-cuts-target-price"
+  },
+  {
+   "time": "12-14 08:01",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "ASML Supplier Sindhauser Materials Removed From China Sanctions List",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/asml-supplier-sindhauser-materials-removed-from-china-sanctions-list-ce7850d9d08dff2c"
+  },
   {
    "time": "12-14 07:32",
    "symbols": [
