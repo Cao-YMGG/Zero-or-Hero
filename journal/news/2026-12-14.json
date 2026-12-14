@@ -1,7 +1,17 @@
 {
- "as_of": "2026-12-14T14:46-05:00",
+ "as_of": "2026-12-14T15:16-05:00",
  "since": "2026-12-11T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-14 15:02",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Wells Fargo Adjusts Eli Lilly Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-eli-lilly-price-target-to-1-700-from-1-500-ce7850dedb80f52c"
+  },
   {
    "time": "12-14 14:02",
    "symbols": [

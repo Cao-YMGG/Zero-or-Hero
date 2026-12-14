@@ -1,4 +1,4 @@
-# Headlines since 2026-12-11 16:00 ET (as of 2026-12-14 14:46 ET)
+# Headlines since 2026-12-11 16:00 ET (as of 2026-12-14 15:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -16,6 +16,7 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-14 06:31 | COST | downgrade | Jefferies Downgrades Costco Wholesale to Hold From Buy |
 | 12-11 18:01 | CIEN | initiate | Shareholder Rights Firms Initiate Investigations into Ciena Corporation |
 | 12-11 17:31 | AAPL | rating | KeyBanc Maintains Sell Rating on Apple |
+| 12-14 15:02 | LLY |  | Wells Fargo Adjusts Eli Lilly Price Target |
 | 12-14 14:02 | JPM |  | JPMorgan Chase Issues Sell Rating for Helmerich & Payne |
 | 12-14 14:02 | AAPL |  | Oova Integrates Apple Health Data |
 | 12-14 14:02 | AAPL |  | US Supreme Court Declines to Hear Apple-Masimo Patent Dispute |
