@@ -308,7 +308,7 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   only when its evidence is on option prices, or when the move it claims is several times the 13 bp SPY usually
   travels in 25 minutes.
 
-### 2026-12-14 (Mon, 12:25 ET) — Dim, Eraker, Vilkov, "0DTEs: Trading, Gamma Risk and Volatility Propagation" (main session)
+### 2026-12-14 (Mon, 12:13 ET) — Dim, Eraker, Vilkov, "0DTEs: Trading, Gamma Risk and Volatility Propagation" (main session)
 - **Source and how read:** the working paper, version of 14 May 2024, 55 pages, from the Western Finance Association's
   paper portal (westernfinance-portal.org/viewpaper?n=950096); read as `paper` (full text, tables included; the figures
   only through their captions). SSRN 4692190 is the same paper and stays closed to this machine. Vilkov's page says it
