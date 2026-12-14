@@ -77,6 +77,9 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
    (2022): dealer gamma, end-of-day hedging, "pinning". Our own 2024-2026 minute bars show 46% continuation after a
    0.5% day, 43% in 2026 (LASTHALF.md); the papers that found momentum end in 2013 and 2020. For SUNDAY_TESTS 95.
    Queue item 7 (Dim, Eraker, Vilkov) is the first place to look.
+   - Main session, 2026-12-14: item 7 read (Log). It gives the mechanism (hedgers long gamma sell rises and buy falls)
+     and no number on the last half hour's direction; its data end in June 2023. Still wanted: a source with 2023-2026
+     data (queue item 7b, or a dealer-gamma series someone publishes with its method).
 - Not wanted: indicator tutorials; "this made X%" with no count of trades; more on selling premium than C1 already
   covers (R7).
 
@@ -117,8 +120,11 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
 5. tastylive research on profit targets for same-day trades (a 25% target: win rate up, average profit down), against
    EXITS.md.
 6. Savor, Wilson on returns on announcement days (JFQA 2013), against our skip of FOMC and CPI days (SUNDAY_TESTS 92).
-7. Dim, Eraker, Vilkov, "0DTEs: Trading, Gamma Risk and Volatility Propagation": whether same-day gamma makes moves
-   run or stall.
+7. ~~Dim, Eraker, Vilkov, "0DTEs: Trading, Gamma Risk and Volatility Propagation": whether same-day gamma makes moves
+   run or stall.~~ 2026-12-14, main session (Log).
+7b. Adams, Dim, Eraker, Fontaine, Ornthanalai, Vilkov, "Do S&P500 Options Increase Market Volatility? Evidence from
+   0DTEs" (2025): the version item 7 was merged into, with data past June 2023. Wanted for SUNDAY_TESTS 95: anything
+   on the sign of the last half hour by dealer gamma in 2023-2026.
 8. Beckmeyer, Branger, Gayda, "Retail Traders Love 0DTE Options", full text: what retail buys and what it pays.
 9. Kadan, Michaely, Moulton, "Trading in the Presence of Short-Lived Private Information: Evidence from Analyst
    Recommendation Changes" (JFQA): who trades before an upgrade is public.
@@ -301,3 +307,39 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   sources reported results on the underlying, before the option's quote and decay. A source is worth a test here
   only when its evidence is on option prices, or when the move it claims is several times the 13 bp SPY usually
   travels in 25 minutes.
+
+### 2026-12-14 (Mon, 12:25 ET) — Dim, Eraker, Vilkov, "0DTEs: Trading, Gamma Risk and Volatility Propagation" (main session)
+- **Source and how read:** the working paper, version of 14 May 2024, 55 pages, from the Western Finance Association's
+  paper portal (westernfinance-portal.org/viewpaper?n=950096); read as `paper` (full text, tables included; the figures
+  only through their captions). SSRN 4692190 is the same paper and stays closed to this machine. Vilkov's page says it
+  was later merged into Adams et al. (2025), not read (queue 7b). Chosen ahead of the queue's first item because
+  Sunday's item 95 asks exactly this: does same-day option hedging push the day's move on or pull it back.
+- **The claim:** same-day options do not make the index run. (1) A jump in 0DTE volume is not followed by a
+  continuation of the move before it: the next five minutes' return has the same distribution with and without a jump
+  (four sub-periods, Kolmogorov-Smirnov p from 0.17 to 0.86), and the interaction of the past return with the jump is
+  insignificant. (2) More open-interest gamma in the morning goes with lower, not higher, volatility that day,
+  significantly so for every maturity beyond the same day's. Their reading: investors sell options for yield, so the
+  hedgers are long gamma and sell after a rise and buy after a fall. (3) On Baltussen et al. they report that for SPX
+  the last half hour's return is negatively related to net gamma times the earlier return: the momentum is the
+  negative-gamma case. (4) Bought at each half hour and held to 16:00, at-the-money same-day SPX calls, puts and
+  straddles all lose on average; the straddle's loss is near zero in the morning and grows through the afternoon.
+- **The source's own evidence:** SPXW and SPY options, January 2012 to mid-June 2023, about 2,700 sessions with a
+  same-day expiry; mid-prices, before any cost. Straddle to expiry, mean in their six-hour scaling: 10:00 -0.7%, 10:30
+  +0.3%, 11:00 -0.6%, 12:00 -4.8%, 13:00 -7.1%, 14:00 -7.5%, 14:30 -21%, 15:00 -38%, 15:30 -41%; unscaled (our
+  arithmetic: times hours left over six) about -0.7% at 10:00, -3.2% at 12:00, -5.2% at 14:30, -6.4% at 15:00 and
+  -3.4% a trade at 15:30, with a median near -19% and a top quarter above +37% at both ends of the day. Academics; they
+  sell nothing; Vilkov publishes his replication code. What is missing for us: nothing after June 2023, no test of the
+  last half hour's direction of their own, and no bid or ask.
+- **What our records say:** it fits three things already on file. R7 (SELLSIDE.md): at the trade price a 10:00 spread
+  made +$2.5 on about $445, "priced about right"; their 10:00-11:00 straddle is within a point of zero at mid. LASTHALF.md:
+  after a 0.5% day SPY's last half hour continued on 46% of 348 days in 2024-2026 and the option bought at 15:30 lost
+  15% at the trade price; their mechanism (long-gamma hedgers lean against the move) is the direction our stock
+  numbers point, and their 15:30 buyer loses at mid before any direction is asked of him. And the other side's
+  segment note (their morning file today): the 15:00-15:30 half hour of a morning position averages -0.8% to -2.2%.
+  What it does not give is a tradeable fade: our own reversal is 2.2 bp against a usual 13 bp, and a cent a leg is
+  6.7% of the contract (item 95's bar stands as written).
+- **Verdict:** `context`. No new candidate. It sharpens one already listed: C1 (R7's spread entered at 14:30) has a
+  published reason to be looked at, since the buyer's loss at mid is several times larger after 14:00 than at 10:00,
+  and the same table says why it may not survive the quote: the afternoon contract is cheap, so a cent is a large
+  share of it. C1's bar, when written, charges a cent a leg and 5% a side as LASTHALF did.
+
