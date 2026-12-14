@@ -1,9 +1,10 @@
-# Headlines since 2026-12-11 16:00 ET (as of 2026-12-14 11:02 ET)
+# Headlines since 2026-12-11 16:00 ET (as of 2026-12-14 11:32 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-14 11:02 | COHR | upgrade | BofA Securities Upgrades Coherent to Buy |
 | 12-14 07:32 | GEV | upgrade | Citigroup Upgrades GE Vernova to Buy From Neutral |
 | 12-14 07:32 | WFC | downgrade | Wells Fargo Downgrades Southern Copper Corporation |
 | 12-14 07:32 | WFC | upgrade | Wells Fargo Upgrades Kaiser Aluminum |
@@ -15,6 +16,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-14 06:31 | COST | downgrade | Jefferies Downgrades Costco Wholesale to Hold From Buy |
 | 12-11 18:01 | CIEN | initiate | Shareholder Rights Firms Initiate Investigations into Ciena Corporation |
 | 12-11 17:31 | AAPL | rating | KeyBanc Maintains Sell Rating on Apple |
+| 12-14 11:31 | ARM |  | BofA Global Research Adjusts Arm Holdings Price Target |
+| 12-14 11:03 | GS |  | Goldman Sachs Fund Leads ClickHouse's $500 Million Series E Funding Round |
+| 12-14 11:02 | CRM |  | Stephens Adjusts Price Target on Salesforce |
+| 12-14 11:02 | MU |  | Morgan Stanley Adjusts Price Target on Micron Technology to $1,080 From $1,200 |
 | 12-14 11:01 | MSFT |  | Haven Expands Security Capabilities Across Microsoft 365 Ecosystem |
 | 12-14 11:01 | NVDA |  | Exascale Labs Announces $59 Million GPU Compute Agreements Utilizing NVIDIA Hardware |
 | 12-14 09:32 | CIEN |  | Rothschild & Co Redburn Adjusts Ciena Price Target |

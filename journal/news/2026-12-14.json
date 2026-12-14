@@ -1,7 +1,57 @@
 {
- "as_of": "2026-12-14T11:02-05:00",
+ "as_of": "2026-12-14T11:32-05:00",
  "since": "2026-12-11T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-14 11:31",
+   "symbols": [
+    "ARM"
+   ],
+   "rating": "",
+   "headline": "BofA Global Research Adjusts Arm Holdings Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/th/news/flash/1007518975/arm-holdings-plc-bofa-global-research-cuts-price-objective-to"
+  },
+  {
+   "time": "12-14 11:03",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Fund Leads ClickHouse's $500 Million Series E Funding Round",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-fund-leads-clickhouse-s-500-million-series-e-funding-round-ce7850dedb88f322"
+  },
+  {
+   "time": "12-14 11:02",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Stephens Adjusts Price Target on Salesforce",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/stephens-adjusts-price-target-on-salesforce-to-215-from-289-ce7850dedb8cf32c"
+  },
+  {
+   "time": "12-14 11:02",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Adjusts Price Target on Micron Technology to $1,080 From $1,200",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-micron-technology-to-1-080-from-1-200-ce7850ded888f426"
+  },
+  {
+   "time": "12-14 11:02",
+   "symbols": [
+    "COHR"
+   ],
+   "rating": "upgrade",
+   "headline": "BofA Securities Upgrades Coherent to Buy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-upgrades-coherent-to-buy-from-neutral-price-target-is-240-ce7850dedb8df323"
+  },
   {
    "time": "12-14 11:01",
    "symbols": [
