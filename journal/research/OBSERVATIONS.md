@@ -172,3 +172,14 @@ each part, one line each: the date, what happened, what it suggested, where it s
   four all went to zero (BANDENTRY.md).
   Also: seven sessions since 2024-02 were half days; after 13:00 the minute tape there is after-hours prints. A study on
   minute bars must leave them out (lasthalf.full_session); the earlier studies that used every 09:30-16:00 bar did not.
+- 2026-12-14: (1) nvda_gapdown_put's 10:00 gate kept the put out twice in three sessions on days that then went its way: on
+  12-10 and 12-14 NVDA gapped down, stood above its open at 10:00 (+0.4% and +0.2%) and closed 3.95% and 2.9% below its open,
+  both on days SPY fell 2.0% and 1.4% from its open. The stored signals hold only the confirmed days, so nothing on file says
+  how often an unconfirmed gap down turns later; the other side began an 11:00 shadow line for this class the same day.
+  (2) meta_follow2's trail sold a same-day META put at $0.48 nine minutes after buying it at $0.41 (it had touched $0.87); the
+  put was worth about $3.4 at the close. The second such exit after 11-25's call; the trail was tested on 2.7 years of META
+  (SUNDAY_TESTS 8) and looser or tighter was worse. (3) The fourth upgrade sniper running closed below its open (CRM, AMAT,
+  PFE, MRVL); MRVL opened +1.9%, in the gap group that did worst on the stored upgrades, ran 5.5% in seventeen minutes and
+  closed 2.75% under its open. catalyst_open's stake ($77) could not buy any contract at 0.06 delta or more, so the option
+  sample is the hero's alone. (4) A reversal with no headline at the turn: AI hardware was 4% to 9% above its open at 10:16
+  (AMD, MU, MRVL, CIEN) and AMD, MU and MRVL closed 2.2% to 3.4% below their opens; SPY's high was at 09:48 and its close at the low.
