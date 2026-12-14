@@ -1,7 +1,77 @@
 {
- "as_of": "2026-12-14T13:45-05:00",
+ "as_of": "2026-12-14T14:16-05:00",
  "since": "2026-12-11T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-14 14:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Issues Sell Rating for Helmerich & Payne",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/helmerich-payne-inc-jpmorgan-chase-gibt-eine-verkaufsbewertung-ab-ce7850d9d081ff2c"
+  },
+  {
+   "time": "12-14 14:02",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Oova Integrates Apple Health Data",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/oova-adds-apple-health-whoop-and-google-health-connect-data-to-its-hormone-intelligence-platform-302966061.html"
+  },
+  {
+   "time": "12-14 14:02",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "US Supreme Court Declines to Hear Apple-Masimo Patent Dispute",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-watch-import-ban-case-turned-down-by-us-supreme-court-reuters-reports-ce7850deda8dfe20"
+  },
+  {
+   "time": "12-14 14:01",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Technology Officer Proposes Sale of Common Stock",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1li0bl0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FMSTU-US%22%7D"
+  },
+  {
+   "time": "12-14 14:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Announces Date for Fourth Quarter 2026 Financial Results",
+   "source": "fiscal.ai",
+   "url": "https://finviz.com/news/433293/netflix-to-announce-fourth-quarter-2026-financial-results"
+  },
+  {
+   "time": "12-14 14:01",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Wall Street Analysts Update Ratings and Price Targets for Costco Wholesale",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007523882/a-quick-look-at-today-s-ratings-for-costco-costus"
+  },
+  {
+   "time": "12-14 14:01",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Nutrione BB LAB Wellness Products Launch on Costco.com",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/korean-wellness-brand-nutrione-bb-lab-launches-on-costcocom-with-organic-olive-oil-organic-lemon-juice-and-matcha-latte-flavored-enzyme-302966514.html"
+  },
   {
    "time": "12-14 11:31",
    "symbols": [
