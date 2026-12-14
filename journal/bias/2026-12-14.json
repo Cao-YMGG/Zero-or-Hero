@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-14",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.53,
+ "summary": "No SPY bet: after a -3.1% week SPY is +0.23% before the open (08:30), QQQ +0.1%, chips -0.3%, small caps and banks +0.4-0.5%. No data today (PPI and the Empire survey are Tuesday); oil is up about 1% after Friday's -6%, yields are 1-2 bp higher, the dollar +0.2-0.4%. Oracle reports after the close and Anthropic's lock-up ends Tuesday, both tests of the AI trade that come after today's session. Last night's flat-open bucket reads 0.53 close above the open; nothing in the night changes it.",
+ "reasons": [
+  "Pre-market (Webull, 08:30 ET, against Friday's close 705.29): SPY 706.93 (+0.23%; +0.28% at 07:57; range 706.08-710.38), QQQ +0.08%, SMH -0.35%, IWM +0.46%, IGV -0.26%, XLF +0.42%, XLE +0.77%, XLV -0.09%; TLT +0.12%, UUP +0.40%, USO +1.18%, VIXY -0.58%. Futures (Webull, 10 minutes delayed, 07:58): ES Dec +0.23%, NQ +0.16%, 10-year note +0.04%, WTI Jan +0.67% (77.72). Stocks at 08:30: TSLA +1.6%, ORCL +1.6%, MU +1.2%, CVX +0.8%, XOM +0.7%, JPM +0.5%, AAPL +0.4%, AMZN +0.3%, GOOGL +0.3%, AVGO 0.0%, NVDA -0.25%, MSFT -0.3%, AMD -0.3%, META -0.4%, LLY -0.5%, GE -2.4%, BA -3.7%, Anthropic (ANT) -3.9%.",
+  "Why the night: a small bounce after the S&P 500's -3.2% week (CNBC, Investing.com, The Company Chronicle: futures +0.2% to +0.5%, tech near flat). Still open from last week: the Fed's hike to 4.00-4.25% on 12-09 with two more projected, and the financing of AI build-outs (Nscale's paused campus). New since Friday: oil +1% on unverified Houthi claims of attacks on Saudi targets and an Iranian claim about mines in Hormuz that the US military calls false; the G-20 opens in Miami (Trump and Xi meet Tuesday); a White House hearing on Fed Governor Cook today; Microsoft Azure and Meta outages overnight (MSFT -0.3%, META -0.4%). Asia rose (Nikkei about +1.8%, Kospi +1.1%, Hang Seng +0.4%), Europe is flat. 10-year 4.90% (+1 bp), 2-year 4.78% (+2 bp) per CNBC; dollar index 105.41 (+0.2%) and VIX 23.6 per Investing.com's quote box (untimed).",
+  "Sniper: MRVL call, class upgrade, shadow only (S2). BofA upgraded Marvell to Buy from Neutral with a $200 target, reversing its November downgrade (Benzinga via Alpaca 07:32; Investing.com, price-target.com, SquawkNews). MRVL 151.49 at 08:30, +1.8% (+2.1% at 08:01), inside T7's heavy line of about 3%. Median target $250 against $151 (Webull; 36 of 42 analysts at buy); reported 12-01 (outside R3); chips neutral with one turn flag (BREADTH), SMH -0.35% this morning after Friday's +3.3%. Its own news in the last 24 hours: nothing but the upgrade; the $115B Lumentum deal is old news. R4: no edge after 09:32, named for catalyst_open's shadow record. Context only: on 60 stored upgrades the 1.5-3% opening-gap group was the worst (none of 9 calls above zero, SUNDAY_TESTS 91, too few to act on).",
+  "Other rating and target changes read (LATEST.md 07:57 and web): Citi upgrades GE Vernova to Buy from Neutral (one feed only, not found on a second source; GEV +2.3% at 08:30 after -19% in six sessions and two downgrades last week; power cooling, two turn flags; $701 against a median target of $1,125): listed as an idea, not the sniper, because the headline is single-source and a 0.10-delta weekly on a $700 stock is beyond the shadow stake. BofA upgrades Coherent (+2.4%, a $50B company, not on our list). Citi raises Apple's target to $400 (AAPL +0.4%, median target $360): a weak-class change on a stock KeyBanc kept at Sell on Friday; not listed. Jefferies downgrades Costco to Hold (two days after its report; no put sniper off a put day, S4). Goldman initiates Anthropic; Wedbush cuts Micron's target to $1,200 from $1,400 (MU +1.2%, reports Thursday).",
+  "Company news read: GE Aerospace's engine fix failed validation for Boeing's 777X (06:31): GE -2.4%, BA -3.7%; winners would be Airbus and the A350's engine maker, losers GE, BA and 777X customers. A put idea in the morning needs a put day (T6): not listed; the 10:16 check may look at it. Lilly's Foundayo approval for type 2 diabetes came Friday 16:31, after the close: LLY -0.5%, priced. NVDA's delayed 10-Q and class actions are last week's news; NVDA -0.25%.",
+  "Base rates (context, last night's file; python -m zoh.research.dayrates): close above the open with 20-day volatility of 22% or more, flat-gap bucket 55% of 100 days (volatile Mondays alone 67% of 15, too few); open to close under 1% in that bucket 75%, 0.56 by the volatility arithmetic; last night's claims 0.53 and 0.66 stand. The gap is 0.07 points short of the next bucket (+0.3% to +1%: 0.55 and 0.60).",
+  "Themes at the 12-11 close (zoh.research.themes): energy turning (REL_WEAK, BREADTH, RATIO_LOW): no call on XOM or CVX on this morning's bounce (S3); internet neutral with two heat flags (REL_STRONG, RATIO_HIGH); chips one turn flag, power two, software and banks two each; optical one heat flag. Drop lights: breadth only. SMH closed 427.03 against a 20-day average of 443.48 (S1's condition holds, but see the next line).",
+  "What can fire today (config; a Monday in December's expiry week, not an event day): spy_open_drive, spy_open_drive_put and stock_open_drive sit out the whole week (S5). nvda_gapdown_put if NVDA opens below 127.53 and is 0.1% or more under its open at 10:00 (NVDA 127.22 now, a 0.25% gap down; same-day expiry; the ledger is $393 after four losses, a fifth pauses its real orders). meta_follow2 (shadow, Mondays). catalyst_open and its hero on MRVL at 09:31 (shadow, nearest expiry Friday 12-18).",
+  "Report window (R3): ORCL reports today after the close: no ORCL idea today or tomorrow. MU reports Thursday 12-17: out of bounds from Wednesday. COST reported 12-10. Peers' read-through this week: ORCL tonight for the AI builders, MU for memory."
+ ],
+ "events": [
+  "No major US data today; PPI and the Empire State survey are Tuesday 08:30, retail sales Wednesday",
+  "Fed: Bowman at the Senate Banking Committee 10:00 and Musalem (one calendar each, times not confirmed); a White House hearing on Governor Cook",
+  "13- and 26-week bill auctions; no coupon auction",
+  "Oracle reports after the close; Anthropic's lock-up (about 303 million shares) ends Tuesday; Micron Thursday; monthly option expiry Friday"
+ ],
+ "inputs": {
+  "spy_premarket_pct": 0.23,
+  "qqq_premarket_pct": 0.08,
+  "es_futures_pct": 0.23,
+  "vix": 23.61,
+  "vixy_premarket_pct": -0.58,
+  "wti_pct": 0.67,
+  "uso_premarket_pct": 1.18,
+  "us10y": 4.899,
+  "us10y_change_bp": 1,
+  "us2y_change_bp": 2,
+  "tlt_premarket_pct": 0.12,
+  "dxy_pct": 0.23,
+  "uup_premarket_pct": 0.4,
+  "overnight": "ES Dec 7073.75-7134.00 overnight, 7085.00 at 07:58 against a settle of 7068.75 (Webull, 10 minutes delayed); SPY's extended range 706.08-710.38: the bounce was larger on Sunday night than at 08:30. Asia up (Nikkei about +1.8%, Kospi +1.1%, Hang Seng +0.4%), Europe flat (two briefings). VIX and dollar-index levels are from one quote box without a time stamp."
+ },
+ "rotation": {
+  "heating": [
+   "by the model only the internet names carry heat flags (META +9.9% on the week, the basket -0.2% against SPY -3.1%)",
+   "this morning: banks and small caps +0.4-0.5%, energy +0.8% with oil, TSLA +1.6% after -15% on the week"
+  ],
+  "cooling": [
+   "energy (turning: XLE -6.5% on the week), power -7.8%, GPU -8.1% (NVDA -26.6% on the month), optical -6.6%, memory -6.2%, CPU -5.4%",
+   "this morning: chips -0.3%, software -0.3% after Friday's bounce; aerospace on the 777X news (GE -2.4%, BA -3.7%)"
+  ],
+  "note": "One-week returns to the 12-11 close: internet -0.2%, QQQ -2.1%, SMH -3.1%, SPY -3.1%, health ETF -3.2%, consumer -3.4%, industrials -3.4%, banks -3.7%, software -3.8%, IWM -4.6%, energy -6.3%, power -7.8%. Friday split the AI trade: chips up 3.3%, the debt-funded builders and power down. R6: describes, does not forecast.",
+  "theme_state": {
+   "chips": "neutral (turn BREADTH)",
+   "internet": "neutral (heat REL_STRONG, RATIO_HIGH)",
+   "software": "neutral (turn BREADTH, RATIO_LOW; heat PERIPH_UP)",
+   "banks": "neutral (turn BREADTH, RATIO_LOW)",
+   "health": "neutral",
+   "energy": "turning (REL_WEAK, BREADTH, RATIO_LOW)",
+   "consumer": "neutral",
+   "industrials": "neutral",
+   "power": "neutral (turn REL_WEAK, BREADTH)",
+   "optical": "neutral (heat PERIPH_UP)",
+   "lights": "breadth lit at the 12-11 close"
+  }
+ },
+ "sniper": {
+  "symbol": "MRVL",
+  "direction": "call",
+  "class": "upgrade",
+  "confidence": 0.25,
+  "catalyst": "BofA Securities upgrades Marvell to Buy from Neutral with a $200 target, reversing its November downgrade (Benzinga via Alpaca 07:32 ET; Investing.com, price-target.com). MRVL 151.49 at 08:30 (+1.8% pre-market), inside T7's heavy line. $151 against a median target of $250 (Webull); reported 12-01 (outside R3); chips neutral with one turn flag. R4: no edge after 09:32; named for catalyst_open's shadow record only (S2). Nearest expiry Friday 12-18.",
+  "wrong_if": "MRVL is below its open at 10:00."
+ },
+ "opportunities": [
+  {
+   "type": "analyst",
+   "symbol": "GEV",
+   "direction": "call",
+   "time": "10:00",
+   "why": "Citi upgrades GE Vernova to Buy from Neutral after the stock fell 19% in six sessions on two downgrades; +2.3% pre-market, inside the heavy line; $701 against a median target of $1,125. One feed only, and the weekly contract is too dear for the shadow stake, so it is not the sniper.",
+   "why_zh": "花旗把 GE Vernova 从中性上调到买入；这只股票上周被两家券商下调、六天跌了 19%。盘前 +2.3%，在 3% 的线以内，现价 701 美元，分析师目标价中位数 1125 美元。消息只在一个来源看到，合约对影子账本也太贵，所以不当狙击，只记想法。",
+   "conviction": "maybe",
+   "action": "none"
+  }
+ ],
+ "zh": {
+  "summary": "今天不下注。上周标普跌了 3.1%，今早盘前小幅反弹（8:30 +0.23%），纳指基本平，芯片 −0.3%，银行和小盘股 +0.4% 到 +0.5%。今天没有数据（生产者物价和纽约制造业指数在周二）；油价在周五跌 6% 后回升约 1%，利率高 1 到 2 个基点。甲骨文今天收盘后发财报，Anthropic 的限售股周二解禁，都是对 AI 这条线的考验，但都在今天收盘之后。昨晚的数：平开这一档收在开盘价上方 0.53，夜里没有改变它的消息，不改。",
+  "sniper": "狙击：美满电子（Marvell）看涨，只记影子，信心低。美国银行把它从中性上调到买入、目标价 200 美元，等于收回 11 月的下调；盘前 +1.8%，在 3% 的线以内，现价 151 美元，分析师目标价中位数 250 美元。按我们自己的规则，评级上调在开盘两分钟内就进了价格，这一单是为了攒样本。GE Vernova 也被花旗上调，但消息只有一个来源、合约太贵，只列为想法。",
+  "heating": "互联网大票（上周 Meta 涨近 10%，这一组基本没跌）；今早银行、小盘股、能源小幅反弹",
+  "cooling": "能源（主题转弱，上周 −6.5%）、电力、英伟达、光模块、存储；今早航空发动机（GE、波音因 777X 发动机修复没通过验证下跌）"
+ },
+ "generated_at": "2026-12-14T08:32:00-05:00"
+}
