@@ -1,7 +1,7 @@
-# Review — 2026-12-12
+# Review — 2026-12-14
 
 - Champion: **nvda_gapdown_put**
-- Equity: **$384.75** (phase zero-or-hero)
+- Equity: **$384.68** (phase zero-or-hero)
 - Real trades: 42, realised P&L $-1,355.00
 
 ## Shadow leaderboard (last 20 trades / all)
@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|---|---|---|
 | claude_bias | 5 | 80% | +76.1% | +380% | +141% | -97% | 5 | +76.1% |
 | catalyst_intraday_hero | 6 | 17% | +37.1% | +222% | +721% | -100% | 6 | +37.1% |
-| meta_follow2 | 15 | 60% | +26.0% | +391% | +262% | -100% | 15 | +26.0% |
+| meta_follow2 | 16 | 62% | +25.5% | +408% | +262% | -100% | 16 | +25.5% |
 | catalyst_intraday | 10 | 60% | +11.3% | +113% | +299% | -100% | 10 | +11.3% |
 | spy_open_drive_put | 0 | 0% | +0.0% | +0% | +0% | +0% | 0 | +0.0% |
 | nvda_gapdown_put 👑 | 6 | 33% | -9.4% | -57% | +203% | -97% | 6 | -9.4% |

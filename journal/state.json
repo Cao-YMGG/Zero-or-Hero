@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "done": false,
+  "done": true,
   "variants": {
     "claude_bias": {},
     "meta_follow2": {
@@ -22,9 +22,10 @@
         "entry_price": 0.98,
         "peak": 1.28,
         "qty": 3,
-        "last": 0.42,
-        "last_time": "2026-12-14T15:16:43-05:00"
-      }
+        "last": 0.38,
+        "last_time": "2026-12-14T15:45:27-05:00"
+      },
+      "hold": true
     },
     "catalyst_intraday": {},
     "catalyst_intraday_hero": {},
