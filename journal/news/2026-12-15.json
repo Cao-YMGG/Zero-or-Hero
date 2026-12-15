@@ -1,0 +1,226 @@
+{
+ "as_of": "2026-12-15T05:18-05:00",
+ "since": "2026-12-14T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-15 03:02",
+   "symbols": [
+    "STX"
+   ],
+   "rating": "",
+   "headline": "Stalexport Autostrady S.A. Announces Registration of Statute Amendments",
+   "source": "fiscal.ai",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/stalexport-autostrady-sa-422026-rejestracja-zmian-statutu-stalexport-autostrady-sa"
+  },
+  {
+   "time": "12-14 22:02",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "target down",
+   "headline": "Canaccord Genuity Cuts Salesforce Price Target to $225",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/CRM-US?chain_id=Name1K9-3FXPhg.1li0f5g&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Flim-gordon-102492997%22%7D"
+  },
+  {
+   "time": "12-14 22:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Issues Bullish Long-Term Outlook on Gold Prices",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007504326/goldman-sachs-bullish-on-medium-to-long-term-gold-outlook"
+  },
+  {
+   "time": "12-14 22:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Announces Sponsorship of Rawayana's Venezuela Concert Series",
+   "source": "fiscal.ai",
+   "url": "https://www.fidelity.com/news/article/default/202612141838BIZWIRE_USPR_____20261214_BW495864"
+  },
+  {
+   "time": "12-14 22:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Ranked First in Consumer Reports 10-Year Maintenance Cost Study",
+   "source": "fiscal.ai",
+   "url": "https://www.basenor.com/blogs/news/tesla-ranks-1-for-10-year-maintenance-costs-at-5-655-consumer-reports-finds"
+  },
+  {
+   "time": "12-14 20:01",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Ranks Third in U.S. Gas Brand Market Share",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007542349/costco-beats-us-average-same-store-fuel-volume-jumps-to"
+  },
+  {
+   "time": "12-14 19:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "UK CMA Orders Meta to Maintain WhatsApp Interoperability with Rival AI Agents",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-platforms-must-keep-whatsapp-open-to-rival-ai-agents-pending-uk-investigation-cma-says-ce7850dedd88f425"
+  },
+  {
+   "time": "12-14 19:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Global Head of M&A Shares Outlook on AI Infrastructure and Dealmaking",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/news/ai-la-corsa-agli-investimenti-puo-fermarsi-nel-2027-l-allarme-di-jpmorgan-202612141708525411"
+  },
+  {
+   "time": "12-14 19:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Expands Charging Infrastructure in the Philippines",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/15/business/top-business/festival-mall-to-host-tesla-charging-hub/2490050"
+  },
+  {
+   "time": "12-14 18:02",
+   "symbols": [
+    "CRDO"
+   ],
+   "rating": "rating",
+   "headline": "BofA Securities Maintains Buy Rating on Credo Technology and Adjusts Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007522177?futusource=nnq_personal_guest"
+  },
+  {
+   "time": "12-14 17:32",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA CEO Jensen Huang to Attend G20 Summit Dinner",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-ceo-jensen-huang-to-attend-trump-s-g20-summit-dinner-ce7850dedd88ff23"
+  },
+  {
+   "time": "12-14 17:31",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Expands Internal AI Implementation and Executive Commentary",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007532356/inside-marc-benioff-s-race-to-save-salesforce-3"
+  },
+  {
+   "time": "12-14 17:31",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "Former ExxonMobil Upstream President Liam Mallon Joins MoreThan Capital Advisory Board",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/morethan-capital-appoints-liam-mallon-former-president-of-exxonmobil-upstream-to-its-global-advisory-board-302966353.html"
+  },
+  {
+   "time": "12-14 17:31",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "rating",
+   "headline": "Goldman Sachs Maintains Buy Rating on Robinhood, Adjusts Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007526127/goldman-sachs-maintains-robinhood-hoodus-with-buy-rating-cuts-target"
+  },
+  {
+   "time": "12-14 17:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Revises 2027 US Economic Growth Forecast and Recession Probability",
+   "source": "fiscal.ai",
+   "url": "https://www.euro2day.gr/news/world/article/2384789/h-goldman-sachs-ypovathmise-thn-provlepsh-gia-thn.html"
+  },
+  {
+   "time": "12-14 17:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Releases watchOS 27.3, iOS 27.3, and tvOS 27.3",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/vtv1l4y/"
+  },
+  {
+   "time": "12-14 17:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Reportedly Planning Major MacBook Pro Update for 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/apple-plans-major-macbook-pro-revamp-m7-chips-touchscreen-displays-2027-reports"
+  },
+  {
+   "time": "12-14 17:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "rating",
+   "headline": "Stifel Maintains Buy Rating and $725 Price Target for AMD",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007526069/stifel-maintains-advanced-micro-devices-amdus-with-buy-rating-maintains"
+  },
+  {
+   "time": "12-14 16:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon and Santander Launch BNPL Partnership in Ireland",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/bnpl/2026/amazon-santander-bring-bnpl-partnership-ireland/"
+  },
+  {
+   "time": "12-14 16:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Warehouse Workers in Redlands Launch Unionization Campaign",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/socal-amazon-workers-walk-out-announce-teamsters-union-drive-at-redlands-warehouse-302966976.html"
+  },
+  {
+   "time": "12-14 16:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Delays Release of AI Features for Apple Watch",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-delays-two-ai-features-for-apple-watches-designed-to-listen-in-on-conversations-ce7850dedd8bf721"
+  },
+  {
+   "time": "12-14 16:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Reports Fiscal Q2 2027 Financial Results",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+  }
+ ]
+}
