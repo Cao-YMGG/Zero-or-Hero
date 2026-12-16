@@ -1,7 +1,67 @@
 {
- "as_of": "2026-12-16T16:23-05:00",
+ "as_of": "2026-12-16T16:37-05:00",
  "since": "2026-12-15T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-16 16:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Four US States File Lawsuit Against Meta and Other AI Firms",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/four-states-sue-anthropic-meta-other-ai-firms-to-suspend-advanced-model-development-ce7850dcda8bf72c"
+  },
+  {
+   "time": "12-16 16:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Declares Preferred Stock Dividends",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/bank-of-america-declares-preferred-stock-dividends-payable-in-january-and-february-2027-302969781.html"
+  },
+  {
+   "time": "12-16 16:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America and JPMorgan to Finance GlobalFoundries Plants in New York",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bank-of-america-jpmorgan-to-help-finance-two-globalfoundries-plants-in-new-york-ce7850dcdd8af126"
+  },
+  {
+   "time": "12-16 16:32",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Markets Seeks US Trust Bank Charter for Crypto Custody",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/robinhood-markets-seeks-us-trust-bank-charter-for-crypto-custody-ce7850dcdd8ef121"
+  },
+  {
+   "time": "12-16 16:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "rating",
+   "headline": "JPMorgan Maintains Overweight Rating on Netflix",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70404694-jpmorgan-stuft-netflix-com-inc-auf-overweight-322.htm"
+  },
+  {
+   "time": "12-16 16:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "City of Bettendorf Expands Use of Oracle NetSuite for Government",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/oracle-advances-financial-transparency-and-efficiency-for-city-of-bettendorf-302968650.html"
+  },
   {
    "time": "12-16 15:01",
    "symbols": [

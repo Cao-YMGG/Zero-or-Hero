@@ -1,9 +1,10 @@
-# Headlines since 2026-12-15 16:00 ET (as of 2026-12-16 16:23 ET)
+# Headlines since 2026-12-15 16:00 ET (as of 2026-12-16 16:37 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-16 16:31 | NFLX | rating | JPMorgan Maintains Overweight Rating on Netflix |
 | 12-16 11:01 | NFLX | rating | ScribeUp Data Indicates Netflix Maintains Lowest Subscriber Churn Rate Among Major Streamers |
 | 12-16 09:31 | VST | target up | Scotiabank Raises Vistra Corp. Price Target to $186 |
 | 12-16 07:32 | PLTR | rating | Mizuho Adjusts Palantir Price Target to $230 |
@@ -17,6 +18,11 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-16 06:32 | MS | downgrade | Morgan Stanley Downgrades General Dynamics to Underweight |
 | 12-16 06:31 | PEP | downgrade | Piper Sandler Downgrades PepsiCo to Neutral From Overweight |
 | 12-15 16:32 | HOOD | initiate | JonesTrading Initiates Coverage of Robinhood Markets With Buy Rating |
+| 12-16 16:32 | META |  | Four US States File Lawsuit Against Meta and Other AI Firms |
+| 12-16 16:32 | BAC |  | Bank of America Declares Preferred Stock Dividends |
+| 12-16 16:32 | BAC |  | Bank of America and JPMorgan to Finance GlobalFoundries Plants in New York |
+| 12-16 16:32 | HOOD |  | Robinhood Markets Seeks US Trust Bank Charter for Crypto Custody |
+| 12-16 16:31 | ORCL |  | City of Bettendorf Expands Use of Oracle NetSuite for Government |
 | 12-16 15:01 | BAC |  | Bank of America Announces $500,000 Grant to The Milwaukee Public Museum |
 | 12-16 15:01 | UNH |  | UnitedHealth Group Announces $5 Billion Share Repurchase Plan for 2027 |
 | 12-16 14:02 | TSLA |  | Tesla Applies for California Permit to Test Driverless Vehicles |
