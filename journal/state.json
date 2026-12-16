@@ -1,20 +1,11 @@
 {
-  "date": "2026-12-14",
-  "done": true,
+  "date": "2026-12-16",
+  "done": false,
   "variants": {
-    "claude_bias": {},
-    "meta_follow2": {
-      "attempts": 1,
+    "catalyst_open_hero@2026-12-14": {
       "entered": true,
-      "closed": true
-    },
-    "nvda_gapdown_put": {},
-    "catalyst_open": {
-      "attempts": 3
-    },
-    "catalyst_open_hero": {
-      "attempts": 1,
-      "entered": true,
+      "carried": true,
+      "of": "catalyst_open_hero",
       "shadow": {
         "contract": "MRVL261218C00177500",
         "direction": "call",
@@ -22,11 +13,16 @@
         "entry_price": 0.98,
         "peak": 1.28,
         "qty": 3,
-        "last": 0.38,
-        "last_time": "2026-12-14T15:45:27-05:00"
+        "last": 0.39,
+        "last_time": "2026-12-16T16:24:37-05:00"
       },
       "hold": true
     },
+    "claude_bias": {},
+    "meta_follow2": {},
+    "nvda_gapdown_put": {},
+    "catalyst_open": {},
+    "catalyst_open_hero": {},
     "catalyst_intraday": {},
     "catalyst_intraday_hero": {},
     "spy_open_drive": {},
