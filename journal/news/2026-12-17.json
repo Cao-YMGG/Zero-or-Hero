@@ -1,7 +1,127 @@
 {
- "as_of": "2026-12-17T13:45-05:00",
+ "as_of": "2026-12-17T14:16-05:00",
  "since": "2026-12-16T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-17 14:02",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "Vistra Recognized by NaVOBA for Commitment to Veteran-Owned Businesses",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/961432984/navoba-honors-2026-veteran-s-business-enterprise-of-the-year-and-best-corporations-for-veteran-s-business-enterprises"
+  },
+  {
+   "time": "12-17 14:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryptography",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007940638/coinbase-s-base-enlists-aave-uniswap-and-31-others-to"
+  },
+  {
+   "time": "12-17 14:02",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "Rocket Lab Completes Acquisition of Iridium Communications",
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-831292880.html"
+  },
+  {
+   "time": "12-17 14:02",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Applies to Establish National Trust Bank",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/post/1007911551/unusual-options-activity-robinhood-up-5-3-premarket"
+  },
+  {
+   "time": "12-17 14:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix and Other Streaming Services to Face Stricter UK Regulations",
+   "source": "fiscal.ai",
+   "url": "https://www.systemtek.co.uk/2026/12/netflix-amazon-prime-video-and-disney-to-face-tougher-ofcom-rules-in-the-uk/?share=print&nb=1"
+  },
+  {
+   "time": "12-17 14:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007910223/the-two-months-that-could-shape-jensen-huang-s-future"
+  },
+  {
+   "time": "12-17 14:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Launches Self Service Repair Program in India",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/ytg44h8/"
+  },
+  {
+   "time": "12-17 14:01",
+   "symbols": [
+    "CAT"
+   ],
+   "rating": "",
+   "headline": "John Newman Joins Board of Directors of First Responders Children's Foundation",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/first-responders-childrens-foundation-announces-three-new-members-to-their-distinguished-national-board-of-directors-302970947.html"
+  },
+  {
+   "time": "12-17 14:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Joins US Government Voluntary AI Safety Agreement",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70411124-jetzt-sind-es-acht-microsoft-und-amazon-schliessen-sich-trumps-ki-sicherheitspakt-an-049.htm"
+  },
+  {
+   "time": "12-17 14:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Joins Voluntary AI Safety Agreement",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70411124-jetzt-sind-es-acht-microsoft-und-amazon-schliessen-sich-trumps-ki-sicherheitspakt-an-049.htm"
+  },
+  {
+   "time": "12-17 14:01",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "rating",
+   "headline": "Wells Fargo Maintains Buy Rating on Advanced Micro Devices",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007917788/wells-fargo-maintains-advanced-micro-devices-amdus-with-buy-rating"
+  },
+  {
+   "time": "12-17 14:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "J.P. Morgan Asset Management Launches JPMorgan U.S. Analyst ETF (JUSE)",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html"
+  },
   {
    "time": "12-17 11:02",
    "symbols": [

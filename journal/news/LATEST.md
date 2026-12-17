@@ -1,9 +1,10 @@
-# Headlines since 2026-12-16 16:00 ET (as of 2026-12-17 13:45 ET)
+# Headlines since 2026-12-16 16:00 ET (as of 2026-12-17 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-17 14:01 | AMD | rating | Wells Fargo Maintains Buy Rating on Advanced Micro Devices |
 | 12-17 09:31 | GS | initiate | Goldman Sachs Initiates Coverage on RS Group with Buy Rating |
 | 12-17 09:31 | SNDK | initiate | Wells Fargo Initiates Coverage on SanDisk with Hold Rating |
 | 12-17 08:02 | UNH | target down | Deutsche Bank Lowers Price Target on UnitedHealth Group to $415 |
@@ -17,6 +18,17 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-16 22:02 | GS | target up | Goldman Sachs Maintains Buy Rating on Nucor and Raises Price Target |
 | 12-16 20:01 | MCD | upgrade | Analyst Stephan Lingnau Upgrades McDonald's Rating |
 | 12-16 16:31 | NFLX | rating | JPMorgan Maintains Overweight Rating on Netflix |
+| 12-17 14:02 | VST |  | Vistra Recognized by NaVOBA for Commitment to Veteran-Owned Businesses |
+| 12-17 14:02 | COIN |  | Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryptography |
+| 12-17 14:02 | RKLB |  | Rocket Lab Completes Acquisition of Iridium Communications |
+| 12-17 14:02 | HOOD |  | Robinhood Applies to Establish National Trust Bank |
+| 12-17 14:01 | NFLX |  | Netflix and Other Streaming Services to Face Stricter UK Regulations |
+| 12-17 14:01 | NVDA |  | Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation |
+| 12-17 14:01 | AAPL |  | Apple Launches Self Service Repair Program in India |
+| 12-17 14:01 | CAT |  | John Newman Joins Board of Directors of First Responders Children's Foundation |
+| 12-17 14:01 | MSFT |  | Microsoft Joins US Government Voluntary AI Safety Agreement |
+| 12-17 14:01 | AMZN |  | Amazon Joins Voluntary AI Safety Agreement |
+| 12-17 14:01 | JPM |  | J.P. Morgan Asset Management Launches JPMorgan U.S. Analyst ETF (JUSE) |
 | 12-17 11:02 | CRM |  | Morgan Stanley Adjusts Salesforce Price Target |
 | 12-17 11:01 | MU |  | Micron Announces $25 Billion Investment in New York Advanced Packaging Facility |
 | 12-17 11:01 | META |  | Meta to Implement Monthly AI Token Budgets for Employees |
