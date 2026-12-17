@@ -162,3 +162,4 @@ date,variant,mode,contract,entry_price,exit_price,peak,exit_reason
 2026-12-11,catalyst_open_hero,shadow,AMAT261211C00362500,1.27,0,1.27,time
 2026-12-11,catalyst_open_hero,shadow,PFE261211C00030000,0.02,0,0.03,time
 2026-12-14,meta_follow2,shadow,META261214P00662500,0.41,0.48,0.87,trail
+2026-12-17,catalyst_open,shadow,WFC261218C00077500,0.08,0.07,0.13,trail

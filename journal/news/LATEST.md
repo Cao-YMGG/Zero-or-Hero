@@ -1,4 +1,4 @@
-# Headlines since 2026-12-16 16:00 ET (as of 2026-12-17 10:32 ET)
+# Headlines since 2026-12-16 16:00 ET (as of 2026-12-17 11:03 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -17,6 +17,13 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-16 22:02 | GS | target up | Goldman Sachs Maintains Buy Rating on Nucor and Raises Price Target |
 | 12-16 20:01 | MCD | upgrade | Analyst Stephan Lingnau Upgrades McDonald's Rating |
 | 12-16 16:31 | NFLX | rating | JPMorgan Maintains Overweight Rating on Netflix |
+| 12-17 11:02 | CRM |  | Morgan Stanley Adjusts Salesforce Price Target |
+| 12-17 11:01 | MU |  | Micron Announces $25 Billion Investment in New York Advanced Packaging Facility |
+| 12-17 11:01 | META |  | Meta to Implement Monthly AI Token Budgets for Employees |
+| 12-17 11:01 | JPM |  | JPMorgan Chase Increases Stake in Vistry Group |
+| 12-17 11:01 | GE |  | General Electric Pension Trust Seeds JUSE ETF Launch |
+| 12-17 11:01 | AMZN |  | Amazon Opposes New York City Legislative Ordinance |
+| 12-17 11:01 | HD |  | The Home Depot to Showcase Hubspace Smart Home and Outdoor Product Expansion |
 | 12-17 09:32 | BAC |  | JPMorgan Adjusts Price Target on Bank of America to $56.50 From $59.50 |
 | 12-17 09:32 | COST |  | Costco Executive Vice President Sells $2.06 Million in Shares |
 | 12-17 09:31 | SMCI |  | Supermicro Launches 20PB Petascale All-Flash Storage Server |

@@ -1,7 +1,77 @@
 {
- "as_of": "2026-12-17T10:32-05:00",
+ "as_of": "2026-12-17T11:03-05:00",
  "since": "2026-12-16T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-17 11:02",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Morgan Stanley Adjusts Salesforce Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-salesforce-to-185-from-235-ce7850ddd88eff20"
+  },
+  {
+   "time": "12-17 11:01",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility",
+   "source": "fiscal.ai",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx"
+  },
+  {
+   "time": "12-17 11:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta to Implement Monthly AI Token Budgets for Employees",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007891099/market-chatter-meta-platforms-launches-ai-limits-for-employees-to"
+  },
+  {
+   "time": "12-17 11:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Increases Stake in Vistry Group",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9931182"
+  },
+  {
+   "time": "12-17 11:01",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "General Electric Pension Trust Seeds JUSE ETF Launch",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html"
+  },
+  {
+   "time": "12-17 11:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Opposes New York City Legislative Ordinance",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/r-e-p-e-a-t----teamsters-to-rally-at-new-york-city-hall-ahead-of-delivery-protection-act-vote-302970150.html"
+  },
+  {
+   "time": "12-17 11:01",
+   "symbols": [
+    "HD"
+   ],
+   "rating": "",
+   "headline": "The Home Depot to Showcase Hubspace Smart Home and Outdoor Product Expansion",
+   "source": "fiscal.ai",
+   "url": "https://www.einnews.com/pr_news/963021686/showstoppers-announces-4-power-session-briefings-before-press-event-at-ces-2027"
+  },
   {
    "time": "12-17 09:32",
    "symbols": [
