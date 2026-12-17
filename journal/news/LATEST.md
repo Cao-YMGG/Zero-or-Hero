@@ -1,9 +1,13 @@
-# Headlines since 2026-12-16 16:00 ET (as of 2026-12-17 07:58 ET)
+# Headlines since 2026-12-16 16:00 ET (as of 2026-12-17 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-17 09:31 | GS | initiate | Goldman Sachs Initiates Coverage on RS Group with Buy Rating |
+| 12-17 09:31 | SNDK | initiate | Wells Fargo Initiates Coverage on SanDisk with Hold Rating |
+| 12-17 08:02 | UNH | target down | Deutsche Bank Lowers Price Target on UnitedHealth Group to $415 |
+| 12-17 08:01 | MU | downgrade | Wells Fargo Downgrades Micron Technology to Equalweight |
 | 12-17 07:31 | MS | upgrade | Morgan Stanley Upgrades Array Technologies to Overweight |
 | 12-17 07:31 | PG | upgrade | Piper Sandler Upgrades Procter & Gamble to Overweight |
 | 12-17 06:32 | GS | downgrade | Goldman Sachs Downgrades Bright Horizons Family Solutions to Neutral |
@@ -13,6 +17,19 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-16 22:02 | GS | target up | Goldman Sachs Maintains Buy Rating on Nucor and Raises Price Target |
 | 12-16 20:01 | MCD | upgrade | Analyst Stephan Lingnau Upgrades McDonald's Rating |
 | 12-16 16:31 | NFLX | rating | JPMorgan Maintains Overweight Rating on Netflix |
+| 12-17 09:32 | BAC |  | JPMorgan Adjusts Price Target on Bank of America to $56.50 From $59.50 |
+| 12-17 09:32 | COST |  | Costco Executive Vice President Sells $2.06 Million in Shares |
+| 12-17 09:31 | SMCI |  | Supermicro Launches 20PB Petascale All-Flash Storage Server |
+| 12-17 09:31 | LLY |  | Eli Lilly Expands PeptiDream Partnership With $65 Million Upfront Payment |
+| 12-17 09:31 | NVDA |  | Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls |
+| 12-17 09:31 | CVX |  | Chevron CEO Mike Wirth to Participate in Goldman Sachs Energy, CleanTech & Utilities Conference 2027 |
+| 12-17 09:31 | MSFT |  | Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit |
+| 12-17 09:31 | AMD |  | AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China |
+| 12-17 08:02 | NVDA |  | Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan |
+| 12-17 08:02 | INTC |  | Wells Fargo Adjusts Price Target on Intel |
+| 12-17 08:02 | BAC |  | Bank of America Cited in DOJ Debanking Investigation |
+| 12-17 08:01 | JPM |  | US Attorney Report Concludes Banks, Including JPMorgan Chase, Did Not Violate Federal Law in Debanking Investigations |
+| 12-17 08:01 | TSLA |  | Tesla Cybercab Robotaxi Involved in Navigation Incident in Miami Beach |
 | 12-17 07:31 | TSLA |  | Tesla Senior Vice President Sells $12 Million in Shares |
 | 12-17 07:31 | AVGO |  | Reports of SpaceX-Broadcom AI Chip Partnership Denied |
 | 12-17 07:31 | CRM |  | Salesforce Announces Significant Investment in Swiss Operations |

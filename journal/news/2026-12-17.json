@@ -1,7 +1,177 @@
 {
- "as_of": "2026-12-17T07:58-05:00",
+ "as_of": "2026-12-17T10:02-05:00",
  "since": "2026-12-16T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-17 09:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Adjusts Price Target on Bank of America to $56.50 From $59.50",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-bank-of-america-to-56-50-from-59-50-ce7850dddb8bf02c"
+  },
+  {
+   "time": "12-17 09:32",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Executive Vice President Sells $2.06 Million in Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/costco-wholesale-insider-sold-shares-worth-2-056-092-according-to-a-recent-sec-filing-ce7850dcd18efe26"
+  },
+  {
+   "time": "12-17 09:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "initiate",
+   "headline": "Goldman Sachs Initiates Coverage on RS Group with Buy Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-kicks-off-rs-group-coverage-with-buy-rating-ce7850ddd88dfe24"
+  },
+  {
+   "time": "12-17 09:31",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Supermicro Launches 20PB Petascale All-Flash Storage Server",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/semiconductors-list/"
+  },
+  {
+   "time": "12-17 09:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly Expands PeptiDream Partnership With $65 Million Upfront Payment",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/eli-lilly-expands-peptidream-partnership-with-65-million-upfront-payment-ce7850dddb8bf623"
+  },
+  {
+   "time": "12-17 09:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007910223/the-two-months-that-could-shape-jensen-huang-s-future"
+  },
+  {
+   "time": "12-17 09:31",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "initiate",
+   "headline": "Wells Fargo Initiates Coverage on SanDisk with Hold Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007905336/wells-fargo-initiates-sandisk-sndkus-with-hold-rating-announces-target"
+  },
+  {
+   "time": "12-17 09:31",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron CEO Mike Wirth to Participate in Goldman Sachs Energy, CleanTech & Utilities Conference 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas"
+  },
+  {
+   "time": "12-17 09:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423431/0/en/from-voice-to-motion-bosch-and-microsoft-expand-collaboration-to-bring-ai-deeper-into-the-vehicle.html"
+  },
+  {
+   "time": "12-17 09:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China",
+   "source": "fiscal.ai",
+   "url": "https://triblive.com/news/wire-stories/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+  },
+  {
+   "time": "12-17 08:02",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-chips-reportedly-stolen-from-foxconn-unit-in-taiwan-ce7850ddd980f62d"
+  },
+  {
+   "time": "12-17 08:02",
+   "symbols": [
+    "INTC"
+   ],
+   "rating": "",
+   "headline": "Wells Fargo Adjusts Price Target on Intel",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-intel-to-50-from-80-ce7850ddd980f321"
+  },
+  {
+   "time": "12-17 08:02",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Cited in DOJ Debanking Investigation",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-capital-one-bank-of-america-wells-fargo-td-bank-cited-in-doj-debanking-investigation-ce7850dcd08ff524"
+  },
+  {
+   "time": "12-17 08:02",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "target down",
+   "headline": "Deutsche Bank Lowers Price Target on UnitedHealth Group to $415",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-lowers-price-target-on-unitedhealth-group-to-415-from-438-keeps-hold-rating-ce7850ddd980f725"
+  },
+  {
+   "time": "12-17 08:01",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "downgrade",
+   "headline": "Wells Fargo Downgrades Micron Technology to Equalweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-micron-technology-to-equalweight-from-overweight-ce7850dcd08cf725"
+  },
+  {
+   "time": "12-17 08:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "US Attorney Report Concludes Banks, Including JPMorgan Chase, Did Not Violate Federal Law in Debanking Investigations",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007900664/jpmorgan-capital-one-bank-of-america-wells-fargo-td-bank"
+  },
+  {
+   "time": "12-17 08:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Cybercab Robotaxi Involved in Navigation Incident in Miami Beach",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-trotzdem-gesucht-cybercab-robotaxi-verirrt-sich-auf-promenade-in-miami-beach-1036844774"
+  },
   {
    "time": "12-17 07:31",
    "symbols": [
