@@ -1,0 +1,186 @@
+{
+ "target_date": "2026-12-17",
+ "written": "2026-12-17T08:04:15-05:00",
+ "by": "claude-b (morning of the day; see note)",
+ "note": "Day forecast for Thursday 2026-12-17. WRITTEN THE MORNING OF THE DAY, NOT THE EVENING BEFORE: the main session did not run from the evening of 12-14 to 07:57 ET on 12-17, so no evening round wrote a forecast for 12-16 or 12-17 (12-16 has no forecast and is not scored). Written before the 08:30 data and before the window opens at 09:30; never edited after 09:30. Claims by opening gap as usual; the pre-market gap was already visible when this was written (SPY +1.26% at 07:58), which makes the level and range claims easier than an evening file's: the Sunday review should set this file apart.",
+ "environment": {
+  "as_of": "2026-12-16 close (journal/environment/2026-12-16.json, computed this morning)",
+  "label": "Pulling back, very bumpy: SPY 696.15, 5.1% under its 200-day average, -5.9% on the month, -10.7% from its one-year high; realized volatility 27% over 20 days against 15% over a year, 9 days of 1%+ in the last 20; 26% of large caps above their 20-day average; AI names move together (0.84, 0.69 before); stocks and long bonds against each other.",
+  "near": "37 days in 8 episodes since 2016 sat this close to today: six sessions later SPY was up 48% of the time (80% between -8.6% and +4.8%); 24 sessions later 61% (-5.2% to +7.0%). The twenty-year file was not on this machine, so these start in 2016. Base rates, not rules.",
+  "changed": "Nothing crossed at the 12-16 close by the model. Since the last file (12-14 close 697.43): 12-15 gapped up 0.53% and closed at 688.57 (-1.79% open to close), a new closing low for the fall; 12-16 opened 691.90 and closed 696.15 (+0.61%), the first close above the open this week."
+ },
+ "movement": {
+  "seen": "12-16: chips led the best day in weeks. SMH +5.5% (gap up about 4%), memory +9.9%, disk storage +11.1%, optical +10.7%, CPU +7.7%, NVDA +3.4%; SPY +1.10% on the day, QQQ +2.0%; banks +1.4%, energy +0.5%, health care and consumer names down; TLT -0.8% (10-year about 4.90%), oil about +3%. Reported causes (Reuters and several market wraps): China's account that Trump told Xi the US is willing to sell more chips to China, and Apple's $8.5B commitment for US-made Micron memory. 12-15: the Dow fell about 786 points, SPY -1.3% on the day; no cause was confirmed in what I read this morning.",
+  "crossed": "SPY's close at 696.15 is back above 12-15's 688.57 but under 12-14's 697.43 and under 700. SMH closed 432.29, still under its 20-day average (435.88).",
+  "turn_if": "A turn up shows as a close back over 705.29 (12-11) and then over 711.64 (12-14's high) with breadth past 40%; further down as a close under 688.57."
+ },
+ "forecast": {
+  "expected_gap": "A gap up of more than 1% as of 07:58: SPY 704.92 pre-market (+1.26%), QQQ +1.9%, SMH +3.5%, IWM +0.7%; ES Mar +1.28%, NQ +1.9% (Webull, 10 minutes delayed). Jobless claims and the Philadelphia Fed survey at 08:30 and the ECB decision at 08:15 can still move it. It would be the third gap up of the week; Monday's (+0.32%) and Tuesday's (+0.53%) both closed well under the open.",
+  "by_gap": "SPY close above its open with 20-day volatility of 22% or more, 2016-2026 (384 days, python -m zoh.research.dayrates through 12-16): 57%, 49%, 55%, 55%, 59% by gap bucket (47, 84, 100, 89, 63 days). Volatile Thursdays alone (74): 57%, 62%, 36%, 53%, 50% (14, 21, 14, 17, 8: small); every Thursday since 2016 (509): 46%, 59%, 47%, 57%, 47%. -> 0.53, 0.50, 0.51, 0.53, 0.55. None carries a call (pre-market step 3). The story around the gap (chips on export hopes, against yields and oil both higher) is not used to move these: in the blind run the morning judgment had no skill on direction.",
+  "size": "Open to close under 1%, the volatile days: 38%, 60%, 75%, 63%, 56%; volatile Thursdays 36%, 57%, 64%, 71%, 75%; the volatility arithmetic 0.55 at every gap. The last two size claims (0.60 and 0.62) both missed (-1.43%, -1.79%), and three of the last six sessions moved more than 1% from the open. -> 0.38, 0.56, 0.64, 0.58, 0.52, pulled toward the arithmetic.",
+  "level": "Close above yesterday's 696.15: 0.78. With a gap of +1.26% the arithmetic gives about 0.83 (0.77 at +1.0%), and 89% of the 63 volatile days that gapped up more than 1% closed above the prior close; shaded for the 08:30 data still to come and the two failed gap-ups this week. Written with the gap in sight, unlike an evening file.",
+  "range": "80% range for Thursday's close 690-720: centred on the pre-market price near 705, about 2.1% either side (one day at 27-28% volatility is about 1.75%, times 1.28, a little less because part of the day's move is already in the gap).",
+  "events": "08:15 ECB decision (a 25 bp hike to 2.75% expected); the Bank of England held at 4% in a 5-4 vote against an expected hike (CNBC, Investing.com). 08:30 jobless claims (195K expected, 193K before), the Philadelphia Fed survey, Goolsbee on CNBC. 10:00 pending home sales, 11:00 Kansas City Fed. Accenture reported before the open (+6% pre-market). Micron and Nike report after the close. Nvidia-related testimony in Congress is in the briefings (not checked further). Friday: Bank of Japan, quarterly option expiry. The three open-drive ledgers sit the week out (S5).",
+  "wrong_if": "Hot data at 08:30 or a hawkish ECB with the 10-year through 4.95% would shrink the gap or turn it (then the smaller-gap buckets apply). A close under the open after a gap of more than 1% would be the third failed gap-up of the week and would say the bounce is being sold; a close over 705.29 would be the first sign of a turn."
+ },
+ "overnight": "Nothing directional is held overnight (R1). The only open shadow is catalyst_open_hero's MRVL 177.5 call (12-18), held to expiry by design; MRVL closed 159.15 and is +4% pre-market at 165.6.",
+ "scoring": "python -m zoh.research.forecasts --score after Thursday's close; the bucket that matches the official open is scored, the others are void.",
+ "vol_model": {
+  "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-16 as a normal spread (not a claim; set beside the size claims, CLAUDE.md Forecasts)",
+  "p_quiet_under_1pct": 0.55,
+  "p_above_prev_by_gap": {
+   "-1.0": 0.23,
+   "-0.5": 0.35,
+   "0.0": 0.5,
+   "+0.5": 0.65,
+   "+1.0": 0.77
+  }
+ },
+ "claims": [
+  {
+   "id": "oc_up_gap_dn_big",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-17",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "oc_up_gap_dn",
+   "horizon": "day",
+   "p": 0.5,
+   "kind": "close_above_open",
+   "date": "2026-12-17",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "oc_up_gap_flat",
+   "horizon": "day",
+   "p": 0.51,
+   "kind": "close_above_open",
+   "date": "2026-12-17",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "oc_up_gap_up",
+   "horizon": "day",
+   "p": 0.53,
+   "kind": "close_above_open",
+   "date": "2026-12-17",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "oc_up_gap_up_big",
+   "horizon": "day",
+   "p": 0.55,
+   "kind": "close_above_open",
+   "date": "2026-12-17",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "quiet_gap_dn_big",
+   "horizon": "day",
+   "p": 0.38,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-17",
+   "if_gap": [
+    -9.0,
+    -1.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "quiet_gap_dn",
+   "horizon": "day",
+   "p": 0.56,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-17",
+   "if_gap": [
+    -1.0,
+    -0.3
+   ],
+   "pct": 1.0,
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "quiet_gap_flat",
+   "horizon": "day",
+   "p": 0.64,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-17",
+   "if_gap": [
+    -0.3,
+    0.3
+   ],
+   "pct": 1.0,
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "quiet_gap_up",
+   "horizon": "day",
+   "p": 0.58,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-17",
+   "if_gap": [
+    0.3,
+    1.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "quiet_gap_up_big",
+   "horizon": "day",
+   "p": 0.52,
+   "kind": "abs_open_close_under",
+   "date": "2026-12-17",
+   "if_gap": [
+    1.0,
+    9.0
+   ],
+   "pct": 1.0,
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "above_prev",
+   "horizon": "day",
+   "p": 0.78,
+   "kind": "close_above",
+   "date": "2026-12-17",
+   "level": 696.15,
+   "written": "2026-12-17T08:04:15-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "day",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-17",
+   "low": 690.0,
+   "high": 720.0,
+   "written": "2026-12-17T08:04:15-05:00"
+  }
+ ],
+ "zh": "周四（12-17），这份是当天早上写的，不是前一晚：主会话从 12-14 晚上停到今天早上，12-16 没有预测。昨天芯片带着大盘反弹（标普 +1.1%，芯片 ETF +5.5%），原因是报道说美国愿意对中国多卖芯片、苹果向美光下了 85 亿美元订单。今早盘前标普再高开约 1.3%，但利率和油价也在涨；本周前两次高开都收在开盘价下方。按开盘跳空分档，收在开盘价上方：低开超过 1% 0.53；低开 0.3%-1% 0.50；平开 0.51；高开 0.3%-1% 0.53；高开超过 1% 0.55。开到收在 1% 以内：0.38、0.56、0.64、0.58、0.52。收在 696.15 上方 0.78（因为已经看得到高开，这一条比平时晚上写的容易）；80% 区间 690-720。方向都在一半附近，不下注。今晚美光和耐克发财报。"
+}
