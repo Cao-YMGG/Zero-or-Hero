@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "done": false,
+  "done": true,
   "variants": {
     "catalyst_open_hero@2026-12-14": {
       "entered": true,
@@ -11,11 +11,12 @@
         "direction": "call",
         "entry_time": "2026-12-14T09:32:00-05:00",
         "entry_price": 0.98,
-        "peak": 2.47,
+        "peak": 2.59,
         "qty": 3,
-        "last": 2.24,
-        "last_time": "2026-12-17T15:16:15-05:00"
-      }
+        "last": 2.21,
+        "last_time": "2026-12-17T15:45:18-05:00"
+      },
+      "hold": true
     },
     "claude_bias": {},
     "meta_follow2": {},
@@ -35,9 +36,10 @@
         "entry_price": 0.08,
         "peak": 0.38,
         "qty": 48,
-        "last": 0.23,
-        "last_time": "2026-12-17T15:16:15-05:00"
-      }
+        "last": 0.13,
+        "last_time": "2026-12-17T15:45:18-05:00"
+      },
+      "hold": true
     },
     "catalyst_intraday": {},
     "catalyst_intraday_hero": {},
