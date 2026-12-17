@@ -8,6 +8,7 @@ Every signal on the 14 ETFs is recorded, without a slot limit, so the log is the
 with an order in the last minutes; the note says how much is lost by buying the next open.
 
     python -m zoh.research.oversold --today      # after the close: exits first, then new signals
+                                                 # (closes missed since the last run are applied in order)
 """
 import argparse
 import csv
@@ -67,6 +68,19 @@ def step(rows, bars, today):
     return rows
 
 
+def catch_up(rows, bars, today):
+    """Apply every close after the log's last entry or exit, in order, up to `today`. `step` applies one close; run
+    after skipped days it stamped an exit that fell on a skipped day with the later day's close (2026-12-17: IGV's
+    exit of 12-16 at 97.90 written as 12-17 at 101.20, after two days on which nothing ran)."""
+    seen = [r[k] for r in rows for k in ("entry_date", "exit_date") if r.get(k)]
+    if not seen:
+        return step(rows, bars, today)
+    last = max(seen)
+    for day in sorted({d for v in bars.values() for d, _ in v if last < d <= today}):
+        rows = step(rows, bars, day)
+    return rows
+
+
 def load():
     if not LOG.exists():
         return []
@@ -107,7 +121,7 @@ def main():
     raw = Alpaca().daily_bars_multi(ETFS, end - timedelta(days=330), end)
     bars = {s: [(b["t"][:10], b["c"]) for b in v] for s, v in raw.items()}
     today = max(v[-1][0] for v in bars.values() if v)
-    rows = step(load(), bars, today)
+    rows = catch_up(load(), bars, today)
     save(rows)
     print(summary(rows, today))
 
