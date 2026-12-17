@@ -1,4 +1,4 @@
-# Headlines since 2026-12-16 16:00 ET (as of 2026-12-17 15:16 ET)
+# Headlines since 2026-12-16 16:00 ET (as of 2026-12-17 17:24 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -18,6 +18,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-16 22:02 | GS | target up | Goldman Sachs Maintains Buy Rating on Nucor and Raises Price Target |
 | 12-16 20:01 | MCD | upgrade | Analyst Stephan Lingnau Upgrades McDonald's Rating |
 | 12-16 16:31 | NFLX | rating | JPMorgan Maintains Overweight Rating on Netflix |
+| 12-17 16:31 | ORCL |  | Oracle Reports $555 Million Restructuring Charge |
+| 12-17 16:31 | ORCL |  | VeriKlick Joins Oracle PartnerNetwork |
+| 12-17 16:31 | V |  | Visa Reports No Impact to Payments Data Following Third-Party Security Incident |
+| 12-17 16:31 | GEV |  | GE Vernova Independent Non-Executive Chair Acquires Additional Shares |
 | 12-17 15:02 | GS |  | Goldman Sachs Adjusts Price Target on Nucor |
 | 12-17 15:01 | JPM |  | J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey |
 | 12-17 14:02 | VST |  | Vistra Recognized by NaVOBA for Commitment to Veteran-Owned Businesses |

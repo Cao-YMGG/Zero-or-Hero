@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-17T15:16-05:00",
+ "as_of": "2026-12-17T17:24-05:00",
  "since": "2026-12-16T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-17 16:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Reports $555 Million Restructuring Charge",
+   "source": "fiscal.ai",
+   "url": "https://www.erp-leaders.com/news/oracle-booked-555-million-in-one-quarter-to-restructure-calcalist/"
+  },
+  {
+   "time": "12-17 16:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "VeriKlick Joins Oracle PartnerNetwork",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/963267606/veriklick-joins-oracle-s-partner-program"
+  },
+  {
+   "time": "12-17 16:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Reports No Impact to Payments Data Following Third-Party Security Incident",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cyberattacks-hit-financial-services-as-ai-driven-intrusions-climb/"
+  },
+  {
+   "time": "12-17 16:31",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "GE Vernova Independent Non-Executive Chair Acquires Additional Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007911150/ge-vernova-independent-non-executive-chair-of-the-board-acquires"
+  },
   {
    "time": "12-17 15:02",
    "symbols": [
