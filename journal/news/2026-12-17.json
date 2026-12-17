@@ -1,0 +1,436 @@
+{
+ "as_of": "2026-12-17T07:58-05:00",
+ "since": "2026-12-16T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Senior Vice President Sells $12 Million in Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/tesla-insider-sold-shares-worth-12-023-046-according-to-a-recent-sec-filing-ce7850dcd18ffe22"
+  },
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Reports of SpaceX-Broadcom AI Chip Partnership Denied",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/spacex-developing-ai-chip-with-broadcom-ce7850dcd180f723"
+  },
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Announces Significant Investment in Swiss Operations",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/salesforce-aktie-fester-konzern-investiert-kraftig-in-schweizer-standorte-1036845572"
+  },
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation",
+   "source": "fiscal.ai",
+   "url": "https://michaelwest.com.au/top-democrat-probes-whether-doj-fbi-shielded-huang-aap/"
+  },
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Withdraws Sell Rating for Smartsheet Inc.",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/smartsheet-inc-jpmorgan-chase-zieht-seine-verkaufsbewertung-zurueck-ce7850dcd08ef424"
+  },
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "FreeCast Integrates Coinbase Debit Cards for MediaPay Streaming Payments",
+   "source": "fiscal.ai",
+   "url": "https://www.fidelity.com/news/article/technology/202612170400BIZWIRE_USPR_____20261217_BW097195"
+  },
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "New York City Council Members and Amazon Teamsters Hold Event",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/r-e-p-e-a-t----teamsters-to-rally-at-new-york-city-hall-ahead-of-delivery-protection-act-vote-302970150.html"
+  },
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "Wolfpack Report Identifies Vistra as ERock Customer",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423315/0/en/johnson-fistel-investigates-erock-inc-nyse-eroc-over-backlog-disclosures-following-wolfpack-research-report.html"
+  },
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Researchers Identify New iOS Malware Targeting Keychain and Apple Notes",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423302/0/en/ghostbroker-roots-android-devices-and-darkswordbroker-targets-ios-eset-research-discovers.html"
+  },
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "upgrade",
+   "headline": "Morgan Stanley Upgrades Array Technologies to Overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-array-technologies-to-overweight-from-equalweight-price-target-is-6-ce7850ddd989f627"
+  },
+  {
+   "time": "12-17 07:31",
+   "symbols": [
+    "PG"
+   ],
+   "rating": "upgrade",
+   "headline": "Piper Sandler Upgrades Procter & Gamble to Overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_a172fc84-12a0-471a-9335-411c3ff9b2c3"
+  },
+  {
+   "time": "12-17 06:32",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Issues Sell Rating on M&T Bank Corporation",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/m-t-bank-corporation-jpmorgan-chase-gibt-eine-verkaufsbewertung-ab-ce7850dcd08ef224"
+  },
+  {
+   "time": "12-17 06:32",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Discloses Reduction in Ashtead Technology Holdings Stake",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/ashtead-technology-holdings--at./holding-s-in-company/9929919"
+  },
+  {
+   "time": "12-17 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "downgrade",
+   "headline": "Goldman Sachs Downgrades Bright Horizons Family Solutions to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-downgrades-bright-horizons-family-solutions-to-neutral-from-buy-price-target-53-ce7850dcd080f027"
+  },
+  {
+   "time": "12-17 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Approves Share Lock-Up Exception for SpaceX",
+   "source": "fiscal.ai",
+   "url": "https://www.euro2day.gr/news/world/article/2385246/spacex-o-mask-exasfalise-to-dikaioma-na-dorisei-me.html"
+  },
+  {
+   "time": "12-17 06:32",
+   "symbols": [
+    "WFC"
+   ],
+   "rating": "upgrade",
+   "headline": "JPMorgan Upgrades Wells Fargo to Overweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-upgrades-wells-fargo-to-overweight-from-neutral-price-target-is-92-ce7850dcd08df42c"
+  },
+  {
+   "time": "12-17 06:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Platforms Expands Muse AI Capabilities",
+   "source": "fiscal.ai",
+   "url": "https://ch.marketscreener.com/boerse-nachrichten/meta-platforms-erweitert-muse-ai-um-neue-funktionen-zur-bild-und-videoerstellung-ce7850dcd181fe26"
+  },
+  {
+   "time": "12-17 06:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Implements New Safety and Usage Restrictions for Teen Users",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/meta-fuehrt-app-beschrankungen-fuer-teenager-in-den-usa-ein-1036845265"
+  },
+  {
+   "time": "12-17 06:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "SpaceX Developing AI Chip With Broadcom",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/spacex-developing-ai-chip-with-broadcom-ce7850dcd180f723"
+  },
+  {
+   "time": "12-17 06:31",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "target down",
+   "headline": "Morgan Stanley Lowers Price Target for GE Vernova",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/flash/1007904713/ge-vernova-morgan-stanley-cuts-target-price-to-1250-00"
+  },
+  {
+   "time": "12-17 06:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Direct Collaborates on PYMNTS Intelligence Report Regarding Insurance Payouts",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/insurance/2026/72percent-of-insurers-send-no-real-time-payouts-as-policyholders-wait/"
+  },
+  {
+   "time": "12-17 06:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Principal Accounting Officer Sells Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007888286/costco-wholesale-insider-sold-shares-worth-1243245-according-to-a"
+  },
+  {
+   "time": "12-17 06:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "TRUBAR Launches Dessert-Inspired Protein Bars at Costco",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/trubar-rolls-out-its-dessert-inspired-protein-bars-in-costco-with-nationwide-expansion-coming-302970057.html"
+  },
+  {
+   "time": "12-17 06:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla China Launches Limited-Time FSD Transfer Program",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/stock/TSLA-US/news"
+  },
+  {
+   "time": "12-17 06:31",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "ExxonMobil and Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/exxonmobil-partners-reach-final-investment-decision-on-13-85-billion-papua-lng-project--ce7850dcd180f02d"
+  },
+  {
+   "time": "12-17 06:31",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "downgrade",
+   "headline": "Morgan Stanley Downgrades SolarEdge Technologies to Underweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-solaredge-technologies-to-underweight-from-equalweight-price-target-15-ce7850dcd081fe24"
+  },
+  {
+   "time": "12-17 03:02",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Carvolix Advances DRY Pivotal Study of ARTUS\u00ae and Expands into Western Europe",
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_ae58ce2a-bb98-4a36-962b-7c8032621dcb"
+  },
+  {
+   "time": "12-16 22:02",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Reports of New York Attorney General Investigation into Palantir",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/PLTR-US?chain_id=Name1K9-3FXPhg.1lhro00&global_content=%7B%22promote_id%22%3A11927%2C%22sub_promote_id%22%3A45%2C%22f%22%3A%22www.moomoo.com%2Fau%2Fhans%2Flearn%2Fdetail-u-s-treasuries-sell-off-is-it-time-to-buy-the-dip-116884-241041438%22%7D"
+  },
+  {
+   "time": "12-16 22:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "target up",
+   "headline": "Goldman Sachs Maintains Buy Rating on Nucor and Raises Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007789185/goldman-sachs-maintains-nucor-nueus-with-buy-rating-raises-target"
+  },
+  {
+   "time": "12-16 22:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Forecasts Increased Global Energy Investment Amid Hormuz Disruptions",
+   "source": "fiscal.ai",
+   "url": "https://energynow.ca/2026/12/goldman-sachs-expects-hormuz-disruption-to-spur-global-energy-investment/"
+  },
+  {
+   "time": "12-16 22:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Subaru Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-subaru-s-price-target-to-3-300-yen-ce7850dcdf8cf421"
+  },
+  {
+   "time": "12-16 20:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs in Talks for $17 Billion Debt Financing for Anthropic",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007807664/anthropic-in-talks-with-goldman-apollo-blackstone-on-17-billion"
+  },
+  {
+   "time": "12-16 20:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Begins Rolling Out Personal AI Agent 'Muse' on Smart Glasses",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/"
+  },
+  {
+   "time": "12-16 20:01",
+   "symbols": [
+    "MCD"
+   ],
+   "rating": "upgrade",
+   "headline": "Analyst Stephan Lingnau Upgrades McDonald's Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/post/1007803454/erste-group-upgrades-mcdonald-s-mcdus-to-buy-rating"
+  },
+  {
+   "time": "12-16 19:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Pfizer",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-pfizer-to-24-from-28-ce7850dfd08df620"
+  },
+  {
+   "time": "12-16 17:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Research Highlights Walmart's AI Agent Strategy",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html"
+  },
+  {
+   "time": "12-16 17:31",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "ExxonMobil and Chevron Sign Preliminary Agreements to Reestablish Operations in Iraq",
+   "source": "fiscal.ai",
+   "url": "https://www.rigzone.com/news/wire/chevron_exxon_move_closer_to_regaining_iraq_foothold-16-dec-2026-185330-article/"
+  },
+  {
+   "time": "12-16 16:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Four US States File Lawsuit Against Meta and Other AI Firms",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/four-states-sue-anthropic-meta-other-ai-firms-to-suspend-advanced-model-development-ce7850dcda8bf72c"
+  },
+  {
+   "time": "12-16 16:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Declares Preferred Stock Dividends",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/bank-of-america-declares-preferred-stock-dividends-payable-in-january-and-february-2027-302969781.html"
+  },
+  {
+   "time": "12-16 16:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America and JPMorgan to Finance GlobalFoundries Plants in New York",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bank-of-america-jpmorgan-to-help-finance-two-globalfoundries-plants-in-new-york-ce7850dcdd8af126"
+  },
+  {
+   "time": "12-16 16:32",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Markets Seeks US Trust Bank Charter for Crypto Custody",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/robinhood-markets-seeks-us-trust-bank-charter-for-crypto-custody-ce7850dcdd8ef121"
+  },
+  {
+   "time": "12-16 16:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "rating",
+   "headline": "JPMorgan Maintains Overweight Rating on Netflix",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70404694-jpmorgan-stuft-netflix-com-inc-auf-overweight-322.htm"
+  },
+  {
+   "time": "12-16 16:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "City of Bettendorf Expands Use of Oracle NetSuite for Government",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/oracle-advances-financial-transparency-and-efficiency-for-city-of-bettendorf-302968650.html"
+  }
+ ]
+}
