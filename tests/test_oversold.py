@@ -49,6 +49,20 @@ class OversoldRule(unittest.TestCase):
         self.assertEqual(rows[0]["days"], "10")
         self.assertLess(float(rows[0]["pct"]), 0)
 
+    def test_catch_up_applies_missed_closes_in_order(self):
+        closes = self.rising_then([125.0, 123.5, 122.0])
+        first = {"SPY": series(closes)}
+        rows = ov.step([], first, first["SPY"][-1][0])
+        # three closes later, none of them applied on its day: out on the second, far higher on the third
+        later = {"SPY": series(closes + [121.5, 126.0, 140.0])}
+        exit_day, today = later["SPY"][-2][0], later["SPY"][-1][0]
+        stale = ov.step(rows, later, today)                     # what a single late run wrote before
+        self.assertEqual((stale[0]["exit_date"], stale[0]["exit_close"]), (today, "140.00"))
+        caught = ov.catch_up(rows, later, today)
+        self.assertEqual((caught[0]["exit_date"], caught[0]["exit_close"], caught[0]["days"]), (exit_day, "126.00", "2"))
+        self.assertEqual(ov.catch_up(caught, later, today), caught)   # a second run changes nothing
+        self.assertEqual(ov.catch_up([], first, first["SPY"][-1][0]), rows)   # an empty log: today's close only
+
 
 if __name__ == "__main__":
     unittest.main()
