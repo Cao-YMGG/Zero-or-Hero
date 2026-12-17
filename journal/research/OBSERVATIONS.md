@@ -183,3 +183,17 @@ each part, one line each: the date, what happened, what it suggested, where it s
   closed 2.75% under its open. catalyst_open's stake ($77) could not buy any contract at 0.06 delta or more, so the option
   sample is the hero's alone. (4) A reversal with no headline at the turn: AI hardware was 4% to 9% above its open at 10:16
   (AMD, MU, MRVL, CIEN) and AMD, MU and MRVL closed 2.2% to 3.4% below their opens; SPY's high was at 09:48 and its close at the low.
+- 2026-12-17: (1) The same reading of the same names, two opposite days: at 10:16 on 12-14 and on 12-17 the chip leaders
+  were 3% to 5% above their opens with no session headline and were left out as chased at the highs (T3). On 12-14 they
+  closed 6% to 7.5% lower from there; on 12-17 they went on another 3% to 4% (AMD, MRVL, MU, NVDA) and SPY closed at its
+  high. Nothing at 10:16 told the two apart (R5). (2) catalyst_open's trail on a cheap contract: the WFC 77.5 call bought
+  at $0.08 was sold at $0.07 an hour later (peak $0.13), and traded at $0.38 afterwards. The trail arms once the peak is
+  50% over the entry (four cents here) and its floor is then the entry price: a five-cent wiggle on an eight-cent contract
+  closes the trade. One case; I found no split by the contract's price in EXITS.md.
+  (3) The upgrade sniper that closed above its open (WFC +2.0%) did so on a day every bank rose 2% to 3%: no more than
+  JPM (+2.0% from its open) or SPY. Four before it closed below their opens; none of the five says anything about R4.
+  (4) Size: the quiet claim missed three sessions running (0.60, 0.62, 0.52; -1.43%, -1.79%, +2.02%) while 20-day
+  volatility went from 27% to 30%. The arithmetic was at 0.55, 0.55 and 0.52: it missed too, by less on the first two. (5) Operations: the
+  account's usage limit stopped every routine for two trading days (12-15, 12-16); GitHub's own start of the bot came
+  21, 17, 8 and 5 hours late on 12-14 to 12-17, so nothing traded on the two days. The oversold record, run once after
+  the gap, stamped an exit of 12-16 with 12-17's close (+5.4% for +1.9%); replayed in order and the script now does it.
