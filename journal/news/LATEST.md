@@ -1,4 +1,4 @@
-# Headlines since 2026-12-16 16:00 ET (as of 2026-12-17 14:46 ET)
+# Headlines since 2026-12-16 16:00 ET (as of 2026-12-17 15:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -18,6 +18,8 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-16 22:02 | GS | target up | Goldman Sachs Maintains Buy Rating on Nucor and Raises Price Target |
 | 12-16 20:01 | MCD | upgrade | Analyst Stephan Lingnau Upgrades McDonald's Rating |
 | 12-16 16:31 | NFLX | rating | JPMorgan Maintains Overweight Rating on Netflix |
+| 12-17 15:02 | GS |  | Goldman Sachs Adjusts Price Target on Nucor |
+| 12-17 15:01 | JPM |  | J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey |
 | 12-17 14:02 | VST |  | Vistra Recognized by NaVOBA for Commitment to Veteran-Owned Businesses |
 | 12-17 14:02 | COIN |  | Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryptography |
 | 12-17 14:02 | RKLB |  | Rocket Lab Completes Acquisition of Iridium Communications |

@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-17T14:46-05:00",
+ "as_of": "2026-12-17T15:16-05:00",
  "since": "2026-12-16T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-17 15:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Nucor",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-nucor-to-339-from-336-ce7850ddda8cf425"
+  },
+  {
+   "time": "12-17 15:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261217ny23349/jp-morgan-survey-underscores-not-for-profit-healthcare-investment-offices-alignment-of-portfolio-decisions-with-broader-financial-and-operational-priorities"
+  },
   {
    "time": "12-17 14:02",
    "symbols": [
