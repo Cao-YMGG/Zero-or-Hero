@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|
 | premarket | 107 | 51% | 29% | +0.02% | -0.05% | +0.13% | 52% |
 | intraday | 99 | 47% | 20% | -0.09% | -0.18% | -0.06% | 42% |
-| sniper | 22 | 55% | 36% | -0.10% | -0.27% | +0.09% | 64% |
+| sniper | 22 | 55% | 36% | -0.08% | -0.25% | +0.09% | 64% |
 | review | 6 | 67% | 17% | -0.15% | -0.40% | -0.21% | 50% |
 
 ## By direction
@@ -29,7 +29,7 @@
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
 | none | 200 | 50% | 26% | -0.01% | -0.05% | +0.04% | 47% |
-| shadow | 20 | 50% | 25% | -0.23% | -0.43% | -0.14% | 60% |
+| shadow | 20 | 50% | 25% | -0.21% | -0.41% | -0.14% | 60% |
 | real | 13 | 54% | 23% | -0.22% | -0.44% | +0.12% | 62% |
 | bot | 1 | 100% | 0% | +0.10% | - | +0.76% | 100% |
 
@@ -38,7 +38,7 @@
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
 | not stated | 150 | 52% | 26% | +0.04% | -0.01% | +0.04% | 47% |
-| yes | 33 | 52% | 24% | -0.23% | -0.34% | -0.04% | 61% |
+| yes | 33 | 52% | 24% | -0.22% | -0.33% | -0.03% | 61% |
 | no | 27 | 52% | 30% | -0.07% | -0.31% | +0.03% | 52% |
 | maybe | 24 | 38% | 21% | -0.30% | -0.67% | +0.11% | 46% |
 
@@ -60,7 +60,7 @@ The stock's open against the prior close, signed the idea's way: how much of the
 |---|---|---|---|---|---|---|---|
 | opened against it | 82 | 52% | 22% | -0.04% | -0.14% | +0.05% | 49% |
 | under 1.5% its way | 59 | 46% | 20% | -0.37% | -0.49% | -0.11% | 54% |
-| 1.5% to 3% its way | 43 | 47% | 30% | -0.01% | -0.17% | +0.20% | 47% |
+| 1.5% to 3% its way | 43 | 47% | 30% | +0.00% | -0.16% | +0.20% | 47% |
 | 3% or more its way | 50 | 56% | 34% | +0.31% | +0.16% | +0.03% | 46% |
 
 ## After the market (since 2026-11-18, all rows)
@@ -70,11 +70,11 @@ The move with beta times SPY's move over the same minutes taken out (60-day beta
 | group | ideas | positive after the market | avg after the market | w/o best | avg raw move |
 |---|---|---|---|---|---|
 | all ideas | 234 | 49% | +0.00% | -0.03% | -0.04% |
-| picked (sniper or intraday pick) | 33 | 67% | +0.38% | +0.29% | -0.23% |
+| picked (sniper or intraday pick) | 33 | 67% | +0.38% | +0.29% | -0.22% |
 | listed, not picked | 201 | 46% | -0.06% | -0.09% | -0.01% |
 | call | 141 | 50% | +0.21% | +0.17% | -0.27% |
 | put | 93 | 47% | -0.32% | -0.39% | +0.31% |
-| conviction yes | 33 | 67% | +0.38% | +0.29% | -0.23% |
+| conviction yes | 33 | 67% | +0.38% | +0.29% | -0.22% |
 | conviction no | 27 | 52% | +0.55% | +0.34% | -0.07% |
 | conviction maybe | 24 | 33% | -0.04% | -0.26% | -0.30% |
 | company_news | 59 | 54% | +0.14% | +0.03% | -0.42% |
@@ -84,7 +84,7 @@ The move with beta times SPY's move over the same minutes taken out (60-day beta
 | relative_weakness | 17 | 53% | +0.11% | -0.26% | -0.14% |
 | peer_readthrough | 11 | 64% | +0.63% | +0.21% | +1.36% |
 | gapdown_rebound | 10 | 60% | +0.59% | +0.33% | -0.73% |
-| sniper | 10 | 70% | +0.16% | -0.00% | -0.28% |
+| sniper | 10 | 70% | +0.16% | -0.00% | -0.25% |
 | rotation_laggard | 9 | 33% | -0.77% | -1.16% | -1.38% |
 | sympathy | 9 | 33% | +0.15% | -0.31% | -0.51% |
 | financing_fade | 8 | 25% | -0.92% | -1.21% | +0.53% |
@@ -113,7 +113,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 | relative_weakness | 17 | 41% | 18% | -0.14% | -0.53% | -0.14% | 41% |
 | peer_readthrough | 11 | 45% | 45% | +1.36% | +0.75% | +1.09% | 64% |
 | gapdown_rebound | 10 | 40% | 10% | -0.73% | -0.94% | -0.35% | 30% |
-| sniper | 10 | 50% | 30% | -0.28% | -0.55% | -0.40% | 60% |
+| sniper | 10 | 50% | 30% | -0.25% | -0.55% | -0.39% | 60% |
 | rotation_laggard | 9 | 33% | 11% | -1.38% | -1.83% | -0.59% | 33% |
 | sympathy | 9 | 56% | 22% | -0.51% | -0.86% | -0.14% | 44% |
 | financing_fade | 8 | 62% | 38% | +0.53% | +0.22% | -0.13% | 50% |
@@ -128,7 +128,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
-| sniper | 10 | 50% | 30% | -0.28% | -0.55% | -0.40% | 60% |
+| sniper | 10 | 50% | 30% | -0.25% | -0.55% | -0.39% | 60% |
 | analyst | 3 | 33% | 33% | +0.06% | -1.15% | +0.35% | 33% |
 | other types (fewer than 3 ideas each) | 2 | 50% | 0% | -0.56% | -1.53% | -0.39% | 50% |
 
