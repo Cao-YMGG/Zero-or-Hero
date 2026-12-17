@@ -80,6 +80,11 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
    - Main session, 2026-12-14: item 7 read (Log). It gives the mechanism (hedgers long gamma sell rises and buy falls)
      and no number on the last half hour's direction; its data end in June 2023. Still wanted: a source with 2023-2026
      data (queue item 7b, or a dealer-gamma series someone publishes with its method).
+7. (2026-12-17) Zarattini, Aziz, "Can Day Trading Really Be Profitable?" (SSRN 4416622, 2023), the QQQ and TQQQ
+   paper: the number of trades, what the stop and the entry are assumed to fill at, and the result by year. Also the
+   two replications a search listed and this machine did not read: an MQL5 blog post on five index CFDs, 2015 to
+   2026 ("gross reproduced, net zero"), and a QuantConnect forum post on Nasdaq futures ("failed out of sample").
+   Low priority: the follow-up (Log, 12-17) already says where the result comes from.
 - Not wanted: indicator tutorials; "this made X%" with no count of trades; more on selling premium than C1 already
   covers (R7).
 
@@ -114,8 +119,10 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
 ## Queue
 1. ~~Gao, Han, Li, Zhou, "Market intraday momentum" (JFE 2018), full text~~ 2026-12-11, main session (Log).
 2. ~~Vilkov, "0DTE Trading Rules", full text or the author's data page~~ 2026-12-11, computer (Log; from the replication package).
-3. Zarattini, Aziz, "Can Day Trading Really Be Profitable?" (opening range breakout, 2023): the 09:35 entry, against
-   ENTRYMINUTE.md (09:35 beat 10:00 on 45 trades only).
+3. ~~Zarattini, Aziz, "Can Day Trading Really Be Profitable?" (opening range breakout, 2023): the 09:35 entry, against
+   ENTRYMINUTE.md (09:35 beat 10:00 on 45 trades only).~~ 2026-12-17, main session: the 2023 paper itself could not be
+   fetched (SSRN closed; the one open copy found reset the connection twice); its 2024 follow-up was read in full
+   instead (Log). The 2023 tables are request 7.
 4. ~~Option Alpha, "Morning vs. Afternoon 0DTE Backtested Options Strategies"~~ 2026-12-11, computer (Log).
 5. tastylive research on profit targets for same-day trades (a 25% target: win rate up, average profit down), against
    EXITS.md.
@@ -343,3 +350,49 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   and the same table says why it may not survive the quote: the afternoon contract is cheap, so a cent is a large
   share of it. C1's bar, when written, charges a cent a leg and 5% a side as LASTHALF did.
 
+### 2026-12-17 (Thu, 12:14 ET) — Zarattini, Barbon, Aziz, "A Profitable Day Trading Strategy For The U.S. Equity Market" (main session)
+- **Source and how read:** the working paper of 16 February 2024 (SSRN 4729284; Swiss Finance Institute paper 24-98),
+  23 pages, from the University of St. Gallen's repository (alexandria.unisg.ch); read as `paper` (full text and
+  tables; the figures only through their captions). It is the follow-up to the queue's first open item, the 2023
+  paper on QQQ, which could not be fetched; the follow-up restates that one in a sentence (a 5-minute opening range
+  breakout on TQQQ made 1,484% from 2016 to 2023 against 169% for QQQ held). No post-mortem ran yesterday and the
+  owner raised no question, so the queue's first item it was.
+- **The claim:** buy a stock when it breaks the high of its first five minutes if that first candle closed up (short
+  the low if it closed down), stop at 10% of the 14-day average true range from the entry, out at the close. On every
+  liquid US stock this makes almost nothing: +29% in eight years, 3.2% a year, 41% of trades winning, against +198%
+  for the S&P 500 held. Limited each day to the 20 stocks with the highest volume in those five minutes relative to
+  their own 14-day average for the same five minutes (and at least 100% of it), it makes +1,637%, 41.6% a year,
+  Sharpe 2.81, worst fall 12%, 48% winning, no correlation with the index. By relative volume the average trade is
+  -0.02R under 100%, +0.08R over it, +0.38R over 30 times (R is the stop distance). Longer opening ranges are worse:
+  15 minutes 17.4% a year, 30 minutes 2.3%, 60 minutes 4.1%; the authors say they do not know why.
+- **The source's own evidence:** about 7,000 US stocks including delisted ones (CRSP), IQFeed minute data, January
+  2016 to December 2023; price above $5, a million shares a day, ATR above $0.50; each position sized to lose 1% of
+  capital at its stop, 4x leverage at most, $25,000 to start. Costs: a commission of $0.0035 a share and nothing
+  else: no spread, no slippage on the entry stop or on a stop-loss a few tenths of a percent away, no cost or
+  availability of shares to short. The number of trades is not given. There is no hold-out period; the stop width
+  was studied in the earlier paper and the top-20 cut is called "economic rationale rather than retrospective
+  optimization". The per-stock tables show what the profit is made of: the best names win 17% to 24% of the time
+  (NVDA 19%, TSLA 18%, AMD 17%), so it is many small stop-outs and a few trend days, the profile where the fill at
+  the stop decides the result. The authors: Aziz runs a proprietary trading firm and a paid trading community and
+  sells trading books; Zarattini runs Concretum Research and a backtesting product; Barbon is at St. Gallen and
+  heads AI at Concretum. A search listed two outside replications with net results near zero (not read; request 7).
+- **What our records say:** (1) Size. In price terms the edge is small, by my arithmetic and not the paper's: a
+  stop of 10% of ATR is about 0.2% to 0.4% of the price, so +0.08R is two or three hundredths of a percent a trade
+  and +0.38R about a tenth of a percent. R4 measured the same order on our side: +0.04% from 09:32 over 219 upgrades.
+  The paper turns that into 41% a year with 4x leverage, twenty names a day and a stop that costs nothing to hit. A
+  bought option cannot: our real fills on single-stock weeklies were 3% to 20% from the nearest print (FILLS.md), and
+  a tenth of a percent on the stock is a few percent of a short-dated option's price at best. (2) Shape. The
+  earlier the better, and little left by 10:00, is what we have seen twice: on SPY options 09:35 was the only entry
+  minute above zero at 10% a side, on 45 trades and in falling months only (ENTRYMINUTE.md), and a rating change is
+  in the price within two minutes (R4). (3) What we have not looked at: volume. Our gate asks only where the stock
+  is against its open; nothing in the sniper or the open-drive rules uses the opening minutes' volume. The paper's
+  whole result is that variable; its base rule without it is our R5 in other words (no edge in the direction of the
+  open by itself). (4) Today, one case and no more: catalyst_open bought the WFC 77.5 call at $0.08, the trail sold
+  it at $0.07 an hour later, and the contract traded at $0.37 after that. A tight stop on a thin option is not the
+  paper's free stop.
+- **Verdict:** `context`. It does not contradict R4 or R5 and gives no reason to move the gate or the sniper: taken
+  at face value the edge per trade is below what our contracts cost, and the paper charges no slippage where its
+  result is most exposed to it. Not put on the candidates list. Noted for a Sunday with room, as a question and not
+  a test: whether relative volume in the first five minutes separates the stored upgrade events' moves from 09:35
+  (stock moves first, both kinds of month); it would be a description of where the +0.04% comes from, and nothing
+  to trade unless the option arithmetic changes.
