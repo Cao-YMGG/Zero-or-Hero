@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-17",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.55,
+ "summary": "No SPY bet. SPY is +1.15% before the open (08:31), QQQ +1.7%, chips +3.2% on top of Wednesday's +5.5%: the rally on reports that the US will sell more chips to China and on Apple's $8.5B Micron order goes on, with no new headline this morning. Against it, the 10-year is near 4.93%, oil is up another 2.7% (WTI near 80) and jobless claims came in low (181K against 195K), which keeps the Fed raising. A gap of more than 1% on a volatile day closed above its open 59% of 63 times; the two smaller gap-ups this week both closed well under theirs. p_up 0.55, the number in this morning's forecast file for that gap; no call. Micron reports after the close. The session was down on 12-15 and 12-16 (usage limit): no files exist for those days and the bot did not trade.",
+ "reasons": [
+  "Pre-market (Webull, 08:31 ET, against Wednesday's close 696.15): SPY 704.15 (+1.15%; +1.26% at 07:58; range 702.30-705.73), QQQ +1.65%, SMH +3.24%, IWM +0.65%, IGV +1.75%, XLF +0.37%, XLE +1.29%, XLV +0.61%, XLP -0.56%; TLT -0.76%, UUP -0.36%, USO +2.74%, VIXY -3.12%. Futures (Webull, 10 minutes delayed, 07:52): ES Mar +1.28% (7123.00, overnight 7029.25-7129.50), NQ +1.90%, 10-year note -0.32%, WTI Feb +2.58% (79.95). Stocks at 08:31: NVDA +4.8%, AMD +3.1%, MRVL +3.2%, ORCL +3.2%, GEV +3.1%, WFC +2.6%, TSLA +2.5%, PLTR +2.2%, GOOGL +2.0%, AVGO +1.8%, GS +1.8%, MSFT +1.6%, META +1.5%, AMZN +1.4%, XOM +1.4%, MU +1.2%, BAC +1.1%, JPM +1.0%, AAPL +0.4%; PG -0.8%, MCD -1.2%.",
+  "Why the night: the chip rally of Wednesday goes on. Reported causes (Reuters via Investing.com and KELO, TipRanks, Invezz; Kiplinger and Yahoo quoted in wraps): China's account that Trump told Xi the US is willing to export more chips to China, and Apple's $8.5B commitment for US-made Micron memory. Both came out on 12-16 and are in Wednesday's close (SMH +5.5%, MU +7.9%); the further +3.5% in SMH this morning has no new headline that I found. Against it: the 10-year rose about 6 bp to 4.90% on Wednesday and is near 4.93% this morning (TLT -0.8% to -0.9%), oil is up another 2.6% on tanker attacks in the Gulf (WTI near 80), and one report has an 80% chance of another Fed hike in January priced. The Bank of England held at 4% in a 5-4 vote against an expected hike (CNBC, Investing.com).",
+  "08:30 data (Webull calendar, read at 08:32): initial jobless claims 181K against 195K expected and 193K before; four-week average 187.0K (191.75K); continuing claims 1.683M against 1.69M expected (1.661M before). A firm labour market for a Fed that is raising rates: at the margin against stocks. The tape did not react: SPY +1.26% at 07:58, +1.15% at 08:31; TLT -0.91% then -0.76%. The Philadelphia Fed number and the ECB's 08:15 decision were not in the calendar or in two searches by 08:34; the bias is written without them, and neither moved the futures.",
+  "Where I come from this morning: the main session did not run from the evening of 12-14 to 07:57 today (the account's usage limit; EVOLUTION.md has the record). There is no bias file, check-in, review or forecast for 12-15 and 12-16, the bot did not trade on either day, and nothing is filled in afterwards. SPY over those days: 12-15 opened +0.53% and closed 688.57 (-1.79% from its open; reports put it on a hot core PPI, which I did not verify), 12-16 closed 696.15 (+0.61% from its open).",
+  "Base rates (context; python -m zoh.research.dayrates through 12-16): close above the open with 20-day volatility of 22% or more, by gap bucket 57%, 49%, 55%, 55%, 59% (47, 84, 100, 89, 63 days); today's bucket is a gap of more than +1%: 59% of 63, volatile Thursdays alone 50% of 8, every Thursday since 2016 47% of 19. This morning's forecast file (written 08:04, before the data) has 0.55 for that bucket and 0.53 for +0.3% to +1%. Both gap-ups earlier this week (Monday +0.32%, Tuesday +0.53%) closed more than 1.4% under the open: two days, an observation. None of it carries a call; p_up 0.55.",
+  "Sniper: WFC call, class upgrade, shadow only (S2). JPMorgan upgrades Wells Fargo to Overweight and keeps its $92 target (Benzinga via Alpaca 06:32 and via Webull 07:53; a search did not find a second independent source). WFC 76.18 at 08:31, +2.6% on 47,719 shares (+2.2% at 07:58) against JPM +1.0% and BAC +1.1%: inside T7's heavy line of about 3%, and close to it. Median target $96 against $74 (Webull; 19 of 28 analysts at buy or strong buy); reports 2027-01-14 (outside R3); banks neutral with one turn flag (S3 does not apply); -12.5% on the month and 3% above its one-year low. R4: a rating change is in the price by 09:32; named for catalyst_open's shadow record only. SUNDAY_TESTS 91: gaps of 1.5% to 3% were the worst group at the open (none of 9 above zero), too few to move the line. The contract is the 12-18 expiry (tomorrow), 0.10 delta.",
+  "Other rating and target changes read (LATEST.md 07:58, Webull news): Piper Sandler's upgrade of Procter & Gamble is Wednesday's (05:52 ET on 12-16; the feed re-posted it at 07:31 today): in Wednesday's close, not a sniper (PG -0.8% pre-market with the staples). An upgrade of McDonald's by an analyst I could not place (12-16 20:01): MCD -1.3% pre-market, against the rating; not listed. Morgan Stanley lowers its GE Vernova target (rating kept, as far as the headline says) with GEV +3.1% pre-market after +8.6% Wednesday: a put idea needs a put day, not listed. Truist raised its WFC target to $96 on 12-16 (in the close).",
+  "Company news read: Broadcom: a report of an AI chip developed with SpaceX (06:31) and a denial of the partnership (07:31), AVGO +1.8% with the group: two headlines against each other, not listed. Goldman in talks for $17B of debt financing for Anthropic (12-16 20:01): the financing worry of last week from the other side; ANT about +3% at 07:58. Reports of a New York attorney general investigation into Palantir (12-16 22:02): PLTR +2.2% pre-market, the tape is not with a put and it is not a put day. ExxonMobil's Papua LNG decision ($13.85B) and the Iraq agreements with Chevron: XOM +1.4% with oil; energy is `turning`, and a spending decision is not a same-day catalyst for the stock (S3). Meta's Muse roll-out on glasses and a suit by four states: META +1.5%, with the index. Tesla: an officer's $12M sale; TSLA +2.5% with the index. Accenture reported before the open (+4% at 08:31, +6% earlier): report day, out of bounds (R3).",
+  "Themes at the 12-16 close (zoh.research.themes): energy turning (REL_WEAK, BREADTH, RATIO_LOW): no call on XOM or CVX on oil's bounce (S3); optical heating (REL_STRONG, BREADTH_UP, RATIO_HIGH); chips neutral (turn BREADTH, heat REL_STRONG); internet neutral (heat PERIPH_UP); software and banks neutral with one turn flag each (BREADTH); health, consumer, industrials, power neutral. Drop lights: none lit. SMH closed 432.29 against a 20-day average of 435.88: S1's condition still holds, but stock_open_drive sits the week out (S5) and Thursday is not one of its days.",
+  "What can fire today (config; a Thursday in December's expiry week, not an event day in config/macro_events.json): the three open-drive ledgers sit out the whole week (S5). nvda_gapdown_put and meta_follow2 do not scan (no same-day NVDA or META expiry on a Thursday). catalyst_open (0.10 delta; on 12-14 its $77 stake could not buy a contract at delta 0.06 or more) and catalyst_open_hero act on the sniper at 09:31, shadow only. So no real order can be placed today. The hero shadow from 12-14 (MRVL 177.5 call, 12-18) is held to expiry; MRVL 164.2 pre-market.",
+  "Report window (R3): MU reports today after the close: no MU idea today or Friday. NKE reports tonight, ACN this morning (neither in our 25). ORCL reported 12-14. WFC reports 2027-01-14 (Webull calendar): outside the window. Read-through: Micron tonight is the test of this week's memory and storage rally (memory +9.9%, disk storage +11.1% on Wednesday)."
+ ],
+ "events": [
+  "08:30 jobless claims, the Philadelphia Fed survey, export prices; Goolsbee on CNBC",
+  "08:15 ECB decision (a 25 bp hike to 2.75% expected); the Bank of England held at 4% (5-4)",
+  "10:00 pending home sales; 11:00 Kansas City Fed survey; 4-week bill auction, no coupon auction",
+  "Accenture before the open; Micron and Nike after the close; Friday: Bank of Japan, monthly and quarterly option expiry"
+ ],
+ "inputs": {
+  "spy_premarket_pct": 1.15,
+  "qqq_premarket_pct": 1.65,
+  "es_futures_pct": 1.28,
+  "vixy_premarket_pct": -3.12,
+  "wti_pct": 2.58,
+  "uso_premarket_pct": 2.74,
+  "us10y": 4.93,
+  "us10y_change_bp": 3,
+  "tlt_premarket_pct": -0.76,
+  "uup_premarket_pct": -0.36,
+  "overnight": "ES Mar 7029.25-7129.50 overnight, 7123.00 at 07:52 against a settle of 7032.75 (Webull, 10 minutes delayed); SPY's extended range 702.30-705.73 at 07:58. The 10-year level (about 4.93%) is from one early-Thursday report after a 4.90% close; no VIX or dollar-index quote was read this morning (VIXY and UUP stand in). Asia and Europe were not read: the time went to the two missed days."
+ },
+ "rotation": {
+  "heating": [
+   "optical (heating by the model: +7.0% on the week, +12.0% on the month), disk storage (+7.9%, +18.8%), memory on the week (+3.5%) though -38.6% on the month",
+   "this morning: chips +3.2% (NVDA +4.8%, AMD +3.1%, MRVL +3.2%, MU +1.2% before its report), software +1.7%, ORCL +3.2%, TSLA +2.5%"
+  ],
+  "cooling": [
+   "energy (turning: -9.6% on the week), industrials -6.4%, consumer -6.0%, health -5.6%, banks -4.9%, GPU -7.2% on the week and -21.0% on the month",
+   "this morning: staples -0.6% (PG -0.8%, MCD -1.2%), long bonds -0.8%"
+  ],
+  "note": "One-week returns to the 12-16 close: disk +7.9%, optical +7.0%, memory +3.5%, CPU +1.0%, power -0.7%, SMH -0.8%, QQQ -2.3%, IGV -3.3%, SPY -3.9%, internet -3.9%, XLP -4.0%, XLV -4.1%, banks -4.9%, IWM -5.1%, health -5.6%, consumer -6.0%, industrials -6.4%, NVDA -7.2%, energy -9.6%; TLT +0.7%. Wednesday alone: disk +11.1%, optical +10.7%, memory +9.9%, CPU +7.7%, SMH +5.5%, power +4.6%, NVDA +3.4%, banks +1.4%, SPY +1.1%; health and consumer -0.4%. The week is a fall in everything but AI hardware outside Nvidia. R6: describes, does not forecast.",
+  "theme_state": {
+   "chips": "neutral (turn BREADTH; heat REL_STRONG)",
+   "internet": "neutral (heat PERIPH_UP)",
+   "software": "neutral (turn BREADTH)",
+   "banks": "neutral (turn BREADTH)",
+   "health": "neutral",
+   "energy": "turning (REL_WEAK, BREADTH, RATIO_LOW)",
+   "consumer": "neutral",
+   "industrials": "neutral",
+   "power": "neutral",
+   "optical": "heating (REL_STRONG, BREADTH_UP, RATIO_HIGH)",
+   "lights": "none lit at the 12-16 close"
+  }
+ },
+ "sniper": {
+  "symbol": "WFC",
+  "direction": "call",
+  "class": "upgrade",
+  "confidence": 0.25,
+  "catalyst": "JPMorgan upgrades Wells Fargo to Overweight and keeps its $92 target (Benzinga via Alpaca 06:32 ET and via Webull 07:53 ET; not found on a second independent source in a search). WFC 76.18 at 08:31 (+2.61% pre-market, thin: 47,719 shares), inside T7's heavy line of about 3%. $74 against a median target of $96 (Webull; 19 of 28 analysts at buy or strong buy); reports 2027-01-14 (outside R3); banks neutral with one turn flag, -4.9% on the week and WFC -12.5% on the month, near its one-year low (71.93). R4: no edge after 09:32; named for catalyst_open's shadow record (S2). SUNDAY_TESTS 91: gaps of 1.5% to 3% were the worst group at the open (0 of 9), too few to move the line.",
+  "wrong_if": "WFC is below its open at 10:00."
+ },
+ "opportunities": [],
+ "zh": {
+  "summary": "今天不下注。盘前标普 +1.15%（8:31），纳指 +1.7%，芯片在昨天涨 5.5% 之后再涨 3.2%：起因还是昨天那两条（报道说美国愿意对中国多卖芯片、苹果向美光下 85 亿美元订单），今早没有新消息。不利的一面：10 年期利率接近 4.93%，油价再涨 2.7%（接近 80 美元），8:30 的初请失业金 18.1 万、比预期的 19.5 万少，说明就业仍然很强、加息还会继续。历史上波动大的日子高开超过 1%，63 次里 59% 收在开盘价上方；但本周前两次高开都收在开盘价下方 1.4% 以上。收在开盘价上方的概率写 0.55，够不上下注的线（0.60）。美光今晚收盘后发财报。另外：12-15、12-16 两天主会话因为账号用量额度用完停了，那两天没有任何文件，机器人也没有交易。",
+  "sniper": "狙击：富国银行（WFC）看涨，只记影子，信心低。摩根大通把它上调到增持、目标价 92 美元不变；盘前 +2.6%（76.18 美元），在 3% 的线以内但已经贴近，同行摩根大通和美国银行只涨 1%。分析师目标价中位数 96 美元，下次财报在 1 月 14 日；这只股票一个月跌了 12.5%，离一年低点只有 3%。按我们自己的规则，评级上调在开盘两分钟内就进了价格，这一单只是为了攒影子样本。今天没有别的想法值得列。",
+  "heating": "光通信、硬盘（一周 +7% 到 +8%）、存储（昨天 +10%）；今早芯片 +3.2%（英伟达 +4.8%、AMD +3.1%）、软件 +1.7%",
+  "cooling": "能源（主题转弱，一周 −9.6%）、工业、消费、医疗、银行（一周 −5% 到 −6%）；今早日用消费品 −0.6%、长期国债 −0.8%"
+ },
+ "generated_at": "2026-12-17T08:31:37-05:00"
+}
