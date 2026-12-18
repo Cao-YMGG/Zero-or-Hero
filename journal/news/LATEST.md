@@ -1,12 +1,28 @@
-# Headlines since 2026-12-17 16:00 ET (as of 2026-12-18 07:57 ET)
+# Headlines since 2026-12-17 16:00 ET (as of 2026-12-18 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-18 09:32 | CAT | rating | Bernstein Adjusts Caterpillar Price Target to $575 From $664 |
+| 12-18 09:32 | VST | rating | Mizuho Securities Adjusts Vistra Price Target to $163 From $169 |
+| 12-18 09:32 | XOM | upgrade | Mizuho Securities Upgrades Exxon Mobil to Outperform |
+| 12-18 09:32 | LOW | upgrade | Hisense Announces Lowe's-Exclusive Kitchen Upgrades |
+| 12-18 09:31 | C | downgrade | Citigroup Analysts Downgrade DBS Group to Neutral Amid Earnings Risks |
 | 12-18 07:32 | GS | upgrade | Oppenheimer Upgrades Goldman Sachs to Market Perform |
 | 12-18 07:32 | WFC | upgrade | Oppenheimer Upgrades Wells Fargo to Outperform |
 | 12-18 07:31 | MS | upgrade | Oppenheimer Upgrades Morgan Stanley to Market Perform |
+| 12-18 09:32 | COST |  | Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs |
+| 12-18 09:32 | TSLA |  | Tesla Cybercab Involved in Road Barrier Collision |
+| 12-18 09:32 | TSLA |  | Seaport Global Securities Adjusts Tesla Price Target |
+| 12-18 09:32 | LLY |  | Eli Lilly to Begin Foundayo Launch in Europe |
+| 12-18 09:31 | NVDA |  | NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers |
+| 12-18 09:31 | BAC |  | US Banks Face Heightened Cybersecurity Concerns Amid AI-Driven Threats |
+| 12-18 09:31 | UNH |  | Luigi Mangione Sentenced for Killing of UnitedHealthcare CEO Brian Thompson |
+| 12-18 09:01 | ARM |  | Arm Contributes 'Device Connect' Technology to Model Hardware Standard (MHS) |
+| 12-18 08:01 | GS |  | Goldman Sachs Revises 2027 Oil Spread Forecast |
+| 12-18 08:01 | LLY |  | Edison Scientific Collaborates with Eli Lilly |
+| 12-18 08:01 | AAPL |  | Apple Inc. Legal Proceedings Regarding iOS 26 Leaks |
 | 12-18 07:32 | NVDA |  | US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe |
 | 12-18 07:31 | COIN |  | Coinbase Launches 'Coinbase Collect' for On-Chain Trading Cards |
 | 12-18 07:31 | CRM |  | Ellipsis Health Raises $70 Million Series B Funding Co-Led by Salesforce |

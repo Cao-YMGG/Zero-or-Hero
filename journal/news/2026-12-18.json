@@ -1,7 +1,167 @@
 {
- "as_of": "2026-12-18T07:57-05:00",
+ "as_of": "2026-12-18T10:02-05:00",
  "since": "2026-12-17T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-18 09:32",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs",
+   "source": "fiscal.ai",
+   "url": "https://news.pchome.com.tw/cat/finance"
+  },
+  {
+   "time": "12-18 09:32",
+   "symbols": [
+    "CAT"
+   ],
+   "rating": "rating",
+   "headline": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bernstein-adjusts-caterpillar-price-target-to-575-from-664-ce7850d2d981fe25"
+  },
+  {
+   "time": "12-18 09:32",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "rating",
+   "headline": "Mizuho Securities Adjusts Vistra Price Target to $163 From $169",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-vistra-price-target-to-163-from-169-ce7850d2d88ff422"
+  },
+  {
+   "time": "12-18 09:32",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "upgrade",
+   "headline": "Mizuho Securities Upgrades Exxon Mobil to Outperform",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-exxon-mobil-to-outperform-from-neutral-192-price-target-ce7850d2d88aff27"
+  },
+  {
+   "time": "12-18 09:32",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Cybercab Involved in Road Barrier Collision",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008042806/tesla-cybercab-crash-is-a-trillion-dollar-issue-barronscom"
+  },
+  {
+   "time": "12-18 09:32",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Seaport Global Securities Adjusts Tesla Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/seaport-global-securities-adjusts-tesla-price-target-to-483-from-475-ce7850d2d980ff2d"
+  },
+  {
+   "time": "12-18 09:32",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly to Begin Foundayo Launch in Europe",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/eli-lilly-to-begin-foundayo-launch-in-europe-this-month-ce7850d2d98bf12d"
+  },
+  {
+   "time": "12-18 09:32",
+   "symbols": [
+    "LOW"
+   ],
+   "rating": "upgrade",
+   "headline": "Hisense Announces Lowe's-Exclusive Kitchen Upgrades",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/hisense-makes-holiday-hosting-easier-with-two-lowes-exclusive-kitchen-upgrades-302971702.html"
+  },
+  {
+   "time": "12-18 09:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-asks-neoclouds-to-report-suspected-violations-of-us-export-controls-cnbc-reports-ce7850d2d88cf321"
+  },
+  {
+   "time": "12-18 09:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "US Banks Face Heightened Cybersecurity Concerns Amid AI-Driven Threats",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008030842/market-chatter-us-banks-suspect-china-other-state-actors-behind"
+  },
+  {
+   "time": "12-18 09:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Luigi Mangione Sentenced for Killing of UnitedHealthcare CEO Brian Thompson",
+   "source": "fiscal.ai",
+   "url": "https://wjno.iheart.com/content/2026-12-18-mangione-faces-sentencing-for-ceos-death/"
+  },
+  {
+   "time": "12-18 09:31",
+   "symbols": [
+    "C"
+   ],
+   "rating": "downgrade",
+   "headline": "Citigroup Analysts Downgrade DBS Group to Neutral Amid Earnings Risks",
+   "source": "fiscal.ai",
+   "url": "https://themalaysianreserve.com/2026/12/18/singapore-banks-suffer-us44b-rout-as-ai-lending-fears-grow/"
+  },
+  {
+   "time": "12-18 09:01",
+   "symbols": [
+    "ARM"
+   ],
+   "rating": "",
+   "headline": "Arm Contributes 'Device Connect' Technology to Model Hardware Standard (MHS)",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008013755"
+  },
+  {
+   "time": "12-18 08:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Revises 2027 Oil Spread Forecast",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/post/1008016785/overseas-research-daily-digest-1218-goldman-sachs-maintains-price-target"
+  },
+  {
+   "time": "12-18 08:01",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Edison Scientific Collaborates with Eli Lilly",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical"
+  },
+  {
+   "time": "12-18 08:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Inc. Legal Proceedings Regarding iOS 26 Leaks",
+   "source": "fiscal.ai",
+   "url": "https://digitalmore.co/jon-prosser-delay-apple-ios-26-leak-lawsuit/"
+  },
   {
    "time": "12-18 07:32",
    "symbols": [
