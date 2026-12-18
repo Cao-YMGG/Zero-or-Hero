@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-18",
+ "bias": "none",
+ "confidence": 0.2,
+ "p_up": 0.49,
+ "summary": "No SPY bet. After Thursday's +3.3% SPY is 714.42 before the open (08:30): -0.33% once the quarterly dividend that comes off today (about $2.34) is counted, -0.66% on the raw price. QQQ -0.7%, chips -2.0% after Micron's report (MU -6.2% on revenue guidance of about $68B against some estimates over $70B); banks, energy, staples and health care are flat to +0.7%. The Bank of Japan raised to 1.5% as expected; yields, oil and the dollar are little changed. It is the quarterly option expiry. On the raw gap (-1% to -0.3%) last night's file says 0.49 for a close above the open; nothing in the night moves it. NVDA is gapping down 1.5%, so the champion's put rule (real money) can fire at 10:00.",
+ "reasons": [
+  "Pre-market (Webull, 08:30 ET): SPY 714.42, which is -0.33% from yesterday's close less today's dividend (716.80 by Webull's own change field; about $2.34, the declared amount not found) and -0.66% from the raw close 719.14 (714.95 at 07:57; range 713.26-716.02). QQQ -0.68%, SMH -2.04%, IWM -0.10%, IGV +0.10%, XLF +0.13%, XLE +0.72%, XLV +0.18%, XLP +0.32%; TLT +0.08% (also ex-dividend, adjusted), UUP +0.15%, USO -0.12%, VIXY +2.6%. Futures were not read on Webull this morning; reports had S&P futures -0.2% to -0.4% and Nasdaq-100 futures -0.5% to -0.9% overnight (CNBC and Invezz as quoted in a search). Stocks at 08:30: MU -6.2%, SNDK -6.1%, INTC -3.1%, NKE -3.0%, MRVL -2.2%, AMD -1.6%, NVDA -1.5%, AVGO -1.4%, ORCL -1.2%, GOOGL -0.9%, TSLA -0.5%, AMZN -0.1%; MSFT +0.5%, META +0.4%, WFC +0.4%, AAPL +0.2%, JPM, BAC and GS flat; ANT +1.4%.",
+  "Why the night: Micron reported record results and a $36B buyback after the close and fell 6% on its second-quarter revenue guide of about $68B, short of some estimates above $70B (Yahoo Finance, Investing.com, ADVFN, Bloomberg via swissinfo). The Bank of Japan raised its policy rate a quarter point to 1.5%, as expected, its third hike of the year. Quarterly expiry of index and stock derivatives today (reports give $7.6T to $9T of notional). Bitcoin is lower again (one wrap). Nothing in it is a surprise against last night's file, which had Micron -5% and a small gap down.",
+  "Ex-dividend, missed last night and corrected at 07:59 in the forecast file (morning_update): SPY's raw price drops by the dividend at the open, the scorer reads raw prices, so the gap is in the -1% to -0.3% bucket and the level claim against 719.14 was revised from 0.47 to 0.33. The close-above-open claim is not touched by the dividend.",
+  "No 08:30 print of the first tier today. The current account (08:30) was not read; the University of Michigan final and the leading index come at 10:00. No coupon auction.",
+  "Base rates (context; python -m zoh.research.dayrates through 12-17): close above the open with 20-day volatility of 22% or more, gap -1% to -0.3%: 49% of 84 days (volatile Fridays alone 50% of 16); open to close under 1%: 60% of 84 (44% of the 16 Fridays), 0.52 by the volatility arithmetic. Last night's claims for that bucket, 0.49 and 0.52, stand. I have no base rate for the day after a +3% day and do not make one up. Monthly expiry Fridays are not split out either.",
+  "Sniper: WFC call, class upgrade, shadow only (S2). Oppenheimer upgrades Wells Fargo to Outperform from Perform, with Goldman Sachs and Morgan Stanley to Market Perform from Underperform in the same minute (Benzinga via Alpaca 07:32 ET; one feed: Webull's news and a web search do not have it; an older search result has Oppenheimer at Perform on WFC, which fits). WFC 77.24 at 08:30, +0.4% (+1.1% at 07:54, on thin trades), with JPM, BAC and GS flat: a small gap, inside both of T7's lines. It is the second upgrade in two days (JPMorgan yesterday; +3.65% on the day, +2.0% from its open, no more than the banks). Median target $96 (Webull, 12-15); reports 2027-01-14 (outside R3); banks neutral, no flags. R4: nothing after 09:32; named for catalyst_open's shadow record only. Same-day expiry today. A Wall Street Journal item last night (banks face AI-driven cyberattacks) is a negative for the group and is in the price.",
+  "Other rating and target changes read (LATEST.md 07:57): Oppenheimer's GS and MS upgrades are to Market Perform, the weaker kind; MS is not in our 25 and GS is flat: not listed. Wells Fargo lowers its SanDisk target (12-17 22:01): SNDK -6% with Micron, a report read-through, not a put day. Analysts adjust UnitedHealth targets after its summit (direction not given in the headline; UNH -0.2%). Nothing else.",
+  "Company news read: Nvidia: the Justice Department seeks to question a Commerce official in the China probe (07:32) and a proposed revenue-sharing model with cloud providers (12-17 17:32); NVDA -1.5% with the chips, no put idea outside a put day. Micron also announced a $600M collaboration with Wolfspeed and Thursday's $25B packaging plant: inside its report window (R3), no idea. Oracle: a $555M restructuring charge (12-17 16:31), ORCL -1.2% with the group. Meta: an enterprise Muse for 2027, a UK court loss on an Ofcom penalty; META +0.4%. Amazon: New York's delivery act passed; AMZN flat. Chevron: Uruguay exploration paused by a court; CVX +0.8% with oil. JPMorgan and Bank of America to finance a GlobalFoundries project. None is a same-day catalyst with the tape behind it.",
+  "Themes at the 12-17 close (zoh.research.themes): chips heating (REL_STRONG, AT_HIGH, BREADTH_UP, RATIO_HIGH), optical heating (those four and PERIPH_UP), power heating (REL_STRONG, BREADTH_UP, RATIO_HIGH); internet neutral with two heat flags; banks neutral with none; health, energy and consumer neutral with two turn flags each (REL_WEAK, RATIO_LOW), industrials and software one. Energy is no longer `turning`; no theme is, so S3 is not in play. Drop lights: none. SMH closed 468.28 against a 20-day average of 436.31: above it for the first time since 12-03, so S1's condition is off (stock_open_drive would be shadow-only; it sits the week out anyway).",
+  "What can fire today (config; a Friday, monthly and quarterly expiry): spy_open_drive, spy_open_drive_put (Monday to Thursday) and stock_open_drive (Monday, Wednesday) do not trade on a Friday. nvda_gapdown_put, the champion and a real-money ledger ($393, four losses in a row; a fifth pauses its real orders): NVDA is gapping down 1.5% (135.75 against 137.77), so it buys one put near 0.40 delta at 10:00 if NVDA is then 0.1% or more under its open; today has a same-day NVDA expiry. meta_follow2 (shadow) can trade on a Friday. catalyst_open and catalyst_open_hero act on the sniper at 09:31 (shadow). Two hero shadows expire today: MRVL 177.5 call (bought 12-14 at $0.98; MRVL 172.85 pre-market, under the strike) and WFC 77.5 call (bought 12-17 at $0.08; WFC 77.24).",
+  "Report window (R3): MU and NKE reported last night: today is the first trading day after, no idea on either. ACN reported 12-17. Next for our names: none before January (WFC 01-14)."
+ ],
+ "events": [
+  "Monthly and quarterly option expiry (heavy volume at the open and the close)",
+  "08:30 current account (third quarter); 10:00 University of Michigan final, leading index",
+  "Bank of Japan raised to 1.5% overnight, as expected",
+  "First trading day after Micron's and Nike's reports; Carnival and Darden report before the open (the other side's calendar, not checked)"
+ ],
+ "inputs": {
+  "spy_premarket_pct": -0.33,
+  "spy_premarket_raw_pct": -0.66,
+  "qqq_premarket_pct": -0.68,
+  "vixy_premarket_pct": 2.6,
+  "uso_premarket_pct": -0.12,
+  "tlt_premarket_pct": 0.08,
+  "uup_premarket_pct": 0.15,
+  "overnight": "SPY's extended range 713.26-716.02 (ex-dividend prices). Futures, the VIX, the dollar index and the 10-year level were not read from a quote this morning: the ETFs stand in (TLT flat after its own dividend, UUP +0.15%, USO -0.1%). Asia and Europe were read only through the wraps (stocks slipped, the yen firmed after the Bank of Japan)."
+ },
+ "rotation": {
+  "heating": [
+   "chips, optical and power by the model (one-week returns: optical +27.1%, disk storage +26.5%, CPU +20.4%, memory +17.1%, SMH +13.3%, NVDA +9.7%, power +9.7%)",
+   "this morning: energy +0.7%, staples +0.3%, MSFT +0.5%, META +0.4%"
+  ],
+  "cooling": [
+   "energy -6.6% on the week, consumer -4.1%, staples -2.1%, health -1.2% (each with two turn flags), long bonds -1.2%",
+   "this morning: memory after Micron (MU -6.2%, SNDK -6.1%), chips -2.0% (INTC -3.1%, MRVL -2.2%, NVDA -1.5%), NKE -3.0%"
+  ],
+  "note": "One-week returns to the 12-17 close: optical +27.1%, disk +26.5%, CPU +20.4%, memory +17.1%, SMH +13.3%, NVDA +9.7%, power +9.7%, QQQ +5.5%, IGV +3.6%, industrials +3.2%, SPY +2.2%, internet +2.2%, banks +1.0%, XLY +0.9%, IWM +0.3%, XLF -0.8%, XLV -1.0%, health -1.2%, TLT -1.2%, XLP -2.1%, consumer -4.1%, XLE -5.0%, energy -6.6%. The week's gain is AI hardware; this morning the same names give back 1.5% to 6% and the laggards are bid. R6: describes, does not forecast.",
+  "theme_state": {
+   "chips": "heating (REL_STRONG, AT_HIGH, BREADTH_UP, RATIO_HIGH)",
+   "internet": "neutral (heat BREADTH_UP, PERIPH_UP)",
+   "software": "neutral (turn BREADTH)",
+   "banks": "neutral",
+   "health": "neutral (turn REL_WEAK, RATIO_LOW)",
+   "energy": "neutral (turn REL_WEAK, RATIO_LOW)",
+   "consumer": "neutral (turn REL_WEAK, RATIO_LOW)",
+   "industrials": "neutral (turn REL_WEAK)",
+   "power": "heating (REL_STRONG, BREADTH_UP, RATIO_HIGH)",
+   "optical": "heating (REL_STRONG, AT_HIGH, BREADTH_UP, RATIO_HIGH, PERIPH_UP)",
+   "lights": "none lit at the 12-17 close"
+  }
+ },
+ "sniper": {
+  "symbol": "WFC",
+  "direction": "call",
+  "class": "upgrade",
+  "confidence": 0.2,
+  "catalyst": "Oppenheimer upgrades Wells Fargo to Outperform from Perform (Benzinga via Alpaca 07:32 ET; one feed only, not on Webull's news or in a web search; it came with upgrades of Goldman Sachs and Morgan Stanley to Market Perform). WFC 77.24 at 08:30 (+0.4% pre-market; +1.1% at 07:54 on thin trades), JPM, BAC and GS flat: a small gap, inside T7. Second upgrade in two days after JPMorgan's. Median target $96 (Webull); reports 2027-01-14 (outside R3); banks neutral, no flags. R4: no edge after 09:32; named for catalyst_open's shadow record (S2). Same-day expiry.",
+  "wrong_if": "WFC is below its open at 10:00."
+ },
+ "opportunities": [],
+ "zh": {
+  "summary": "今天不下注。昨天大涨 3.3% 之后，标普盘前 714.42（8:30）：扣掉今天除掉的季度分红（约 2.34 美元）是 −0.33%，按原始价格是 −0.66%。纳指 −0.7%，芯片 −2.0%：美光昨晚财报创纪录、还宣布 360 亿美元回购，但下季收入指引约 680 亿美元，低于部分人预期的 700 亿以上，盘前跌 6%。银行、能源、日用消费品、医疗持平到小涨。日本央行如期加息到 1.5%，利率、油价、美元变化不大。今天是月度和季度期权到期日。按昨晚的预测，这种低开幅度收在开盘价上方的概率是 0.49，夜里没有改变它的消息。另外：英伟达盘前低开 1.5%，冠军规则（英伟达低开看跌，真钱账本）10:00 可能下一笔真单；这个账本已经连亏四笔，再亏一笔会自动停真单。",
+  "sniper": "狙击：富国银行（WFC）看涨，只记影子，信心低。Oppenheimer 把它从「持平」上调到「跑赢」（同时把高盛、摩根士丹利从「跑输」上调到「持平」）；这条消息只在一个来源看到，没找到第二处。盘前 +0.4%，缺口很小，其他大银行基本没动。这是两天里的第二次上调（昨天是摩根大通，股价开到收 +2.0%，和其他银行一样多）。按我们自己的规则，评级上调在开盘两分钟内就进了价格，这一单只是为了攒影子样本。今天没有别的想法值得列。",
+  "heating": "芯片、光通信、电力（模型判偏强；一周光通信 +27%、硬盘 +27%、芯片 ETF +13%）；今早能源 +0.7%、日用消费品 +0.3%",
+  "cooling": "能源、消费、医疗（各有两个转弱信号，一周 −1% 到 −7%）；今早存储（美光 −6.2%、闪迪 −6.1%）、芯片 −2.0%、耐克 −3.0%"
+ },
+ "generated_at": "2026-12-18T08:31:38-05:00"
+}
