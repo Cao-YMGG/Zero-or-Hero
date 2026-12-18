@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-18T10:32-05:00",
+ "as_of": "2026-12-18T11:03-05:00",
  "since": "2026-12-17T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-18 11:02",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Launches AI Connector Supporting Muse, ChatGPT, and Grok",
+   "source": "fiscal.ai",
+   "url": "https://www.techub.news/flash/ce0f6b12-f88a-44f2-9b5c-70ea5121a97f"
+  },
+  {
+   "time": "12-18 11:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/ai-systems-security-set-to-boom-as-enterprise-ai-agents-go-mainstream-according-to-delloro-group-302971388.html"
+  },
+  {
+   "time": "12-18 11:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light",
+   "source": "fiscal.ai",
+   "url": "https://www.cgmagonline.com/news/007-first-light-sequel-game-io-amazon/"
+  },
   {
    "time": "12-18 09:32",
    "symbols": [

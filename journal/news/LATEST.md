@@ -1,4 +1,4 @@
-# Headlines since 2026-12-17 16:00 ET (as of 2026-12-18 10:32 ET)
+# Headlines since 2026-12-17 16:00 ET (as of 2026-12-18 11:03 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -12,6 +12,9 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-18 07:32 | GS | upgrade | Oppenheimer Upgrades Goldman Sachs to Market Perform |
 | 12-18 07:32 | WFC | upgrade | Oppenheimer Upgrades Wells Fargo to Outperform |
 | 12-18 07:31 | MS | upgrade | Oppenheimer Upgrades Morgan Stanley to Market Perform |
+| 12-18 11:02 | HOOD |  | Robinhood Launches AI Connector Supporting Muse, ChatGPT, and Grok |
+| 12-18 11:01 | MSFT |  | Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth |
+| 12-18 11:01 | AMZN |  | Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light |
 | 12-18 09:32 | COST |  | Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs |
 | 12-18 09:32 | TSLA |  | Tesla Cybercab Involved in Road Barrier Collision |
 | 12-18 09:32 | TSLA |  | Seaport Global Securities Adjusts Tesla Price Target |
