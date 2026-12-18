@@ -1,9 +1,10 @@
-# Headlines since 2026-12-17 16:00 ET (as of 2026-12-18 13:45 ET)
+# Headlines since 2026-12-17 16:00 ET (as of 2026-12-18 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-18 14:01 | CRDO | initiate | Wolfe Research Initiates Coverage on Credo Technology Group Holding Ltd with Hold Rating |
 | 12-18 09:32 | CAT | rating | Bernstein Adjusts Caterpillar Price Target to $575 From $664 |
 | 12-18 09:32 | VST | rating | Mizuho Securities Adjusts Vistra Price Target to $163 From $169 |
 | 12-18 09:32 | XOM | upgrade | Mizuho Securities Upgrades Exxon Mobil to Outperform |
@@ -12,6 +13,9 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-18 07:32 | GS | upgrade | Oppenheimer Upgrades Goldman Sachs to Market Perform |
 | 12-18 07:32 | WFC | upgrade | Oppenheimer Upgrades Wells Fargo to Outperform |
 | 12-18 07:31 | MS | upgrade | Oppenheimer Upgrades Morgan Stanley to Market Perform |
+| 12-18 14:02 | COIN |  | Coinbase Discloses Security Incident at Third-Party Identity Provider |
+| 12-18 14:01 | SNDK |  | SanDisk Launches SANDISK Guardian Series High-Endurance Storage Solutions |
+| 12-18 14:01 | RKLB |  | Rocket Lab Completes First Mission Under $266 Million U.S. Space Force Contract |
 | 12-18 11:02 | HOOD |  | Robinhood Launches AI Connector Supporting Muse, ChatGPT, and Grok |
 | 12-18 11:01 | MSFT |  | Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth |
 | 12-18 11:01 | AMZN |  | Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light |

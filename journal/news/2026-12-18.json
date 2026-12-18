@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-18T13:45-05:00",
+ "as_of": "2026-12-18T14:16-05:00",
  "since": "2026-12-17T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-18 14:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Discloses Security Incident at Third-Party Identity Provider",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/coinbase-discloses-security-incident-at-third-party-id-providers-ce7850d2db80f722"
+  },
+  {
+   "time": "12-18 14:01",
+   "symbols": [
+    "CRDO"
+   ],
+   "rating": "initiate",
+   "headline": "Wolfe Research Initiates Coverage on Credo Technology Group Holding Ltd with Hold Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008038410/wolfe-research-initiates-credo-technology-crdous-with-hold-rating"
+  },
+  {
+   "time": "12-18 14:01",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "SanDisk Launches SANDISK Guardian Series High-Endurance Storage Solutions",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/sandisk-strengthens-surveillance-storage-portfolio-with-guardian-series"
+  },
+  {
+   "time": "12-18 14:01",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "Rocket Lab Completes First Mission Under $266 Million U.S. Space Force Contract",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html"
+  },
   {
    "time": "12-18 11:02",
    "symbols": [
