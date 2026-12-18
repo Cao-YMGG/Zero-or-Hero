@@ -85,6 +85,10 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
    two replications a search listed and this machine did not read: an MQL5 blog post on five index CFDs, 2015 to
    2026 ("gross reproduced, net zero"), and a QuantConnect forum post on Nasdaq futures ("failed out of sample").
    Low priority: the follow-up (Log, 12-17) already says where the result comes from.
+8. (2026-12-18) tastylive, Market Measures, "Profit Targets by Delta for 0DTEs" (2024-12-19), from its captions:
+   what a profit target does to the win rate and the average result, by delta, with the sample and whether costs are
+   in. It is all sold premium; note anything said about managing a **bought** same-day option (the question behind
+   request 4, sharpened on 12-17: a trail on a contract bought at $0.08 sold it at $0.07; it later traded at $1.38).
 - Not wanted: indicator tutorials; "this made X%" with no count of trades; more on selling premium than C1 already
   covers (R7).
 
@@ -125,7 +129,8 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
    instead (Log). The 2023 tables are request 7.
 4. ~~Option Alpha, "Morning vs. Afternoon 0DTE Backtested Options Strategies"~~ 2026-12-11, computer (Log).
 5. tastylive research on profit targets for same-day trades (a 25% target: win rate up, average profit down), against
-   EXITS.md.
+   EXITS.md. 2026-12-18, main session: the episode pages are video with no text for the cloud machine (`not read`);
+   a written tastylive piece on entry times was read instead (Log). The videos are request 8.
 6. Savor, Wilson on returns on announcement days (JFQA 2013), against our skip of FOMC and CPI days (SUNDAY_TESTS 92).
 7. ~~Dim, Eraker, Vilkov, "0DTEs: Trading, Gamma Risk and Volatility Propagation": whether same-day gamma makes moves
    run or stall.~~ 2026-12-14, main session (Log).
@@ -396,3 +401,36 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   a test: whether relative volume in the first five minutes separates the stored upgrade events' moves from 09:35
   (stock moves first, both kinds of month); it would be a description of where the +0.04% comes from, and nothing
   to trade unless the option arithmetic changes.
+
+### 2026-12-18 (Fri, 12:14 ET) — tastylive, "0DTE Tactics: Opening vs. Closing Trades" (main session)
+- **Source and how read:** tastylive's blog, 15 May 2024 (tastylive.com/news-insights/0dte-options-opening-vs-closing-trades),
+  the written version of a Market Measures segment of 14 May 2024 (Tom Sosnoff, Tony Battista); read as `written
+  version`: the article's text, about 500 words; the segment and its tables were not seen. Yesterday's post-mortem
+  asked about exits on a bought option (the trail on a cheap contract), which is queue item 5; that item's own episode
+  ("Profit Targets by Delta for 0DTEs", 2024-12-19) is a video page with no text here: `not read`, passed on as
+  request 8. This piece is what tastylive has in writing on same-day timing.
+- **The claim:** over 52 weeks, selling same-day strangles at the open and buying them back after 90 minutes
+  "generally results in profitable trades": win rates of 64%, 65% and 68% for strikes $10, $20 and $30 out of the
+  money, with average result and tail loss "relatively stable". Selling in the last 30 minutes lost in every version
+  in spite of win rates of 40% (the straddle), 57% ($10 out) and 82% ($20 out), because of outlier moves. Sosnoff:
+  "Don't sell zero DT premium with a half hour to go."
+- **The source's own evidence:** 52 weeks, which ones not said; the underlying is not named in the text (their
+  same-day work is on SPX); no dollar results, no number of trades, no costs, no entry or exit minute beyond "the
+  open" and "90 minutes". The page sells brokerage accounts (tastylive is the media arm of the broker tastytrade,
+  whose customers are the sellers these studies address).
+- **What our records say:** (1) The last half hour. LASTHALF.md (711 sessions, 2024-02 to 2026-11): bought in the
+  day's direction at 15:30, the 0.35-delta option lost 15% at the trade price and 22% at a cent a leg, and SPY moved
+  13 basis points on average in those 25 minutes. That is one side, chosen by the day's move; this piece is about
+  both sides sold together. If sellers of the straddle lose there, a buyer of it gains before costs: the opposite
+  sign to R7's 10:00 result (the seller +$2.5 a spread at the trade price, -$2.3 at a cent a leg), and the same sign
+  as the side table of item 93 that became SUNDAY_TESTS 95 (bought against the day's move: +9% at a cent a leg, read
+  after the run). Neither they nor we have the two-sided trade at our costs. (2) The first 90 minutes. R7 covers a
+  10:00 entry held to 15:45, not 09:30 to 11:00, so it neither confirms nor contradicts the morning claim; a 64% to
+  68% win rate without the average says little, since SELLSIDE's seller also won most days and lost the quote.
+  (3) "A high win rate and a net loss because of a few moves" is our bought-option record in a mirror: few winners,
+  the result living on the best two or three.
+- **Verdict:** `context`. No rule moves; R7 stays written for 10:00 entries on SPY. One note for the Sunday that runs
+  item 95, to be decided there with the bar written first: whether to add the two-sided buyer at 15:30 (the straddle
+  nearest the money, a cent a leg and 5% a side) as a second line beside the reversed directional trade. The
+  post-mortem's own question is not answered here: tastylive's profit-target work is about sold premium, and for a
+  bought option our EXITS.md is still the only evidence on file, with no split by the contract's price.
