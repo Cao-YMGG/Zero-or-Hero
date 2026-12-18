@@ -197,3 +197,16 @@ each part, one line each: the date, what happened, what it suggested, where it s
   account's usage limit stopped every routine for two trading days (12-15, 12-16); GitHub's own start of the bot came
   21, 17, 8 and 5 hours late on 12-14 to 12-17, so nothing traded on the two days. The oversold record, run once after
   the gap, stamped an exit of 12-16 with 12-17's close (+5.4% for +1.9%); replayed in order and the script now does it.
+- 2026-12-18: (1) nvda_gapdown_put has no smallest gap: NVDA opened 137.69 against 137.77 (-0.06%), fell 2.3% in 26 minutes,
+  stood 1.3% under its open at 10:00 and the real put was bought at $0.84 (peak $1.15); NVDA closed +2.6% from its open and
+  the put went out at $0.01 (-$83). Fifth real loss running (12-02, 12-04, 12-07, 12-11, 12-18) after one win (10-30); the
+  ledger is $310 and its real orders are paused by the rule. Whether gaps this small differ from real gap-downs in the
+  stored signals is not on file. (2) One stock, two contracts, two days: the WFC 77.5 call bought Thursday at $0.08 with a
+  day left went out Friday at $0.94; the 79 call bought Friday at $0.19, same-day, expired at zero with WFC up 1% from its
+  open and ten cents short of the strike. The upgrade idea was the same both days and no more than the banks either day.
+  (3) An ex-dividend open: SPY's quarterly dividend (about $2.34, 0.33%) came off on the third Friday of December and the
+  evening forecast had not counted it; the morning revision that did (0.47 to 0.33 for a close above the prior close)
+  scored worse on a +1.45% day. The arithmetic was right; one day. (4) Leadership moved in a day: Thursday chips +8.3%,
+  Friday software +3.2%, energy +2.3%, consumer discretionary +2.0% with chips -3% at 10:11 and +0.5% at the close, and
+  breadth above the 20-day went 26%, 48%, 61% in three sessions. (5) The size claim missed a fourth session running
+  (0.52; +1.45%). (6) GitHub's own start of the bot came about five hours late again (17:53 UTC for the 12:45 cron).
