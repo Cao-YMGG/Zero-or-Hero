@@ -232,6 +232,9 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
   because the gap is unknown at night and moves the day's base rate most (11-27: written for +0.5% to +0.8%, it opened
   +1.3%); the morning reads the bucket and revises only for news. `--summary` sets the first written word against the
   last one before the open, so the revisions are scored too.
+- SPY goes ex-dividend on the third Friday of March, June, September and December (about 0.3% of the price). The evening
+  file for that day counts it: the scorer reads raw prices, so the raw open starts lower by the dividend, which moves the
+  gap bucket and the claim against the prior close. Missed on 2026-12-18 and added as a morning revision.
 - The environment's `gaps` line (opening direction often reversed) failed its test on twenty years (SUNDAY_TESTS 87): after
   4 of 6 gaps reversed, the next was reversed 47-48% of the time, as after any gap. It is never a reason for direction.
 - The environment readings and base rates are context, not rules: a base rate goes into the reasons with its sample and
