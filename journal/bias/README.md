@@ -19,6 +19,9 @@ appears; the `claude_bias` / `claude_confirm` variants trade it in shadow mode.
   "rotation": {                   // theme baskets, 1-week / 1-month returns
     "heating": ["optical (LITE +15% 1w)", "GPU (NVDA +4% 1w)"],
     "cooling": ["CPU (INTC -3% 1w after +33% 1m)", "storage (WDC -9% 1w)"],
+                                 // a theme goes on one list only (the model's state and the week's return decide);
+                                 // what the morning's tape does against that goes in "note". On 2026-12-18 chips and
+                                 // energy stood on both lists and the evening could not score the row cleanly.
     "note": "money rotating from CPU into optical; SPY flat while themes diverge"
   },
   "sniper": {                     // optional: at most ONE single stock with a fresh catalyst
