@@ -1,7 +1,57 @@
 {
- "as_of": "2026-12-18T14:46-05:00",
+ "as_of": "2026-12-18T15:17-05:00",
  "since": "2026-12-17T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-18 15:02",
+   "symbols": [
+    "PEP"
+   ],
+   "rating": "downgrade",
+   "headline": "BTIG Downgrades PepsiCo to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/pepsico-inc-btig-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850d2d98df424"
+  },
+  {
+   "time": "12-18 15:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Hess Midstream to Rebrand as Rockcrest Infrastructure Following Chevron Acquisition",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/hess-midstream-to-change-name-to-rockcrest-infrastructure-when-chevron-deal-closes-ce7850d2da8ff524"
+  },
+  {
+   "time": "12-18 15:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "BofA Securities Analysts Comment on Post-Quantum Cryptography Transition",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/19/business/foreign-business/jp-morgan-eyes-post-quantum-encryption-mid-2027/2494515"
+  },
+  {
+   "time": "12-18 15:01",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Family of Late UnitedHealthcare CEO Brian Thompson Speaks at Sentencing Hearing",
+   "source": "fiscal.ai",
+   "url": "https://insurancenewsnet.com/oarticle/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo"
+  },
+  {
+   "time": "12-18 15:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Partners with Zipline for Drone Delivery",
+   "source": "fiscal.ai",
+   "url": "https://www.retailtechinnovationhub.com/home/2026/12/18/zipline-gears-up-to-offer-drone-delivery-service-for-amazon-orders-in-america-during-2027"
+  },
   {
    "time": "12-18 14:02",
    "symbols": [

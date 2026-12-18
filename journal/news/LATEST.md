@@ -1,9 +1,10 @@
-# Headlines since 2026-12-17 16:00 ET (as of 2026-12-18 14:46 ET)
+# Headlines since 2026-12-17 16:00 ET (as of 2026-12-18 15:17 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-18 15:02 | PEP | downgrade | BTIG Downgrades PepsiCo to Neutral |
 | 12-18 14:01 | CRDO | initiate | Wolfe Research Initiates Coverage on Credo Technology Group Holding Ltd with Hold Rating |
 | 12-18 09:32 | CAT | rating | Bernstein Adjusts Caterpillar Price Target to $575 From $664 |
 | 12-18 09:32 | VST | rating | Mizuho Securities Adjusts Vistra Price Target to $163 From $169 |
@@ -13,6 +14,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-18 07:32 | GS | upgrade | Oppenheimer Upgrades Goldman Sachs to Market Perform |
 | 12-18 07:32 | WFC | upgrade | Oppenheimer Upgrades Wells Fargo to Outperform |
 | 12-18 07:31 | MS | upgrade | Oppenheimer Upgrades Morgan Stanley to Market Perform |
+| 12-18 15:01 | CVX |  | Hess Midstream to Rebrand as Rockcrest Infrastructure Following Chevron Acquisition |
+| 12-18 15:01 | BAC |  | BofA Securities Analysts Comment on Post-Quantum Cryptography Transition |
+| 12-18 15:01 | UNH |  | Family of Late UnitedHealthcare CEO Brian Thompson Speaks at Sentencing Hearing |
+| 12-18 15:01 | AMZN |  | Amazon Partners with Zipline for Drone Delivery |
 | 12-18 14:02 | COIN |  | Coinbase Discloses Security Incident at Third-Party Identity Provider |
 | 12-18 14:01 | SNDK |  | SanDisk Launches SANDISK Guardian Series High-Endurance Storage Solutions |
 | 12-18 14:01 | RKLB |  | Rocket Lab Completes First Mission Under $266 Million U.S. Space Force Contract |
