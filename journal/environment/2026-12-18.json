@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-18",
+ "trend": {
+  "close": 727.39,
+  "vs_20d": 0.0161,
+  "vs_50d": -0.0166,
+  "vs_200d": -0.0057,
+  "ret_1m": -0.0006,
+  "ret_3m": -0.0566,
+  "from_1y_high": -0.0633
+ },
+ "volatility": {
+  "vol_10d": 0.2605,
+  "vol_20d": 0.2936,
+  "vol_60d": 0.2236,
+  "vol_1y": 0.158,
+  "big_days_20": 10,
+  "big_day_share_1y": 0.234
+ },
+ "breadth": {
+  "above_20d": 0.614,
+  "above_50d": 0.439,
+  "above_200d": 0.462,
+  "names": 132
+ },
+ "correlation": {
+  "ai_20d": 0.85,
+  "ai_60d_before": 0.689,
+  "etf_20d": 0.606,
+  "etf_60d_before": 0.385
+ },
+ "leadership": {
+  "etfs": {
+   "GLD": {
+    "ret_1w": -0.02,
+    "ret_1m": -0.0211
+   },
+   "DIA": {
+    "ret_1w": 0.0128,
+    "ret_1m": -0.0093
+   },
+   "IWM": {
+    "ret_1w": 0.0176,
+    "ret_1m": -0.0083
+   },
+   "IGV": {
+    "ret_1w": 0.0756,
+    "ret_1m": 0.0773
+   },
+   "VIXY": {
+    "ret_1w": -0.135,
+    "ret_1m": -0.0956
+   },
+   "UUP": {
+    "ret_1w": 0.0106,
+    "ret_1m": 0.0294
+   },
+   "QQQ": {
+    "ret_1w": 0.0583,
+    "ret_1m": 0.0279
+   },
+   "SMH": {
+    "ret_1w": 0.1021,
+    "ret_1m": 0.0241
+   },
+   "USO": {
+    "ret_1w": 0.0601,
+    "ret_1m": 0.0037
+   },
+   "TLT": {
+    "ret_1w": -0.0136,
+    "ret_1m": 0.0096
+   },
+   "XLK": {
+    "ret_1w": 0.0782,
+    "ret_1m": 0.0272
+   },
+   "XLP": {
+    "ret_1w": -0.0016,
+    "ret_1m": -0.0224
+   },
+   "XLV": {
+    "ret_1w": -0.0079,
+    "ret_1m": -0.0173
+   },
+   "XLY": {
+    "ret_1w": 0.0208,
+    "ret_1m": -0.0128
+   },
+   "XLI": {
+    "ret_1w": 0.015,
+    "ret_1m": 0.008
+   },
+   "XLE": {
+    "ret_1w": 0.0209,
+    "ret_1m": -0.0202
+   },
+   "XLU": {
+    "ret_1w": 0.0277,
+    "ret_1m": -0.0133
+   },
+   "XLF": {
+    "ret_1w": 0.011,
+    "ret_1m": -0.0268
+   },
+   "SPY": {
+    "ret_1w": 0.0347,
+    "ret_1m": -0.0006
+   }
+  },
+  "defensive_1w": 0.0061,
+  "defensive_1m": -0.0177,
+  "tech_1w": 0.0853,
+  "tech_1m": 0.0429,
+  "best_1m": [
+   [
+    "RBLX",
+    0.5181
+   ],
+   [
+    "ZS",
+    0.4379
+   ],
+   [
+    "PANW",
+    0.434
+   ],
+   [
+    "COHR",
+    0.3782
+   ],
+   [
+    "CSCO",
+    0.3477
+   ]
+  ],
+  "worst_1m": [
+   [
+    "MSTR",
+    -0.3451
+   ],
+   [
+    "LULU",
+    -0.1816
+   ],
+   [
+    "CRM",
+    -0.1696
+   ],
+   [
+    "CRDO",
+    -0.167
+   ],
+   [
+    "COIN",
+    -0.1524
+   ]
+  ]
+ },
+ "cross_asset": {
+  "spy_tlt_20d": -0.558,
+  "spy_tlt_60d_before": 0.055
+ },
+ "gaps": {
+  "sessions": 10,
+  "gaps": 3,
+  "closed_against": 1
+ },
+ "base_rates": {
+  "state": "within 3 points of today's distance from the 200-day and one-month return, 20-day volatility from 0.75x to 1.33x today's, within 4 points of today's distance from the one-year high",
+  "from": "2016-01-04",
+  "days": 17,
+  "episodes": 4,
+  "first": "2018-11-07",
+  "last": "2026-12-17",
+  "h6": {
+   "n": 16,
+   "up": 0.375,
+   "median": -0.0283,
+   "p10": -0.0467,
+   "p90": 0.0381,
+   "episodes_up": 0.25
+  },
+  "h24": {
+   "n": 10,
+   "up": 0.6,
+   "median": 0.0332,
+   "p10": -0.0416,
+   "p90": 0.0792,
+   "episodes_up": 0.667
+  },
+  "close_3pct_under_within_6": 0.562
+ },
+ "label_zh": "没有明显方向，颠簸很大（波动是一年平均的 1.9 倍），AI 股一起涨一起跌，钱在追科技股，股债反着走。",
+ "changes_zh": []
+}

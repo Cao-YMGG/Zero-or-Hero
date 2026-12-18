@@ -1,0 +1,46 @@
+{
+ "target": "SPY close on 2026-12-24 against the 2026-12-18 close 727.39 (4 sessions; 12-24 closes at 13:00, 12-25 is a holiday)",
+ "written": "2026-12-18T16:40:08-05:00",
+ "by": "claude-b (evening round)",
+ "p_up": 0.54,
+ "range_80pct": [
+  700.0,
+  756.0
+ ],
+ "p_close_3pct_under_727_39_at_some_close": 0.22,
+ "base_rates": "Computed tonight from SPY's raw daily closes since 2016 (overlapping days, so the counts overstate independent cases). The next four sessions were up 61% of all days (2,731); 64% with 20-day volatility of 22% or more (347 days; 80% between -3.6% and +4.3%; a close 3% under the start 21% of the time); 56% when the five sessions before had also gained 3% or more (71 days; -3.3% to +2.9%; 21%); 48% on the 21 volatile Fridays that followed a +2% week. The nine Fridays before Christmas since 2016: up 7 of 9, none with a 3% drop, all within -0.7% and +2.3%. The environment's own near-days: up 38% six sessions later on 16 days in 4 episodes. So 38% to 78% by where the line is drawn.",
+ "why": "The week just ended went from 705.29 to 727.39 (+3.1%) with a 6% swing inside it; breadth widened from 26% to 61% above the 20-day and the leadership moved from chips to software, energy and consumer names on Friday. Against a simple continuation: SPY is just under its 200-day average, realized volatility is 29%, the Fed is raising, and the two definitions closest to today (a +3% week inside a volatile stretch) give 48% and 56%. The holiday week's own record is up 7 of 9, nine cases. The week forecasts so far: 8 scored claims, Brier 0.226, four direction calls of which the last was right. 0.54: a little over half, as last week, and not a reason to hold anything.",
+ "wrong_if": "A close under 705.57 (3% down) at any point would say the bounce was one week inside the fall. A close over 756 by Thursday would mean a third straight week of 3% moves.",
+ "claims": [
+  {
+   "id": "up",
+   "horizon": "week",
+   "p": 0.54,
+   "kind": "close_above",
+   "date": "2026-12-24",
+   "level": 727.39,
+   "written": "2026-12-18T16:40:08-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "week",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-24",
+   "low": 700.0,
+   "high": 756.0,
+   "written": "2026-12-18T16:40:08-05:00"
+  },
+  {
+   "id": "below_706",
+   "horizon": "week",
+   "p": 0.22,
+   "kind": "any_close_below",
+   "start": "2026-12-21",
+   "end": "2026-12-24",
+   "level": 705.57,
+   "written": "2026-12-18T16:40:08-05:00"
+  }
+ ],
+ "zh": "下周（圣诞周，四个交易日，到 12-24 周四半天收盘）：标普收在 727.39 上方，我给 0.54。这周从 705 涨到 727（+3.1%），上涨的股票从芯片扩散到软件、能源、消费。往下拉的理由：标普刚到 200 日均线下方一点，波动仍是平时的近两倍，和现在最像的两种算法（波动大、又刚涨了 3% 的一周之后）下一周上涨只有 48% 和 56%。往上拉的理由：2016 年以来圣诞前这一周 9 次里涨了 7 次，但只有 9 次。不同算法给出 38% 到 78%，所以只比一半多一点。八成落在 700 到 756；周中某天收盘比 727.39 低 3% 以上（705.6 以下）的可能性约两成。不据此下注。"
+}
