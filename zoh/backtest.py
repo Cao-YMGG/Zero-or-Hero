@@ -233,6 +233,17 @@ def trade_log(results):
     return lines
 
 
+def regime_verdict(n, odds, full):
+    """The regime check's word for a variant: its recent odds against its full-period odds.
+    Under five recent trades the odds are one or two outcomes, so there is no verdict (2026-12-20:
+    spy_open_drive read "broken" on three trades that averaged +23%)."""
+    if n == 0:
+        return "no recent trades"
+    if n < 5:
+        return "too few to say"
+    return "holding up" if odds >= full * 0.8 else "fading" if odds >= full * 0.4 else "broken"
+
+
 def report(config, days, results, rv=None, detail=False):
     lines = [
         f"# Backtest — {config['underlying']} 0DTE, {days[0]} → {days[-1]} ({len(days)} days)",
@@ -280,8 +291,7 @@ def report(config, days, results, rv=None, detail=False):
     for r in sorted(results, key=lambda r: r["recent"][2], reverse=True):
         n, avg, odds = r["recent"]
         full = r["hero"][1.0]
-        verdict = ("no recent trades" if n == 0 else "holding up" if odds >= full * 0.8
-                   else "fading" if odds >= full * 0.4 else "broken")
+        verdict = regime_verdict(n, odds, full)
         lines.append(f"| {r['id']} | {r['trades']} | {r['expectancy']:+.1%} | {full:.1%} | {n} | "
                      f"{avg:+.1%} | {odds:.1%} | {verdict} |")
     lines += ["", "## Macro days (CPI / NFP / FOMC) vs other days — expectancy per trade", "",
