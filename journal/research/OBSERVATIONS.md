@@ -210,3 +210,13 @@ each part, one line each: the date, what happened, what it suggested, where it s
   Friday software +3.2%, energy +2.3%, consumer discretionary +2.0% with chips -3% at 10:11 and +0.5% at the close, and
   breadth above the 20-day went 26%, 48%, 61% in three sessions. (5) The size claim missed a fourth session running
   (0.52; +1.45%). (6) GitHub's own start of the bot came about five hours late again (17:53 UTC for the 12:45 cron).
+- 2026-12-20 (weekly review). (1) The champion's small gaps: after five losses in a row the question was whether
+  `min_gap_pct` 0.01 lets in gaps too small to mean anything. On the 42 stored NVDA signals (2024-04 to 2026-10,
+  0.40 delta, out at 3x; average / without the best one / two, share above zero): gap under 0.3% +68% / +47% / +21%,
+  44% (9); 0.3% to 1% +32% / +16% / -1%, 54% (13); 1% or more +9% / -3% / -17%, 35% (20). The smallest gaps were not
+  the weak group; nine events, read after the losses: no minimum gap, nothing to test. (2) The regime check called
+  spy_open_drive "broken" on three recent trades whose average was +23%: its odds column on three trades is one
+  outcome. The verdict now needs five recent trades (zoh/backtest.py). (3) The week the usage limit ran out: six
+  studies on Sunday 12-13, the limit reached on Monday evening, every routine stopped until Thursday 07:57. GitHub's
+  crons came 21, 17, 8, 5 and 5 hours late on the five days. Two causes that had nothing to do with each other
+  failed on the same two mornings.

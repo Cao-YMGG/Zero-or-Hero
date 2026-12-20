@@ -985,7 +985,7 @@ in EVOLUTION.md.
    cost only. What empties these ledgers is the rule's result without its best trades and a contract that costs
    $100-200 against a $500 ledger, not the stake line. (b) could be run on NVDA only: no further-out prices are
    stored for SPY or the stock rule. The skipped signals are recorded as skipped, not as losses.
-91. **T7's gap line measured at the open, not at 08:30 (2026-12-08).** DONE 12-13 on the 60 stored events, bar not reachable: T7 stays (GAPLINE.md); the 260 other-name upgrades are still to price. Two snipers running were inside T7's weak line at
+91. **T7's gap line measured at the open, not at 08:30 (2026-12-08).** DONE 12-13 on the 60 stored events and 12-20 on 259 upgrades of other large caps: bar not met, T7 stays (GAPLINE.md, GAPLINE_WIDE.md). Two snipers running were inside T7's weak line at
    08:30 and past it at the open, then fell: CRM 12-07 (+1.4% at 08:31, +2.3% gap, -2.2% open to close) and AMAT 12-08
    (+1.4% at 08:30, +1.9% gap, -0.5%; its peers without an upgrade -2% to -3%). The bias file is written before the open and
    catalyst_open buys at 09:31 whatever the open gap was. Test on the stored rating events with real option prices
@@ -1008,6 +1008,18 @@ in EVOLUTION.md.
    +1 or more was the best (+89% / +54% / +26%, 9 events): the three December cases (+0.5 to +1.0) sit across both.
    Left open: the 260 upgrades on the 105 other names (WEEK47) were priced only at 0.30 and 0.45 delta and their
    per-event rows were not kept; pricing them at 0.10 delta is the next step before T7 moves either way.
+   **Run 2026-12-20, the wider sample (zoh/research/gapline_wide.py, GAPLINE_WIDE.md; rows kept in gapline_wide.json):**
+   278 strict pre-market upgrades on 90 large caps outside our 25 (2024-02 to 2026-11), 259 priced: the call nearest
+   0.10 delta at 09:31, 10% a side, the live trail, sold on day one. All: -20% / -23% / -25%, 25% above zero (2024
+   -30%, 2025 -17%, 2026 -13%). By the opening gap, without the best two: under 1.5% -29% (132 events), 1.5% to 3%
+   -28% (76), over 3% -31% (51); at 5% a side -22%, -23%, -23%. Inside the 1.5% line against past it, without the
+   best two: -30% against -25% in rising months (83 and 90 events), -39% against -34% in falling months (49 and 37):
+   past the line was 5 points better both times, and every cell has 30 or more. The bar (past the line worse by 10
+   points in both month types) is not met, this time with the counts it asked for: catalyst_open gets no gap skip
+   and T7 stays as written. What the run does show is R4 again at a third strike: the upgrade call lost a fifth of
+   its price whatever the gap was, while the stocks closed above their open 55% to 68% of the time. The last 3
+   months hold 19 events, too few to read by group. Not covered: target changes (the weak line's own class) and the
+   gap net of the sector ETF on this sample.
 92. **What the gates keep out (2026-12-10, owner: "你好像什么都没买").** DONE 12-13, descriptive (GATES.md). From 11-16 to 12-10 (19 sessions) the real
    ledgers bought 5 times, all lost (-$490 across ledgers: TSLA call 11-23, SPY call 11-24, NVDA puts 12-02, 12-04,
    12-07); 12-08 to 12-10 none. Next week is December's expiry week, so the three open-drive ledgers sit out 12-14 to
