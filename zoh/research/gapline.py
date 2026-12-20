@@ -29,7 +29,8 @@ RULE = "trail1.5x"          # catalyst_open's live exit (trail arms at 1.5x, 40%
 def cell(xs):
     if not xs:
         return "n/a (0)"
-    return f"{st.mean(xs):+.0%} / {drop(xs, 1):+.0%} / {drop(xs, 2):+.0%}, {sum(x > 0 for x in xs) / len(xs):.0%} ({len(xs)})"
+    pct = lambda x: "n/a" if x != x else f"{x:+.0%}"  # one or two events: nothing left without the best
+    return f"{st.mean(xs):+.0%} / {pct(drop(xs, 1))} / {pct(drop(xs, 2))}, {sum(x > 0 for x in xs) / len(xs):.0%} ({len(xs)})"
 
 
 def collect(api):

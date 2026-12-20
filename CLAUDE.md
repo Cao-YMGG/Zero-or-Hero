@@ -44,6 +44,12 @@ Webull order/instruction/account tool. All trading goes through Alpaca paper onl
 - A study on minute bars takes SPY's from `zoh/research/lasthalf.py` (`spy_minutes`, kept outside the repo in ZOH_CACHE)
   and leaves out half days with `full_session`: on the seven since 2024-02 the tape after 13:00 is after-hours prints
   (2026-12-13).
+- The bot's start (2026-12-20): the 07:57 round dispatches the Trade workflow at 08:30, and trade.yml's own crons
+  (hourly from 05:10 UTC) start runs that wait for 08:30 ET in a `wait` job, so a morning without the long
+  conversation still trades the mechanical variants (no bias file: claude_bias and the sniper stay idle). On 12-15 and
+  12-16 the account's usage limit stopped every routine at once and GitHub's crons came 5 to 21 hours late: no bot on
+  either day, and nothing written for those days afterwards. A routine that fails for the limit says so in its
+  trigger's last run (`usage limit reached`).
 - API keys live only in GitHub Secrets; this container usually has none, so anything that
   needs Alpaca runs through the workflows (push to a `claude/**` branch triggers
   Diagnostics & backtest; read the run logs).
@@ -193,7 +199,11 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
 - **T7. Sniper gap limits**: a heavy catalyst (an upgrade by a major broker) qualifies with a pre-market gap up to
   ~3%, a weak one (a target raise) up to ~1.5%. From a handful of mornings. Measured at the open on 60 stored upgrades
   (SUNDAY_TESTS 91, 2026-12-13; the 0.10-delta call, 10% a side): 1.5% to 3% was the worst group (none of 9 above zero)
-  and over 3% (18) no worse than under 1.5% (33); no group reaches the 30 the bar asked, so the lines stay as written.
+  and over 3% (18) no worse than under 1.5% (33). On 259 upgrades of other large caps (2026-12-20, GAPLINE_WIDE.md) the
+  three groups lost the same (-29%, -28%, -31% without the best two; 132, 76 and 51 events) and past the 1.5% line was
+  5 points better than inside it in rising and in falling months: the bar for a gap skip in catalyst_open is not met,
+  so the lines stay as written, as a habit about which mornings name a sniper, not as a filter that has shown a
+  difference.
 
 ## Reading habits (about my own misses, not the market: these do not expire)
 - Read journal/news/LATEST.md first (Benzinga via Alpaca, refreshed 08:40 ET and every 30 minutes in the session;
@@ -329,7 +339,9 @@ fresh session's check-in.
   sessions read the cause table at the bottom of journal/research/OPPORTUNITY_SCORES.md before listing ideas.
   Every listed idea carries `conviction`: `yes` = I would pick it if the bar allowed, `maybe` = one step short (`no`,
   a control, was used from 11-13 to 11-18 and is no longer listed).
-- Sundays 09:52 ET: weekly deep review (full protocol below, population cleanup, backtests). It also walks the
+- Sundays 09:52 ET: weekly deep review (full protocol below, population cleanup, backtests). At most two studies a
+  Sunday since 2026-12-20, the owed ones first; the rest of the list waits (six ran on 12-13 and the usage limit then
+  took two trading days). It also walks the
   shelves: runs the owed tests, moves what passed or failed, and reads OBSERVATIONS.md for patterns worth a test.
   It also reports the forecasts by horizon (`python -m zoh.research.forecasts --summary`) and what the misses had in common.
   It reads the week's entries in journal/research/LEARNING.md and takes at most one of its `test` candidates onto the list.
@@ -338,7 +350,8 @@ fresh session's check-in.
 One trade per variant per day is mostly luck, so daily changes are limited to additive ones:
 new shadow-only challengers or signals, checklist and calendar fixes, bug fixes, hypotheses.
 Retiring a variant needs >= 20 live shadow trades with clearly negative expectancy, or a
-"broken" verdict in the backtest Regime check. Changing the champion's parameters or phase
+"broken" verdict in the backtest Regime check (given on five or more recent trades only, since
+2026-12-20: spy_open_drive read "broken" on three trades that averaged +23%). Changing the champion's parameters or phase
 sizing needs >= 10 live trades of evidence, or a documented regime change.
 
 Owner, 2026-11-09 ("可以，按你的来"): decisions about the paper ledgers are Claude's to make and to

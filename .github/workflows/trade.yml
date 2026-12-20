@@ -7,12 +7,17 @@ name: Trade
 # 2026-12-03: two more off-the-hour crons (08:37 and 08:52 EST, 09:37 and 09:52 EDT, all
 # before the 10:00 signals). That morning the 07:57 wake reached the long conversation at
 # 10:01 and GitHub fired the 08:45 cron at 11:04; the bot was dispatched by hand at 10:02.
+# 2026-12-20: the bot's start no longer hangs on Claude's 08:30 dispatch alone. On 12-15 and 12-16 the account's usage
+# limit stopped every routine and GitHub fired that week's crons 5 to 21 hours late, so no bot ran on either day.
+# Eight hourly crons (05:10 to 12:10 UTC) now start runs through the night: a run that begins up to five hours
+# before 08:30 ET waits in the `wait` job and starts the bot at 08:30; one that begins earlier still does nothing.
 on:
   schedule:
     - cron: "45 12 * * 1-5"
     - cron: "45 13 * * 1-5"
     - cron: "37 13 * * 1-5"
     - cron: "52 13 * * 1-5"
+    - cron: "10 5-12 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -35,7 +40,34 @@ env:
   DRY_RUN_FLAG: ${{ inputs.dry_run && '--dry-run' || '' }}
 
 jobs:
+  # Holds a run that started early until 08:30 ET (the bot itself exits at once before 08:30). `go` is false only when
+  # the run began more than five hours early; a failed or cancelled wait leaves it unset and the bot jobs still run.
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    outputs:
+      go: ${{ steps.clock.outputs.go }}
+    steps:
+      - name: Wait for 08:30 ET when started up to five hours early
+        id: clock
+        run: |
+          now=$(date +%s)
+          start=$(TZ=America/New_York date -d "08:30" +%s)
+          left=$(( start - now ))
+          echo "now $(TZ=America/New_York date '+%a %H:%M') ET, ${left}s to 08:30"
+          if [ "$left" -gt 18000 ]; then
+            echo "more than five hours early: nothing to do in this run"
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "go=true" >> "$GITHUB_OUTPUT"
+          if [ "$left" -gt 0 ]; then
+            sleep "$left"
+          fi
+
   morning:
+    needs: wait
+    if: ${{ !cancelled() && needs.wait.outputs.go != 'false' }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
@@ -53,8 +85,8 @@ jobs:
 
   # Runs even if the morning leg failed so open positions are always managed and closed.
   afternoon:
-    needs: morning
-    if: always()
+    needs: [wait, morning]
+    if: ${{ always() && needs.wait.outputs.go != 'false' }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
