@@ -1133,6 +1133,17 @@ in EVOLUTION.md.
    months (254) and 31% in falling months (106), mean +0.08% against +0.13%; rising months better in 2 of 8 years.
    Neither condition goes on a ledger. On the older years the SPY entry had nothing behind it from 10:00 in either
    month type (53-62% right, about a third reaching 0.5%).
+97. **The bot's start without Claude: two weeks' watch (2026-12-20; owner: "先观察两周").** Since 12-20 trade.yml has
+   eight night crons and a `wait` job (EVOLUTION.md, week 51). The other way, an outside scheduler holding a GitHub
+   token, is the owner's to decide and was put off for this watch. At the review of 2027-01-03, from the Actions
+   list (no daily record needed: the runs keep their times): for each trading day 12-21 to 12-31 (eight sessions,
+   12-24 a half day) the first run that held the group, its event (schedule or dispatch), when it was created, whether
+   it waited, and when its `morning` job started. Bar written now: the night crons are enough if on every one of the
+   eight days a scheduled run, not the 08:30 dispatch, had the bot running by 09:30 ET. One day on which no scheduled
+   run arrived before 10:00 ET: the outside scheduler goes back to the owner with that day's times. Also report how
+   many runs a day end cancelled or skipped. Monday 12-21 is the first real morning for the `wait` job: look at 07:57
+   and again at 08:31.
+
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,
