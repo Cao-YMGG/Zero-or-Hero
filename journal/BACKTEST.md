@@ -1,4 +1,4 @@
-# Backtest — SPY 0DTE, 2025-12-18 → 2026-12-17 (251 days)
+# Backtest — SPY 0DTE, 2025-12-22 → 2026-12-18 (250 days)
 
 Model: Black-Scholes at IV 11%, slippage 1% + $0.01 each side, start $500, phase sizing from config. Option prices are modelled, not real quotes — use this to rank ideas.
 
@@ -29,8 +29,8 @@ If a variant only works in the old part of the sample, the market has moved on.
 
 | variant | full: trades | full: avg | full: odds (100%) | recent: trades | recent: avg | recent: odds (100%) | verdict |
 |---|---|---|---|---|---|---|---|
-| spy_open_drive_put | 8 | +149.5% | 58.4% | 2 | +264.8% | 48.9% | holding up |
-| spy_open_drive | 10 | +56.3% | 31.7% | 3 | +22.7% | 10.9% | broken |
+| spy_open_drive_put | 8 | +149.5% | 58.4% | 2 | +264.8% | 48.9% | too few to say |
+| spy_open_drive | 10 | +56.3% | 31.7% | 3 | +22.7% | 10.9% | too few to say |
 
 ## Macro days (CPI / NFP / FOMC) vs other days — expectancy per trade
 
