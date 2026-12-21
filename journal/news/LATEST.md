@@ -1,9 +1,11 @@
-# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 16:16 ET)
+# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 16:37 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-21 16:32 | HOOD | target down | Cantor Fitzgerald Maintains Overweight Rating on Robinhood Markets, Lowers Price Target to $105 |
+| 12-21 16:31 | GE | initiate | GE Aerospace Initiates GE9X Engine Redesign Following Testing Setback |
 | 12-21 15:01 | META | rating | Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms |
 | 12-21 09:32 | MU | rating | Argus Research Adjusts Micron Technology Price Target to $1,200 |
 | 12-21 09:32 | MU | rating | UBS Maintains Buy Rating on Micron Technology |
@@ -12,6 +14,7 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-21 03:31 | MRK | upgrade | JPMorgan Upgrades Merck KGaA to 'Overweight' |
 | 12-21 03:31 | MRK | downgrade | Jefferies Downgrades Merck KGaA to 'Hold' |
 | 12-18 17:31 | BAC | initiate | BofA Global Research Initiates Coverage on Cloudflare |
+| 12-21 16:31 | UNH |  | UnitedHealth Group Announces Earnings Release Date for Fourth Quarter and Full Year 2026 |
 | 12-21 15:02 | GS |  | Goldman Sachs Adjusts Price Target on Carnival Corporation |
 | 12-21 15:01 | CVX |  | Chevron Secures Contract Area 106 in Libya's Sirte Basin |
 | 12-21 15:01 | AAPL |  | Apple Expands AirPods Hearing Aid Support to Mexico |
