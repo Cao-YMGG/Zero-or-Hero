@@ -1,7 +1,187 @@
 {
- "as_of": "2026-12-21T07:57-05:00",
+ "as_of": "2026-12-21T10:02-05:00",
  "since": "2026-12-18T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-21 09:32",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Cognizant Launches AI Offering Integrating OpenAI Models with Oracle Finance Workflows",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/cognizant-brings-openai-models-to-oracle-finance-workflows-with-new-ai-offering-ce7850d3d88eff2d"
+  },
+  {
+   "time": "12-21 09:32",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Joins Labor Department's SI Workforce Hub as Founding Member",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/oracle-joins-labor-department-s-si-workforce-hub-on-how-ai-is-changing-jobs-ce7850d3db88f622"
+  },
+  {
+   "time": "12-21 09:32",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "rating",
+   "headline": "Argus Research Adjusts Micron Technology Price Target to $1,200",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/argus-research-adjusts-micron-technology-price-target-to-1-200-from-1-500-ce7850d3d88df322"
+  },
+  {
+   "time": "12-21 09:32",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "rating",
+   "headline": "UBS Maintains Buy Rating on Micron Technology",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/analyse/micron-technology-buy-1125634"
+  },
+  {
+   "time": "12-21 09:32",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Counterpoint Research Projects Micron HBM Market Share Growth",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008191216/3-reasons-to-stay-optimistic-on-micron-stock-after-its"
+  },
+  {
+   "time": "12-21 09:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Trading Desk Predicts Potential Year-End Market Rally",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008175560/is-santa-real-goldman-sachs-says-market-forces-could-drive"
+  },
+  {
+   "time": "12-21 09:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Instinct Partners with Amazon for AI Product Recommendations",
+   "source": "fiscal.ai",
+   "url": "https://www.techflowpost.com/en-US/newsletter/150714/instinct-partners-with-amazon-to-include-products-in-ai-recommendations"
+  },
+  {
+   "time": "12-21 09:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Joins SAIL Collaborative AI Licensing Framework",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425177/0/en/sail-announces-expansion-of-leadership-and-membership-with-three-leading-global-technology-companies.html"
+  },
+  {
+   "time": "12-21 09:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Aqua Sola to Launch in Select Costco Ontario Warehouses",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425108/0/en/a-little-sunshine-on-the-darkest-day-of-the-year-united-craft-launches-canada-s-first-vitamin-d-sparkling-water-with-1-000-iu-of-vitamin-d.html"
+  },
+  {
+   "time": "12-21 09:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "MoonPay Launches Stablecoin-Powered Card Program Using Visa Network",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/moonpay-launches-moonpay-cards-adding-stablecoin-card-programs-to-its-full-payments-stack-302972253.html"
+  },
+  {
+   "time": "12-21 09:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "SellCord Announces Partnership with Vibe.co for Walmart Connect CTV Advertising",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425087/0/en/sellcord-partners-with-vibe-co-to-bring-connected-tv-advertising-to-walmart-brands-of-all-sizes.html"
+  },
+  {
+   "time": "12-21 09:03",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "Hydreight Technologies Launches VSDHOne Platform in Partnership with Victory Square Technologies",
+   "source": "fiscal.ai",
+   "url": "https://www.otcmarkets.com/filing/598717/content"
+  },
+  {
+   "time": "12-21 09:01",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "ASML Completes Share Buyback Program",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001329267/asml-reports-transactions-and-completion-of-its-current-share-buyback-program"
+  },
+  {
+   "time": "12-21 08:03",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China",
+   "source": "fiscal.ai",
+   "url": "https://finimize.com/content/wsj-says-nvidias-southeast-asia-sales-raised-china-questions"
+  },
+  {
+   "time": "12-21 08:02",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Mizuho Adjusts Price Target on Robinhood Markets to $110 From $130",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-robinhood-markets-to-110-from-130-ce7850d3d98ff72d"
+  },
+  {
+   "time": "12-21 08:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Blackstone Digital Infrastructure Trust Completes $5 Billion Data Center Joint Venture Acquisition",
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/blackstone-digital-completes-acquisition-majority-interest-data-center-portfolio"
+  },
+  {
+   "time": "12-21 08:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Announces Upcoming Security Exposure Management and Perception Tools",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/microsoft-advances-post-quantum-cryptography-deadline-to-2027-amid-rising-ai-risks"
+  },
+  {
+   "time": "12-21 08:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir CEO Alex Karp Discusses Strategy to Shorten Customer Contract Terms",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/post/1008181366/new-ambitions-for-ai-growth-palantir-pltrus-operating-leverage-takes"
+  },
   {
    "time": "12-21 07:32",
    "symbols": [

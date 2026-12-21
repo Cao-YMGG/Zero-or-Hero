@@ -1,36 +1,12 @@
 {
-  "date": "2026-12-18",
-  "done": true,
+  "date": "2026-12-21",
+  "done": false,
   "variants": {
-    "catalyst_open_hero@2026-12-14": {
-      "entered": true,
-      "carried": true,
-      "of": "catalyst_open_hero",
-      "closed": true
-    },
-    "catalyst_open_hero@2026-12-17": {
-      "entered": true,
-      "carried": true,
-      "of": "catalyst_open_hero",
-      "closed": true
-    },
     "claude_bias": {},
     "meta_follow2": {},
-    "nvda_gapdown_put": {
-      "attempts": 1,
-      "entered": true,
-      "closed": true
-    },
-    "catalyst_open": {
-      "attempts": 1,
-      "entered": true,
-      "closed": true
-    },
-    "catalyst_open_hero": {
-      "attempts": 1,
-      "entered": true,
-      "closed": true
-    },
+    "nvda_gapdown_put": {},
+    "catalyst_open": {},
+    "catalyst_open_hero": {},
     "catalyst_intraday": {},
     "catalyst_intraday_hero": {},
     "spy_open_drive": {},
@@ -38,15 +14,15 @@
     "stock_open_drive": {}
   },
   "generation": 1,
-  "equity_start": 384.6800000000003,
+  "equity_start": 384.5599999999977,
   "phase": "zero-or-hero",
   "risk_per_trade": 0.2,
   "champion": "nvda_gapdown_put",
   "ledgers": {
     "nvda_gapdown_put": {
-      "equity": 393.0,
+      "equity": 310.0,
       "generation": 1,
-      "paused": false,
+      "paused": true,
       "gated": false
     },
     "spy_open_drive": {

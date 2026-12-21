@@ -1,14 +1,32 @@
-# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 07:57 ET)
+# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-21 09:32 | MU | rating | Argus Research Adjusts Micron Technology Price Target to $1,200 |
+| 12-21 09:32 | MU | rating | UBS Maintains Buy Rating on Micron Technology |
 | 12-21 07:32 | NKE | downgrade | Williams Trading Downgrades Nike to Sell |
 | 12-21 06:32 | LLY | target up | Truist Securities Raises Price Target on Eli Lilly |
 | 12-21 03:31 | MRK | upgrade | JPMorgan Upgrades Merck KGaA to 'Overweight' |
 | 12-21 03:31 | MRK | downgrade | Jefferies Downgrades Merck KGaA to 'Hold' |
 | 12-18 17:31 | BAC | initiate | BofA Global Research Initiates Coverage on Cloudflare |
+| 12-21 09:32 | ORCL |  | Cognizant Launches AI Offering Integrating OpenAI Models with Oracle Finance Workflows |
+| 12-21 09:32 | ORCL |  | Oracle Joins Labor Department's SI Workforce Hub as Founding Member |
+| 12-21 09:32 | MU |  | Counterpoint Research Projects Micron HBM Market Share Growth |
+| 12-21 09:31 | GS |  | Goldman Sachs Trading Desk Predicts Potential Year-End Market Rally |
+| 12-21 09:31 | AMZN |  | Instinct Partners with Amazon for AI Product Recommendations |
+| 12-21 09:31 | META |  | Meta Joins SAIL Collaborative AI Licensing Framework |
+| 12-21 09:31 | COST |  | Aqua Sola to Launch in Select Costco Ontario Warehouses |
+| 12-21 09:31 | V |  | MoonPay Launches Stablecoin-Powered Card Program Using Visa Network |
+| 12-21 09:31 | WMT |  | SellCord Announces Partnership with Vibe.co for Walmart Connect CTV Advertising |
+| 12-21 09:03 | VST |  | Hydreight Technologies Launches VSDHOne Platform in Partnership with Victory Square Technologies |
+| 12-21 09:01 | ASML |  | ASML Completes Share Buyback Program |
+| 12-21 08:03 | NVDA |  | NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China |
+| 12-21 08:02 | HOOD |  | Mizuho Adjusts Price Target on Robinhood Markets to $110 From $130 |
+| 12-21 08:01 | AMZN |  | Blackstone Digital Infrastructure Trust Completes $5 Billion Data Center Joint Venture Acquisition |
+| 12-21 08:01 | MSFT |  | Microsoft Announces Upcoming Security Exposure Management and Perception Tools |
+| 12-21 08:01 | PLTR |  | Palantir CEO Alex Karp Discusses Strategy to Shorten Customer Contract Terms |
 | 12-21 07:32 | COIN |  | Mizuho Securities Adjusts Price Target on Coinbase Global |
 | 12-21 07:32 | NVDA |  | Activist Investors Propose Board Changes at NVIDIA |
 | 12-21 07:32 | MU |  | Citic Securities Adjusts Price Target on Micron Technology |
