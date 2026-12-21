@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-21T11:02-05:00",
+ "as_of": "2026-12-21T11:33-05:00",
  "since": "2026-12-18T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-21 11:03",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Expands Instagram Affiliate and WhatsApp Payment Initiatives in India",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/big-tech/2026/google-meta-and-apple-compete-to-shape-what-consumers-buy/"
+  },
+  {
+   "time": "12-21 11:02",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Receives Swiss Regulatory Approval for Assisted Driving System",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-gefragt-werksleiter-kuendigt-tausende-neue-jobs-in-gruenheide-an-schweizer-zulassung-fuer-fahrassistenten-1036848207"
+  },
   {
    "time": "12-21 11:01",
    "symbols": [

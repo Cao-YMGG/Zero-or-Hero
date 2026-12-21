@@ -1,4 +1,4 @@
-# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 11:02 ET)
+# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 11:33 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,6 +11,8 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-21 03:31 | MRK | upgrade | JPMorgan Upgrades Merck KGaA to 'Overweight' |
 | 12-21 03:31 | MRK | downgrade | Jefferies Downgrades Merck KGaA to 'Hold' |
 | 12-18 17:31 | BAC | initiate | BofA Global Research Initiates Coverage on Cloudflare |
+| 12-21 11:03 | META |  | Meta Expands Instagram Affiliate and WhatsApp Payment Initiatives in India |
+| 12-21 11:02 | TSLA |  | Tesla Receives Swiss Regulatory Approval for Assisted Driving System |
 | 12-21 11:01 | BAC |  | Bank of America Institute Releases 2026 Year in Review |
 | 12-21 11:01 | WMT |  | GROWNSY Expands Baby-Care Lineup to Walmart Stores |
 | 12-21 11:01 | WMT |  | FCL-X Fire & Safety Inc. Expands Online Distribution to Walmart Marketplace |
