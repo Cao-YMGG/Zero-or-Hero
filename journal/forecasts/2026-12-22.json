@@ -1,0 +1,185 @@
+{
+  "target_date": "2026-12-22",
+  "written": "2026-12-21T16:38:55-05:00",
+  "by": "claude-b (evening round)",
+  "note": "Day forecast for Tuesday 2026-12-22, written before the window opens; never edited after 09:30. Claims by opening gap (CLAUDE.md Forecasts). The week forecast to Thursday 12-24 is in week_2026-12-24.json.",
+  "environment": {
+    "as_of": "2026-12-21 close (journal/environment/2026-12-21.json; written without the long SPY file, which is gone from the scratchpad, so its base rates start in 2016)",
+    "label": "No clear direction, bumpy: SPY 731.48, at its 200-day average (-0.05% on adjusted closes; the raw-close average read 735.9 on Friday, which puts it about 0.6% under), 1.9% above its 20-day and 1.0% under its 50-day, +2.5% on the month, -5.8% from its one-year high; realized volatility 26% over 20 days against 16% over a year, 9 days of 1%+ in the last 20; 60% of large caps above their 20-day average, 47% above the 200-day; AI names move together (0.82, 0.72 before); stocks and long bonds against each other (-0.46).",
+    "next_to_watch": "Whether SPY closes above the 200-day average and stays there, or turns at it: it has come 5% in four sessions to reach it. Either is a description after the fact; the theme model's states and the environment label forecast nothing by themselves (R6)."
+  },
+  "movement": {
+    "seen": "A flat day after a gap. SPY opened 731.34 (+0.54%), 733.4 in the first two minutes, 728.35 by 12:14, close 731.48: +0.02% open to close, +0.56% on the day, a range of 0.7%, the smallest open-to-close move in more than a month. Inside it the morning's gaps were sold: GOOGL +4.2% at the open and -1.4% from it (reviews of a model released Friday; I had not found the news), NVDA +2.5% and -2.4%, TSLA +2.1% and -2.6%, software +1.3% and -0.9%. Chip equipment fell (AMAT -3.2%), staples -0.8% from the open (TGT -4.6%, no headline found). Energy +1.0% and industrials +0.5% from the open (GE +3.0% on the day), AAPL +1.2%, AVGO +2.2%. Long bonds opened lower and rose 0.2% from there (the 10-year near 5%), oil +1.0% on the day, gold -0.8%. Sector and bond ETFs are given from the open tonight: several opened lower by what looks like a year-end distribution (XLP -1.3%, XLV -0.6%, TLT -0.6% at the open), which I have not checked.",
+    "changed": "The size of the day: after 9 days of 1% or more in 20, a day of 0.02% open to close. One day. The 20-day volatility is 26% (29% on Friday): the -3.6% of 11-20 left the window today.",
+    "would_confirm_a_turn": "Not asked tonight: nothing turned. A close under 716 (the bottom of tomorrow's range) would say the four-day rise is being given back."
+  },
+  "forecast": {
+    "expected_gap": "About flat as of 16:37: SPY 731.93 after hours (+0.06% on the official close), QQQ -0.02%. No US release before the open that I know of; the Conference Board's consumer confidence is listed for 10:00 in places I have not checked. Wednesday 08:30 has the third-quarter GDP revision, November PCE and durable goods.",
+    "by_gap": "SPY close above its open with 20-day volatility of 22% or more, 2016-2026 (387 days, python -m zoh.research.dayrates through 12-21): 57%, 48%, 56%, 56%, 59% by gap bucket (47, 83, 102, 90, 64 days). Volatile Tuesdays alone (76): 67%, 47%, 37%, 47%, 45% (3, 15, 19, 17, 22: small, and under the all-day numbers in three buckets); every Tuesday since 2016 (522): 44%, 51%, 51%, 51%, 59%. Drawn as all volatile days a flat open reads 56%, as volatile Tuesdays 37%, as all Tuesdays 51%: the definition moves it by nineteen points, so it stays near a half. -> 0.55, 0.48, 0.54, 0.54, 0.56. None carries a call.",
+    "size": "Open to close under 1%, the volatile days: 38%, 60%, 74%, 63%, 55% by bucket; volatile Tuesdays 33%, 80%, 74%, 76%, 36%; the volatility arithmetic reads 0.66 for any gap (0.56 on Friday). -> 0.38, 0.58, 0.70, 0.64, 0.54. A holiday week with one data morning on Wednesday; I do not lower the Tuesday because of it.",
+    "above_prev": "Close above 731.48: 0.52 before the gap is known (53% of volatile days). The morning revises it once the open is seen, as today (0.52 to 0.63 with the open 0.5% higher; it closed above).",
+    "range": "80% for the close: 715 to 748 (about 2.25% either side; a 26% annual volatility is 1.6% a day).",
+    "why": "Nothing one-sided. Four sessions up and a flat fifth at the 200-day average can be read as a pause or as a stall, and neither reading has a record here. The gaps of the mega caps were sold today while the index held: that is rotation, as on Friday.",
+    "wrong_if": "A release or headline overnight that moves rates: the 10-year is near 5% and futures price a January hike at about 83% (one source this morning)."
+  },
+  "overnight": "Nothing directional is held (R1), real or shadow: no position was opened today.",
+  "scoring": "python -m zoh.research.forecasts --score after Tuesday's close; the bucket that matches the official open is scored, the others are void.",
+  "vol_model": {
+    "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-21 as a normal spread (not a claim; set beside the size claims, CLAUDE.md Forecasts)",
+    "p_quiet_under_1pct": 0.66,
+    "p_above_prev_by_gap": {
+      "-1.0": 0.17,
+      "-0.5": 0.32,
+      "0.0": 0.5,
+      "+0.5": 0.68,
+      "+1.0": 0.83
+    }
+  },
+  "claims": [
+    {
+      "id": "oc_up_gap_dn_big",
+      "horizon": "day",
+      "p": 0.55,
+      "kind": "close_above_open",
+      "date": "2026-12-22",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "oc_up_gap_dn",
+      "horizon": "day",
+      "p": 0.48,
+      "kind": "close_above_open",
+      "date": "2026-12-22",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "oc_up_gap_flat",
+      "horizon": "day",
+      "p": 0.54,
+      "kind": "close_above_open",
+      "date": "2026-12-22",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "oc_up_gap_up",
+      "horizon": "day",
+      "p": 0.54,
+      "kind": "close_above_open",
+      "date": "2026-12-22",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "oc_up_gap_up_big",
+      "horizon": "day",
+      "p": 0.56,
+      "kind": "close_above_open",
+      "date": "2026-12-22",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "quiet_gap_dn_big",
+      "horizon": "day",
+      "p": 0.38,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-22",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "quiet_gap_dn",
+      "horizon": "day",
+      "p": 0.58,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-22",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "quiet_gap_flat",
+      "horizon": "day",
+      "p": 0.7,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-22",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "quiet_gap_up",
+      "horizon": "day",
+      "p": 0.64,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-22",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "quiet_gap_up_big",
+      "horizon": "day",
+      "p": 0.54,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-22",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "above_prev",
+      "horizon": "day",
+      "p": 0.52,
+      "kind": "close_above",
+      "date": "2026-12-22",
+      "level": 731.48,
+      "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "range80",
+      "horizon": "day",
+      "p": 0.8,
+      "kind": "close_between",
+      "date": "2026-12-22",
+      "low": 715.0,
+      "high": 748.0,
+      "written": "2026-12-21T16:38:55-05:00"
+    }
+  ],
+  "zh": "周二（12-22）：今天标普高开 0.54% 后来回走，收 731.48，开到收只动了 0.02%，是一个多月来开到收最小的一天。早上高开的几只大股票开盘后都被卖：谷歌高开 4.2%、开到收 −1.4%，英伟达、特斯拉各 −2.4%、−2.6%；能源和工业股涨。标普四天涨了 5%，现在正好在 200 日均线上；波动是平时的 1.6 倍。盘后基本没动。明天没有我知道的盘前数据，周三早上有 GDP 和 PCE。按开盘跳空分档，周二收在开盘价上方：低开超过 1% 0.55；低开 0.3%-1% 0.48；平开 0.54；高开 0.3%-1% 0.54；高开超过 1% 0.56。开到收在 1% 以内：0.38、0.58、0.70、0.64、0.54。收在 731.48 上方 0.52；80% 区间 715-748。都在一半附近，不下注，今晚不留方向单。"
+}
