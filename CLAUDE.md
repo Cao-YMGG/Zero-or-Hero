@@ -217,6 +217,10 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
   re-read: the whole news file for its symbol, not its top lines.
 - A mega cap moving >= 2% pre-market with no visible headline is a question, not a non-event: search its own news and
   its peers' overnight results (SK Hynix/Samsung/TSMC for memory and chips, ASML for equipment).
+  When the feed, Webull and a first web search show nothing, search once more in the thorough mode for the company's
+  latest product (a launch, a model release, its reviews), and write in the file which sources were searched: "no
+  headline found" describes the search, not the stock. 12-21: Alphabet's +3.4% was written as having no headline; the
+  weekend reviews of a model released the Friday before were on three sites by 08:38 (the other Claude found them).
 - A policy or regulation headline has winners as well as losers: name both before filing it.
 - For the candidate, check Webull get_analyst_target_price / get_analyst_rating (read-only): a price already above
   the median target leaves less room.
