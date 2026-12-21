@@ -1,0 +1,416 @@
+{
+ "as_of": "2026-12-21T07:57-05:00",
+ "since": "2026-12-18T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-21 07:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Mizuho Securities Adjusts Price Target on Coinbase Global",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-coinbase-global-to-110-from-145-ce7850d3d98ff02d"
+  },
+  {
+   "time": "12-21 07:32",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Activist Investors Propose Board Changes at NVIDIA",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/activists-target-nvidia-board-accountability-with-new-proposals-reuters-reports-ce7850d3d888f725"
+  },
+  {
+   "time": "12-21 07:32",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Citic Securities Adjusts Price Target on Micron Technology",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/citic-securities-adjusts-price-target-on-micron-technology-to-1-093-from-1-625-ce7850d3d98ef724"
+  },
+  {
+   "time": "12-21 07:32",
+   "symbols": [
+    "NKE"
+   ],
+   "rating": "downgrade",
+   "headline": "Williams Trading Downgrades Nike to Sell",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/williams-trading-downgrades-nike-to-sell-from-hold-price-target-is-21-ce7850d2d080f124"
+  },
+  {
+   "time": "12-21 07:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Strategists Warn of Risks to S&P 500 Index Fund Strategy",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008181180/a-1-6-trillion-retirement-wave-is-coming-for-your"
+  },
+  {
+   "time": "12-21 07:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Broadcom Agrees to Guarantee Financing for OpenAI Custom Chip Deployment",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008181013/openai-faces-tighter-financing-conditions-reports-say-broadcom-avgous-pledges"
+  },
+  {
+   "time": "12-21 07:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models",
+   "source": "fiscal.ai",
+   "url": "https://www.newsnow.co.uk/h/Technology/Cyber+Security/AI+Security"
+  },
+  {
+   "time": "12-21 06:32",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "target up",
+   "headline": "Truist Securities Raises Price Target on Eli Lilly",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/truist-securities-adjusts-price-target-on-eli-lilly-to-1-708-from-1-612-keeps-buy-rating-ce7850d3d988f727"
+  },
+  {
+   "time": "12-21 06:32",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/eu-to-evaluate-nvidia-s-planned-acquisition-of-hugging-face-ce7850d3d98af223"
+  },
+  {
+   "time": "12-21 06:32",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Partners with Sheba Medical Center to Launch AI Research Hub in Israel",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-teams-up-with-sheba-medical-to-establish-ai-research-center-in-israel-ce7850d2d08efe20"
+  },
+  {
+   "time": "12-21 06:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Jefferies Adjusts Price Target on Bank of America to $55 From $60",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-bank-of-america-to-55-from-60-ce7850d3d988f62d"
+  },
+  {
+   "time": "12-21 06:32",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Expands Agentic Trading Capabilities with Level 3 Options",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008176819/agentic-trading-is-taking-off-wsj"
+  },
+  {
+   "time": "12-21 06:32",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "Jefferies Adjusts Price Target on JPMorgan Chase to $315 From $360",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-jpmorgan-chase-to-315-from-360-ce7850d2d080f126"
+  },
+  {
+   "time": "12-21 06:31",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "Vistra, Amazon, and X-energy Announce Advanced Nuclear Development Project",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html"
+  },
+  {
+   "time": "12-21 06:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Expands Latin American Operations",
+   "source": "fiscal.ai",
+   "url": "https://www.euro2day.gr/news/world/article/2385774/h-goldman-sachs-dieyrynei-ton-daneismo-sth-latinik.html"
+  },
+  {
+   "time": "12-21 06:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Launches Supervised Pilot Shuttle Program in Gr\u00fcnheide",
+   "source": "fiscal.ai",
+   "url": "https://www.163.com/dy/article/LEMKV98B0529ECH8.html"
+  },
+  {
+   "time": "12-21 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon, X-energy, and Vistra Announce New Nuclear Energy Collaboration",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html"
+  },
+  {
+   "time": "12-21 03:31",
+   "symbols": [
+    "MRK"
+   ],
+   "rating": "upgrade",
+   "headline": "JPMorgan Upgrades Merck KGaA to 'Overweight'",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70436156-jpmorgan-stuft-merck-kgaa-auf-overweight-322.htm"
+  },
+  {
+   "time": "12-21 03:31",
+   "symbols": [
+    "MRK"
+   ],
+   "rating": "downgrade",
+   "headline": "Jefferies Downgrades Merck KGaA to 'Hold'",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-branche/pharma.htm"
+  },
+  {
+   "time": "12-20 21:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs reaffirms commitment to Middle East expansion",
+   "source": "fiscal.ai",
+   "url": "https://www.euro2day.gr/news/world/article/2385698/goldman-sachs-jpmorgan-kai-ubs-epekteinontai-sta-h.html"
+  },
+  {
+   "time": "12-20 21:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs releases 2026 hedge fund year-in-review",
+   "source": "fiscal.ai",
+   "url": "https://www.zerohedge.com/markets/36-12-goldmans-hedge-fund-year-review-tale-two-halves-and-one-ai-factor-no-risk-model-saw"
+  },
+  {
+   "time": "12-20 21:01",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Reports Strong Fiscal First-Quarter Sales and Tariff Refund Progress",
+   "source": "fiscal.ai",
+   "url": "https://digg.com/world-business/y19selpd"
+  },
+  {
+   "time": "12-20 21:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "US Senate Passes AI Chip Export-Control Package",
+   "source": "fiscal.ai",
+   "url": "https://digg.com/world-business/zby436ln"
+  },
+  {
+   "time": "12-20 09:01",
+   "symbols": [
+    "INTC"
+   ],
+   "rating": "",
+   "headline": "Intel Digital Readiness Partners for AI Training with Kenya Air Force",
+   "source": "fiscal.ai",
+   "url": "https://panafricanvisions.com/2026/12/kenya-air-force-embraces-artificial-intelligence-for-future-readiness/"
+  },
+  {
+   "time": "12-19 21:01",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Launches Tokenized Versions of 11 BlackRock iShares ETFs",
+   "source": "fiscal.ai",
+   "url": "https://insurancenewsnet.com/oarticle/huge-advances-in-tokenized-etfs"
+  },
+  {
+   "time": "12-19 21:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Iraq Cabinet Approves Preliminary Oil Agreement with Chevron",
+   "source": "fiscal.ai",
+   "url": "https://www.euro2day.gr/news/world/article/2385656/irak-delear-gia-exxonmobil-kai-chevron-ta-nea-petr.html"
+  },
+  {
+   "time": "12-19 21:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Expands 'Physical: 100' Franchise with Swedish Production",
+   "source": "fiscal.ai",
+   "url": "https://news.europawire.eu/tag/netflix-widens-european-physical-100-franchise-with-a-swedish-production-filmed-in-sandviken/"
+  },
+  {
+   "time": "12-19 21:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Installs First European Megacharger in Germany",
+   "source": "fiscal.ai",
+   "url": "https://www.basenor.com/blogs/news/teslas-first-european-megacharger-spotted-in-germany"
+  },
+  {
+   "time": "12-19 21:01",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "UBS Names Broadcom a Top Pick for 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/news/le-stock-pick-di-ubs-202612191416098774"
+  },
+  {
+   "time": "12-19 09:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "California Court Denies Meta's Motion to Dismiss Scam Ad Lawsuit",
+   "source": "fiscal.ai",
+   "url": "https://natlawreview.com/press-releases/court-rejects-metas-attempt-dismiss-consumer-fraud-case"
+  },
+  {
+   "time": "12-18 22:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Receives Approval for Driverless Robotaxi Testing in Arizona",
+   "source": "fiscal.ai",
+   "url": "https://www.basenor.com/blogs/news/tesla-wins-arizona-dmv-approval-for-driverless-robotaxi-testing"
+  },
+  {
+   "time": "12-18 22:01",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir CEO Alex Karp Discusses AI Risks and Intellectual Property Concerns",
+   "source": "fiscal.ai",
+   "url": "https://www.zerohedge.com/ai/palantir-ceo-alex-karp-reveals-theres-one-ai-risk-so-alarming-ceos-compare-it-venereal-disease"
+  },
+  {
+   "time": "12-18 22:01",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "Korean Air Places $36 Billion Order for Boeing Aircraft Featuring GE Aerospace Engines",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/963624331/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals"
+  },
+  {
+   "time": "12-18 20:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Accelerates Post-Quantum Cryptography Transition to 2027",
+   "source": "fiscal.ai",
+   "url": "https://interestingengineering.com/ai-robotics/microsoft-post-quantum-cryptography-deadline"
+  },
+  {
+   "time": "12-18 20:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft 365 Copilot Paid Seat Growth Slows in September Quarter",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-copilot-paid-seat-growth-hits-record-low/"
+  },
+  {
+   "time": "12-18 20:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Schedules Fourth-Quarter and Full-Year 2026 Earnings Call",
+   "source": "fiscal.ai",
+   "url": "https://investingnews.com/jpmorganchase-to-host-fourth-quarter-and-full-year-2026-earnings-call/"
+  },
+  {
+   "time": "12-18 19:02",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Discloses Details Regarding Jensen Huang's CEO Reinstatement",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9356508/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huang-s-reinstatement-as-ceo"
+  },
+  {
+   "time": "12-18 19:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Federal Judge Reduces Apple's Patent Damages Award to $2",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/gsvzpnq/"
+  },
+  {
+   "time": "12-18 17:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "initiate",
+   "headline": "BofA Global Research Initiates Coverage on Cloudflare",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/flash/1008057026/bank-of-america-global-research-initiates-cloudflare-with-buy-rating"
+  },
+  {
+   "time": "12-18 17:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Luigi Mangione Sentenced in Killing of UnitedHealthcare CEO",
+   "source": "fiscal.ai",
+   "url": "https://insurancenewsnet.com/oarticle/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo"
+  },
+  {
+   "time": "12-18 17:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Awarded $40 Million Texas Semiconductor Innovation Fund Grant",
+   "source": "fiscal.ai",
+   "url": "https://world.einnews.com/pr_news/963619391/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla"
+  }
+ ]
+}
