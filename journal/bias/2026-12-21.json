@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-21",
+  "bias": "none",
+  "confidence": 0.2,
+  "p_up": 0.56,
+  "summary": "No SPY bet. SPY is 730.74 before the open (08:31, +0.46% from Friday's 727.39) after three sessions up (+4.5% over Thursday and Friday). No US release today, futures up a few tenths, the 10-year near 4.98%, oil a little higher. Internet mega caps lead (Alphabet +3.4% with no headline I could find) and chips are slightly red. A gap up of 0.3% to 1% is the bucket last night's forecast gave 0.56 for a close above the open; nothing overnight moves it, and 0.56 is under the 0.60 a call needs. No sniper: no rating or target change on a mega cap qualifies this morning.",
+  "reasons": [
+    "Pre-market (Webull, 08:31 ET): SPY 730.74 (+0.46%), QQQ +0.30%, IWM +0.31%, SMH -0.49%, TLT -0.36%, USO +0.64%, VIXY -1.0%. Alpaca's IEX feed had no pre-market prints at 07:58, so every price here is Webull's.",
+    "Last night's forecast for a gap up of 0.3% to 1%: close above the open 0.56, a day under 1% 0.60. Both stand. The one revision (pushed 08:31): a close above 727.39 goes from 0.52 to 0.63, because the open itself is about 0.46% above it.",
+    "Macro: no scheduled US release today. The week's data are Wednesday 08:30 (third-quarter GDP final, November PCE, durable goods) and 10:00 (new home sales); Thursday closes at 13:00 and Friday is a holiday. Thin year-end trade is context for the size of moves, not for direction.",
+    "Rates, oil, dollar (Benzinga's morning wrap at 05:02 ET, one source): 10-year 4.98%, 2-year 4.81%, futures pricing about 83% for a Fed hike in January; WTI near $80.30 (-0.5% then; USO is +0.64% at 08:31), Brent $87.27; dollar index 106.31, flat. TLT -0.36% says yields are a little higher this morning. A 10-year at 5% is a headwind that has been there all week while SPY rose 3.1%.",
+    "Overnight: Asia mostly higher (Nikkei, Kospi, Hang Seng up; CSI 300 and Nifty lower), Europe higher in early trade (same wrap). R1: the night's move says little about open to close.",
+    "Headlines I could not confirm beyond the one feed (Benzinga via Alpaca and Webull): the Senate passed an AI-chip export-control package on Sunday (NVDA +1.5% all the same), NVIDIA tightening partner vetting, activist investors proposing board changes at NVIDIA, the President calling for a three-point Fed cut. None is a reason for a side today.",
+    "Alphabet is +3.4% before the open (292.19, 441,000 shares) and I found no headline of its own in the Alpaca feed, Webull's news or a web search: a question, not a non-event. The Nasdaq-100's annual changes take effect at today's open (Anthropic joins), which moves index money among the largest names; I do not know that this is the cause. Meta +1.9%, Microsoft +1.3%, Amazon +1.0%, Tesla +1.3%, Apple flat.",
+    "Chips are the other way: SMH -0.49%, AMD -0.9%, Micron -0.6%, Broadcom -0.3% (it agreed to guarantee financing for OpenAI's custom-chip deployment, one feed), ASML -1.7% at 07:59. Thursday's and Friday's leadership changed each day; R6: the map describes, it does not forecast.",
+    "Vistra is +4.9% (146.75) on an advanced-nuclear project with Amazon and X-energy announced at 06:31 ET (company news). The gap already holds the announcement and the project is years out: not listed as an idea.",
+    "Sniper null. Rating and target changes on our names this morning: Truist raised its Eli Lilly target to $1,708 from $1,612 (Buy kept; the stock is flat at 1,315); Jefferies cut targets on JPMorgan ($315 from $360) and Bank of America ($55 from $60); Williams Trading cut Nike to Sell. The Lilly raise is the weak class (T7), health care reads `turning` (S3), and at $1,315 a 0.10-delta call to Thursday is about $2 a share by my arithmetic (not a quote), against a catalyst_open stake of about $77: it would add no shadow sample. The cuts would be put snipers, and today is not a put day (S4).",
+    "Earnings window (R3): config/earnings.json holds no report for our names in the next ten sessions; JPMorgan has set its fourth-quarter call for 01-14. The Webull calendar was not re-read this morning because no name is picked.",
+    "Theme model at the 12-18 close: chips, power and optical heating; health care and consumer turning (three flags each); the rest neutral. No drop light lit.",
+    "The bot was started by GitHub's own schedule today: a run created at 07:54 ET waited in the new `wait` job and its `morning` job began at 08:30:11. No dispatch from this session was needed."
+  ],
+  "events": [
+    "No scheduled US data today. Nasdaq-100 annual reconstitution effective at the open.",
+    "Wednesday 12-23: 08:30 GDP (third estimate), PCE, durable goods; 10:00 new home sales. Thursday 12-24: 13:00 close. Friday 12-25: closed."
+  ],
+  "inputs": {
+    "spy_premarket_pct": 0.46,
+    "qqq_premarket_pct": 0.3,
+    "vixy_premarket_pct": -1.0,
+    "uso_premarket_pct": 0.64,
+    "tlt_premarket_pct": -0.36,
+    "uup_premarket_pct": null,
+    "overnight": "SPY's extended range 729.37-731.76. UUP's pre-market change is measured from a base 2.3% under Friday's close (a year-end distribution, I think; not checked), so it is left out; the dollar index was 106.31 and flat at 05:02 ET (Benzinga)."
+  },
+  "rotation": {
+    "heating": [
+      "disk, optical, CPU and power by one-week return (+15% to +20%); chips, power and optical by the model; this morning the internet mega caps (Alphabet +3.4%, Meta +1.9%, Microsoft +1.3%) and Vistra +4.9%"
+    ],
+    "cooling": [
+      "health care and consumer by the model (turning; one week -1.4% and -2.2%); this morning chips are slightly red (SMH -0.49%, AMD -0.9%, ASML -1.7%)"
+    ],
+    "note": "One-week and one-month returns to the 12-18 close: optical +20.5% / +17.7%, disk +20.3% / +22.8%, CPU +18.0% / +3.7%, power +15.4% / +8.6%, GPU (NVDA) +10.7% / -6.5%, Micron +6.6% / +14.3% (SanDisk's month is distorted by a split in raw prices), internet +3.2% / -0.2%, industrials +2.9% / +2.8%, banks +2.3% / -5.6%, energy +1.1% / -3.2%, health -1.4% / -2.8%, consumer -2.2% / -3.7%. SPY +3.1% / -0.4%, QQQ +5.8% / +2.8%, IWM +1.4% / -1.2%, SMH +10.2% / +2.4%, IGV +7.6% / +7.7%. Industry events today: the Nasdaq-100 reconstitution (internet and AI names); the Senate's chip export-control package (chips; one feed); Vistra, Amazon and X-energy's nuclear project (power).",
+    "theme_state": {
+      "chips": "heating (REL_STRONG, AT_HIGH, BREADTH_UP)",
+      "internet": "neutral (heat BREADTH_UP, PERIPH_UP)",
+      "software": "neutral (turn BREADTH; heat BREADTH_UP)",
+      "banks": "neutral",
+      "health": "turning (REL_WEAK, DIVERGE, RATIO_LOW)",
+      "energy": "neutral (turn DIVERGE)",
+      "consumer": "turning (REL_WEAK, DIVERGE, RATIO_LOW)",
+      "industrials": "neutral (turn REL_WEAK)",
+      "power": "heating (REL_STRONG, AT_HIGH, BREADTH_UP, RATIO_HIGH)",
+      "optical": "heating (REL_STRONG, AT_HIGH, BREADTH_UP, PERIPH_UP)",
+      "lights": "none lit at the 12-18 close"
+    }
+  },
+  "sniper": null,
+  "opportunities": [],
+  "zh": {
+    "summary": "今天不下注。标普盘前 730.74（8:31），比周五收盘高 0.46%，已经连涨三天（周四、周五两天 +4.5%）。今天没有重要数据；期货小涨，10 年期美债利率在 4.98% 附近，油价略涨。领涨的是谷歌（+3.4%，没找到它自己的消息）、Meta、微软，芯片略跌。小幅高开的日子，昨晚给的「收在开盘价上方」是 0.56，夜里没有什么改变它；0.56 不到下注要的 0.60。",
+    "sniper": "今天没有狙击。早上够得上的只有 Truist 上调礼来目标价（1,612 → 1,708 美元），属于分量轻的一类，医疗板块又在转弱，而且礼来 1,315 美元一股，影子账本那点钱一张期权都买不起。其余是下调（摩根大通、美国银行目标价，耐克评级），今天不是看跌日，不做。",
+    "heating": "硬盘、光通信、CPU、电力（一周 +15% 到 +20%）；模型判芯片、电力、光通信偏强；今早谷歌、Meta、微软走强，Vistra 因和亚马逊的核电项目 +4.9%",
+    "cooling": "医疗、消费（模型判转弱，一周 −1.4%、−2.2%）；今早芯片略跌（芯片 ETF −0.5%、AMD −0.9%、阿斯麦 −1.7%）"
+  },
+  "generated_at": "2026-12-21T08:32:15-05:00"
+}
