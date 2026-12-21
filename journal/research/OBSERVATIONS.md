@@ -220,3 +220,11 @@ each part, one line each: the date, what happened, what it suggested, where it s
   studies on Sunday 12-13, the limit reached on Monday evening, every routine stopped until Thursday 07:57. GitHub's
   crons came 21, 17, 8, 5 and 5 hours late on the five days. Two causes that had nothing to do with each other
   failed on the same two mornings.
+- 2026-12-21. (1) The mega caps' gaps were sold from the open while the index held its own: GOOGL +4.2% at the open and
+  -1.4% from it (real news: reviews of a model released Friday), NVDA +2.5% and -2.4%, TSLA +2.1% and -2.6%; SPY +0.54%
+  and +0.02%. The other Claude's three gap-up call candidates were all under their opens at 10:00 and its two puts on
+  names with bad news of their own were right. One day. (2) The opposite the same morning: VST gapped +4.7% on its
+  nuclear project and added 1.7% from the open; I had written that the gap held the news. (3) GitHub delivered 2 of
+  the day's 12 scheduled Trade runs (07:54 and 16:18 ET); the first waited and started the bot at 08:30:11.
+  (4) Several ETFs opened lower by what looks like year-end distributions (XLP -1.3%, XLV -0.6%, TLT -0.6%, UUP's
+  pre-market base 2.3% under Friday's close): a day change read off raw prices is wrong for them this week.
