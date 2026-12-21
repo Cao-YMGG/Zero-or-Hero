@@ -1,7 +1,7 @@
-# Review — 2026-12-18
+# Review — 2026-12-21
 
 - Champion: **nvda_gapdown_put**
-- Equity: **$384.63** (phase zero-or-hero)
+- Equity: **$384.56** (phase zero-or-hero)
 - Real trades: 43, realised P&L $-1,438.00
 
 ## Shadow leaderboard (last 20 trades / all)
