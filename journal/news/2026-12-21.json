@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-21T14:47-05:00",
+ "as_of": "2026-12-21T15:17-05:00",
  "since": "2026-12-18T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-21 15:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Carnival Corporation",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-carnival-to-40-from-35-ce7850d3d98aff2d"
+  },
+  {
+   "time": "12-21 15:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron Secures Contract Area 106 in Libya's Sirte Basin",
+   "source": "fiscal.ai",
+   "url": "https://africa.com/apo/libyas-highway-to-2-million-barrels-per-day-bpd-opens-new-frontiers-for-oil-and-gas-investment"
+  },
+  {
+   "time": "12-21 15:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "rating",
+   "headline": "Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008190359/stifel-maintains-meta-platforms-metaus-with-buy-rating-maintains-target"
+  },
+  {
+   "time": "12-21 15:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Expands AirPods Hearing Aid Support to Mexico",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/21/apple-expands-airpods-pro-hearing-aid-support-to-mexico/"
+  },
   {
    "time": "12-21 14:02",
    "symbols": [

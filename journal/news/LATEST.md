@@ -1,9 +1,10 @@
-# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 14:47 ET)
+# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 15:17 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-21 15:01 | META | rating | Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms |
 | 12-21 09:32 | MU | rating | Argus Research Adjusts Micron Technology Price Target to $1,200 |
 | 12-21 09:32 | MU | rating | UBS Maintains Buy Rating on Micron Technology |
 | 12-21 07:32 | NKE | downgrade | Williams Trading Downgrades Nike to Sell |
@@ -11,6 +12,9 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-21 03:31 | MRK | upgrade | JPMorgan Upgrades Merck KGaA to 'Overweight' |
 | 12-21 03:31 | MRK | downgrade | Jefferies Downgrades Merck KGaA to 'Hold' |
 | 12-18 17:31 | BAC | initiate | BofA Global Research Initiates Coverage on Cloudflare |
+| 12-21 15:02 | GS |  | Goldman Sachs Adjusts Price Target on Carnival Corporation |
+| 12-21 15:01 | CVX |  | Chevron Secures Contract Area 106 in Libya's Sirte Basin |
+| 12-21 15:01 | AAPL |  | Apple Expands AirPods Hearing Aid Support to Mexico |
 | 12-21 14:02 | COIN |  | Coinbase CEO Brian Armstrong Comments on Future of Crypto Tokens |
 | 12-21 14:02 | BAC |  | BofA Global Research Issues 2027 Macroeconomic Outlook |
 | 12-21 14:02 | JPM |  | JPMorgan Chase Provides $559 Million Loan for Brooklyn Waterfront Project |
