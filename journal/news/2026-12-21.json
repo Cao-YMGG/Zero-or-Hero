@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-21T10:32-05:00",
+ "as_of": "2026-12-21T11:02-05:00",
  "since": "2026-12-18T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-21 11:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Institute Releases 2026 Year in Review",
+   "source": "fiscal.ai",
+   "url": "https://tickernews.co/mid-sized-businesses-see-biggest-lift-as-profits-grow-in-november/"
+  },
+  {
+   "time": "12-21 11:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "GROWNSY Expands Baby-Care Lineup to Walmart Stores",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425182/0/en/grownsy-debuts-three-walmart-exclusive-feeding-products-to-walmart-with-bottle-washer-in-813-stores.html"
+  },
+  {
+   "time": "12-21 11:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "FCL-X Fire & Safety Inc. Expands Online Distribution to Walmart Marketplace",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/fcl-x-fire--safety-now-selling-its-proprietary-lithium-ion-battery-fire-extinguisher-line-on-walmart-marketplace-302972750.html"
+  },
+  {
+   "time": "12-21 11:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa and PriceSmart Renew Strategic Alliance in Latin America and the Caribbean",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/pricesmart-and-visa-renew-their-strategic-alliance-in-latin-america-and-the-caribbean-302972392.html"
+  },
   {
    "time": "12-21 09:32",
    "symbols": [

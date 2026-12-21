@@ -1,4 +1,4 @@
-# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 10:32 ET)
+# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 11:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,6 +11,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-21 03:31 | MRK | upgrade | JPMorgan Upgrades Merck KGaA to 'Overweight' |
 | 12-21 03:31 | MRK | downgrade | Jefferies Downgrades Merck KGaA to 'Hold' |
 | 12-18 17:31 | BAC | initiate | BofA Global Research Initiates Coverage on Cloudflare |
+| 12-21 11:01 | BAC |  | Bank of America Institute Releases 2026 Year in Review |
+| 12-21 11:01 | WMT |  | GROWNSY Expands Baby-Care Lineup to Walmart Stores |
+| 12-21 11:01 | WMT |  | FCL-X Fire & Safety Inc. Expands Online Distribution to Walmart Marketplace |
+| 12-21 11:01 | V |  | Visa and PriceSmart Renew Strategic Alliance in Latin America and the Caribbean |
 | 12-21 09:32 | ORCL |  | Cognizant Launches AI Offering Integrating OpenAI Models with Oracle Finance Workflows |
 | 12-21 09:32 | ORCL |  | Oracle Joins Labor Department's SI Workforce Hub as Founding Member |
 | 12-21 09:32 | MU |  | Counterpoint Research Projects Micron HBM Market Share Growth |
