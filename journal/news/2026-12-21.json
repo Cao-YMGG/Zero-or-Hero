@@ -1,7 +1,87 @@
 {
- "as_of": "2026-12-21T13:46-05:00",
+ "as_of": "2026-12-21T14:16-05:00",
  "since": "2026-12-18T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-21 14:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase CEO Brian Armstrong Comments on Future of Crypto Tokens",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008203344/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation"
+  },
+  {
+   "time": "12-21 14:02",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "BofA Global Research Issues 2027 Macroeconomic Outlook",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/news/l-allarme-di-bofa-sara-un-inverno-difficile-per-l-economia-italiana-e-la-francia-rischia-la-202612211545344801"
+  },
+  {
+   "time": "12-21 14:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Provides $559 Million Loan for Brooklyn Waterfront Project",
+   "source": "fiscal.ai",
+   "url": "https://ch.marketscreener.com/boerse-nachrichten/jpmorgan-stellt-kredit-ueber-559-mio-usd-fuer-waterfront-projekt-in-brooklyn-bereit-ce7850d3db8df52c"
+  },
+  {
+   "time": "12-21 14:02",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Director Meyer Malka Acquires 222,000 Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.baystreet.ca/stockstowatch/24645/Stocks-to-Watch-Today"
+  },
+  {
+   "time": "12-21 14:01",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "GE Vernova Signs Agreement to Supply SF6-Free Circuit Breakers in Poland",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/post/1008205172/ge-vernova-signs-deal-to-supply-sf6-free-circuit-breakers"
+  },
+  {
+   "time": "12-21 14:01",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "ExxonMobil and partners win Brazilian oil cargo auction",
+   "source": "fiscal.ai",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+  },
+  {
+   "time": "12-21 14:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Reaches $8.25 Million Settlement in D.C. Prime Delivery Lawsuit",
+   "source": "fiscal.ai",
+   "url": "https://www.classaction.org/news/amazon-prime-settlement-8.25m-deal-ends-lawsuit-over-alleged-delivery-exclusions-in-washington-d.c"
+  },
+  {
+   "time": "12-21 14:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261221ph24980/nlrb-amazon-is-employer-of-dsp-drivers-must-bargain-with-teamsters-union"
+  },
   {
    "time": "12-21 11:03",
    "symbols": [

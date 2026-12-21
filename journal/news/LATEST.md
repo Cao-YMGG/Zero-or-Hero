@@ -1,4 +1,4 @@
-# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 13:46 ET)
+# Headlines since 2026-12-18 16:00 ET (as of 2026-12-21 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,6 +11,14 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-21 03:31 | MRK | upgrade | JPMorgan Upgrades Merck KGaA to 'Overweight' |
 | 12-21 03:31 | MRK | downgrade | Jefferies Downgrades Merck KGaA to 'Hold' |
 | 12-18 17:31 | BAC | initiate | BofA Global Research Initiates Coverage on Cloudflare |
+| 12-21 14:02 | COIN |  | Coinbase CEO Brian Armstrong Comments on Future of Crypto Tokens |
+| 12-21 14:02 | BAC |  | BofA Global Research Issues 2027 Macroeconomic Outlook |
+| 12-21 14:02 | JPM |  | JPMorgan Chase Provides $559 Million Loan for Brooklyn Waterfront Project |
+| 12-21 14:02 | HOOD |  | Robinhood Director Meyer Malka Acquires 222,000 Shares |
+| 12-21 14:01 | GEV |  | GE Vernova Signs Agreement to Supply SF6-Free Circuit Breakers in Poland |
+| 12-21 14:01 | XOM |  | ExxonMobil and partners win Brazilian oil cargo auction |
+| 12-21 14:01 | AMZN |  | Amazon Reaches $8.25 Million Settlement in D.C. Prime Delivery Lawsuit |
+| 12-21 14:01 | AMZN |  | NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers |
 | 12-21 11:03 | META |  | Meta Expands Instagram Affiliate and WhatsApp Payment Initiatives in India |
 | 12-21 11:02 | TSLA |  | Tesla Receives Swiss Regulatory Approval for Assisted Driving System |
 | 12-21 11:01 | BAC |  | Bank of America Institute Releases 2026 Year in Review |
