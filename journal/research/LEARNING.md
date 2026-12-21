@@ -119,6 +119,12 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   Alpaca has no VIX index, so the condition needs a source (VIXY or VIX futures are stand-ins, said so if used). The
   author chose the condition after showing the plain trade did not pay, which is the usual way in (CLAUDE.md,
   "a short record that looks good"); the test has to be on SPY's real option prices, by year and month type.
+- **C3. The size of a data day, open to close** (from Savor and Wilson, 12-21). On SPY's daily bars 2016-2026: the
+  absolute open-to-close move and the share of days over 1% on CPI, jobs and FOMC days against all other days, by
+  year and with the opening gap shown beside it (the 08:30 jump sits in the gap). Descriptive, for the evening
+  forecast's "under 1%" claim on those days, not for any order. Bar to write before the run: the forecast treats a
+  data day as a bigger day only if its share of days over 1% is higher by ten points or more in both halves of the
+  sample; otherwise the size claim on a data day is written like any other day's.
 
 ## Queue
 1. ~~Gao, Han, Li, Zhou, "Market intraday momentum" (JFE 2018), full text~~ 2026-12-11, main session (Log).
@@ -131,7 +137,8 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
 5. tastylive research on profit targets for same-day trades (a 25% target: win rate up, average profit down), against
    EXITS.md. 2026-12-18, main session: the episode pages are video with no text for the cloud machine (`not read`);
    a written tastylive piece on entry times was read instead (Log). The videos are request 8.
-6. Savor, Wilson on returns on announcement days (JFQA 2013), against our skip of FOMC and CPI days (SUNDAY_TESTS 92).
+6. ~~Savor, Wilson on returns on announcement days (JFQA 2013), against our skip of FOMC and CPI days (SUNDAY_TESTS 92).~~
+   2026-12-21, main session: the authors' 2011 draft, read in part (Log).
 7. ~~Dim, Eraker, Vilkov, "0DTEs: Trading, Gamma Risk and Volatility Propagation": whether same-day gamma makes moves
    run or stall.~~ 2026-12-14, main session (Log).
 7b. Adams, Dim, Eraker, Fontaine, Ornthanalai, Vilkov, "Do S&P500 Options Increase Market Volatility? Evidence from
@@ -434,3 +441,38 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   nearest the money, a cent a leg and 5% a side) as a second line beside the reversed directional trade. The
   post-mortem's own question is not answered here: tastylive's profit-target work is about sold premium, and for a
   bought option our EXITS.md is still the only evidence on file, with no split by the contract's price.
+
+### 2026-12-21 (Mon, 12:20 ET) — Savor, Wilson, "How Much Do Investors Care About Macroeconomic Risk? Evidence from Scheduled Economic Announcements" (main session)
+- **Source and how read:** the authors' draft of November 2011 from Wharton's faculty pages
+  (faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Draft20111128p_edited.pdf), the paper printed in the JFQA in
+  2013 (vol. 48, pp. 343-375); the published version and Penn's repository copy were closed to this machine. Read as
+  `paper`, in part: the abstract, the introduction, the data section and sections III.B (the main result) and III.G
+  (sub-samples) in the text taken from the PDF, and the rest searched by keyword; about a sixth of 62 pages. The
+  tables themselves were not read, so every number below is from the authors' prose. Queue item 6.
+- **The claim:** from 1958 to 2009 the US stock market's excess return averaged 11.4 basis points on days with a
+  scheduled inflation, employment or FOMC announcement and 1.1 on all other days: over 60% of the year's equity
+  premium on 13% of its days. The difference is 10.3 bp (t 3.77; 11.7 against 1.3 without the 1st and 99th
+  percentiles, t 4.55).
+- **The source's own evidence:** 1,450 announcement days against 11,641 others: 157 CPI dates to January 1971, 467
+  PPI dates after that (CPI dropped once PPI came first), 621 employment reports, 279 scheduled FOMC decisions from
+  1978 (before 1994 dated the day after the meeting). Returns are daily, close to close, on the CRSP value-weighted
+  index over the T-bill. By half: 8.7 bp (1958-1983) and 11.4 bp (1984-2009); higher on announcement days in 9 of 10
+  five-year periods; present for each kind of announcement, they say (numbers in tables I did not read). The size
+  of the surprise does not explain it: no surprise measure moves stock returns significantly in their regressions.
+  What matters most for us is in one paragraph: the standard deviation is 98.6 bp on announcement days against 94.6
+  on others (81.8 against 75.4 without outliers), only 4% to 6% more, with the same skew and a thinner left tail.
+  Nothing on costs and nothing on trading it: the authors are academics and sell nothing; their reading is that the
+  premium pays for bearing news about the economy. Nothing on the hours inside the day (daily data), and the sample
+  stops in 2009, before same-day options and before the 08:30 prints were traded in size before the open.
+- **What our records say:** three things. (1) Our gates skip CPI, jobs and FOMC days for the open-drive ledgers
+  because of option results, not because of the index's mean: on stored real prices the SPY calls on event days were
+  4 of 4 at zero and the stock calls 21 with one winner (GATES.md, SUNDAY_TESTS 92). Ten basis points a day is a
+  fact about holding the index; a same-day option needs fifty to a hundred from 10:00. The paper is no reason to
+  lift the skip and no reason to keep it either. (2) The paper's return is close to close, so on a CPI or jobs day
+  it holds the 08:30 jump, which is in the open before any of our rules can act (R1). It cannot say what open to
+  close does on those days. (3) The volatility line cuts against a habit of mine: I have written data days as days
+  for bigger moves (the 12-09 and 12-10 forecasts lowered the "under 1%" claim for the Fed and CPI days; 12-09 was
+  +0.35% open to close, 12-10 was -2.0%). On fifty years of daily returns the spread was 4% to 6% wider, which is
+  next to nothing. Whether that still holds open to close since 2016 is a question our daily bars answer in a minute.
+- **Verdict:** `context` for the gates (nothing moves), and one `test` candidate for the forecasts, C3 below: it is
+  about the size claim on data days, not about a trade.
