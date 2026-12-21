@@ -470,9 +470,10 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   fact about holding the index; a same-day option needs fifty to a hundred from 10:00. The paper is no reason to
   lift the skip and no reason to keep it either. (2) The paper's return is close to close, so on a CPI or jobs day
   it holds the 08:30 jump, which is in the open before any of our rules can act (R1). It cannot say what open to
-  close does on those days. (3) The volatility line cuts against a habit of mine: I have written data days as days
-  for bigger moves (the 12-09 and 12-10 forecasts lowered the "under 1%" claim for the Fed and CPI days; 12-09 was
-  +0.35% open to close, 12-10 was -2.0%). On fifty years of daily returns the spread was 4% to 6% wider, which is
+  close does on those days. (3) The volatility line cuts against a habit of mine: I have treated a data day as a
+  day for bigger moves, though not every time: the forecast for the Fed day (12-09) set its "under 1%" claims about
+  five points under the day before's (0.62 against 0.68 for a flat open), and the one for the CPI day (12-10) did
+  not lower them. 12-09 was +0.35% open to close, 12-10 was -2.0%: two days, which say nothing. On fifty years of daily returns the spread was 4% to 6% wider, which is
   next to nothing. Whether that still holds open to close since 2016 is a question our daily bars answer in a minute.
-- **Verdict:** `context` for the gates (nothing moves), and one `test` candidate for the forecasts, C3 below: it is
+- **Verdict:** `context` for the gates (nothing moves), and one `test` candidate for the forecasts, C3 in the candidates list above: it is
   about the size claim on data days, not about a trade.
