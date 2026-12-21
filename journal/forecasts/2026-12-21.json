@@ -1,186 +1,200 @@
 {
- "target_date": "2026-12-21",
- "written": "2026-12-18T16:40:08-05:00",
- "by": "claude-b (evening round)",
- "note": "Day forecast for Monday 2026-12-21, written before the window opens; never edited after 09:30. Claims by opening gap (CLAUDE.md Forecasts). The week forecast to Thursday 12-24 (a half day; Friday 12-25 is a holiday) is in week_2026-12-24.json.",
- "environment": {
-  "as_of": "2026-12-18 close (journal/environment/2026-12-18.json)",
-  "label": "No clear direction, very bumpy: SPY 727.39, 0.6% under its 200-day average and 1.6% above its 20-day, flat on the month (-0.1%), -6.3% from its one-year high (raw closes; today's price is ex-dividend by about $2.34); realized volatility 29% over 20 days against 16% over a year, 10 days of 1%+ in the last 20; 61% of large caps above their 20-day average (26% on Wednesday, 48% on Thursday), 46% above the 200-day; AI names move together (0.85, 0.69 before); tech ETFs +8.5% on the week against +0.6% for the defensive ones; stocks and long bonds against each other.",
-  "near": "17 days in 4 episodes since 2016 sat this close to today: six sessions later SPY was up 38% of the time (80% between -4.7% and +3.8%); 24 sessions later 60% of 10 (-4.2% to +7.9%). Thursday's reading gave 52% and 80%, Wednesday's 48% and 61%: three evenings, three answers, each on a handful of episodes. The twenty-year file was not on this machine. Base rates, not rules.",
-  "changed": "Nothing crossed by the model since Thursday. Breadth went on widening (48% to 61% above the 20-day) on a day chips only finished flat."
- },
- "movement": {
-  "seen": "A second strong day, and a different one. SPY opened 716.97 (-0.30% on the raw price, about flat after the dividend), dipped to 714.69 by 09:34 and rose to 728.45 by 12:27; close 727.39, +1.45% open to close, +1.15% on the raw close. The leaders changed: software +3.2% (APP +9%), energy +2.3%, consumer discretionary +2.0% (TSLA +4.6%), MSFT +3.0%, AAPL +2.8%, banks +1.2%; chips fell 3% by 10:11 on Micron's guidance and came back to +0.5% (NVDA +2.5%, MU -6.2%, WDC -3.9%, SNDK -4.4%). Long bonds flat, oil +0.4%, the dollar +0.5%. The Bank of Japan raised to 1.5% as expected; quarterly expiry. No session headline moved the index.",
-  "crossed": "SPY closed above the 12-09 close (724.75), its highest close in at least eight sessions, and is 0.6% under its 200-day average (1.2% on raw closes). On the week: 705.29 to 727.39, +3.1%, after a low close of 688.57 on Tuesday. SMH held above its 20-day average for a second day (470.61).",
-  "turn_if": "The turn up holds while SPY closes over 705; the next mark above is the 200-day average: about 731.5 on the environment's adjusted closes, 735.9 on raw closes. A close back under 705.29 would undo the week."
- },
- "forecast": {
-  "expected_gap": "About flat as of 16:40: SPY 727.21 after hours (-0.02%), QQQ -0.1%, chips -0.2%. A weekend lies between; Monday starts a four-session holiday week (Thursday closes at 13:00).",
-  "by_gap": "SPY close above its open with 20-day volatility of 22% or more, 2016-2026 (386 days, python -m zoh.research.dayrates through 12-18): 57%, 48%, 56%, 55%, 59% by gap bucket (47, 83, 102, 89, 64 days). Volatile Mondays alone (73): 57%, 35%, 67%, 79%, 55% (7, 20, 15, 19, 11: small); every Monday since 2016 (474): 62%, 59%, 54%, 60%, 62%. -> 0.53, 0.47, 0.55, 0.56, 0.56. None carries a call.",
-  "size": "Open to close under 1%, the volatile days: 38%, 60%, 74%, 63%, 55%; volatile Mondays 29%, 60%, 100% of 15, 63%, 64%; the volatility arithmetic 0.56 at every gap. My size claim has missed four sessions running, each time on a day of 1.4% or more (-1.43%, -1.79%, +2.02%, +1.45%). The base rates did not change because of that; four days are four days. -> 0.36, 0.56, 0.66, 0.60, 0.54: at the arithmetic or between it and the base rate.",
-  "level": "Close above today's 727.39: 0.52 (53% of the volatile days; 0.50 at a flat open in the arithmetic; after hours flat).",
-  "range": "80% range for Monday's close 710-745: one day at 29% volatility is about 1.85%, times 1.28 either side of 727.4.",
-  "events": "No first-tier release found for Monday. The week's calendar was read only in part: new home sales Wednesday, jobless claims Thursday 08:30; the dates of the third GDP estimate, durable goods and the PCE report were not checked tonight and go into Monday's morning file. Thursday 12-24 closes at 13:00; Friday is a holiday. The expiry is behind: the three open-drive ledgers may trade again from Monday (S5 covers expiry week only); stock_open_drive is shadow-only while SMH is above its 20-day average (S1); nvda_gapdown_put's real orders are paused after five losses in a row.",
-  "wrong_if": "A gap of half a percent or more either way on weekend news puts another bucket in play. A third large day would mean the size claim is still set too quiet for this stretch; a close under 716.97 (today's open) would be the first give-back since Tuesday."
- },
- "overnight": "Nothing directional is held over the weekend (R1), real or shadow: every open shadow expired today.",
- "scoring": "python -m zoh.research.forecasts --score after Monday's close; the bucket that matches the official open is scored, the others are void.",
- "vol_model": {
-  "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-18 as a normal spread (not a claim; set beside the size claims, CLAUDE.md Forecasts)",
-  "p_quiet_under_1pct": 0.56,
-  "p_above_prev_by_gap": {
-   "-1.0": 0.22,
-   "-0.5": 0.35,
-   "0.0": 0.5,
-   "+0.5": 0.65,
-   "+1.0": 0.78
+  "target_date": "2026-12-21",
+  "written": "2026-12-18T16:40:08-05:00",
+  "by": "claude-b (evening round)",
+  "note": "Day forecast for Monday 2026-12-21, written before the window opens; never edited after 09:30. Claims by opening gap (CLAUDE.md Forecasts). The week forecast to Thursday 12-24 (a half day; Friday 12-25 is a holiday) is in week_2026-12-24.json.",
+  "environment": {
+    "as_of": "2026-12-18 close (journal/environment/2026-12-18.json)",
+    "label": "No clear direction, very bumpy: SPY 727.39, 0.6% under its 200-day average and 1.6% above its 20-day, flat on the month (-0.1%), -6.3% from its one-year high (raw closes; today's price is ex-dividend by about $2.34); realized volatility 29% over 20 days against 16% over a year, 10 days of 1%+ in the last 20; 61% of large caps above their 20-day average (26% on Wednesday, 48% on Thursday), 46% above the 200-day; AI names move together (0.85, 0.69 before); tech ETFs +8.5% on the week against +0.6% for the defensive ones; stocks and long bonds against each other.",
+    "near": "17 days in 4 episodes since 2016 sat this close to today: six sessions later SPY was up 38% of the time (80% between -4.7% and +3.8%); 24 sessions later 60% of 10 (-4.2% to +7.9%). Thursday's reading gave 52% and 80%, Wednesday's 48% and 61%: three evenings, three answers, each on a handful of episodes. The twenty-year file was not on this machine. Base rates, not rules.",
+    "changed": "Nothing crossed by the model since Thursday. Breadth went on widening (48% to 61% above the 20-day) on a day chips only finished flat."
+  },
+  "movement": {
+    "seen": "A second strong day, and a different one. SPY opened 716.97 (-0.30% on the raw price, about flat after the dividend), dipped to 714.69 by 09:34 and rose to 728.45 by 12:27; close 727.39, +1.45% open to close, +1.15% on the raw close. The leaders changed: software +3.2% (APP +9%), energy +2.3%, consumer discretionary +2.0% (TSLA +4.6%), MSFT +3.0%, AAPL +2.8%, banks +1.2%; chips fell 3% by 10:11 on Micron's guidance and came back to +0.5% (NVDA +2.5%, MU -6.2%, WDC -3.9%, SNDK -4.4%). Long bonds flat, oil +0.4%, the dollar +0.5%. The Bank of Japan raised to 1.5% as expected; quarterly expiry. No session headline moved the index.",
+    "crossed": "SPY closed above the 12-09 close (724.75), its highest close in at least eight sessions, and is 0.6% under its 200-day average (1.2% on raw closes). On the week: 705.29 to 727.39, +3.1%, after a low close of 688.57 on Tuesday. SMH held above its 20-day average for a second day (470.61).",
+    "turn_if": "The turn up holds while SPY closes over 705; the next mark above is the 200-day average: about 731.5 on the environment's adjusted closes, 735.9 on raw closes. A close back under 705.29 would undo the week."
+  },
+  "forecast": {
+    "expected_gap": "About flat as of 16:40: SPY 727.21 after hours (-0.02%), QQQ -0.1%, chips -0.2%. A weekend lies between; Monday starts a four-session holiday week (Thursday closes at 13:00).",
+    "by_gap": "SPY close above its open with 20-day volatility of 22% or more, 2016-2026 (386 days, python -m zoh.research.dayrates through 12-18): 57%, 48%, 56%, 55%, 59% by gap bucket (47, 83, 102, 89, 64 days). Volatile Mondays alone (73): 57%, 35%, 67%, 79%, 55% (7, 20, 15, 19, 11: small); every Monday since 2016 (474): 62%, 59%, 54%, 60%, 62%. -> 0.53, 0.47, 0.55, 0.56, 0.56. None carries a call.",
+    "size": "Open to close under 1%, the volatile days: 38%, 60%, 74%, 63%, 55%; volatile Mondays 29%, 60%, 100% of 15, 63%, 64%; the volatility arithmetic 0.56 at every gap. My size claim has missed four sessions running, each time on a day of 1.4% or more (-1.43%, -1.79%, +2.02%, +1.45%). The base rates did not change because of that; four days are four days. -> 0.36, 0.56, 0.66, 0.60, 0.54: at the arithmetic or between it and the base rate.",
+    "level": "Close above today's 727.39: 0.52 (53% of the volatile days; 0.50 at a flat open in the arithmetic; after hours flat).",
+    "range": "80% range for Monday's close 710-745: one day at 29% volatility is about 1.85%, times 1.28 either side of 727.4.",
+    "events": "No first-tier release found for Monday. The week's calendar was read only in part: new home sales Wednesday, jobless claims Thursday 08:30; the dates of the third GDP estimate, durable goods and the PCE report were not checked tonight and go into Monday's morning file. Thursday 12-24 closes at 13:00; Friday is a holiday. The expiry is behind: the three open-drive ledgers may trade again from Monday (S5 covers expiry week only); stock_open_drive is shadow-only while SMH is above its 20-day average (S1); nvda_gapdown_put's real orders are paused after five losses in a row.",
+    "wrong_if": "A gap of half a percent or more either way on weekend news puts another bucket in play. A third large day would mean the size claim is still set too quiet for this stretch; a close under 716.97 (today's open) would be the first give-back since Tuesday."
+  },
+  "overnight": "Nothing directional is held over the weekend (R1), real or shadow: every open shadow expired today.",
+  "scoring": "python -m zoh.research.forecasts --score after Monday's close; the bucket that matches the official open is scored, the others are void.",
+  "vol_model": {
+    "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-18 as a normal spread (not a claim; set beside the size claims, CLAUDE.md Forecasts)",
+    "p_quiet_under_1pct": 0.56,
+    "p_above_prev_by_gap": {
+      "-1.0": 0.22,
+      "-0.5": 0.35,
+      "0.0": 0.5,
+      "+0.5": 0.65,
+      "+1.0": 0.78
+    }
+  },
+  "claims": [
+    {
+      "id": "oc_up_gap_dn_big",
+      "horizon": "day",
+      "p": 0.53,
+      "kind": "close_above_open",
+      "date": "2026-12-21",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "oc_up_gap_dn",
+      "horizon": "day",
+      "p": 0.47,
+      "kind": "close_above_open",
+      "date": "2026-12-21",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "oc_up_gap_flat",
+      "horizon": "day",
+      "p": 0.55,
+      "kind": "close_above_open",
+      "date": "2026-12-21",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "oc_up_gap_up",
+      "horizon": "day",
+      "p": 0.56,
+      "kind": "close_above_open",
+      "date": "2026-12-21",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "oc_up_gap_up_big",
+      "horizon": "day",
+      "p": 0.56,
+      "kind": "close_above_open",
+      "date": "2026-12-21",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "quiet_gap_dn_big",
+      "horizon": "day",
+      "p": 0.36,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-21",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "quiet_gap_dn",
+      "horizon": "day",
+      "p": 0.56,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-21",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "quiet_gap_flat",
+      "horizon": "day",
+      "p": 0.66,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-21",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "quiet_gap_up",
+      "horizon": "day",
+      "p": 0.6,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-21",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "quiet_gap_up_big",
+      "horizon": "day",
+      "p": 0.54,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-21",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "above_prev",
+      "horizon": "day",
+      "p": 0.52,
+      "kind": "close_above",
+      "date": "2026-12-21",
+      "level": 727.39,
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "range80",
+      "horizon": "day",
+      "p": 0.8,
+      "kind": "close_between",
+      "date": "2026-12-21",
+      "low": 710.0,
+      "high": 745.0,
+      "written": "2026-12-18T16:40:08-05:00"
+    },
+    {
+      "id": "above_prev_gap",
+      "horizon": "day",
+      "p": 0.63,
+      "kind": "close_above",
+      "date": "2026-12-21",
+      "level": 727.39,
+      "revises": "above_prev",
+      "written": "2026-12-21T08:31:20-05:00"
+    }
+  ],
+  "zh": "周一（12-21）：今天标普平开（扣掉除息）后一路走高，收 727.39，开到收 +1.45%，是连着第二个大涨日，但领涨的换了：软件 +3.2%、能源 +2.3%、可选消费 +2.0%，芯片被美光拖到 −3% 后收回到 +0.5%。标普这周从 705 涨到 727（+3.1%），离 200 日均线只差 0.6%；61% 的大盘股站上 20 日均线（周三只有 26%）。波动仍是平时的 1.9 倍。盘后基本没动。下周是圣诞周，只有四个交易日，周四半天。按开盘跳空分档，周一收在开盘价上方：低开超过 1% 0.53；低开 0.3%-1% 0.47；平开 0.55；高开 0.3%-1% 0.56；高开超过 1% 0.56。开到收在 1% 以内：0.36、0.56、0.66、0.60、0.54（这一问我已经连错四天，四天都是大波动日；底数没变，所以数也没大改）。收在 727.39 上方 0.52；80% 区间 710-745。都在一半附近，不下注，周末不留方向单。",
+  "morning_update": {
+    "time": "2026-12-21T08:31:20-05:00",
+    "why": "At 08:31 SPY is 730.74 before the open (Webull), +0.46% from Friday's 727.39 close, so the opening gap sits in the +0.3% to +1% bucket: close above the open 0.56 and a day under 1% 0.60 stand as written, and the bias p_up is that 0.56. One claim changes with the gap itself: last night's 0.52 for a close above 727.39 was written without knowing the open. From an open near 730.7 the close has to give back 0.46% to miss it; the volatility arithmetic (SPY's last 20 open-to-close moves) reads 0.65 for a +0.5% gap, and I write 0.63. Nothing in the night's news moves the rest: no US release today, futures up a few tenths, the 10-year near 4.98% with TLT -0.36%, oil up 0.6%, chips a little red (SMH -0.49%) while Alphabet (+3.4%, no headline found), Meta, Microsoft and Amazon are green. The 80% range 710 to 745 stands."
   }
- },
- "claims": [
-  {
-   "id": "oc_up_gap_dn_big",
-   "horizon": "day",
-   "p": 0.53,
-   "kind": "close_above_open",
-   "date": "2026-12-21",
-   "if_gap": [
-    -9.0,
-    -1.0
-   ],
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "oc_up_gap_dn",
-   "horizon": "day",
-   "p": 0.47,
-   "kind": "close_above_open",
-   "date": "2026-12-21",
-   "if_gap": [
-    -1.0,
-    -0.3
-   ],
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "oc_up_gap_flat",
-   "horizon": "day",
-   "p": 0.55,
-   "kind": "close_above_open",
-   "date": "2026-12-21",
-   "if_gap": [
-    -0.3,
-    0.3
-   ],
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "oc_up_gap_up",
-   "horizon": "day",
-   "p": 0.56,
-   "kind": "close_above_open",
-   "date": "2026-12-21",
-   "if_gap": [
-    0.3,
-    1.0
-   ],
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "oc_up_gap_up_big",
-   "horizon": "day",
-   "p": 0.56,
-   "kind": "close_above_open",
-   "date": "2026-12-21",
-   "if_gap": [
-    1.0,
-    9.0
-   ],
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "quiet_gap_dn_big",
-   "horizon": "day",
-   "p": 0.36,
-   "kind": "abs_open_close_under",
-   "date": "2026-12-21",
-   "if_gap": [
-    -9.0,
-    -1.0
-   ],
-   "pct": 1.0,
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "quiet_gap_dn",
-   "horizon": "day",
-   "p": 0.56,
-   "kind": "abs_open_close_under",
-   "date": "2026-12-21",
-   "if_gap": [
-    -1.0,
-    -0.3
-   ],
-   "pct": 1.0,
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "quiet_gap_flat",
-   "horizon": "day",
-   "p": 0.66,
-   "kind": "abs_open_close_under",
-   "date": "2026-12-21",
-   "if_gap": [
-    -0.3,
-    0.3
-   ],
-   "pct": 1.0,
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "quiet_gap_up",
-   "horizon": "day",
-   "p": 0.6,
-   "kind": "abs_open_close_under",
-   "date": "2026-12-21",
-   "if_gap": [
-    0.3,
-    1.0
-   ],
-   "pct": 1.0,
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "quiet_gap_up_big",
-   "horizon": "day",
-   "p": 0.54,
-   "kind": "abs_open_close_under",
-   "date": "2026-12-21",
-   "if_gap": [
-    1.0,
-    9.0
-   ],
-   "pct": 1.0,
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "above_prev",
-   "horizon": "day",
-   "p": 0.52,
-   "kind": "close_above",
-   "date": "2026-12-21",
-   "level": 727.39,
-   "written": "2026-12-18T16:40:08-05:00"
-  },
-  {
-   "id": "range80",
-   "horizon": "day",
-   "p": 0.8,
-   "kind": "close_between",
-   "date": "2026-12-21",
-   "low": 710.0,
-   "high": 745.0,
-   "written": "2026-12-18T16:40:08-05:00"
-  }
- ],
- "zh": "周一（12-21）：今天标普平开（扣掉除息）后一路走高，收 727.39，开到收 +1.45%，是连着第二个大涨日，但领涨的换了：软件 +3.2%、能源 +2.3%、可选消费 +2.0%，芯片被美光拖到 −3% 后收回到 +0.5%。标普这周从 705 涨到 727（+3.1%），离 200 日均线只差 0.6%；61% 的大盘股站上 20 日均线（周三只有 26%）。波动仍是平时的 1.9 倍。盘后基本没动。下周是圣诞周，只有四个交易日，周四半天。按开盘跳空分档，周一收在开盘价上方：低开超过 1% 0.53；低开 0.3%-1% 0.47；平开 0.55；高开 0.3%-1% 0.56；高开超过 1% 0.56。开到收在 1% 以内：0.36、0.56、0.66、0.60、0.54（这一问我已经连错四天，四天都是大波动日；底数没变，所以数也没大改）。收在 727.39 上方 0.52；80% 区间 710-745。都在一半附近，不下注，周末不留方向单。"
 }
