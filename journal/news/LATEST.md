@@ -1,9 +1,10 @@
-# Headlines since 2026-12-21 16:00 ET (as of 2026-12-22 10:32 ET)
+# Headlines since 2026-12-21 16:00 ET (as of 2026-12-22 11:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-22 11:01 | COST | rating | Roth Capital Partners Maintains Sell Rating on Costco Wholesale |
 | 12-22 09:33 | RKLB | rating | BofA Securities Adjusts Price Target on Rocket Lab to $100 From $110, Maintains Buy Rating |
 | 12-22 09:31 | TSLA | target up | Piper Sandler Maintains Buy Rating and Raises Tesla Price Target to $490 |
 | 12-22 08:02 | TSLA | rating | JPMorgan Adjusts Tesla Price Target to $385 |
@@ -13,6 +14,9 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-22 05:01 | ASML | rating | ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote |
 | 12-21 16:32 | HOOD | target down | Cantor Fitzgerald Maintains Overweight Rating on Robinhood Markets, Lowers Price Target to $105 |
 | 12-21 16:31 | GE | initiate | GE Aerospace Initiates GE9X Engine Redesign Following Testing Setback |
+| 12-22 11:01 | MU |  | Congress Passes Export Controls Modernization Act of 2026 |
+| 12-22 11:01 | NVDA |  | CEO Jensen Huang Confirms Succession Plan for NVIDIA |
+| 12-22 11:01 | TSLA |  | FP Markets Extends Trading Hours for Tesla Share CFDs |
 | 12-22 09:32 | COIN |  | Coinbase Joins Post-Quantum Institutional Alliance |
 | 12-22 09:31 | AMD |  | Mizuho Adjusts Price Target on Advanced Micro Devices to $620 From $610 |
 | 12-22 09:31 | COST |  | Costco Wholesale Corporation Announces Exclusive Curél Skincare Offering |
