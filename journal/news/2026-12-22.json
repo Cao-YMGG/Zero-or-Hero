@@ -1,7 +1,87 @@
 {
- "as_of": "2026-12-22T13:45-05:00",
+ "as_of": "2026-12-22T14:16-05:00",
  "since": "2026-12-21T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-22 14:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America CEO Brian Moynihan Discusses Congressional Outlook for Banking",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-s-moynihan-expects-congress-to-focus-more-on-banks-ce7959dad981f22d"
+  },
+  {
+   "time": "12-22 14:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Corporation Discloses Change in Holding of Workspace Group PLC",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/workspace-group--wkp/holding-s-in-company/9939485"
+  },
+  {
+   "time": "12-22 14:01",
+   "symbols": [
+    "CAT"
+   ],
+   "rating": "",
+   "headline": "Securities Class Action Lawsuit Filed Against Caterpillar Inc.",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426294/10782/en/gainey-mckenna-egleston-announces-a-class-action-lawsuit-has-been-filed-against-caterpillar-inc-cat.html"
+  },
+  {
+   "time": "12-22 14:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Files Regulatory Disclosure Regarding Permanent TSB Group Holdings",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/permanent-tsb-group-holdings-cdi---ptsb/holding-s-in-company/9939496"
+  },
+  {
+   "time": "12-22 14:01",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Lucas Oil Launches Enhanced Fuel Treatment at Costco",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426103/0/en/lucas-oil-products-joins-costco-brand-portfolio.html"
+  },
+  {
+   "time": "12-22 14:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Reports Ongoing Xbox Live Outage",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-ce7959dad98ff426"
+  },
+  {
+   "time": "12-22 14:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Releases Security Updates for iOS and iPadOS",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70449287-angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-397.htm"
+  },
+  {
+   "time": "12-22 14:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "J.P. Morgan Asset Management Announces Estimated December 2026 Cash Distributions for JPMorgan ETFs",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/en/jpmorgan-announces-estimated-cash-distributions-for-the-jpmorgan-etfs.html"
+  },
   {
    "time": "12-22 11:02",
    "symbols": [

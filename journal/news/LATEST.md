@@ -1,4 +1,4 @@
-# Headlines since 2026-12-21 16:00 ET (as of 2026-12-22 13:45 ET)
+# Headlines since 2026-12-21 16:00 ET (as of 2026-12-22 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -14,6 +14,14 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-22 05:01 | ASML | rating | ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote |
 | 12-21 16:32 | HOOD | target down | Cantor Fitzgerald Maintains Overweight Rating on Robinhood Markets, Lowers Price Target to $105 |
 | 12-21 16:31 | GE | initiate | GE Aerospace Initiates GE9X Engine Redesign Following Testing Setback |
+| 12-22 14:01 | BAC |  | Bank of America CEO Brian Moynihan Discusses Congressional Outlook for Banking |
+| 12-22 14:01 | BAC |  | Bank of America Corporation Discloses Change in Holding of Workspace Group PLC |
+| 12-22 14:01 | CAT |  | Securities Class Action Lawsuit Filed Against Caterpillar Inc. |
+| 12-22 14:01 | GS |  | Goldman Sachs Files Regulatory Disclosure Regarding Permanent TSB Group Holdings |
+| 12-22 14:01 | COST |  | Lucas Oil Launches Enhanced Fuel Treatment at Costco |
+| 12-22 14:01 | MSFT |  | Microsoft Reports Ongoing Xbox Live Outage |
+| 12-22 14:01 | AAPL |  | Apple Releases Security Updates for iOS and iPadOS |
+| 12-22 14:01 | JPM |  | J.P. Morgan Asset Management Announces Estimated December 2026 Cash Distributions for JPMorgan ETFs |
 | 12-22 11:02 | GS |  | Goldman Sachs Issues Sell Rating for SSP Group plc |
 | 12-22 11:01 | MU |  | Congress Passes Export Controls Modernization Act of 2026 |
 | 12-22 11:01 | NVDA |  | CEO Jensen Huang Confirms Succession Plan for NVIDIA |
