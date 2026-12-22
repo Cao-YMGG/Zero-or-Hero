@@ -11,6 +11,8 @@ name: Trade
 # limit stopped every routine and GitHub fired that week's crons 5 to 21 hours late, so no bot ran on either day.
 # Eight hourly crons (05:10 to 12:10 UTC) now start runs through the night: a run that begins up to five hours
 # before 08:30 ET waits in the `wait` job and starts the bot at 08:30; one that begins earlier still does nothing.
+# 2026-12-22: a run that starts after the day's own run has finished, or on a closed market, stops in the `wait` job
+# too (zoh/daygate.py). On 12-21 four crons arrived after the close and each posted the day to Discord again.
 on:
   schedule:
     - cron: "45 12 * * 1-5"
@@ -40,13 +42,14 @@ env:
   DRY_RUN_FLAG: ${{ inputs.dry_run && '--dry-run' || '' }}
 
 jobs:
-  # Holds a run that started early until 08:30 ET (the bot itself exits at once before 08:30). `go` is false only when
-  # the run began more than five hours early; a failed or cancelled wait leaves it unset and the bot jobs still run.
+  # Holds a run that started early until 08:30 ET (the bot itself exits at once before 08:30). `go` is false when the
+  # run began more than five hours early, when today's run has already finished, or when the market is closed; a
+  # failed or cancelled wait, or a gate that could not be read, leaves the bot jobs running as before.
   wait:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     outputs:
-      go: ${{ steps.clock.outputs.go }}
+      go: ${{ steps.verdict.outputs.go }}
     steps:
       - name: Wait for 08:30 ET when started up to five hours early
         id: clock
@@ -64,6 +67,32 @@ jobs:
           if [ "$left" -gt 0 ]; then
             sleep "$left"
           fi
+      # Read after the wait, on a fresh checkout: is the day already done, or the market closed? Then this run has
+      # nothing to do: the bot would exit at once, and the review and the Discord post belong to the run that traded.
+      - uses: actions/checkout@v4
+        if: ${{ steps.clock.outputs.go == 'true' }}
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        if: ${{ steps.clock.outputs.go == 'true' }}
+        with:
+          python-version: "3.12"
+      - name: Day already finished, or market closed?
+        id: gate
+        if: ${{ steps.clock.outputs.go == 'true' }}
+        continue-on-error: true
+        run: python -m zoh.daygate >> "$GITHUB_OUTPUT"
+      - name: Verdict
+        id: verdict
+        if: ${{ always() }}
+        env:
+          CLOCK_GO: ${{ steps.clock.outputs.go }}
+          GATE_SKIP: ${{ steps.gate.outputs.skip }}
+        run: |
+          go="$CLOCK_GO"
+          if [ "$GATE_SKIP" = "true" ]; then go=false; fi
+          echo "go=$go (clock '$CLOCK_GO', gate skip '$GATE_SKIP')"
+          echo "go=$go" >> "$GITHUB_OUTPUT"
 
   morning:
     needs: wait
