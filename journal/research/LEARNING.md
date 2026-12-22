@@ -485,8 +485,8 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   about the size claim on data days, not about a trade.
 
 ### 2026-12-22 (Tue, 12:20 ET) — Adams, Dim, Eraker, Fontaine, Ornthanalai, Vilkov, "Do S&P500 Options Increase Market Volatility? Evidence from 0DTEs" (main session)
-- **Source and how read:** the paper is SSRN 5641974 and no open copy was found (a search of the Bank of Canada's
-  pages, where two of the authors work, found none). Read as `secondary`: Quantpedia's write-up of 2 February 2026
+- **Source and how read:** the paper is SSRN 5641974 and no open copy was found (two web searches, one for a
+  Bank of Canada working-paper version, since two of the authors work there). Read as `secondary`: Quantpedia's write-up of 2 February 2026
   (quantpedia.com/do-sp500-0dtes-options-increase-market-volatility), which carries the abstract, several long
   paragraphs of the paper's introduction and results, and four page images that were not read. No table was seen,
   so no t-statistic and no sample dates beyond "before May 2022". Queue item 7b.
