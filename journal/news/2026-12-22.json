@@ -1,7 +1,137 @@
 {
- "as_of": "2026-12-22T07:58-05:00",
+ "as_of": "2026-12-22T10:02-05:00",
  "since": "2026-12-21T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-22 09:33",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "rating",
+   "headline": "BofA Securities Adjusts Price Target on Rocket Lab to $100 From $110, Maintains Buy Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-rocket-lab-to-100-from-110-maintains-buy-rating-ce7850d3d08df427"
+  },
+  {
+   "time": "12-22 09:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Joins Post-Quantum Institutional Alliance",
+   "source": "fiscal.ai",
+   "url": "https://coinlaw.io/bitmine-post-quantum-ethereum-alliance/"
+  },
+  {
+   "time": "12-22 09:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "Mizuho Adjusts Price Target on Advanced Micro Devices to $620 From $610",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-advanced-micro-devices-to-620-from-610-ce7850d3d18bf12d"
+  },
+  {
+   "time": "12-22 09:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Wholesale Corporation Announces Exclusive Cur\u00e9l Skincare Offering",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/curel-japanese-skincare-brings-japans-no-1-skincare-brand-for-sensitive-skin-to-costco-302973107.html"
+  },
+  {
+   "time": "12-22 09:31",
+   "symbols": [
+    "CRDO"
+   ],
+   "rating": "",
+   "headline": "Credo Technology Group Holding Ltd Insider Transaction Disclosure",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008289392/have-credo-technology-group-holding-insiders-been-selling-stock"
+  },
+  {
+   "time": "12-22 09:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "target up",
+   "headline": "Piper Sandler Maintains Buy Rating and Raises Tesla Price Target to $490",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008296036/piper-sandler-maintains-tesla-tslaus-with-buy-rating-raises-target"
+  },
+  {
+   "time": "12-22 09:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Semiconductor Stocks Decline Following Export-Controls Legislation",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/semiconductor-stocks-come-under-pressure-after-export-controls-bill-passes-ce7850d3d08df72c"
+  },
+  {
+   "time": "12-22 09:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Wells Fargo Names Broadcom a Top Pick for 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/flash/1008295229/wells-fargo-names-amd-and-broadcom-as-top-picks-for"
+  },
+  {
+   "time": "12-22 09:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Walmart Expands Retail Distribution of AXIL Brands Products",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425895/0/en/axil-brands-expands-walmart-distribution-of-mx-lt-passive-mx-lt-pro-and-gs-all-in-one-ear-buds-to-approximately-424-additional-stores.html"
+  },
+  {
+   "time": "12-22 09:01",
+   "symbols": [
+    "ARM"
+   ],
+   "rating": "",
+   "headline": "Arm Holdings Impacted by New U.S. Export Control Legislation",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9391921/nasdaq-futures-plunge-as-chip-curbs-rattle-ai-trade"
+  },
+  {
+   "time": "12-22 08:02",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "rating",
+   "headline": "JPMorgan Adjusts Tesla Price Target to $385",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-tesla-to-385-from-380-ce7850d3d18aff2d"
+  },
+  {
+   "time": "12-22 08:02",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "Sandisk Corporation Shares Decline Following New U.S. Export Restrictions",
+   "source": "fiscal.ai",
+   "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261222002172"
+  },
+  {
+   "time": "12-22 08:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Releases Annual Holiday Retail Spend Monitor Findings",
+   "source": "fiscal.ai",
+   "url": "https://stocktwits.com/symbol/V/news"
+  },
   {
    "time": "12-22 07:33",
    "symbols": [

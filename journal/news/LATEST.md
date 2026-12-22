@@ -1,15 +1,28 @@
-# Headlines since 2026-12-21 16:00 ET (as of 2026-12-22 07:58 ET)
+# Headlines since 2026-12-21 16:00 ET (as of 2026-12-22 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-22 09:33 | RKLB | rating | BofA Securities Adjusts Price Target on Rocket Lab to $100 From $110, Maintains Buy Rating |
+| 12-22 09:31 | TSLA | target up | Piper Sandler Maintains Buy Rating and Raises Tesla Price Target to $490 |
+| 12-22 08:02 | TSLA | rating | JPMorgan Adjusts Tesla Price Target to $385 |
 | 12-22 07:33 | COIN | downgrade | Keefe, Bruyette & Woods Downgrades Coinbase Global to Market Perform |
 | 12-22 07:31 | META | rating | KeyBanc Adjusts Meta Platforms Price Target to $880 |
 | 12-22 06:32 | VZ | downgrade | DZ Bank Downgrades Verizon Communications to Sell |
 | 12-22 05:01 | ASML | rating | ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote |
 | 12-21 16:32 | HOOD | target down | Cantor Fitzgerald Maintains Overweight Rating on Robinhood Markets, Lowers Price Target to $105 |
 | 12-21 16:31 | GE | initiate | GE Aerospace Initiates GE9X Engine Redesign Following Testing Setback |
+| 12-22 09:32 | COIN |  | Coinbase Joins Post-Quantum Institutional Alliance |
+| 12-22 09:31 | AMD |  | Mizuho Adjusts Price Target on Advanced Micro Devices to $620 From $610 |
+| 12-22 09:31 | COST |  | Costco Wholesale Corporation Announces Exclusive Curél Skincare Offering |
+| 12-22 09:31 | CRDO |  | Credo Technology Group Holding Ltd Insider Transaction Disclosure |
+| 12-22 09:31 | MU |  | Semiconductor Stocks Decline Following Export-Controls Legislation |
+| 12-22 09:31 | AVGO |  | Wells Fargo Names Broadcom a Top Pick for 2027 |
+| 12-22 09:31 | WMT |  | Walmart Expands Retail Distribution of AXIL Brands Products |
+| 12-22 09:01 | ARM |  | Arm Holdings Impacted by New U.S. Export Control Legislation |
+| 12-22 08:02 | SNDK |  | Sandisk Corporation Shares Decline Following New U.S. Export Restrictions |
+| 12-22 08:01 | V |  | Visa Releases Annual Holiday Retail Spend Monitor Findings |
 | 12-22 07:32 | SMCI |  | Mizuho Adjusts Price Target on Super Micro Computer to $28 From $36 |
 | 12-22 06:32 | INTC |  | Intel Secures $20 Billion in AI Chip Purchase Commitments from Chinese Tech Giants |
 | 12-22 06:32 | MSFT |  | Alphabet and Microsoft Targeted by Italian Competition Authority Probe |
