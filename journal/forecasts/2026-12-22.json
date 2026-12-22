@@ -179,7 +179,21 @@
       "low": 715.0,
       "high": 748.0,
       "written": "2026-12-21T16:38:55-05:00"
+    },
+    {
+      "id": "above_prev_gap",
+      "horizon": "day",
+      "p": 0.33,
+      "kind": "close_above",
+      "date": "2026-12-22",
+      "level": 731.48,
+      "revises": "above_prev",
+      "written": "2026-12-22T08:31:25-05:00"
     }
   ],
-  "zh": "周二（12-22）：今天标普高开 0.54% 后来回走，收 731.48，开到收只动了 0.02%，是一个多月来开到收最小的一天。早上高开的几只大股票开盘后都被卖：谷歌高开 4.2%、开到收 −1.4%，英伟达、特斯拉各 −2.4%、−2.6%；能源和工业股涨。标普四天涨了 5%，现在正好在 200 日均线上；波动是平时的 1.6 倍。盘后基本没动。明天没有我知道的盘前数据，周三早上有 GDP 和 PCE。按开盘跳空分档，周二收在开盘价上方：低开超过 1% 0.55；低开 0.3%-1% 0.48；平开 0.54；高开 0.3%-1% 0.54；高开超过 1% 0.56。开到收在 1% 以内：0.38、0.58、0.70、0.64、0.54。收在 731.48 上方 0.52；80% 区间 715-748。都在一半附近，不下注，今晚不留方向单。"
+  "zh": "周二（12-22）：今天标普高开 0.54% 后来回走，收 731.48，开到收只动了 0.02%，是一个多月来开到收最小的一天。早上高开的几只大股票开盘后都被卖：谷歌高开 4.2%、开到收 −1.4%，英伟达、特斯拉各 −2.4%、−2.6%；能源和工业股涨。标普四天涨了 5%，现在正好在 200 日均线上；波动是平时的 1.6 倍。盘后基本没动。明天没有我知道的盘前数据，周三早上有 GDP 和 PCE。按开盘跳空分档，周二收在开盘价上方：低开超过 1% 0.55；低开 0.3%-1% 0.48；平开 0.54；高开 0.3%-1% 0.54；高开超过 1% 0.56。开到收在 1% 以内：0.38、0.58、0.70、0.64、0.54。收在 731.48 上方 0.52；80% 区间 715-748。都在一半附近，不下注，今晚不留方向单。",
+  "morning_update": {
+    "time": "2026-12-22T08:31:25-05:00",
+    "why": "The night brought news: after Monday's close the House passed the chip export-control package 331 to 0 (it goes to the President), and chips are down about 5% before the open (SMH -5.2%, NVDA -5.0%, AMD -5.7%, AMAT -6.1% at 08:00 to 08:31, Webull). SPY is 727.41 at 08:31, -0.56% from 731.48, QQQ -1.5%; oil is up (USO +3.2%; one report ties it to attacks on Gulf shipping). The gap sits in the -1% to -0.3% bucket: close above the open 0.48 and a day under 1% 0.58 stand as written, and the bias p_up is that 0.48. The shock is one sector's and the index is half a percent lower; a gap is not a reason to expect more of the same from the open (R1, R2). One claim changes with the gap itself: a close above 731.48 was 0.52 without knowing the open; from an open about 0.56% lower the volatility arithmetic reads 0.32 for a -0.5% gap, and I write 0.33. The 80% range 715 to 748 stands."
+  }
 }
