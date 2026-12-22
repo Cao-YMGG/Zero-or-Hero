@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-22",
+  "bias": "none",
+  "confidence": 0.2,
+  "p_up": 0.48,
+  "summary": "No SPY bet. After Monday's close the House passed the chip export-control package 331 to 0 and chips are down about 5% before the open (SMH -5.2%, NVDA -5.0%, AMD -5.7%, AMAT -6.1%). SPY is 727.41 at 08:31 (-0.56%), QQQ -1.5%; the Dow's futures were a little higher, oil is up 3%, the 10-year is at 5.01%. One sector's shock, half a percent on the index: a gap down of 0.3% to 1% is the bucket last night's forecast gave 0.48 for a close above the open, and nothing says the open will be followed either way. No sniper: no rating or target change qualifies.",
+  "reasons": [
+    "Pre-market (Webull, 08:31 ET): SPY 727.41 (-0.56%), QQQ -1.54%, IWM -0.41%, SMH -5.19%, TLT -0.03%, USO +3.20%, VIXY +2.1%. Single names at 08:00: NVDA -5.0% (134.37), AMD -5.7%, AMAT -6.1%, MU -4.7%, AVGO -4.0%, INTC -4.0%, TSLA -1.1%, GOOGL -0.9%, AMZN -0.2%, META +0.3%, MSFT +0.2%, AAPL +0.6%, XOM +1.8%. Alpaca's IEX feed has no prints before the open, so every price here is Webull's.",
+    "The news: the House passed the export-control package on Monday after the close, 331 to 0, two days after the Senate; it goes to the President, and the White House has not said whether he signs (the other Claude's evening file, citing CNBC and NBC; Benzinga this morning says Congress approved it and that the EU and the Netherlands pushed back on the equipment part; the FT reports China calling in its chipmakers). It covers advanced AI chips and chipmaking equipment for China. Losers named before filing it: the GPU and CPU makers with China sales (NVDA, AMD), the equipment makers (AMAT, Lam, KLA, ASML), memory. Winners: I do not have one in our names; the internet mega caps are flat to up this morning.",
+    "Last night's forecast for a gap down of 0.3% to 1%: close above the open 0.48, a day under 1% 0.58. Both stand: 48% of 83 volatile days with such a gap closed above the open. The one revision (pushed 08:31): a close above 731.48 goes from 0.52 to 0.33, because the open itself is about 0.56% under it.",
+    "Why not a put: the bar is 0.40 and the evidence is one sector's. R2: a gap cannot be shorted after the open (NVDA gaps of -3% or worse closed above their open 56% of the time, mega-cap gaps of -5% or worse 52%). Why not a call on the bounce either: the cause is a law one signature from taking effect, not a one-day scare, and I do not know which way the first hour goes.",
+    "Rates, oil, dollar: 10-year 5.01%, 2-year 4.86%, futures pricing about 85% for a January hike (Benzinga's wrap at 05:06 ET, one source); TLT is flat this morning. WTI about $82.7 and Brent $91.8, up more than 1%, on attacks on Gulf shipping (one article dated today, found by a web search in the thorough mode; Webull's news search had nothing for crude oil); USO +3.2%. Dollar index 106.09, flat. Gold -0.9%.",
+    "Overnight: Asia mixed (Hang Seng and Australia up; Nikkei, Kospi, CSI 300 and Nifty down), Europe higher in early trade (same wrap). A 100% tariff on imported anthracite coal from 01-11 (small: $43 million of imports in 2025).",
+    "Today's calendar is not settled between my sources: Benzinga's wrap says no US data is scheduled; one calendar the other Claude read lists the Conference Board's consumer confidence and the Richmond Fed index at 10:00 and a 20-year Treasury auction at 13:00. I could not confirm either. Wednesday 08:30 has the third-quarter GDP revision, November PCE and durable goods.",
+    "Sniper null. Rating and target changes on our names this morning: KeyBanc cut its Meta target to $880 from $905 (Buy kept), a cut; JPMorgan moved its Tesla target to $385 from $380 (the feed gives no rating; a five-dollar change with the stock down 1.1%); KBW downgraded Coinbase (a put needs a put day, S4). None qualifies.",
+    "No idea listed. NVDA's gap is the kind the champion rule reads (a gap down, then 0.1% under the open at 10:00): if it fires it is a shadow trade, because that ledger's real orders are paused after five losses in a row.",
+    "Earnings window (R3): no report for our names in the next ten sessions in config/earnings.json; UnitedHealth and JPMorgan have set dates in mid-January. Not re-read on the Webull calendar: no name is picked.",
+    "Theme model at the 12-21 close: internet and power heating; chips and optical back to neutral (from heating); health care and consumer turning. One drop light lit: rates. A light is lit on 14% to 26% of evenings and says little by itself (R6).",
+    "The bot was started by GitHub's own schedule again: a run created at 07:37 ET waited and its morning job began at 08:30:10. This morning I also fixed a side effect of Sunday's change: on Monday four scheduled runs arrived after the close and each posted the day's summary to Discord again (#158)."
+  ],
+  "events": [
+    "Chip export-control package passed by both chambers; waiting for the President's signature.",
+    "Unconfirmed for today: 10:00 consumer confidence and Richmond Fed, 13:00 20-year auction. Wednesday 12-23: 08:30 GDP (third estimate), PCE, durable goods; 10:00 new home sales. Thursday 12-24: 13:00 close. Friday 12-25: closed."
+  ],
+  "inputs": {
+    "spy_premarket_pct": -0.56,
+    "qqq_premarket_pct": -1.54,
+    "vixy_premarket_pct": 2.1,
+    "uso_premarket_pct": 3.2,
+    "tlt_premarket_pct": -0.03,
+    "uup_premarket_pct": null,
+    "overnight": "SPY's extended range 726.78-730.27; it was 729.56 at 05:06 and 728.01 at 08:00, so the fall deepened into the morning. UUP not read; the dollar index was 106.09 and flat at 05:06 ET (Benzinga)."
+  },
+  "rotation": {
+    "heating": [
+      "internet and power by the model (internet one week +7.0%, power +16.8%); this morning energy with oil (XOM +1.8%) and AAPL +0.6%"
+    ],
+    "cooling": [
+      "health care and consumer by the model (turning; one week -0.5% and -1.6%)"
+    ],
+    "note": "Chips are on neither list: the model reads them neutral since last night, their week was the strongest on the board, and this morning they are down about 5% on the export bill. One-week and one-month returns to the 12-21 close: CPU +22.5% / +6.9%, optical +18.6% / +20.2%, power +16.8% / +14.3%, disk +16.3% / +20.4%, GPU (NVDA) +14.4% / -3.1%, Micron +8.2% / +15.9%, internet +7.0% / +4.5%, industrials +6.2% / +8.9%, banks +5.1% / -3.7%, energy +3.4% / -1.5%, health -0.5% / +1.4%, consumer -1.6% / -4.0%. SPY +4.9% / +2.2%, QQQ +7.3% / +5.1%, IWM +2.6% / +1.3%, SMH +12.3% / +4.1%, IGV +9.0% / +8.9%. Industry events: the export-control package (chips and equipment); oil up on Gulf shipping (energy).",
+    "theme_state": {
+      "chips": "neutral (heat REL_STRONG)",
+      "internet": "heating (AT_HIGH, BREADTH_UP, RATIO_HIGH, PERIPH_UP)",
+      "software": "neutral (turn BREADTH; heat BREADTH_UP)",
+      "banks": "neutral (turn RATIO_LOW)",
+      "health": "turning (REL_WEAK, DIVERGE, RATIO_LOW)",
+      "energy": "neutral (turn DIVERGE)",
+      "consumer": "turning (REL_WEAK, DIVERGE, RATIO_LOW)",
+      "industrials": "neutral (heat BREADTH_UP)",
+      "power": "heating (REL_STRONG, AT_HIGH, BREADTH_UP, RATIO_HIGH)",
+      "optical": "neutral (heat REL_STRONG, BREADTH_UP)",
+      "lights": "rates lit at the 12-21 close"
+    }
+  },
+  "sniper": null,
+  "opportunities": [],
+  "zh": {
+    "summary": "今天不下注。昨天收盘后众议院 331 比 0 通过了对华芯片和设备出口管制法案（等总统签字），芯片股盘前跌了约 5%（英伟达 −5.0%、AMD −5.7%、应用材料 −6.1%）。标普盘前 727.41（8:31），比昨天收盘低 0.56%，纳指 100 ETF −1.5%；油价涨 3%，10 年期美债利率 5.01%。这是一个板块的事，指数只低半个点。小幅低开的日子，昨晚给的「收在开盘价上方」是 0.48；低开之后往哪边走没有依据，不下注。",
+    "sniper": "今天没有狙击。早上的评级和目标价变动：KeyBanc 下调 Meta 目标价（905 → 880 美元），摩根大通把特斯拉目标价从 380 调到 385 美元（只动了 5 美元，股价还在跌），KBW 下调 Coinbase 评级。没有一条够格。",
+    "heating": "互联网大盘股、电力（模型判偏强）；今早能源股跟着油价涨（埃克森美孚 +1.8%），苹果 +0.6%",
+    "cooling": "医疗、消费（模型判转弱）。芯片两边都不放：过去一周它涨得最多，模型昨晚把它从偏强调回中性，今早因为出口管制法案跌约 5%"
+  },
+  "generated_at": "2026-12-22T08:32:16-05:00"
+}
