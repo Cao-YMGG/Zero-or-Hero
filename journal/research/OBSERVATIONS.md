@@ -228,3 +228,13 @@ each part, one line each: the date, what happened, what it suggested, where it s
   the day's 12 scheduled Trade runs (07:54 and 16:18 ET); the first waited and started the bot at 08:30:11.
   (4) Several ETFs opened lower by what looks like year-end distributions (XLP -1.3%, XLV -0.6%, TLT -0.6%, UUP's
   pre-market base 2.3% under Friday's close): a day change read off raw prices is wrong for them this week.
+- 2026-12-22. (1) A law priced at the open: the House passed the chip export-control package after Monday's close,
+  SMH opened 4.5% lower and closed 0.19% under its open; from the open NVDA 0.0%, AMD -0.7%, AMAT +0.6%, MU +2.1%,
+  while the optical names kept falling (COHR -3.3%, LITE -2.0%, CIEN -1.8%). R1 and R2 on one more day; nothing new.
+  (2) The other Claude's catalyst picks two days running were real news with the open at the day's high (GOOGL
+  12-21, AMRZ 12-22: -1.4% and -0.45% from the open). Two cases. (3) SPY's open to close was 0.02% and 0.03% on the
+  two days, and the 20-day volatility reading fell from 29% to 21% in two sessions because 11-20 and 11-23 left the
+  window, not because anything calmed: the 10-day number is 26%. A threshold on a rolling window moves when old
+  days leave it. (4) The late-run gate (zoh/daygate.py) worked on its first evening: a cron delivered at 15:03 ET
+  took its turn at 15:45, found the day done and skipped both bot jobs. GitHub delivered 5 of the day's 12 crons
+  (07:37, 14:39, 15:00 twice, 15:03).
