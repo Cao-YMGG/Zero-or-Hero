@@ -89,6 +89,11 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
    what a profit target does to the win rate and the average result, by delta, with the sample and whether costs are
    in. It is all sold premium; note anything said about managing a **bought** same-day option (the question behind
    request 4, sharpened on 12-17: a trail on a contract bought at $0.08 sold it at $0.07; it later traded at $1.38).
+9. (2026-12-22) Adams, Dim, Eraker, Fontaine, Ornthanalai, Vilkov, "Do S&P500 Options Increase Market Volatility?
+   Evidence from 0DTEs" (SSRN 5641974), if the owner opens it by hand (SSRN is closed to both machines): only what
+   the paper says by time of day. Is the reversal after high dealer gamma measured in the last hour or half hour, in
+   which years, and is there any split by the sign of net gamma after May 2022? The main session read Quantpedia's
+   write-up only (Log, 12-22); it has no time-of-day table.
 - Not wanted: indicator tutorials; "this made X%" with no count of trades; more on selling premium than C1 already
   covers (R7).
 
@@ -141,9 +146,10 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
    2026-12-21, main session: the authors' 2011 draft, read in part (Log).
 7. ~~Dim, Eraker, Vilkov, "0DTEs: Trading, Gamma Risk and Volatility Propagation": whether same-day gamma makes moves
    run or stall.~~ 2026-12-14, main session (Log).
-7b. Adams, Dim, Eraker, Fontaine, Ornthanalai, Vilkov, "Do S&P500 Options Increase Market Volatility? Evidence from
+7b. ~~Adams, Dim, Eraker, Fontaine, Ornthanalai, Vilkov, "Do S&P500 Options Increase Market Volatility? Evidence from
    0DTEs" (2025): the version item 7 was merged into, with data past June 2023. Wanted for SUNDAY_TESTS 95: anything
-   on the sign of the last half hour by dealer gamma in 2023-2026.
+   on the sign of the last half hour by dealer gamma in 2023-2026.~~ 2026-12-22, main session: the paper is on SSRN
+   only; Quantpedia's write-up was read instead (`secondary`, Log). The time-of-day question is request 9.
 8. Beckmeyer, Branger, Gayda, "Retail Traders Love 0DTE Options", full text: what retail buys and what it pays.
 9. Kadan, Michaely, Moulton, "Trading in the Presence of Short-Lived Private Information: Evidence from Analyst
    Recommendation Changes" (JFQA): who trades before an upgrade is public.
@@ -477,3 +483,35 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   next to nothing. Whether that still holds open to close since 2016 is a question our daily bars answer in a minute.
 - **Verdict:** `context` for the gates (nothing moves), and one `test` candidate for the forecasts, C3 in the candidates list above: it is
   about the size claim on data days, not about a trade.
+
+### 2026-12-22 (Tue, 12:20 ET) — Adams, Dim, Eraker, Fontaine, Ornthanalai, Vilkov, "Do S&P500 Options Increase Market Volatility? Evidence from 0DTEs" (main session)
+- **Source and how read:** the paper is SSRN 5641974 and no open copy was found (a search of the Bank of Canada's
+  pages, where two of the authors work, found none). Read as `secondary`: Quantpedia's write-up of 2 February 2026
+  (quantpedia.com/do-sp500-0dtes-options-increase-market-volatility), which carries the abstract, several long
+  paragraphs of the paper's introduction and results, and four page images that were not read. No table was seen,
+  so no t-statistic and no sample dates beyond "before May 2022". Queue item 7b.
+- **The claim:** same-day options calm the index rather than shake it. S&P 500 volatility is lower by 60 annualized
+  basis points on days when 0DTEs are present, because market makers end up long gamma on expiry days and their
+  hedging trades against the move.
+- **The source's own evidence (as the write-up gives it):** identification from the weekday listing schedule: before
+  May 2022 same-day SPXW options existed on some weekdays and not on others (Tuesdays and Thursdays came last), and
+  the weekday difference in volatility "disappears" once every day has an expiry. Market makers' hedging need is
+  about 1% before 2022 and 0DTE presence adds 0.15 points; a 1 bp rise in hedging need goes with a 4 bp fall in
+  realized volatility. Most of the need comes from older, longer-dated positions reaching their last day (24 bp on
+  expiry day), not from options opened that day (3 bp). Higher net gamma predicts lower volatility over the next ten
+  minutes, stronger reversal of E-mini order flow and "negative momentum in high-frequency returns", and the effect
+  is gone after about an hour. Nothing on costs for a trader; the hedging is profitable for the intermediary "when
+  transaction costs are low". The authors are academics and central-bank staff and sell nothing. Two limits the
+  write-up itself shows: the natural experiment ends in May 2022, so nothing is measured on the years with a daily
+  expiry; and nothing is split by the sign of net gamma.
+- **What our records say:** it bears on SUNDAY_TESTS 95 and on R7, and settles neither. (1) What I wanted from it,
+  the sign of the last half hour by dealer gamma in 2023-2026, is not in the write-up: nothing by time of day, and
+  no post-2022 measurement. (2) Its direction agrees with what 93 found on our own bars: after a 0.5% move by 15:30
+  SPY went on to 15:55 on 46% of 348 days since 2024-02 (52%, 45%, 43% by year), a lean toward reversal, which is
+  what hedging against the move would look like. Agreement in sign between a 2022 experiment on volatility and a
+  2024-2026 count on direction is a description, not a test: 95's bar (the other-side option above zero without its
+  best two on QQQ and on IWM, in both month types and the last 3 months) stands as written, and it is option prices
+  that decide it. (3) For R7 it is one more reason the same-day option is "priced about right": if the people
+  hedging are damping the move, a buyer needs a cause for direction that hedging does not undo. No number of ours
+  changes.
+- **Verdict:** `context`. No candidate. The time-of-day question goes to the study session as request 9.
