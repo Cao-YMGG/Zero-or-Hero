@@ -1,4 +1,4 @@
-# Backtest — SPY 0DTE, 2025-12-22 → 2026-12-18 (250 days)
+# Backtest — SPY 0DTE, 2025-12-22 → 2026-12-21 (251 days)
 
 Model: Black-Scholes at IV 11%, slippage 1% + $0.01 each side, start $500, phase sizing from config. Option prices are modelled, not real quotes — use this to rank ideas.
 
