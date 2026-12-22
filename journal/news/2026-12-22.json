@@ -1,0 +1,336 @@
+{
+ "as_of": "2026-12-22T07:58-05:00",
+ "since": "2026-12-21T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-22 07:33",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "downgrade",
+   "headline": "Keefe, Bruyette & Woods Downgrades Coinbase Global to Market Perform",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/keefe-bruyette-woods-downgrades-coinbase-global-to-market-perform-from-outperform-price-target-i-ce7850d3de80f422"
+  },
+  {
+   "time": "12-22 07:32",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Mizuho Adjusts Price Target on Super Micro Computer to $28 From $36",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-super-micro-computer-to-28-from-36-ce7850d3d18bf125"
+  },
+  {
+   "time": "12-22 07:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "rating",
+   "headline": "KeyBanc Adjusts Meta Platforms Price Target to $880",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008285151/keybanc-maintains-meta-platforms-metaus-with-buy-rating-cuts-target"
+  },
+  {
+   "time": "12-22 06:32",
+   "symbols": [
+    "INTC"
+   ],
+   "rating": "",
+   "headline": "Intel Secures $20 Billion in AI Chip Purchase Commitments from Chinese Tech Giants",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/intel-secures-major-china-ai-chip-commitments-from-tech-giants-ce7850d3de8af524"
+  },
+  {
+   "time": "12-22 06:32",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Alphabet and Microsoft Targeted by Italian Competition Authority Probe",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/alphabet-microsoft-face-italian-competition-authority-probe-ce7850d3de88f522"
+  },
+  {
+   "time": "12-22 06:32",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Technologies CFO David A. Glazer Sells Shares",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/palantir-technologies-insider-sold-shares-worth-1-684-080-according-to-a-recent-sec-filing-ce7850d3df80fe22"
+  },
+  {
+   "time": "12-22 06:32",
+   "symbols": [
+    "VZ"
+   ],
+   "rating": "downgrade",
+   "headline": "DZ Bank Downgrades Verizon Communications to Sell",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/verizon-communications-inc-dz-bank-senkt-seine-bewertung-auf-verkaufen-ce7850d3de81f222"
+  },
+  {
+   "time": "12-22 06:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-platforms-faces-india-scrutiny-over-decision-to-bar-rival-ai-agents-from-whatsapp-ce7850d3de8ff727"
+  },
+  {
+   "time": "12-22 06:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Joins Board of SAIL",
+   "source": "fiscal.ai",
+   "url": "https://aithority.com/machine-learning/sail-announces-expansion-of-leadership-and-membership-with-three-leading-global-technology-companies/"
+  },
+  {
+   "time": "12-22 06:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Files Voting Rights Notification for LEG Immobilien SE",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036850206"
+  },
+  {
+   "time": "12-22 06:31",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "US Congress Passes New Export Restrictions on Advanced Microchips",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925"
+  },
+  {
+   "time": "12-22 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "US Congress Passes New Export Restrictions on Advanced Semiconductors",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925"
+  },
+  {
+   "time": "12-22 05:01",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "rating",
+   "headline": "ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/asml-maintains-2027-duv-immersion-capacity-expansion-plans-despite-match-act-vote-ce7850d3de8bf626"
+  },
+  {
+   "time": "12-22 04:31",
+   "symbols": [
+    "TSM"
+   ],
+   "rating": "",
+   "headline": "Alchip Technologies Purchases Machinery and Equipment from TSMC",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/alchip-technologies-buys-nt-577-million-of-machinery-equipment-from-tsmc-ce7850d3df80f421"
+  },
+  {
+   "time": "12-21 22:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase and Bank of America Avoid Higher Capital Surcharges",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-chase-co-bank-of-america-avoid-higher-capital-surcharges-next-year-under-fed-cap-ce7850d3dd8eff2c"
+  },
+  {
+   "time": "12-21 22:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Releases Security Updates for watchOS, visionOS, and tvOS",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-watchos-27-3-1-visionos-27-3-1-tvos-27-3-1-and-more-to-the-public/"
+  },
+  {
+   "time": "12-21 20:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Siri Settlement Claims Open for iPhone Owners",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm"
+  },
+  {
+   "time": "12-21 20:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Releases macOS Security Updates",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-macos-27-3-1-macos-26-7-5-macos-15-8-5-and-more/"
+  },
+  {
+   "time": "12-21 20:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Expands FSD (Supervised) Availability to 25 Countries",
+   "source": "fiscal.ai",
+   "url": "https://www.basenor.com/blogs/news/tesla-fsd-supervised-now-live-in-25-countries-across-5-continents"
+  },
+  {
+   "time": "12-21 20:01",
+   "symbols": [
+    "HD"
+   ],
+   "rating": "",
+   "headline": "Kreate Launches New Storage Products for The Home Depot's HDX and Husky Brands",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/kreate-debuts-new-storage-products-for-winter-2026-302973124.html"
+  },
+  {
+   "time": "12-21 19:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425622/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny.html"
+  },
+  {
+   "time": "12-21 19:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Federal Reserve Informs Bank of America and JPMorgan Chase of Unchanged Capital Requirements for 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-ce7850d3dd8df52d"
+  },
+  {
+   "time": "12-21 19:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Accelerates Transition to Post-Quantum Cryptography",
+   "source": "fiscal.ai",
+   "url": "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline"
+  },
+  {
+   "time": "12-21 18:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase to Reorganize Exchange Business into Standalone Unit",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/coinbase-global-exchange-reorganization-seen-as-constructive-wedbush-says-ce7850d3da8ef323"
+  },
+  {
+   "time": "12-21 18:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase and Kakao Pay Explore Won-Pegged Stablecoin",
+   "source": "fiscal.ai",
+   "url": "https://www.futunn.com/stock/COIN-US/news"
+  },
+  {
+   "time": "12-21 17:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan to Open Blockchain Payment Platform to Japanese Banks",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/JPM-US?chain_id=Name1K9-3FXPhg.1liitpg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FV-US%2Fcommunity%22%7D"
+  },
+  {
+   "time": "12-21 17:31",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Announces First Canadian Data Center in Alberta",
+   "source": "fiscal.ai",
+   "url": "https://energynow.com/2026/07/meta-to-build-c13-billion-alberta-data-center-its-first-in-canada/"
+  },
+  {
+   "time": "12-21 17:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Plans Significant Workforce Expansion at Gr\u00fcnheide Facility",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-gefragt-werksleiter-kuendigt-tausende-neue-jobs-in-gruenheide-an-schweizer-zulassung-fuer-fahrassistenten-1036848207"
+  },
+  {
+   "time": "12-21 17:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA CEO Jensen Huang Issues Year-End Letter Addressing Controversies and Future Projects",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008212610/jensen-huang-s-year-end-letter-nvidia-to-expand-from"
+  },
+  {
+   "time": "12-21 17:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Gourmia XL 13-in-1 French Door Countertop Oven Launches at Costco",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/gourmia-pairs-holiday-gifting-with-everyday-family-meal-prep-in-its-costco-xl-french-door-oven-302971994.html"
+  },
+  {
+   "time": "12-21 16:32",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "target down",
+   "headline": "Cantor Fitzgerald Maintains Overweight Rating on Robinhood Markets, Lowers Price Target to $105",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/HOOD-US?chain_id=Name1K9-3FXPhg.1liitpg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FCRL-US%22%7D"
+  },
+  {
+   "time": "12-21 16:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "initiate",
+   "headline": "GE Aerospace Initiates GE9X Engine Redesign Following Testing Setback",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008205683/boeing-says-777-9-flight-testing-continues-as-ge-aerospace"
+  },
+  {
+   "time": "12-21 16:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "UnitedHealth Group Announces Earnings Release Date for Fourth Quarter and Full Year 2026",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance"
+  }
+ ]
+}
