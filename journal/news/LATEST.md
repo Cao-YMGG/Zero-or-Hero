@@ -1,9 +1,10 @@
-# Headlines since 2026-12-21 16:00 ET (as of 2026-12-22 14:52 ET)
+# Headlines since 2026-12-21 16:00 ET (as of 2026-12-22 15:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-22 15:02 | NVDA | downgrade | S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook |
 | 12-22 11:01 | COST | rating | Roth Capital Partners Maintains Sell Rating on Costco Wholesale |
 | 12-22 09:33 | RKLB | rating | BofA Securities Adjusts Price Target on Rocket Lab to $100 From $110, Maintains Buy Rating |
 | 12-22 09:31 | TSLA | target up | Piper Sandler Maintains Buy Rating and Raises Tesla Price Target to $490 |
@@ -14,6 +15,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-22 05:01 | ASML | rating | ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote |
 | 12-21 16:32 | HOOD | target down | Cantor Fitzgerald Maintains Overweight Rating on Robinhood Markets, Lowers Price Target to $105 |
 | 12-21 16:31 | GE | initiate | GE Aerospace Initiates GE9X Engine Redesign Following Testing Setback |
+| 12-22 15:02 | JPM |  | JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC |
+| 12-22 15:01 | CRM |  | Salesforce Security Chief Recognized in CI50 AI Defense Ranking |
+| 12-22 15:01 | ORCL |  | Oracle Corporation Japan Reports First Half Fiscal Results |
+| 12-22 15:01 | MSFT |  | Microsoft Resolves Xbox Service Outage |
 | 12-22 14:01 | BAC |  | Bank of America CEO Brian Moynihan Discusses Congressional Outlook for Banking |
 | 12-22 14:01 | BAC |  | Bank of America Corporation Discloses Change in Holding of Workspace Group PLC |
 | 12-22 14:01 | CAT |  | Securities Class Action Lawsuit Filed Against Caterpillar Inc. |

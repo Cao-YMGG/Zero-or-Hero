@@ -1,7 +1,57 @@
 {
- "as_of": "2026-12-22T14:52-05:00",
+ "as_of": "2026-12-22T15:16-05:00",
  "since": "2026-12-21T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-22 15:02",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "downgrade",
+   "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23"
+  },
+  {
+   "time": "12-22 15:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9939759"
+  },
+  {
+   "time": "12-22 15:01",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce Security Chief Recognized in CI50 AI Defense Ranking",
+   "source": "fiscal.ai",
+   "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/mate-securitys-ci50-names-the-50-cisos-leading-the-defense-agains-1563527"
+  },
+  {
+   "time": "12-22 15:01",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Corporation Japan Reports First Half Fiscal Results",
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/oracle-corporation-japan-h1-profit-rises"
+  },
+  {
+   "time": "12-22 15:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Resolves Xbox Service Outage",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/microsoft-resolves-xbox-outage-citing-server-issue-update-ce7959dad888f527"
+  },
   {
    "time": "12-22 14:01",
    "symbols": [
