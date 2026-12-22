@@ -49,7 +49,9 @@ Webull order/instruction/account tool. All trading goes through Alpaca paper onl
   conversation still trades the mechanical variants (no bias file: claude_bias and the sniper stay idle). On 12-15 and
   12-16 the account's usage limit stopped every routine at once and GitHub's crons came 5 to 21 hours late: no bot on
   either day, and nothing written for those days afterwards. A routine that fails for the limit says so in its
-  trigger's last run (`usage limit reached`).
+  trigger's last run (`usage limit reached`). Since 12-22 the same `wait` job stops a run that starts after the
+  day's own run has finished, or on a closed market (`zoh/daygate.py`): on 12-21 four crons arrived after the close
+  and each posted the day to Discord again.
 - API keys live only in GitHub Secrets; this container usually has none, so anything that
   needs Alpaca runs through the workflows (push to a `claude/**` branch triggers
   Diagnostics & backtest; read the run logs).
