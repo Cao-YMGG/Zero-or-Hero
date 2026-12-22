@@ -1,4 +1,4 @@
-# Headlines since 2026-12-21 16:00 ET (as of 2026-12-22 11:02 ET)
+# Headlines since 2026-12-21 16:00 ET (as of 2026-12-22 11:32 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -14,6 +14,7 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-22 05:01 | ASML | rating | ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote |
 | 12-21 16:32 | HOOD | target down | Cantor Fitzgerald Maintains Overweight Rating on Robinhood Markets, Lowers Price Target to $105 |
 | 12-21 16:31 | GE | initiate | GE Aerospace Initiates GE9X Engine Redesign Following Testing Setback |
+| 12-22 11:02 | GS |  | Goldman Sachs Issues Sell Rating for SSP Group plc |
 | 12-22 11:01 | MU |  | Congress Passes Export Controls Modernization Act of 2026 |
 | 12-22 11:01 | NVDA |  | CEO Jensen Huang Confirms Succession Plan for NVIDIA |
 | 12-22 11:01 | TSLA |  | FP Markets Extends Trading Hours for Tesla Share CFDs |

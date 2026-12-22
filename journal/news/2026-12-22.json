@@ -1,7 +1,17 @@
 {
- "as_of": "2026-12-22T11:02-05:00",
+ "as_of": "2026-12-22T11:32-05:00",
  "since": "2026-12-21T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-22 11:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Issues Sell Rating for SSP Group plc",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/ssp-group-plc-goldman-sachs-gibt-eine-verkaufsbewertung-ab-ce7850d3d08cfe20"
+  },
   {
    "time": "12-22 11:01",
    "symbols": [
