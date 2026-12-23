@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-23T11:02-05:00",
+ "as_of": "2026-12-23T11:32-05:00",
  "since": "2026-12-22T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-23 11:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-s-smart-glasses-could-face-ban-in-netherlands-amid-privacy-concerns-ce7959dade88f522"
+  },
+  {
+   "time": "12-23 11:02",
+   "symbols": [
+    "MS"
+   ],
+   "rating": "downgrade",
+   "headline": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-reckitt-benckiser-to-equalweight-ce7959dadf8cf621"
+  },
   {
    "time": "12-23 11:01",
    "symbols": [
