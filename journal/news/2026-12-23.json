@@ -1,0 +1,316 @@
+{
+ "as_of": "2026-12-23T07:57-05:00",
+ "since": "2026-12-22T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-23 07:32",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/tesla-sieht-sich-mit-klage-wegen-autounfalls-in-illinois-im-jahr-2025-und-mutmasslichem-versagen-der-ce7959dadd81f72c"
+  },
+  {
+   "time": "12-23 07:31",
+   "symbols": [
+    "RKLB"
+   ],
+   "rating": "",
+   "headline": "Rocket Lab Successfully Launches Electron Rocket and Deploys Photon Spacecraft for NASA-Backed Mission",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news/industrials-utilities/industrials"
+  },
+  {
+   "time": "12-23 07:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Discloses Change in Voting Rights in AIXTRON SE",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-aixtron-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036851164"
+  },
+  {
+   "time": "12-23 07:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Reports $70 Billion in 2026 AI Investments",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008399244/nvidia-invests-at-least-70-billion-in-ai-sector-this"
+  },
+  {
+   "time": "12-23 07:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "upgrade",
+   "headline": "Erste Group Upgrades Broadcom to Buy Rating",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008401416/erste-group-upgrades-broadcom-avgous-to-buy-rating"
+  },
+  {
+   "time": "12-23 06:32",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Deutsche Bank Adjusts Price Target on Costco Wholesale to $1,155 From $1,082",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-costco-wholesale-to-1-155-from-1-082-ce7959dadd80f026"
+  },
+  {
+   "time": "12-23 06:32",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron, Shell, and Chinese Firms Sign Gas Exploration Deal With Kazakhstan",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/chevron-shell-chinese-firms-sign-gas-exploration-deal-with-kazakhstan-ce7959dadd8cf524"
+  },
+  {
+   "time": "12-23 06:32",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Receives German Approval to Acquire Assets of EMAG",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/tesla-receives-german-approval-to-acquire-certain-assets-of-emag-ce7959dadd8ef725"
+  },
+  {
+   "time": "12-23 06:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/phillip-securities-adjusts-price-target-on-micron-technology-to-1-800-from-1-950-ce7959dadd81f62d"
+  },
+  {
+   "time": "12-23 06:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Citic Securities Adjusts Price Target on Walmart to $125 From $120",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/citic-securities-adjusts-price-target-on-walmart-to-125-from-120-ce7959dadd81f227"
+  },
+  {
+   "time": "12-23 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "target up",
+   "headline": "Rosenblatt Securities Raises Price Target for Amazon.com",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rosenblatt-securities-adjusts-price-target-on-amazon-com-to-360-from-335-ce7959dadc89f727"
+  },
+  {
+   "time": "12-23 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/spacex-slated-to-acquire-roughly-250-billion-of-nvidia-chips-in-2027-ce7959dadc89f225"
+  },
+  {
+   "time": "12-23 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-linked-chip-smuggling-scandal-exposes-us-delays-in-blacklisting-firms-ce7959dadd8ef424"
+  },
+  {
+   "time": "12-23 06:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "DZ Bank Adjusts Price Target on Oracle to $234 From $225",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/dz-bank-adjusts-price-target-on-oracle-to-234-from-225-ce7959dadd81f722"
+  },
+  {
+   "time": "12-23 06:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target for The Walt Disney Company",
+   "source": "fiscal.ai",
+   "url": "https://news.futunn.com/post/1008137398/goldman-sachs-adjusts-price-target-on-walt-disney-to-155"
+  },
+  {
+   "time": "12-23 06:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Files Voting Rights Notification for Evotec SE",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-evotec-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036851212"
+  },
+  {
+   "time": "12-23 06:31",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "Eva Airways Purchases GE Genx-1B74/75 Backup Generators",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/flash/1008391980/eva-airways-buys-4-genx-1b74-75-backup-generators-for"
+  },
+  {
+   "time": "12-22 22:02",
+   "symbols": [
+    "LITE"
+   ],
+   "rating": "",
+   "headline": "Marvell and Lumentum Schedule February 9 Stockholder Vote on Merger",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/marvell-lumentum-set-feb-9-for-stockholder-vote-on-merger-ce7959dadb89f421"
+  },
+  {
+   "time": "12-22 22:02",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "BofA Securities Adjusts Price Target for The New York Times",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-new-york-times-to-82-from-75-maintains-neutral-rating-ce7850d3d08df224"
+  },
+  {
+   "time": "12-22 22:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Increases Voting Rights Position in Nagarro SE",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/eqs/nagarro-se-n-ord-shs--0aa3/eqs-pvr-nagarro-se-release-according-to-art-/9939906"
+  },
+  {
+   "time": "12-22 22:01",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Reports of Potential Workforce Reductions at Oracle",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9402940/are-more-oracle-layoffs-coming-some-execs-want-to-cut-workforce-to-below-100-000"
+  },
+  {
+   "time": "12-22 22:01",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "Wall Street Analysts Update Ratings and Price Targets for Vistra Corp.",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/th/news/post/1008298660/a-quick-look-at-today-s-ratings-for-vistra-energy"
+  },
+  {
+   "time": "12-22 22:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/nvidias-13b-hugging-face-acquisition-under-fire/2496223"
+  },
+  {
+   "time": "12-22 22:01",
+   "symbols": [
+    "AMD"
+   ],
+   "rating": "",
+   "headline": "HCLTech Launches AMD AI Factory Hub in Chennai",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008290807/hcltech-launches-amd-ai-factory-hub"
+  },
+  {
+   "time": "12-22 19:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425968/0/en/change-agents-awarded-additional-grant-funding-from-amazon-web-services-launches-catch-up-agentic-ai-video-studio.html"
+  },
+  {
+   "time": "12-22 17:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Economics Team Review of 2026 Forecasts",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008283773/goldman-s-economics-team-got-more-right-than-wrong-except"
+  },
+  {
+   "time": "12-22 17:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs CISO Recognized in CI50 Research",
+   "source": "fiscal.ai",
+   "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/mate-securitys-ci50-names-the-50-cisos-leading-the-defense-agains-1563527"
+  },
+  {
+   "time": "12-22 17:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple Posts Government-Mandated Notice on South Korean App Store Violations",
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/snu06wi/"
+  },
+  {
+   "time": "12-22 17:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase & Co. Reports Increase in Voting Rights in Intertek Group",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/intertek-group--itrk/holding-s-in-company/9939385"
+  },
+  {
+   "time": "12-22 17:31",
+   "symbols": [
+    "ADBE"
+   ],
+   "rating": "downgrade",
+   "headline": "DBS Bank Downgrades Adobe Inc. to Neutral",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/post/1008320580/dbs-downgrades-adobe-adbeus-to-hold-rating-cuts-target-price"
+  },
+  {
+   "time": "12-22 16:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Raymond James Analysts Comment on UnitedHealth Group Guidance",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008317735/health-care-roundup-market-talk"
+  }
+ ]
+}
