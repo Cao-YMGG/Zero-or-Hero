@@ -238,3 +238,15 @@ each part, one line each: the date, what happened, what it suggested, where it s
   days leave it. (4) The late-run gate (zoh/daygate.py) worked on its first evening: a cron delivered at 15:03 ET
   took its turn at 15:45, found the day done and skipped both bot jobs. GitHub delivered 5 of the day's 12 crons
   (07:37, 14:39, 15:00 twice, 15:03).
+- 2026-12-23. (1) S1's other side, first case: stock_open_drive's shadow bought the NVDA 137 call at 10:01 for $0.53
+  on an evening with SMH above its 20-day average (no real order by the switch); $0.13 at noon, $3.00 at the peak,
+  out at 15:45 at $2.40 (+353%). Since the switch began on 11-13 that is 1 shadow signal on `above` evenings, 1 win
+  (the come-off bar is 10 signals with 4 wins), against 3 shadow signals on `below` evenings with 1 win and one real
+  trade, a loss. One trade; and the same contract was -75% two hours in. (2) Tuesday's chip gap was filled the next
+  session from the open (SMH -4.5% gap, then -0.2% and +3.1% open to close) on company news, with the bill still
+  unsigned. (3) Of the morning's two rating candidates I named the one in the heating theme with the tape (AMZN,
+  target raise: +0.05% open to close, gate not met) and left the upgrade in the falling group (AVGO: +3.9%). One
+  case; T7 and the README's preferences are not moved by it. (4) Nobody found a cause for 09:40 to 09:45 (SPY
+  727 to 731.5, chips with it): not the fresh session, not the other Claude, not a web search. (5) The day gate
+  passed both ways on its first full day: go at 08:30, skip for the late run after the close. GitHub delivered 5 of
+  12 crons (07:14, 14:19, 14:41 twice, 14:43).
