@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-23",
+  "bias": "none",
+  "confidence": 0.2,
+  "p_up": 0.54,
+  "summary": "No SPY bet. The 08:30 data came in as forecast by the one report I found: core PCE +0.2% on the month and 3.4% on the year, third-quarter GDP unchanged at 4.3%. SPY was 730.67 a minute after the print and is 729.17 at 08:42, +0.06% from Tuesday's 728.70: a flat open. Chips are still a little lower (SMH -1.1%), oil is down 3%. A flat open is the bucket last night's forecast gave 0.54 for a close above the open; the print does not move it. Sniper: Amazon call on Rosenblatt's target raise, shadow only, low confidence.",
+  "reasons": [
+    "Pre-market (Webull): SPY 729.17 at 08:42 (+0.06%; 729.78 at 08:00, 730.67 at 08:31), QQQ -0.15%, SMH -1.10%, TLT -0.08%; at 08:31 IWM +0.33%, USO -3.0%, VIXY -1.3%. Alpaca's IEX feed has no prints before the open.",
+    "The 08:30 print, from one report timestamped 08:33 ET (GlobalEye, found by a web search in the thorough mode at 08:42; a first search at 08:31 and Webull's news search had only previews, and the Alpaca feed does not carry macro prints): core PCE +0.2% on the month and 3.4% on the year, both as forecast (3.3% before); headline PCE +0.1% and 3.8% on the year against 3.7% expected; third-quarter GDP 4.3% annualised in the third estimate, unchanged. I did not find durable goods or jobless claims. One source, so it is marked unconfirmed; SPY's own path (up 0.1% into the minute after the print, then back to flat) agrees with a number that changed nothing.",
+    "Last night's forecast for a flat open (-0.3% to +0.3%): close above the open 0.54, a day under 1% 0.76, close above 728.70 0.52. Nothing in the night or the print changes them: no revision this morning. I said last night I would not lower the size claim for a data day; the other Claude's count since 2024 has PCE days outside its table, and FOMC days are the only data days wider in both of its periods.",
+    "Rates, oil, dollar: futures priced about 83% for a January hike before the print (Benzinga, 06:12 ET); TLT is flat after it. Oil is down about 3% (USO -3.0%) after the President said there is no immediate plan to strike Iran (CNBC, Reuters), with a stronger dollar and a rise in US crude stocks also named; Tuesday's +3% was attacks on Saudi energy sites and tankers in the Strait of Hormuz. Energy stocks follow it down (XOM -0.9% at 08:00).",
+    "The chip bill: passed by both chambers, no word on the signature in the feed this morning. Benzinga: chips still under pressure; the other Claude notes S&P cut NVIDIA's credit rating on Tuesday and that the bill reaches rented computing, which took the GPU clouds down. At 08:00 NVDA +0.5%, AMD -1.2%, MU -0.6%, AVGO -0.8% (-1.3% at 08:42).",
+    "Sniper: AMZN call, class `target`. Rosenblatt raised its target to $360 from $335 at 06:31 ET (the feed does not state the rating). AMZN is 273.86 at 08:42 (+0.38%), inside the weak-catalyst line of 1.5% (T7); internet reads heating in the theme model; Webull's median target is $330 (mean $327), well above the price; no report within ten sessions. Every AMZN headline of the last 24 hours read: New York City's council passed a delivery bill Amazon says would raise its costs (Tuesday, in Tuesday's close), a power purchase from Vistra, an AI shopping assistant, ARK trimming. Named for catalyst_open's shadow record, not because a target raise has shown an edge (R4).",
+    "The other change that could have been named: Erste Group upgraded Broadcom to Buy (07:31 ET). An upgrade is the preferred class, but Erste is a small house, AVGO is down 1.3% before the open with the rest of chips, and the group's news is the bill. Left out. Also this morning: Deutsche Bank raised Costco to $1,155 from $1,082 (a contract dearer than the shadow stake), Citic raised Walmart to $125 from $120, Phillip cut Micron to $1,800 from $1,950, DBS downgraded Adobe.",
+    "No other idea listed. The list may be empty apart from the sniper (T6).",
+    "Earnings window (R3): no report for our names in the next ten sessions in config/earnings.json. KB Home reported last night (not ours).",
+    "Theme model at the 12-22 close: internet heating; every other theme neutral (health care and consumer are back from turning to two flags each; chips and optical carry DIVERGE). Drop lights lit: diverge and rates. They are lit on 14% to 26% of evenings and say little by themselves (R6).",
+    "The bot was started by GitHub's own schedule for the third day: a run created at 07:14 ET waited, passed the new day gate (its first time on the 'go' side) and its morning job began at 08:30:23."
+  ],
+  "events": [
+    "08:30 PCE, personal income and spending, third-quarter GDP (third estimate), durable goods; 10:00 new home sales. Jobless claims are listed for today in some calendars and Thursday in others.",
+    "The President's decision on the chip export-control package can come at any hour. Thursday 12-24: 13:00 close. Friday 12-25: closed."
+  ],
+  "inputs": {
+    "spy_premarket_pct": 0.06,
+    "qqq_premarket_pct": -0.15,
+    "vixy_premarket_pct": -1.3,
+    "uso_premarket_pct": -3.0,
+    "tlt_premarket_pct": -0.08,
+    "uup_premarket_pct": null,
+    "overnight": "SPY's extended range 728.81-730.78. Asia and Europe not read this morning beyond Benzinga's line that futures were mixed to higher; UUP not read."
+  },
+  "rotation": {
+    "heating": [
+      "internet by the model (one week +8.7%, one month +9.0%)"
+    ],
+    "cooling": [],
+    "note": "Every other theme reads neutral at the 12-22 close, so the cooling list is empty. One-week and one-month returns to the 12-22 close: CPU +14.9% / +15.3%, power +13.9% / +21.4%, disk +13.8% / +31.7%, GPU (NVDA) +13.2% / +7.5%, optical +9.4% / +26.7%, internet +8.7% / +9.0%, energy +8.5% / -0.4%, industrials +7.2% / +12.4%, banks +5.3% / +0.2%, Micron +4.1% / +30.2%, consumer +1.9% / -3.8%, health 0.0% / -0.3%. SPY +5.8% / +5.6%, QQQ +6.8% / +10.0%, IWM +3.5% / +3.5%, SMH +8.4% / +10.9%, IGV +7.1% / +12.9%. The one-week numbers still start from the 12-15 low. This morning's tape: chips a little lower again (SMH -1.1%), energy lower with oil. Industry events: the chip bill awaiting signature; oil down on the Iran statement.",
+    "theme_state": {
+      "chips": "neutral (turn DIVERGE; heat REL_STRONG)",
+      "internet": "heating (AT_HIGH, BREADTH_UP, RATIO_HIGH, PERIPH_UP)",
+      "software": "neutral (turn BREADTH; heat BREADTH_UP)",
+      "banks": "neutral",
+      "health": "neutral (turn REL_WEAK, DIVERGE)",
+      "energy": "neutral (heat REL_STRONG)",
+      "consumer": "neutral (turn REL_WEAK, DIVERGE)",
+      "industrials": "neutral",
+      "power": "neutral (heat REL_STRONG, BREADTH_UP)",
+      "optical": "neutral (turn DIVERGE)",
+      "lights": "diverge and rates lit at the 12-22 close"
+    }
+  },
+  "sniper": {
+    "symbol": "AMZN",
+    "direction": "call",
+    "class": "target",
+    "confidence": 0.15,
+    "catalyst": "Rosenblatt Securities raised its Amazon price target to $360 from $335 (Benzinga via Alpaca, 06:31 ET; one feed, rating not stated). 273.86 before the open at 08:42, +0.38%.",
+    "wrong_if": "AMZN is below its open at 10:00."
+  },
+  "opportunities": [],
+  "zh": {
+    "summary": "今天不下注。8:30 的数据和预期一样（我只找到一处报道）：核心 PCE 环比 +0.2%、同比 3.4%，三季度 GDP 终值 4.3% 没变。标普盘前 729.17（8:42），和昨天收盘几乎一样，算平开。芯片还略跌（芯片 ETF −1.1%），油价跌 3%（总统说暂时不打算打伊朗）。平开的日子，昨晚给的「收在开盘价上方」是 0.54，数据没有改变它，不到下注要的 0.60。",
+    "sniper": "狙击：亚马逊（AMZN）看涨，只记影子，信心低。Rosenblatt 把目标价从 335 上调到 360 美元；盘前 273.86，涨 0.4%，缺口小；它所在的互联网板块是模型里唯一偏强的。什么算错：10:00 时股价在自己开盘价下方。另一个候选是博通（Erste 上调到买入），但券商小、股价盘前还在跌，没选。",
+    "heating": "互联网大盘股（模型判偏强，一周 +8.7%）",
+    "cooling": "今天没有模型判转弱的板块。今早芯片略跌（等总统签不签出口管制法案），能源跟着油价跌"
+  },
+  "generated_at": "2026-12-23T08:42:59-05:00"
+}
