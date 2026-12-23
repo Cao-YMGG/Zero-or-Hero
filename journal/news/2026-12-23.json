@@ -1,7 +1,67 @@
 {
- "as_of": "2026-12-23T15:16-05:00",
+ "as_of": "2026-12-23T18:49-05:00",
  "since": "2026-12-22T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-23 18:01",
+   "symbols": [
+    "CRDO"
+   ],
+   "rating": "",
+   "headline": "Credo Announces Board of Directors Changes and Appointment of Jeff Richardson as Independent Director",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor"
+  },
+  {
+   "time": "12-23 16:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Wholesale Insider Executes Share Sale",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/costco-wholesale-insider-sold-shares-worth-2-579-924-according-to-a-recent-sec-filing-ce7959dad18df225"
+  },
+  {
+   "time": "12-23 16:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Delivers First Cybercab to Private Customer",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008440876/tesla-delivers-cybercab-to-individual-customers-for-the-first-time"
+  },
+  {
+   "time": "12-23 16:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Surgery Partners Receives New Acquisition Approach",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/surgery-partners-gets-new-approach-from-party-a-ce7959dad18bf324"
+  },
+  {
+   "time": "12-23 16:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Releases Annual Holiday Retail Spend Monitor for Canada",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/press-releases/9409745/canadian-holiday-spending-rises-3-5-as-online-shopping-surges-10-7"
+  },
+  {
+   "time": "12-23 16:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Cosmos Health Subsidiary Assigned Reseller Role in Amazon Brand Registry",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/accesswire/1563982msn/cosmos-health-granted-amazon-uk-reseller-role-for-leading-blood-glucose-monitoring-brands-including-roches-accu-chek-menarinis-glucomen-and-ascensias-contour"
+  },
   {
    "time": "12-23 15:01",
    "symbols": [

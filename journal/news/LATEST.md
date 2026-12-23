@@ -1,4 +1,4 @@
-# Headlines since 2026-12-22 16:00 ET (as of 2026-12-23 15:16 ET)
+# Headlines since 2026-12-22 16:00 ET (as of 2026-12-23 18:49 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -11,6 +11,12 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-23 07:31 | AVGO | upgrade | Erste Group Upgrades Broadcom to Buy Rating |
 | 12-23 06:31 | AMZN | target up | Rosenblatt Securities Raises Price Target for Amazon.com |
 | 12-22 17:31 | ADBE | downgrade | DBS Bank Downgrades Adobe Inc. to Neutral |
+| 12-23 18:01 | CRDO |  | Credo Announces Board of Directors Changes and Appointment of Jeff Richardson as Independent Director |
+| 12-23 16:31 | COST |  | Costco Wholesale Insider Executes Share Sale |
+| 12-23 16:31 | TSLA |  | Tesla Delivers First Cybercab to Private Customer |
+| 12-23 16:31 | UNH |  | Surgery Partners Receives New Acquisition Approach |
+| 12-23 16:31 | V |  | Visa Releases Annual Holiday Retail Spend Monitor for Canada |
+| 12-23 16:31 | AMZN |  | Cosmos Health Subsidiary Assigned Reseller Role in Amazon Brand Registry |
 | 12-23 15:01 | MSFT |  | UK CMA Continues Investigation into Microsoft's Business Software Ecosystem |
 | 12-23 14:02 | ASML |  | ASML Plans to Lobby for Changes to US MATCH Act |
 | 12-23 14:02 | GS |  | Goldman Sachs to Acquire Suite of Thematic ETFs From KraneShares |
