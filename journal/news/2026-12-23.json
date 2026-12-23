@@ -1,7 +1,17 @@
 {
- "as_of": "2026-12-23T14:46-05:00",
+ "as_of": "2026-12-23T15:16-05:00",
  "since": "2026-12-22T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-23 15:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3427018/28124/en/cma-s-microsoft-business-software-ecosystem-strategic-market-status-decision-cloud-licensing-requires-separate-consultation-2027-ai-security-and-enterprise-software-outlook.html"
+  },
   {
    "time": "12-23 14:02",
    "symbols": [
