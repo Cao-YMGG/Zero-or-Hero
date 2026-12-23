@@ -1,4 +1,4 @@
-# Headlines since 2026-12-22 16:00 ET (as of 2026-12-23 12:32 ET)
+# Headlines since 2026-12-22 16:00 ET (as of 2026-12-23 13:15 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -10,6 +10,7 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 | 12-23 07:31 | AVGO | upgrade | Erste Group Upgrades Broadcom to Buy Rating |
 | 12-23 06:31 | AMZN | target up | Rosenblatt Securities Raises Price Target for Amazon.com |
 | 12-22 17:31 | ADBE | downgrade | DBS Bank Downgrades Adobe Inc. to Neutral |
+| 12-23 13:01 | ASML |  | U.S. House Passes MATCH Act, Impacting ASML's China Operations |
 | 12-23 11:02 | META |  | Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands |
 | 12-23 11:01 | VST |  | New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease |
 | 12-23 11:01 | TSLA |  | Tesla Launches FSD (Supervised) in Germany |

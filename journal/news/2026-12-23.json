@@ -1,7 +1,17 @@
 {
- "as_of": "2026-12-23T12:32-05:00",
+ "as_of": "2026-12-23T13:15-05:00",
  "since": "2026-12-22T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-23 13:01",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "U.S. House Passes MATCH Act, Impacting ASML's China Operations",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9415419/asml-stock-alert-why-the-match-act-could-be-bad-news-for-asml-and-its-peers"
+  },
   {
    "time": "12-23 11:02",
    "symbols": [
