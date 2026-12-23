@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|
 | premarket | 107 | 51% | 29% | +0.02% | -0.05% | +0.13% | 52% |
 | intraday | 99 | 47% | 20% | -0.09% | -0.18% | -0.06% | 42% |
-| sniper | 24 | 58% | 33% | -0.03% | -0.19% | +0.03% | 58% |
+| sniper | 24 | 58% | 33% | -0.03% | -0.18% | +0.03% | 58% |
 | review | 6 | 67% | 17% | -0.15% | -0.40% | -0.21% | 50% |
 
 ## By direction
@@ -29,7 +29,7 @@
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
 | none | 200 | 50% | 26% | -0.01% | -0.05% | +0.04% | 47% |
-| shadow | 22 | 55% | 23% | -0.15% | -0.32% | -0.18% | 55% |
+| shadow | 22 | 55% | 23% | -0.14% | -0.31% | -0.18% | 55% |
 | real | 13 | 54% | 23% | -0.22% | -0.44% | +0.12% | 62% |
 | bot | 1 | 100% | 0% | +0.10% | - | +0.76% | 100% |
 
@@ -38,7 +38,7 @@
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
 | not stated | 150 | 52% | 26% | +0.04% | -0.01% | +0.04% | 47% |
-| yes | 35 | 54% | 23% | -0.18% | -0.28% | -0.07% | 57% |
+| yes | 35 | 54% | 23% | -0.17% | -0.28% | -0.07% | 57% |
 | no | 27 | 52% | 30% | -0.07% | -0.31% | +0.03% | 52% |
 | maybe | 24 | 38% | 21% | -0.30% | -0.67% | +0.11% | 46% |
 
@@ -49,7 +49,7 @@ How far the stock was from its session high (a call) or low (a put) before the l
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
 | at the day's extreme (under 0.25%) | 61 | 44% | 13% | -0.49% | -0.56% | -0.52% | 39% |
-| 0.25% to 1% from it | 95 | 59% | 35% | +0.50% | +0.42% | +0.46% | 56% |
+| 0.25% to 1% from it | 95 | 59% | 35% | +0.51% | +0.42% | +0.46% | 56% |
 | 1% or more from it | 80 | 46% | 24% | -0.34% | -0.44% | -0.07% | 48% |
 
 ## By the opening gap, the idea's way (since 2026-12-07, all rows)
@@ -59,7 +59,7 @@ The stock's open against the prior close, signed the idea's way: how much of the
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
 | opened against it | 82 | 52% | 22% | -0.04% | -0.14% | +0.05% | 49% |
-| under 1.5% its way | 61 | 48% | 20% | -0.35% | -0.45% | -0.13% | 52% |
+| under 1.5% its way | 61 | 48% | 20% | -0.34% | -0.45% | -0.13% | 52% |
 | 1.5% to 3% its way | 43 | 47% | 30% | +0.00% | -0.16% | +0.20% | 47% |
 | 3% or more its way | 50 | 56% | 34% | +0.31% | +0.16% | +0.03% | 46% |
 
@@ -70,11 +70,11 @@ The move with beta times SPY's move over the same minutes taken out (60-day beta
 | group | ideas | positive after the market | avg after the market | w/o best | avg raw move |
 |---|---|---|---|---|---|
 | all ideas | 236 | 49% | -0.00% | -0.03% | -0.04% |
-| picked (sniper or intraday pick) | 35 | 66% | +0.35% | +0.26% | -0.18% |
+| picked (sniper or intraday pick) | 35 | 66% | +0.35% | +0.26% | -0.17% |
 | listed, not picked | 201 | 46% | -0.06% | -0.09% | -0.01% |
 | call | 143 | 50% | +0.21% | +0.17% | -0.26% |
 | put | 93 | 47% | -0.32% | -0.39% | +0.31% |
-| conviction yes | 35 | 66% | +0.35% | +0.26% | -0.18% |
+| conviction yes | 35 | 66% | +0.35% | +0.26% | -0.17% |
 | conviction no | 27 | 52% | +0.55% | +0.34% | -0.07% |
 | conviction maybe | 24 | 33% | -0.04% | -0.26% | -0.30% |
 | company_news | 59 | 54% | +0.14% | +0.03% | -0.42% |
@@ -82,7 +82,7 @@ The move with beta times SPY's move over the same minutes taken out (60-day beta
 | sector_move | 23 | 26% | -0.45% | -0.58% | -0.51% |
 | sector_intraday | 21 | 38% | -0.44% | -0.55% | +0.72% |
 | relative_weakness | 17 | 53% | +0.11% | -0.26% | -0.14% |
-| sniper | 12 | 67% | +0.11% | -0.03% | -0.12% |
+| sniper | 12 | 67% | +0.11% | -0.03% | -0.10% |
 | peer_readthrough | 11 | 64% | +0.63% | +0.21% | +1.36% |
 | gapdown_rebound | 10 | 60% | +0.59% | +0.33% | -0.73% |
 | rotation_laggard | 9 | 33% | -0.77% | -1.16% | -1.38% |
@@ -111,7 +111,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 | sector_move | 23 | 43% | 9% | -0.51% | -0.61% | -0.19% | 26% |
 | sector_intraday | 21 | 57% | 33% | +0.72% | +0.35% | +0.27% | 52% |
 | relative_weakness | 17 | 41% | 18% | -0.14% | -0.53% | -0.14% | 41% |
-| sniper | 12 | 58% | 25% | -0.12% | -0.36% | -0.42% | 50% |
+| sniper | 12 | 58% | 25% | -0.10% | -0.34% | -0.42% | 50% |
 | peer_readthrough | 11 | 45% | 45% | +1.36% | +0.75% | +1.09% | 64% |
 | gapdown_rebound | 10 | 40% | 10% | -0.73% | -0.94% | -0.35% | 30% |
 | rotation_laggard | 9 | 33% | 11% | -1.38% | -1.83% | -0.59% | 33% |
@@ -128,7 +128,7 @@ No pick at the 13:16 check-in since 2026-11-16 (CLAUDE.md); the file lists what 
 
 | group | ideas | right | paid (>= +1%) | avg move | avg w/o best | avg vs SPY | beat SPY |
 |---|---|---|---|---|---|---|---|
-| sniper | 10 | 60% | 30% | -0.19% | -0.49% | -0.27% | 50% |
+| sniper | 10 | 60% | 30% | -0.17% | -0.47% | -0.27% | 50% |
 | analyst | 3 | 33% | 33% | +0.06% | -1.15% | +0.35% | 33% |
 | other types (fewer than 3 ideas each) | 2 | 50% | 0% | -0.56% | -1.53% | -0.39% | 50% |
 
