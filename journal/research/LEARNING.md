@@ -536,7 +536,7 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
 - **Source and how read:** JFQA 53(4), 2018, pp. 1509-1546. The accepted version sits in Cornell's eCommons
   (ecommons.cornell.edu, record a9a7cca3), but its file answered 405 to the fetch tool and to one plain download, and
   I did not try further. Read as `abstract` (the eCommons record) and `secondary` (the Cornell Chronicle's piece of
-  3 August 2016 on the working paper, news.cornell.edu/node/286371, about 600 words). No page of the paper was read:
+  3 August 2016 on the working paper, news.cornell.edu/node/286371). No page of the paper was read:
   no table, no count of events, no years, and the working paper's numbers may differ from the printed ones. Queue
   item 9.
 - **The claim:** some institutions trade on a recommendation change before it is public and trade the other way when
