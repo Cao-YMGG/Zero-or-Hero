@@ -130,6 +130,11 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   forecast's "under 1%" claim on those days, not for any order. Bar to write before the run: the forecast treats a
   data day as a bigger day only if its share of days over 1% is higher by ten points or more in both halves of the
   sample; otherwise the size claim on a data day is written like any other day's.
+  2026-12-23, a table from the other Claude (their count on their own day archive, not run here; their reply of
+  12-22): SPY's close-to-close move over 1% since 2024 on jobs days 41% (32 days), CPI days 31% (35), FOMC days 29%
+  (24), all other days 19% (657); in 2016-2023 CPI days 19% (94) against 25% for other days and FOMC days 33% (64);
+  no jobs dates before 2024, and PCE or GDP days are not in it. Wider in both periods on FOMC days only. It is
+  close to close, so it holds the 08:30 jump; C3 asks about open to close and still has to be run on our bars.
 
 ## Queue
 1. ~~Gao, Han, Li, Zhou, "Market intraday momentum" (JFE 2018), full text~~ 2026-12-11, main session (Log).
@@ -156,6 +161,10 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
 10. Position sizing for a buyer of options with a small account (Kelly with a -100% outcome), for SUNDAY_TESTS 90
     (run 2026-12-13: no stake rule kept a $500 ledger above water on the stored trades, STAKE.md; the reading is
     still wanted for what a rule with these odds can carry at all).
+11. Two papers the other Claude could open (their reply of 12-22), next to Savor and Wilson: a Federal Reserve
+    discussion paper (FEDS 1376 in their note) on how much dearer S&P options expiring on data days are (FOMC days
+    1.34 points of at-the-money implied volatility), and Knox et al., "Equity Premium Events", table 6 (2010-2024:
+    FOMC +6.9 bp, jobs +5.2, CPI/PPI -10.4, none significant). Titles and numbers are theirs, not checked here.
 
 ## Log
 
