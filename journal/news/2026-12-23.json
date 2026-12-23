@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-23T10:32-05:00",
+ "as_of": "2026-12-23T11:02-05:00",
  "since": "2026-12-22T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-23 11:01",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "downgrade",
+   "headline": "GE Vernova Receives Analyst Downgrade",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008390931/dow-jones-top-energy-headlines-at-4-am-et-oil"
+  },
+  {
+   "time": "12-23 11:01",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "",
+   "headline": "New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html"
+  },
+  {
+   "time": "12-23 11:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Launches FSD (Supervised) in Germany",
+   "source": "fiscal.ai",
+   "url": "https://www.basenor.com/blogs/news/tesla-fsd-launches-in-germany-as-14th-european-country"
+  },
+  {
+   "time": "12-23 11:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
+   "source": "fiscal.ai",
+   "url": "https://michaelwest.com.au/nvidia-says-changes-will-help-it-track-where-chips-go-aap"
+  },
   {
    "time": "12-23 09:31",
    "symbols": [
