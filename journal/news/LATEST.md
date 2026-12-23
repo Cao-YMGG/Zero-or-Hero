@@ -1,12 +1,15 @@
-# Headlines since 2026-12-22 16:00 ET (as of 2026-12-23 07:57 ET)
+# Headlines since 2026-12-22 16:00 ET (as of 2026-12-23 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-23 08:01 | GE | downgrade | GE Aerospace Receives Analyst Downgrade |
 | 12-23 07:31 | AVGO | upgrade | Erste Group Upgrades Broadcom to Buy Rating |
 | 12-23 06:31 | AMZN | target up | Rosenblatt Securities Raises Price Target for Amazon.com |
 | 12-22 17:31 | ADBE | downgrade | DBS Bank Downgrades Adobe Inc. to Neutral |
+| 12-23 09:31 | PLTR |  | Palantir Faces Increasing Resistance in European Government Adoption |
+| 12-23 09:05 | ORCL |  | Oracle Commodity Holding Corp. Announces Amendment to Outstanding Warrants |
 | 12-23 07:32 | TSLA |  | Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois |
 | 12-23 07:31 | RKLB |  | Rocket Lab Successfully Launches Electron Rocket and Deploys Photon Spacecraft for NASA-Backed Mission |
 | 12-23 07:31 | GS |  | Goldman Sachs Discloses Change in Voting Rights in AIXTRON SE |
