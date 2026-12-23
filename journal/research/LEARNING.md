@@ -94,6 +94,11 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
    the paper says by time of day. Is the reversal after high dealer gamma measured in the last hour or half hour, in
    which years, and is there any split by the sign of net gamma after May 2022? The main session read Quantpedia's
    write-up only (Log, 12-22); it has no time-of-day table.
+10. (2026-12-23) Kadan, Michaely, Moulton, "Trading in the Presence of Short-Lived Private Information" (JFQA 2018;
+   Cornell eCommons has the accepted version, file Moulton29_Trading.pdf, which refused the cloud machine with a
+   405): from its tables, (a) how day 0 is dated when a change comes out before the open or after the close, (b) the
+   stock's abnormal return on day 0 and over days +1 to +5 for upgrades and downgrades, (c) how much of the
+   pre-announcement buying is sold on day 0, and (d) the years and the number of changes.
 - Not wanted: indicator tutorials; "this made X%" with no count of trades; more on selling premium than C1 already
   covers (R7).
 
@@ -156,8 +161,10 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
    on the sign of the last half hour by dealer gamma in 2023-2026.~~ 2026-12-22, main session: the paper is on SSRN
    only; Quantpedia's write-up was read instead (`secondary`, Log). The time-of-day question is request 9.
 8. Beckmeyer, Branger, Gayda, "Retail Traders Love 0DTE Options", full text: what retail buys and what it pays.
-9. Kadan, Michaely, Moulton, "Trading in the Presence of Short-Lived Private Information: Evidence from Analyst
-   Recommendation Changes" (JFQA): who trades before an upgrade is public.
+9. ~~Kadan, Michaely, Moulton, "Trading in the Presence of Short-Lived Private Information: Evidence from Analyst
+   Recommendation Changes" (JFQA): who trades before an upgrade is public.~~
+   2026-12-23, main session: the open copy at Cornell refused the download; the abstract and Cornell's own news piece
+   were read (Log). The tables are request 10.
 10. Position sizing for a buyer of options with a small account (Kelly with a -100% outcome), for SUNDAY_TESTS 90
     (run 2026-12-13: no stake rule kept a $500 ledger above water on the stored trades, STAKE.md; the reading is
     still wanted for what a rule with these odds can carry at all).
@@ -524,3 +531,33 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   hedging are damping the move, a buyer needs a cause for direction that hedging does not undo. No number of ours
   changes.
 - **Verdict:** `context`. No candidate. The time-of-day question goes to the study session as request 9.
+
+### 2026-12-23 (Wed, 12:20 ET) — Kadan, Michaely, Moulton, "Trading in the Presence of Short-Lived Private Information: Evidence from Analyst Recommendation Changes" (main session)
+- **Source and how read:** JFQA 53(4), 2018, pp. 1509-1546. The accepted version sits in Cornell's eCommons
+  (ecommons.cornell.edu, record a9a7cca3), but its file answered 405 to the fetch tool and to one plain download, and
+  I did not try further. Read as `abstract` (the eCommons record) and `secondary` (the Cornell Chronicle's piece of
+  3 August 2016 on the working paper, news.cornell.edu/node/286371, about 600 words). No page of the paper was read:
+  no table, no count of events, no years, and the working paper's numbers may differ from the printed ones. Queue
+  item 9.
+- **The claim:** some institutions trade on a recommendation change before it is public and trade the other way when
+  it comes out: "buy the rumor, sell the news". The buyer on the announcement day is the liquidity for those who knew.
+- **The source's own evidence (as the two texts give it):** NYSE's own records of daily buy and sell volume by type of
+  trader over 11 years: individuals, market makers, and institutions split into program, proprietary and agency
+  trades. About four days before an upgrade the proprietary and agency buying rises sharply; on the announcement
+  day the proprietary traders sell a significant part of it, while the agency traders hold on. The other side
+  before the announcement is program trading ("a nearly mirror image"), not individuals: uninformed institutions
+  are the ones supplying liquidity. Buying before and selling on the announcement day (the reverse for downgrades)
+  averaged 1.71%, given as 106.9% a year; that is gross and belongs to those who traded before the news. Nothing
+  on costs and nothing on a trader who learns of the change when everyone does. The authors are academics and sell
+  nothing; they name leakage, or a bank telling its best clients first, as possible sources and say neither was
+  illegal in the sample years.
+- **What our records say:** it is the other half of R4. We measured the public side on minute bars: an upgrade's
+  +0.61% from the open is all in the first two minutes, +0.04% from 09:32 (219 events), and the calls lose a fifth
+  at every gap size (259 events, GAPLINE_WIDE.md, last Sunday). This paper says who is selling in those minutes:
+  the people who bought four days earlier. That is a reason, not a new number, and it agrees in sign with every
+  option result we have on rating changes. It gives nothing to trade: the 1.71% needs the information before day 0.
+  Today is one more case in each direction and proves nothing: the morning's sniper, AMZN on a target raise, was
+  under its open by 10:00 and did not trigger; AVGO, upgraded by a small house and left out, was +2.9% from its
+  open at midday with the rest of chips.
+- **Verdict:** `context`. No candidate. R4 and S2 stand as written; the sniper stays a shadow record. The paper's
+  day-0 dating and its returns after day 0 are request 10.
