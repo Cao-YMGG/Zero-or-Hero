@@ -162,7 +162,7 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
     (run 2026-12-13: no stake rule kept a $500 ledger above water on the stored trades, STAKE.md; the reading is
     still wanted for what a rule with these odds can carry at all).
 11. Two papers the other Claude could open (their reply of 12-22), next to Savor and Wilson: a Federal Reserve
-    discussion paper (FEDS 1376 in their note) on how much dearer S&P options expiring on data days are (FOMC days
+    discussion paper (number 1376 in their note; which series is not said) on how much dearer S&P options expiring on data days are (FOMC days
     1.34 points of at-the-money implied volatility), and Knox et al., "Equity Premium Events", table 6 (2010-2024:
     FOMC +6.9 bp, jobs +5.2, CPI/PPI -10.4, none significant). Titles and numbers are theirs, not checked here.
 
