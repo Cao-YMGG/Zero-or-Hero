@@ -1,7 +1,67 @@
 {
- "as_of": "2026-12-23T13:46-05:00",
+ "as_of": "2026-12-23T14:16-05:00",
  "since": "2026-12-22T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-23 14:02",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "ASML Plans to Lobby for Changes to US MATCH Act",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/asml-plans-to-lobby-for-changes-to-us-chip-bill-ce7959dade80f527"
+  },
+  {
+   "time": "12-23 14:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs to Acquire Suite of Thematic ETFs From KraneShares",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-to-acquire-suite-of-thematic-etfs-from-kraneshares-ce7959dade80f52d"
+  },
+  {
+   "time": "12-23 14:01",
+   "symbols": [
+    "VST"
+   ],
+   "rating": "downgrade",
+   "headline": "KeyBanc Downgrades Vistra Corp. to Hold",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008386337/keybanc-downgrades-vistra-energy-vstus-to-hold-rating"
+  },
+  {
+   "time": "12-23 14:01",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Adds Dawn (DAWN) to Its Listing Roadmap",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/flash/1008416951/coinbase-adds-dawn-to-its-listing-roadmap"
+  },
+  {
+   "time": "12-23 14:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008417247/uk-competition-watchdog-welcomes-meta-s-tweaks-to-publisher-content"
+  },
+  {
+   "time": "12-23 14:01",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "DeepLumen Demonstrates Secured Agentic Commerce Enabled by Visa Intelligent Commerce",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/deeplumen-demonstrates-secured-agentic-commerce-in-hong-kong-retail-enabled-by-visa-intelligent-commerce-the-b2a-economy-in-action-302974290.html"
+  },
   {
    "time": "12-23 13:01",
    "symbols": [

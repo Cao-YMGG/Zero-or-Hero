@@ -1,15 +1,21 @@
-# Headlines since 2026-12-22 16:00 ET (as of 2026-12-23 13:46 ET)
+# Headlines since 2026-12-22 16:00 ET (as of 2026-12-23 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-23 14:01 | VST | downgrade | KeyBanc Downgrades Vistra Corp. to Hold |
 | 12-23 11:02 | MS | downgrade | Morgan Stanley Downgrades Reckitt Benckiser to Equalweight |
 | 12-23 11:01 | GEV | downgrade | GE Vernova Receives Analyst Downgrade |
 | 12-23 08:01 | GE | downgrade | GE Aerospace Receives Analyst Downgrade |
 | 12-23 07:31 | AVGO | upgrade | Erste Group Upgrades Broadcom to Buy Rating |
 | 12-23 06:31 | AMZN | target up | Rosenblatt Securities Raises Price Target for Amazon.com |
 | 12-22 17:31 | ADBE | downgrade | DBS Bank Downgrades Adobe Inc. to Neutral |
+| 12-23 14:02 | ASML |  | ASML Plans to Lobby for Changes to US MATCH Act |
+| 12-23 14:02 | GS |  | Goldman Sachs to Acquire Suite of Thematic ETFs From KraneShares |
+| 12-23 14:01 | COIN |  | Coinbase Adds Dawn (DAWN) to Its Listing Roadmap |
+| 12-23 14:01 | META |  | UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan |
+| 12-23 14:01 | V |  | DeepLumen Demonstrates Secured Agentic Commerce Enabled by Visa Intelligent Commerce |
 | 12-23 13:01 | ASML |  | U.S. House Passes MATCH Act, Impacting ASML's China Operations |
 | 12-23 11:02 | META |  | Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands |
 | 12-23 11:01 | VST |  | New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease |
