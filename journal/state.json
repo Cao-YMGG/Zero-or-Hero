@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "done": false,
+  "done": true,
   "variants": {
     "claude_bias": {},
     "meta_follow2": {},
@@ -14,16 +14,7 @@
     "stock_open_drive": {
       "attempts": 1,
       "entered": true,
-      "shadow": {
-        "contract": "NVDA261223C00137000",
-        "direction": "call",
-        "entry_time": "2026-12-23T10:01:05-05:00",
-        "entry_price": 0.53,
-        "peak": 3,
-        "qty": 1,
-        "last": 2.85,
-        "last_time": "2026-12-23T15:16:30-05:00"
-      }
+      "closed": true
     }
   },
   "generation": 1,

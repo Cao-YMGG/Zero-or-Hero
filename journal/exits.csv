@@ -169,3 +169,4 @@ date,variant,mode,contract,entry_price,exit_price,peak,exit_reason
 2026-12-18,catalyst_open_hero,shadow,WFC261218C00079000,0.19,0,0.23,time
 2026-12-18,catalyst_open_hero,shadow,MRVL261218C00177500,0.98,0.02,2.59,time
 2026-12-18,catalyst_open_hero,shadow,WFC261218C00077500,0.08,0.94,1.38,time
+2026-12-23,stock_open_drive,shadow,NVDA261223C00137000,0.53,2.4,3,time
