@@ -217,6 +217,12 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
   as "last night", posted 15:01 ET).
 - Read every headline on the candidate from the last 24 hours, not only the most visible, and again at the 08:30
   re-read: the whole news file for its symbol, not its top lines.
+- The search for a sniper reads the rating lines; the rest of the file still has to be read. Every company-news
+  headline in LATEST.md on our names since the last close that carries a figure (an order, a deal, a sum) is either
+  listed as an idea or dismissed in one clause in `reasons`: none is passed over in silence. And the day's main story
+  is searched once before the open for what was said since the close. 12-23: "SpaceX to Acquire $250 Billion in
+  NVIDIA Chips in 2027" stood in the file at 06:31 and the bias did not mention it (NVDA +5.1% from its open); the
+  President's remarks on the chip bill had been reported overnight and the file said the feed had no word.
 - A mega cap moving >= 2% pre-market with no visible headline is a question, not a non-event: search its own news and
   its peers' overnight results (SK Hynix/Samsung/TSMC for memory and chips, ASML for equipment).
   When the feed, Webull and a first web search show nothing, search once more in the thorough mode for the company's
