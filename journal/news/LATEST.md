@@ -1,10 +1,14 @@
-# Headlines since 2026-12-23 16:00 ET (as of 2026-12-24 12:33 ET)
+# Headlines since 2026-12-23 16:00 ET (as of 2026-12-24 14:14 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
 | 12-24 09:31 | GEV | downgrade | GE Vernova Receives Wall Street Downgrade |
+| 12-24 14:02 | AVGO |  | JPMorgan Designates Broadcom as a Top Semiconductor Pick for 2027 |
+| 12-24 14:01 | UNH |  | UnitedHealthcare and Jefferson Health Announce Long-Term Network Agreement |
+| 12-24 14:01 | NFLX |  | Chrome Horse Society Tequila Featured in Netflix's Emily in Paris Season 6 |
+| 12-24 14:01 | META |  | Court Documents Reveal Meta Internal Discussions on AI Traffic Impact |
 | 12-24 11:01 | NVDA |  | NVIDIA Joins Frontier Model Forum |
 | 12-24 09:32 | GS |  | Goldman Sachs Adjusts Price Target on Axon Enterprise |
 | 12-24 09:31 | NVDA |  | Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips |

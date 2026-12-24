@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-24T12:33-05:00",
+ "as_of": "2026-12-24T14:14-05:00",
  "since": "2026-12-23T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-24 14:02",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Designates Broadcom as a Top Semiconductor Pick for 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9430647/jpmorgan-says-broadcom-is-a-top-semiconductor-pick-for-2027-what-this-means-for-avgo-stock"
+  },
+  {
+   "time": "12-24 14:01",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "UnitedHealthcare and Jefferson Health Announce Long-Term Network Agreement",
+   "source": "fiscal.ai",
+   "url": "https://www.quantisnow.com/insight/unitedhealthcare-and-jefferson-health-renew-relationship-with-multi-year-agreement-that-6840603"
+  },
+  {
+   "time": "12-24 14:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Chrome Horse Society Tequila Featured in Netflix's Emily in Paris Season 6",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261224ne26607/chrome-horse-society-tequila-takes-center-stage-in-netflixs-emily-in-paris-season-6"
+  },
+  {
+   "time": "12-24 14:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Court Documents Reveal Meta Internal Discussions on AI Traffic Impact",
+   "source": "fiscal.ai",
+   "url": "https://www.techflowpost.com/en-US/newsletter/151122/meta-employees-discuss-ai-risk-of-diverting-publisher-traffic"
+  },
   {
    "time": "12-24 11:01",
    "symbols": [
