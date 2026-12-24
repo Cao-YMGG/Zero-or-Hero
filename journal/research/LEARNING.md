@@ -141,6 +141,15 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   no jobs dates before 2024, and PCE or GDP days are not in it. Wider in both periods on FOMC days only. It is
   close to close, so it holds the 08:30 jump; C3 asks about open to close and still has to be run on our bars.
 
+- **C4. The ledger a one-contract rule needs** (from Thorp, 12-24). For each ledger variant, on its stored trades
+  on real option prices at both costs and in rising and falling months: the growth-optimal fraction f* (the stake
+  that maximises the average log growth), the same without the best three trades, the fraction one contract is of
+  the ledger at $500 and at the ledger's present size, and the account run in date order from $500, $1,000 and
+  $2,000 with the live rule. Descriptive first: it says whether a ledger's fall measured the rule or the stake.
+  Bar to write before the run. A first reading on 12-24 (Log) gave f* = 13.7% for spy_open_drive at a cent a leg
+  and nothing for the other three sets; if a Sunday run confirms that no set has f* above zero without its best
+  three, the base stays $500 and the item closes.
+
 ## Queue
 1. ~~Gao, Han, Li, Zhou, "Market intraday momentum" (JFE 2018), full text~~ 2026-12-11, main session (Log).
 2. ~~Vilkov, "0DTE Trading Rules", full text or the author's data page~~ 2026-12-11, computer (Log; from the replication package).
@@ -165,9 +174,10 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
    Recommendation Changes" (JFQA): who trades before an upgrade is public.~~
    2026-12-23, main session: the open copy at Cornell refused the download; the abstract and Cornell's own news piece
    were read (Log). The tables are request 10.
-10. Position sizing for a buyer of options with a small account (Kelly with a -100% outcome), for SUNDAY_TESTS 90
+10. ~~Position sizing for a buyer of options with a small account (Kelly with a -100% outcome), for SUNDAY_TESTS 90
     (run 2026-12-13: no stake rule kept a $500 ledger above water on the stored trades, STAKE.md; the reading is
-    still wanted for what a rule with these odds can carry at all).
+    still wanted for what a rule with these odds can carry at all).~~ 2026-12-24, main session: Thorp's chapter,
+    read in part (Log); candidate C4.
 11. Two papers the other Claude could open (their reply of 12-22), next to Savor and Wilson: a Federal Reserve
     discussion paper (number 1376 in their note; which series is not said) on how much dearer S&P options expiring on data days are (FOMC days
     1.34 points of at-the-money implied volatility), and Knox et al., "Equity Premium Events", table 6 (2010-2024:
@@ -561,3 +571,51 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   open at midday with the rest of chips.
 - **Verdict:** `context`. No candidate. R4 and S2 stand as written; the sniper stays a shadow record. The paper's
   day-0 dating and its returns after day 0 are request 10.
+
+### 2026-12-24 (Thu, 12:15 ET) — Thorp, "The Kelly Criterion in Blackjack, Sports Betting, and the Stock Market" (main session)
+- **Source and how read:** Edward O. Thorp; presented at the 10th International Conference on Gambling and Risk
+  Taking (Montreal, 1997), printed in Finding the Edge (2000) and, with corrections of 2005, as chapter 9 of the
+  Handbook of Asset and Liability Management, vol. 1 (Zenios and Ziemba, 2006), pp. 385-428. Read as `paper`, in
+  part, from the handbook chapter's PDF (gwern.net/doc/statistics/decision/2006-thorp.pdf; the page at Occidental
+  College that hosts the 1998 version answered 503 twice): sections 1, 2, 3.2, 4, 7.1 to 7.3, 9 and 10. Not read:
+  3.1 and 3.3 to 3.5, blackjack, sports betting, the case study and the appendices. Queue item 10.
+- **The claim:** for a bet that wins b for each unit staked with probability p and loses the stake with probability
+  q, the stake that makes capital grow fastest is the fraction f* = (bp - q)/b of current capital, and the growth
+  per bet is g(f) = p log(1 + bf) + q log(1 - f). More than f* grows more slowly, not faster; past a second point
+  fc, growth is negative and the capital goes to zero even though every bet has a positive expectation. In the
+  even-money example p = 0.53: f* = 6% and fc is about 12%. In the continuous case f* = m/s^2 (mean over variance)
+  and the growth at c times f* is c(2 - c) of the best: half of f* keeps three quarters of the growth, twice f*
+  keeps none.
+- **The source's own evidence:** proofs and worked examples; no market data set. The author's own record is given
+  without audit: a partnership he managed compounded at about 20% a year for 28.5 years with a standard deviation
+  of about 6%, over what he estimates as one and a quarter million bets. He ran a hedge fund and sells nothing in
+  the text. Three points in his words matter for us. (1) The estimate of the edge is more likely too high than too
+  low ("systems that worked may be partly or entirely based on data mining"): if the true edge is half the estimate
+  and one bets the estimated f*, growth is zero; at 1.5 times it, "we will be ruined"; so bet between half of f*
+  and f*. (2) At f*, the chance of ever falling to a fraction x of the starting capital is about x: a fall to half
+  happens half the time, with the right stake. (3) The theory assumes capital can be divided as finely as one
+  likes; with a minimum bet "ruin in the standard sense is always possible", negligible only "if the minimum bet
+  allowed is small relative to the gambler's initial capital", and in a large fall "bettors will generally either
+  quit or be eliminated by a minimum bet size requirement". The long run is long: an edge of 1.1% against 1.0%
+  takes two million bets to show at one standard deviation.
+- **What our records say:** our minimum bet is one contract, and it is a quarter to a half of a ledger, the opposite
+  of point (3). The fraction that maximises the average log growth on our stored trades (the sets of STAKE.md, each
+  rule's live exit, every trade whether a $500 ledger could afford it or not; computed this noon, not a Sunday
+  test):
+  spy_open_drive and its put twin at a cent a leg (60 trades, mean +20%, standard deviation 131%, 37% of trades
+  lose 90% or more): f* = 13.7%, zero growth at 28%; without its best three trades the mean is +3% and f* is 2.6%.
+  The median contract costs $126: 25% of a full $500 ledger, close to the zero-growth point, and more than half
+  of the $238 the call ledger holds now. One contract at f* needs a ledger of about $920, at half of f* about
+  $1,840. The same rule at 10% a side (mean -6%): f* = 0. stock_open_drive at 10% a side (116 trades, mean +4%,
+  standard deviation 207%, 53% lose 90% or more): f* = 0.9%, four dollars on $500, and nothing without the best
+  three. nvda_gapdown_put at 10% a side over all 131 stored signals (mean -5%): f* = 0.
+  So on the best reading we have, the live rule (one contract for up to half the ledger) stakes about twice the
+  growth-optimal fraction at the start and more as the ledger falls, and on the other readings there is no edge to
+  stake. That is what STAKE.md found from the other side on 12-13 (no stake rule kept a $500 ledger above water),
+  and it is what the ledgers did: $238, $211 and $310 after 2, 6 and 6 real trades. It also says what a dying
+  ledger does not tell us: with a positive edge and this stake a ledger still goes to its floor, so "the ledger
+  fell" is evidence about the stake as much as about the rule. Each ledger variant is still judged on its trades
+  (the leaderboard and the per-trade tables), which is how the reviews already read them.
+- **Verdict:** `test` (candidate C4 below). Nothing changes now: the stake rule stays as STAKE.md left it, and the
+  numbers above come from 60 to 131 stored trades whose means are near zero or below it without their best
+  three.
