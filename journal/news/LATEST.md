@@ -1,10 +1,14 @@
-# Headlines since 2026-12-23 16:00 ET (as of 2026-12-24 14:28 ET)
+# Headlines since 2026-12-23 16:00 ET (as of 2026-12-24 18:42 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
 | 12-24 09:31 | GEV | downgrade | GE Vernova Receives Wall Street Downgrade |
+| 12-24 17:31 | JPM |  | JPMorgan Chase & Co. Increases Stake in Burberry Group PLC |
+| 12-24 17:31 | JPM |  | JPMorgan Chase & Co. Increases Stake in Ceres Power |
+| 12-24 17:31 | AMZN |  | Amazon Air Implements Volan Technology for Asset Tracking |
+| 12-24 16:31 | AMZN |  | Amazon Expands Use of Volan Technology for Operational Intelligence |
 | 12-24 14:02 | AVGO |  | JPMorgan Designates Broadcom as a Top Semiconductor Pick for 2027 |
 | 12-24 14:01 | UNH |  | UnitedHealthcare and Jefferson Health Announce Long-Term Network Agreement |
 | 12-24 14:01 | NFLX |  | Chrome Horse Society Tequila Featured in Netflix's Emily in Paris Season 6 |

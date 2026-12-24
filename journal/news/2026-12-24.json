@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-24T14:28-05:00",
+ "as_of": "2026-12-24T18:42-05:00",
  "since": "2026-12-23T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-24 17:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase & Co. Increases Stake in Burberry Group PLC",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9943444"
+  },
+  {
+   "time": "12-24 17:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase & Co. Increases Stake in Ceres Power",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/ceres-power-holdings--cwr/holding-s-in-company/9943886"
+  },
+  {
+   "time": "12-24 17:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Air Implements Volan Technology for Asset Tracking",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/964163797/amazon-ups-healthcare-and-united-rentals-select-volan-for-operational-intelligence-in-2026"
+  },
+  {
+   "time": "12-24 16:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Expands Use of Volan Technology for Operational Intelligence",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/964163797/amazon-ups-healthcare-and-united-rentals-select-volan-for-operational-intelligence-in-2026"
+  },
   {
    "time": "12-24 14:02",
    "symbols": [
