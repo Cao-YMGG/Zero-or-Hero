@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-24",
+  "bias": "none",
+  "confidence": 0.2,
+  "p_up": 0.57,
+  "summary": "No SPY bet on a half day (the close is at 13:00 ET; Friday is a holiday). SPY is 736.55 at 08:30, +0.29% from Wednesday's 734.44, after the six-month extension of the US-China trade truce (announced about 15:51 ET Wednesday, confirmed by Beijing this morning). There is no 08:30 release today: the weekly jobless claims came out on Wednesday. Last night's forecast gave 0.57 for a close above the open in this gap bucket and the night does not change it; that is under the 0.60 a call needs. No sniper: no rating or target change on one of our names this morning.",
+  "reasons": [
+    "Pre-market (Webull): SPY 736.55 at 08:30 (+0.29%; 736.45 at 07:58, +0.27%), QQQ +0.30%, SMH -0.05%, TLT -0.10%, USO -0.92%, VIXY -1.78%, UUP -0.07%; at 07:58 IWM +0.25%, IGV +0.6%, XLF +0.34%, XLV +0.28%, XLE +0.13%. Mega caps at 07:58: MSFT +0.9%, TSLA +0.7%, AMZN +0.6%, GOOGL +0.6%, AAPL +0.3%, META and AVGO flat, AMD -0.3%, NVDA -0.4%, MU -0.6%, INTC -0.6%. None of ours is 2% from its close.",
+    "No 08:30 print today. The weekly jobless claims were published on Wednesday because of the holiday: 181,000, unchanged, against about 190,000 expected (Reuters' poll as carried by several outlets; continuing claims 1.652 million). Yesterday's file said I had not found the claims and last night's forecast named a claims number as this morning's risk: both were wrong about the calendar, the number was already out. Reuters notes cyberattacks on the systems of at least 17 states may be holding the count down.",
+    "The night's news. (1) The trade truce: the Treasury Secretary and the Trade Representative extended it from 2027-01-10 to 2027-07-10 at about 15:51 ET Wednesday (the other Claude timed it on minute bars; CNBC published at 16:05), so nine minutes of it are in Wednesday's close; China's commerce ministry confirmed it on Thursday (AP). Asia rose: Nikkei +0.7%, Hang Seng +0.5% in a half day, Shanghai +0.1%. (2) The chip export bill: searched at 08:02 for anything said since the close. No decision; the President said 'We'll see' on Tuesday and has until 1 January; reports repeat his remark to the Wall Street Journal that only the most advanced chips should be held back. (3) NVIDIA: the SpaceX order report is Wednesday's and in Wednesday's close; new this morning are the Wall Street Journal on criminal charges in Singapore against a former partner (07:13 ET) and a CBS report counting $512 million of NVIDIA-related deals in Chinese filings. NVDA is -0.4%.",
+    "Rates, oil, dollar: the 10-year held near 5.02% overnight after 5.03% at Wednesday's close (+1 bp; the 2-year 4.86%, +1 bp); TLT -0.1%. Oil is a little lower again (USO -0.7% at 07:58 after -3.6% on Wednesday; sources put Brent between $88 and $90 and WTI near $81), on the President's remark that there is no immediate plan to strike Iran and a rise in US crude stocks. The dollar index closed Wednesday at 106.33, +0.2% and near the year's high (UUP flat this morning). VIX 15.7 at Wednesday's close (the other Claude's reading).",
+    "Last night's forecast: the open is heading for the edge between the flat bucket and the +0.3% to +1% bucket, and both read 0.57 for a close above the open; an open-to-close move under 1% is 0.90 or 0.86. They stand: the truce was in the last minutes of Wednesday's tape and is the reason for the gap (R1: priced at the open), and nothing else arrived. Half days since 2016: 15 closed above the open, of 23 in last night's count and of 22 in this morning's from Alpaca's calendar (65% to 68%); volatile days in these gap buckets 56%; Thursdays 47% and 57%. Close to twenty points between the definitions, so the number stays near a half. One claim is revised for the gap itself (in the forecast file): a close above 734.44 goes from 0.55 to 0.68.",
+    "Sniper: none. The feed's rating lines since the close are all outside our names: TD Cowen's target raises on hotels and cruise lines (Marriott, Hilton, Royal Caribbean, Carnival), BofA starting CrowdStrike at Buy (an initiation, not a change), Baird on Fair Isaac, Equifax and S&P Global, Goldman on Axon. Searched: journal/news/LATEST.md (07:57), the Alpaca news feed for every symbol since 16:00 Wednesday (318 items), one web search for the morning's rating changes (nothing dated today). The one line on a name of ours, Tigress's lower NVIDIA target ($360, Strong Buy kept) in the feed at 08:01, is Wednesday afternoon's change (13:35 ET on Webull), a cut, and this is not a put day.",
+    "Company headlines on our names since the close, each one read and none listed as an idea: Freedom Holding's $400 million order for NVIDIA equipment (small against a quarter of NVIDIA's sales); Micron's supply agreements extended to seven years (a Seoul Economic Daily report from before Wednesday's open, in Wednesday's price; MU -0.6%); Micron's 9.6% passive stake in Wolfspeed (a filing, news for Wolfspeed); Tesla's first Cybercab delivered to a private customer (announced for Wednesday in advance, one car); ExxonMobil selling 70% of an offshore block near Crete and Goldman Sachs taking control of Tmap Mobility (small for either); Meta ordered to stop selling its smart glasses in the Netherlands (one country, negative, and this is not a put day); insider sales at Meta, Micron, Broadcom and Costco (routine).",
+    "One mover with no cause found: Oracle +2.1% before the open (120.34 at 07:59). Webull's Oracle news and one web search in the thorough mode show nothing dated today; the last items are Wednesday's (TrendForce's cut to AI-server growth, the $13.3 billion of refunds). Not one of our names, and a move without a headline is not an idea. Microsoft +0.9%, also without a headline.",
+    "No idea listed (T6: the list may be empty). It is a three-and-a-half-hour session with no data and no rating change on our names.",
+    "Earnings window (R3): no report for our names in the next ten sessions. config/earnings.json and config/macro_events.json hold no dates for January 2027 yet: both need extending before the reporting season (a calendar fix for the evening round). Tesla's fourth-quarter deliveries are expected around 2 January.",
+    "Theme model at the 12-23 close: internet heating; every other theme neutral (chips carry one turn flag, consumer two). Drop lights: none lit. They describe and do not forecast (R6).",
+    "The bot was started by GitHub's own schedule for the fourth day: a run created at 07:22 ET waited for 08:30, passed the day gate and its morning job began at 08:30:12."
+  ],
+  "events": [
+    "No data at 08:30. The session closes at 13:00 ET (the bot's last exit is 12:45). Friday 12-25: closed.",
+    "The President's decision on the chip export-control bill is open until 1 January and can come at any hour."
+  ],
+  "inputs": {
+    "spy_premarket_pct": 0.29,
+    "qqq_premarket_pct": 0.3,
+    "vixy_premarket_pct": -1.78,
+    "uso_premarket_pct": -0.92,
+    "tlt_premarket_pct": -0.1,
+    "uup_premarket_pct": -0.07,
+    "overnight": "SPY's extended range 735.77-737.12 by 07:58. Asia: Nikkei +0.7%, Hang Seng +0.5% (half day), Shanghai +0.1%; European shares higher, several markets on a short session (AP)."
+  },
+  "rotation": {
+    "heating": [
+      "internet by the model (one week +7.9%, one month +4.7%)"
+    ],
+    "cooling": [],
+    "note": "Every other theme reads neutral at the 12-23 close, so the cooling list is empty. One-week and one-month returns to the 12-23 close (raw closes): GPU (NVDA) +14.2% / -14.7%, power +9.9% / +13.5%, industrials +9.4% / +9.0%, CPU +8.4% / +3.6%, energy +8.2% / +1.3%, internet +7.9% / +4.7%, disk +5.5% / +19.3%, banks +4.5% / -2.0%, consumer +2.5% / -4.6%, health +1.0% / +0.2%, optical +0.2% / +11.0%, memory -4.5% / +4.2%. SPY +5.5% / +1.7%, QQQ +6.0% / +4.0%, IWM +3.2% / +0.4%, SMH +4.5% / -1.8%, IGV +5.8% / +8.7%, XLF +4.4% / -0.2%, XLV +1.9% / +0.2%, XLE +7.6% / +2.8%, XLY +4.5% / +1.2%, XLI +5.3% / +3.8%. The one-month numbers fell from yesterday's because their first day moved from the 11-20 low to the 11-23 rebound (NVDA read +7.5% yesterday and -14.7% today on the same window length); the one-week numbers still start near the 12-15 low. Wednesday open to close: GPU +5.2%, disk +3.5%, CPU +3.1%, optical +3.0%, memory and industrials +2.1%, internet -0.1%, consumer -0.3%. This morning chips are flat to a little lower and software a little higher. Industry events: the chip bill awaiting a decision; the truce extended; oil lower for a second day.",
+    "theme_state": {
+      "chips": "neutral (turn PERIPH)",
+      "internet": "heating (AT_HIGH, BREADTH_UP, PERIPH_UP)",
+      "software": "neutral (turn BREADTH; heat BREADTH_UP)",
+      "banks": "neutral (turn RATIO_LOW)",
+      "health": "neutral (turn REL_WEAK)",
+      "energy": "neutral (heat REL_STRONG)",
+      "consumer": "neutral (turn REL_WEAK, DIVERGE)",
+      "industrials": "neutral (heat BREADTH_UP)",
+      "power": "neutral (heat BREADTH_UP)",
+      "optical": "neutral (turn DIVERGE; heat PERIPH_UP)",
+      "lights": "none lit at the 12-23 close"
+    }
+  },
+  "sniper": null,
+  "opportunities": [],
+  "zh": {
+    "summary": "今天不下注。今天只开半天（13:00 收盘），明天休市。标普盘前 736.55（08:30），比昨天收盘高 0.29%：中美把贸易休战延长了半年（昨天收盘前九分钟宣布，今早中方确认）。今天 8:30 没有数据，每周的失业金人数昨天已经提前公布了（18.1 万，没变）。昨晚给这种开盘的「收在开盘价上方」是 0.57，一夜的消息没有改变它，不到下注要的 0.60。",
+    "sniper": "今天没有狙击。今早券商的评级和目标价变动都不在我们的名单上（酒店、邮轮、CrowdStrike 等）。名单上带数字的公司消息我逐条读了，都没列成想法：英伟达 4 亿美元的设备订单太小；美光把供货合同延到七年是昨天开盘前就有的消息；特斯拉交付第一辆 Cybercab 是事先说好的；Meta 在荷兰被要求停售眼镜是利空，但今天不是看跌的日子。",
+    "heating": "互联网大盘股（模型判偏强，一周 +7.9%）",
+    "cooling": "今天没有模型判转弱的板块。芯片昨天从开盘起大涨（英伟达 +5.2%），今早持平略跌，还在等总统对出口管制法案的决定"
+  },
+  "generated_at": "2026-12-24T08:31:52-05:00"
+}
