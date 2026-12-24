@@ -179,7 +179,21 @@
       "low": 723.0,
       "high": 746.0,
       "written": "2026-12-23T16:39:45-05:00"
+    },
+    {
+      "id": "above_prev_gap",
+      "horizon": "day",
+      "p": 0.68,
+      "kind": "close_above",
+      "date": "2026-12-24",
+      "level": 734.44,
+      "revises": "above_prev",
+      "written": "2026-12-24T08:31:11-05:00"
     }
   ],
-  "zh": "周四（12-24，半日市，13:00 收盘）：今天标普平开后一路走高，收 734.44，开到收 +0.81%，站回 200 日均线上方。芯片把周二的跌幅从开盘起补了回来（英伟达开到收 +5.1%，报道说是 SpaceX 明年要大量买它的芯片），工业股也涨；油跌 3.6%。明天只开半天。按开盘跳空分档，周四收在开盘价上方：低开超过 1% 0.55；低开 0.3%-1% 0.52；平开 0.57；高开 0.3%-1% 0.57；高开超过 1% 0.57（2016 年以来 23 个半日市里 15 个收在开盘价上方，但换一种算法就是一半上下，所以只略微偏多）。开到收在 1% 以内：0.55、0.82、0.90、0.86、0.72（半日市 23 次里 22 次在 1% 以内，因为只开三个半小时）。收在 734.44 上方 0.55；80% 区间 723-746。不下注，今晚不留方向单。"
+  "zh": "周四（12-24，半日市，13:00 收盘）：今天标普平开后一路走高，收 734.44，开到收 +0.81%，站回 200 日均线上方。芯片把周二的跌幅从开盘起补了回来（英伟达开到收 +5.1%，报道说是 SpaceX 明年要大量买它的芯片），工业股也涨；油跌 3.6%。明天只开半天。按开盘跳空分档，周四收在开盘价上方：低开超过 1% 0.55；低开 0.3%-1% 0.52；平开 0.57；高开 0.3%-1% 0.57；高开超过 1% 0.57（2016 年以来 23 个半日市里 15 个收在开盘价上方，但换一种算法就是一半上下，所以只略微偏多）。开到收在 1% 以内：0.55、0.82、0.90、0.86、0.72（半日市 23 次里 22 次在 1% 以内，因为只开三个半小时）。收在 734.44 上方 0.55；80% 区间 723-746。不下注，今晚不留方向单。",
+  "morning_update": {
+    "time": "2026-12-24T08:31:11-05:00",
+    "why": "SPY is 736.55 at 08:30, +0.29% from 734.44 (Webull; 736.45 at 07:58), on the six-month extension of the US-China trade truce, announced about 15:51 ET on Wednesday and confirmed by Beijing this morning. The open is heading for the edge between the flat bucket and the +0.3% to +1% bucket; both read 0.57 for a close above the open, and a day under 1% is 0.90 or 0.86. Those stand as written and the bias p_up is 0.57: the truce is the reason for the gap and a gap is priced at the open (R1); no decision on the chip bill came overnight. One correction to last night's text: it named a jobless-claims number as this morning's risk, but the claims were published on Wednesday because of the holiday (181,000, unchanged), so there is no 08:30 release today. One claim changes with the gap itself: a close above 734.44 was 0.55 without knowing the open. From an open about 0.29% higher the volatility arithmetic reads about 0.60 (between its 0.50 for a flat open and 0.68 for +0.5%), and it does not know the session is three and a half hours; on the 22 half days since 2016 in Alpaca's calendar SPY's open-to-close move was above -0.27% on 19, and after a gap up of 0.1% or more it closed above the prior close on 11 of 12. A small sample and one arithmetic: 0.68. The 80% range 723 to 746 stands."
+  }
 }
