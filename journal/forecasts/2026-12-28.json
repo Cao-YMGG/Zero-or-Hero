@@ -1,0 +1,185 @@
+{
+  "target_date": "2026-12-28",
+  "written": "2026-12-24T16:40:47-05:00",
+  "by": "claude-b (evening round)",
+  "note": "Day forecast for Monday 2026-12-28, the first session after Christmas (Friday 12-25 was a holiday; today, Thursday 12-24, closed at 13:00). Written before the window opens, never edited after 09:30. Claims by opening gap (CLAUDE.md Forecasts). The week forecast to Thursday 12-31 is in week_2026-12-31.json (Friday 01-01 is a holiday).",
+  "environment": {
+    "as_of": "2026-12-24 close (journal/environment/2026-12-24.json; base rates from 2016)",
+    "label": "Rising by the reading's own line for a second day: SPY 740.23, 1.0% above its 200-day average (adjusted closes; on raw closes the other Claude puts the line near 736.7, and SPY opened a few cents under that this morning), 2.7% above its 20-day, 0.5% above its 50-day, +3.3% on the month, -4.7% from its one-year high; realized volatility 21% over 20 days against 16% over a year (20% over the last 10), 8 days of 1%+ in the last 20; 75% of large caps above their 20-day average, 51% above the 50-day (it crossed a half today), 52% above the 200-day; AI names move together (0.78); stocks and long bonds against each other (-0.69).",
+    "next_to_watch": "Whether the index holds the line when chips do not: the reading counts the index, and today's late news was about one sector."
+  },
+  "movement": {
+    "seen": "A half day. SPY opened 736.62 (+0.30%) on the six-month extension of the trade truce, rose in a straight line to 740.47 by 12:27 and closed 740.23: +0.49% open to close, +0.79% on the day, the high-low range 0.57%. Then the day's one piece of news: the President told NBC News by phone that he will sign the chip export-control bill ('a bill that can cause lots of problems but I'm going to sign it'; UPI, The Hill and Axios as a web search summarised them, not read in full, and none gives the minute). On five-minute bars SMH was 452.1 at 12:25 and 448.1 at 12:50; it closed 448.65, -0.67% on the day, with AMD -1.3% and MU -1.4%; NVDA kept +0.7% of a morning that had been +2% from its open. SPY lost 0.15% in those minutes and took it back. After hours at 16:45 (Webull): SPY -0.09%, QQQ -0.17%, SMH -0.37%, NVDA -0.80%. Open to close by sector (IEX): health care +1.1% (UNH, LLY), energy stocks +0.9%, utilities +0.7%, software +0.6%, financials +0.5%; long bonds -0.25%, the oil fund -1.0% on the day. The week: 727.39 to 740.23, +1.77%, the second gain in a row.",
+    "changed": "The second close above the 200-day average, which I named last night as the first pair since 12-02 and 12-03. More than half of the large caps are above their 50-day averages. And the question that hung over chips since Monday has an answer: the bill will be signed. What is open now is Beijing's answer (its foreign ministry has spoken of countermeasures; Reuters reported on Wednesday that limits on rare-earth exports were being weighed).",
+    "would_confirm_a_turn": "Not asked tonight: the index is above its averages and widening. What would speak against it: SPY back under about 733 (the adjusted 200-day line) on a day when chips lead it down."
+  },
+  "forecast": {
+    "expected_gap": "About flat as of 16:45 (SPY -0.09% after hours). Three and a half days pass before the open: the signing itself and any Chinese measure would arrive in that gap, and a gap is priced at the open (R1).",
+    "by_gap": "Three ways to draw 'days like Monday'. Every Monday since 2016 (510) by gap bucket: 55%, 54%, 56%, 57%, 67% closed above the open. Volatile days (20-day volatility of 22% or more, 388 days; today's 20.7% is just under that line): 57%, 48%, 56%, 56%, 59%. The first session after Christmas, ten of them: 8 closed above the open, the two that did not by 0.4% and less. For a flat open that is 56%, 56% and 80% on ten cases, so the small sample is the only one that says more than a little over half, and it does not carry the number: -> 0.54, 0.52, 0.56, 0.56, 0.57. None is a call.",
+    "size": "Open to close under 1%: every Monday 73%, 78%, 86%, 82%, 67% by bucket; volatile days 38%, 61%, 74%, 63%, 55%; the volatility arithmetic 0.69 whatever the gap; the first session after Christmas was under 1% on 8 of 10 (2018 +4.2% and 2021 +1.1% were not). The last four sessions moved 0.02%, 0.03%, 0.81% and 0.49% open to close. Between the Monday table and the volatile one: -> 0.50, 0.68, 0.80, 0.74, 0.60. Judgment has been worse than the arithmetic on size in the blind run (0.103 against 0.073), so the flat-open number stays within about ten points of it.",
+    "above_prev": "Close above 740.23: 0.53 before the gap is known (Mondays 55%, volatile days 53%). The morning revises it when the open is seen.",
+    "range": "80% for the close: 728 to 752 (about 1.6% either side).",
+    "why": "Nothing one-sided. The index rose on the truce and shrugged at the chip news; chips did not shrug. The weekend can bring the signature and Beijing's answer, and either way it lands in the opening gap, not in the open-to-close claim.",
+    "wrong_if": "A Chinese export measure over the weekend that the market reads as the end of the truce: then Monday opens more than 1% lower and the size claims in the outer buckets are the ones that count."
+  },
+  "overnight": "Nothing directional is held (R1), real or shadow: no position was opened today.",
+  "scoring": "python -m zoh.research.forecasts --score after Monday's close; the bucket that matches the official open is scored, the others are void.",
+  "vol_model": {
+    "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-24 as a normal spread (not a claim; set beside the size claims)",
+    "p_quiet_under_1pct": 0.69,
+    "p_above_prev_by_gap": {
+      "-1.0": 0.15,
+      "-0.5": 0.3,
+      "0.0": 0.5,
+      "+0.5": 0.7,
+      "+1.0": 0.85
+    }
+  },
+  "claims": [
+    {
+      "id": "oc_up_gap_dn_big",
+      "horizon": "day",
+      "p": 0.54,
+      "kind": "close_above_open",
+      "date": "2026-12-28",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "oc_up_gap_dn",
+      "horizon": "day",
+      "p": 0.52,
+      "kind": "close_above_open",
+      "date": "2026-12-28",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "oc_up_gap_flat",
+      "horizon": "day",
+      "p": 0.56,
+      "kind": "close_above_open",
+      "date": "2026-12-28",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "oc_up_gap_up",
+      "horizon": "day",
+      "p": 0.56,
+      "kind": "close_above_open",
+      "date": "2026-12-28",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "oc_up_gap_up_big",
+      "horizon": "day",
+      "p": 0.57,
+      "kind": "close_above_open",
+      "date": "2026-12-28",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "quiet_gap_dn_big",
+      "horizon": "day",
+      "p": 0.5,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-28",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "quiet_gap_dn",
+      "horizon": "day",
+      "p": 0.68,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-28",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "quiet_gap_flat",
+      "horizon": "day",
+      "p": 0.8,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-28",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "quiet_gap_up",
+      "horizon": "day",
+      "p": 0.74,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-28",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "quiet_gap_up_big",
+      "horizon": "day",
+      "p": 0.6,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-28",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "above_prev",
+      "horizon": "day",
+      "p": 0.53,
+      "kind": "close_above",
+      "date": "2026-12-28",
+      "level": 740.23,
+      "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "range80",
+      "horizon": "day",
+      "p": 0.8,
+      "kind": "close_between",
+      "date": "2026-12-28",
+      "low": 728.0,
+      "high": 752.0,
+      "written": "2026-12-24T16:40:47-05:00"
+    }
+  ],
+  "zh": "周一（12-28，圣诞后第一个交易日）：今天半日市，标普因中美休战延期高开 0.3%，一路走到 740.23 收盘，开到收 +0.49%，连续第二天收在 200 日均线上方。中午 12:30 前后总统对 NBC 说会签芯片出口管制法案，芯片 ETF 从 452 掉到 448（全天 −0.7%），大盘只晃了一下。到周一开盘隔着三天半，签字和中方的回应都可能在这期间出来，那会体现在开盘的跳空里。按开盘跳空分档，周一收在开盘价上方：低开超过 1% 0.54；低开 0.3%–1% 0.52；平开 0.56；高开 0.3%–1% 0.56；高开超过 1% 0.57（所有周一约 56%，圣诞后第一天 10 次里 8 次，但只有 10 次）。开到收在 1% 以内：0.50、0.68、0.80、0.74、0.60。收在 740.23 上方 0.53；80% 区间 728–752。不下注，周末不留方向单。"
+}

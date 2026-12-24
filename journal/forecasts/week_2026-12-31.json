@@ -1,0 +1,46 @@
+{
+ "target": "SPY close on 2026-12-31 against the 2026-12-24 close 740.23 (4 sessions: 12-28 to 12-31; Friday 01-01 is a holiday)",
+ "written": "2026-12-24T16:40:47-05:00",
+ "by": "claude-b (evening round; written on Thursday because Friday 12-25 is a holiday)",
+ "p_up": 0.55,
+ "range_80pct": [
+  720.0,
+  760.0
+ ],
+ "p_close_3pct_under_740_23_at_some_close": 0.12,
+ "base_rates": "Computed tonight from SPY's raw daily closes since 2016 (overlapping days, so the counts overstate independent cases). The next four sessions were up 61% of all days (2,732; 80% between -2.1% and +2.4%; a close 3% under the start 7% of the time); 62% with 20-day volatility between 17% and 26% (509 days; -2.9% to +3.4%; 14%); 62% with volatility of 20% or more (494; -3.7% to +4.0%; 20%); 64% after a gain of 1.5% or more over the four sessions before in that same volatility band (176; -2.5% to +2.8%; 10%). The stretch itself, from the last close before Christmas to the year's last close, ten years: up 5 of 10, median +0.03%, nine of the ten between -2.5% and +1.4%, 2018 +6.7%; the lowest close inside it was never 3% under the start (-2.5% in 2024). The environment's own near-days: up 45% six sessions later on 38 days in 10 episodes (80% between -4.2% and +3.9%). So 45% to 64% by where the line is drawn.",
+ "why": "The week just ended went from 727.39 to 740.23 (+1.77%), two closes above the 200-day average, breadth at 75% above the 20-day. Against a plain continuation: the year-end stretch has been a coin (5 of 10), the nearest days in the environment's own count lean the other way, and the week holds a known unknown: the President said today he will sign the chip export-control bill, and Beijing's answer is still to come while the trade truce was extended only on Wednesday. Also in the window: 2-, 5- and 7-year note auctions on Monday and Tuesday and the minutes of the December meeting (one calendar has them on Wednesday), consumer confidence on Tuesday, jobless claims on Thursday; calendars disagree on some of these days. The week forecasts so far: 10 scored direction and level claims, Brier 0.207; five direction calls, the last two right. 0.55: a little over half, and not a reason to hold anything.",
+ "wrong_if": "A close under 718 (3% down) at any point would say the chip bill and its answer were bigger than the index made them look on Thursday. A close over 760 by Thursday would put SPY about 2% from its one-year high in a week with little data.",
+ "claims": [
+  {
+   "id": "up",
+   "horizon": "week",
+   "p": 0.55,
+   "kind": "close_above",
+   "date": "2026-12-31",
+   "level": 740.23,
+   "written": "2026-12-24T16:40:47-05:00"
+  },
+  {
+   "id": "range80",
+   "horizon": "week",
+   "p": 0.8,
+   "kind": "close_between",
+   "date": "2026-12-31",
+   "low": 720.0,
+   "high": 760.0,
+   "written": "2026-12-24T16:40:47-05:00"
+  },
+  {
+   "id": "below_718",
+   "horizon": "week",
+   "p": 0.12,
+   "kind": "any_close_below",
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "level": 718.02,
+   "written": "2026-12-24T16:40:47-05:00"
+  }
+ ],
+ "zh": "下周（年底最后四个交易日，12-28 到 12-31，1 月 1 日休市）：标普收在 740.23 上方，我给 0.55。这周从 727 涨到 740（+1.8%），连续两天收在 200 日均线上方，四分之三的大盘股在 20 日均线上方。往下拉的理由：2016 年以来圣诞到年底这一段 10 次里只涨了 5 次；总统今天说会签芯片出口管制法案，中方怎么回应还没出来。不同算法给出 45% 到 64%，所以只比一半多一点。八成落在 720 到 760；期间某天收盘比 740.23 低 3% 以上（718 以下）的可能性约一成二。不据此下注。"
+}
