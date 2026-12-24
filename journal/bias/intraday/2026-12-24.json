@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-24",
+ "picks": [],
+ "check_1016": {
+  "time": "10:17",
+  "pick": null,
+  "note": "No pick, no idea. Scan by Alpaca IEX snapshots at 10:16 (140 of 141 symbols with a bar today; ROKU had none). Half day, close at 13:00 ET. A broad rise with the index at its high: SPY gap +0.30% / +0.42% from the open (0.02% under its high), QQQ +0.27% / +0.55%, IWM +0.28% / +0.41%, SMH -0.44% / +0.80%, IGV +0.65% / +0.70%, XLE -0.02% / +0.97%, XLF +0.50% / +0.24%, XLV +0.37% / +0.21%, XLP +0.15% / +0.28%, XLY +0.64% / 0.00%, TLT -0.03% / -0.04%. Up side: DELL gap -0.45% / +3.59% from the open, SMCI -0.33% / +2.86%, COHR -2.35% / +2.01%, NVDA -0.50% / +1.95%, SHOP +0.45% / +1.80%, NOW +0.74% / +1.60%, MU -0.73% / +1.58%. Down side: MRNA +1.17% / -3.60% (the biggest mover, by a hair over DELL), HOOD +4.37% / -2.76%, CIEN -0.75%, TSLA +1.28% / -0.74%. Headlines: the Alpaca feed since 09:30 returned four on the 45 biggest movers plus SPY and NVDA, all stamped 09:31: HOOD (a performance stock package for the CEO valued at more than $17 billion), NVDA (the count of $512 million of Chinese contracts for restricted chips), GEV (a downgrade), MU (its $200 million Wolfspeed investment completed). The whole feed since 09:30 held 25 headlines, none on the chip bill. For DELL, SMCI, MRNA, MSTR and NOW the feed has nothing since Wednesday 09:30. LATEST.md as of 10:02 adds nothing newer. Only Alpaca was searched, no web: 'no cause found' describes that search. Why no pick: AI hardware leads, but no cause that broke in the session was found, so a call on DELL or SMCI would rest on relative strength alone; DELL is also past 3% from its open and 0.25% under its high (T3). NVDA was the closest liquid name: the tape agrees, but its headline is negative and was already in the morning file, so it does not explain the rise. HOOD was the closest put: the item says the package was already known before the open and the stock was rising then; the fall came mostly in the first 15 to 20 minutes, the stock is about 2% off its low, and that the package caused the fall is a guess. MRNA has no headline and stands 0.5% above its low. GEV's downgrade is a rating change (R4). Why no idea: each candidate's why would name its own failure, a control (T6). The list is empty.",
+  "note_zh": "今天不选股，也不列观察想法。大盘普遍上涨、标普就在当天最高价附近；戴尔开盘后涨 3.6%、超微电脑涨 2.9%、英伟达涨近 2%，但在 Alpaca 新闻里没查到盘中推动上涨的消息（没有搜网页），戴尔又接近当天最高价，不追。跌得最多的 Moderna（开盘后 −3.6%）没查到消息；Robinhood 开盘后跌 2.8%，给 CEO 的 170 多亿美元股票奖励开盘前就已传出，股价也已从低点回升约 2%，不追跌。",
+  "by": "fresh-session"
+ },
+ "opportunities": []
+}
