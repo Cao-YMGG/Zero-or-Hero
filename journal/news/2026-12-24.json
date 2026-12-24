@@ -1,7 +1,77 @@
 {
- "as_of": "2026-12-24T07:57-05:00",
+ "as_of": "2026-12-24T10:02-05:00",
  "since": "2026-12-23T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-24 09:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Adjusts Price Target on Axon Enterprise",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-axon-enterprise-to-555-from-575-ce7959dbd981f123"
+  },
+  {
+   "time": "12-24 09:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips",
+   "source": "fiscal.ai",
+   "url": "https://www.kucoin.com/es/news/flash/chinese-firms-signed-512m-deals-for-banned-nvidia-chips-report-reveals"
+  },
+  {
+   "time": "12-24 09:31",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Robinhood Discloses Performance-Based Stock Incentive Package for CEO Vlad Tenev",
+   "source": "fiscal.ai",
+   "url": "https://www.techflowpost.com/en-US/newsletter/151118/us-premarket-20261224-futures-rare-earth-crypto-christmas-eve"
+  },
+  {
+   "time": "12-24 09:31",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "downgrade",
+   "headline": "GE Vernova Receives Wall Street Downgrade",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008511681/dow-jones-top-energy-headlines-at-7-am-et-oil"
+  },
+  {
+   "time": "12-24 09:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Technology Completes $200 Million Equity Investment in Wolfspeed",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/post/1008518859/micron-s-wolfspeed-deal-bolsters-its-ai-central-banker-ambitions"
+  },
+  {
+   "time": "12-24 08:02",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Needham Adjusts Price Target on Robinhood Markets to $102 From $105",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/needham-adjusts-price-target-on-robinhood-markets-to-102-from-105-ce7959dbd88af12c"
+  },
+  {
+   "time": "12-24 08:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Tigress Financial Partners Adjusts NVIDIA Price Target",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008511824/mp-materials-nvidia-strategy-and-other-stocks-that-explain-today"
+  },
   {
    "time": "12-24 06:32",
    "symbols": [

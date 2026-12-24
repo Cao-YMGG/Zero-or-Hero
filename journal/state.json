@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "done": true,
+  "date": "2026-12-24",
+  "done": false,
   "variants": {
     "claude_bias": {},
     "meta_follow2": {},
@@ -11,11 +11,7 @@
     "catalyst_intraday_hero": {},
     "spy_open_drive": {},
     "spy_open_drive_put": {},
-    "stock_open_drive": {
-      "attempts": 1,
-      "entered": true,
-      "closed": true
-    }
+    "stock_open_drive": {}
   },
   "generation": 1,
   "equity_start": 384.5599999999977,

@@ -1,9 +1,16 @@
-# Headlines since 2026-12-23 16:00 ET (as of 2026-12-24 07:57 ET)
+# Headlines since 2026-12-23 16:00 ET (as of 2026-12-24 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-24 09:31 | GEV | downgrade | GE Vernova Receives Wall Street Downgrade |
+| 12-24 09:32 | GS |  | Goldman Sachs Adjusts Price Target on Axon Enterprise |
+| 12-24 09:31 | NVDA |  | Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips |
+| 12-24 09:31 | HOOD |  | Robinhood Discloses Performance-Based Stock Incentive Package for CEO Vlad Tenev |
+| 12-24 09:31 | MU |  | Micron Technology Completes $200 Million Equity Investment in Wolfspeed |
+| 12-24 08:02 | HOOD |  | Needham Adjusts Price Target on Robinhood Markets to $102 From $105 |
+| 12-24 08:01 | NVDA |  | Tigress Financial Partners Adjusts NVIDIA Price Target |
 | 12-24 06:32 | XOM |  | ExxonMobil to Sell 70% Stake in Southwest Crete Offshore Block to Hellenic Energy |
 | 12-24 06:32 | META |  | Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns |
 | 12-24 06:32 | META |  | Meta Platforms COO Javier Olivan Sells Shares Worth Over $1 Million |
