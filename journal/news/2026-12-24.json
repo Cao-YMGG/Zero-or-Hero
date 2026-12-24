@@ -1,0 +1,166 @@
+{
+ "as_of": "2026-12-24T07:57-05:00",
+ "since": "2026-12-23T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-24 06:32",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "ExxonMobil to Sell 70% Stake in Southwest Crete Offshore Block to Hellenic Energy",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/exxon-mobil-to-sell-70-southwest-crete-stake-to-hellenic-energy-ce7959dbd888f426"
+  },
+  {
+   "time": "12-24 06:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-ordered-to-halt-sales-of-smart-glasses-in-netherlands-over-privacy-concerns-ce7959dbd889fe22"
+  },
+  {
+   "time": "12-24 06:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Platforms COO Javier Olivan Sells Shares Worth Over $1 Million",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/meta-platforms-insider-verkaufte-laut-aktueller-sec-einreichung-aktien-im-wert-von-1-062-850-usd-ce7959dbd98ff12d"
+  },
+  {
+   "time": "12-24 06:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "NVIDIA Chips Involved in Singapore Criminal Proceeds Case",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nvidia-chips-at-center-of-singapore-criminal-proceeds-case-against-megaspeed-ce7959dbd981f522"
+  },
+  {
+   "time": "12-24 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Declines to Release Film About OpenAI Amid Growing Business Ties",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/amazon-declines-to-release-45-million-film-about-openai-following-growing-business-ties-ce7959dbd981f325"
+  },
+  {
+   "time": "12-24 06:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Extends Long-Term Memory Supply Agreements to Seven Years",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008495167/is-the-memory-cycle-peak-theory-untenable-top-three-players"
+  },
+  {
+   "time": "12-24 06:31",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Micron Director Executes Insider Stock Sale",
+   "source": "fiscal.ai",
+   "url": "https://news.futunn.com/hk/post/1008225183/micron-technology-insider-sold-shares-worth-3916185-according-to-a"
+  },
+  {
+   "time": "12-24 06:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs to Acquire Controlling Stake in Tmap Mobility",
+   "source": "fiscal.ai",
+   "url": "https://m.koreaherald.com/article/10980044"
+  },
+  {
+   "time": "12-24 06:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Broadcom Executives Report Insider Stock Sales",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008492075/broadcom-insider-sold-shares-worth-3635667-according-to-a-recent"
+  },
+  {
+   "time": "12-23 22:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-302974563.html"
+  },
+  {
+   "time": "12-23 18:01",
+   "symbols": [
+    "CRDO"
+   ],
+   "rating": "",
+   "headline": "Credo Announces Board of Directors Changes and Appointment of Jeff Richardson as Independent Director",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor"
+  },
+  {
+   "time": "12-23 16:31",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Costco Wholesale Insider Executes Share Sale",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/costco-wholesale-insider-sold-shares-worth-2-579-924-according-to-a-recent-sec-filing-ce7959dad18df225"
+  },
+  {
+   "time": "12-23 16:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Delivers First Cybercab to Private Customer",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008440876/tesla-delivers-cybercab-to-individual-customers-for-the-first-time"
+  },
+  {
+   "time": "12-23 16:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Surgery Partners Receives New Acquisition Approach",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/surgery-partners-gets-new-approach-from-party-a-ce7959dad18bf324"
+  },
+  {
+   "time": "12-23 16:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Releases Annual Holiday Retail Spend Monitor for Canada",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/press-releases/9409745/canadian-holiday-spending-rises-3-5-as-online-shopping-surges-10-7"
+  },
+  {
+   "time": "12-23 16:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Cosmos Health Subsidiary Assigned Reseller Role in Amazon Brand Registry",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/accesswire/1563982msn/cosmos-health-granted-amazon-uk-reseller-role-for-leading-blood-glucose-monitoring-brands-including-roches-accu-chek-menarinis-glucomen-and-ascensias-contour"
+  }
+ ]
+}
