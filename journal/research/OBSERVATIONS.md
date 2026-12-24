@@ -250,3 +250,16 @@ each part, one line each: the date, what happened, what it suggested, where it s
   727 to 731.5, chips with it): not the fresh session, not the other Claude, not a web search. (5) The day gate
   passed both ways on its first full day: go at 08:30, skip for the late run after the close. GitHub delivered 5 of
   12 crons (07:14, 14:19, 14:41 twice, 14:43).
+- 2026-12-24 (half day). (1) The chip bill got its answer inside the session: the President told NBC by phone that
+  he will sign it; on five-minute bars SMH went from 452.1 at 12:25 to 448.1 at 12:50 (-0.7% on the day) while SPY
+  lost 0.15% and took it back. Tuesday's vote had cost SMH a 4.5% gap; the decision itself cost under 1%. One case
+  of news that was feared for three days and small when it came. (2) A truce extension announced nine minutes
+  before Wednesday's close was a +0.30% gap on Thursday and +0.49% more from the open; the other Claude's put on
+  the rare-earth name that had risen on the opposite story opened 6% lower at its low of the day and closed 10%
+  above its open (R2's shape on a small stock). (3) My own calendar slip: the weekly claims came out on Wednesday
+  because of the holiday, and Wednesday's bias and evening forecast both treated them as still to come. With the
+  two missed headlines of 12-21 and 12-23 that is three reading errors in four sessions, each of a different kind
+  (a search not made, a line not read, a calendar not checked). (4) The calendars in config had no date after
+  mid-December; found by accident while writing the earnings line (fixed for January in #161). (5) Watch day 4 of
+  SUNDAY_TESTS 97: the 07:22 cron had the bot running at 08:30:12; four late crons were stopped by the day gate.
+  GitHub delivered 5 crons (07:22, 14:15, 14:39 twice, 14:41).
