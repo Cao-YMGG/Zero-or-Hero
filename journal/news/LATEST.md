@@ -1,10 +1,11 @@
-# Headlines since 2026-12-23 16:00 ET (as of 2026-12-24 10:32 ET)
+# Headlines since 2026-12-23 16:00 ET (as of 2026-12-24 11:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
 | 12-24 09:31 | GEV | downgrade | GE Vernova Receives Wall Street Downgrade |
+| 12-24 11:01 | NVDA |  | NVIDIA Joins Frontier Model Forum |
 | 12-24 09:32 | GS |  | Goldman Sachs Adjusts Price Target on Axon Enterprise |
 | 12-24 09:31 | NVDA |  | Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips |
 | 12-24 09:31 | HOOD |  | Robinhood Discloses Performance-Based Stock Incentive Package for CEO Vlad Tenev |
