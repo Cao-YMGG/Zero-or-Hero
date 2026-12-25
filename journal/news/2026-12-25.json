@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-25T14:15-05:00",
+ "as_of": "2026-12-25T18:31-05:00",
  "since": "2026-12-24T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-25 16:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Discloses Voting Rights in AIXTRON SE",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-aixtron-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036853451"
+  },
+  {
+   "time": "12-25 16:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "The Beanie Factory Expands Retail Presence to Over 1,200 Walmart Stores",
+   "source": "fiscal.ai",
+   "url": "https://news.marketersmedia.com/the-beanie-factory-brings-cleveland-knit-winter-hats-to-more-than-1200-walmart-stores-nationwide/89214312"
+  },
   {
    "time": "12-25 14:01",
    "symbols": [

@@ -1,9 +1,11 @@
-# Headlines since 2026-12-24 16:00 ET (as of 2026-12-25 14:15 ET)
+# Headlines since 2026-12-24 16:00 ET (as of 2026-12-25 18:31 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-25 16:31 | GS |  | The Goldman Sachs Group, Inc. Discloses Voting Rights in AIXTRON SE |
+| 12-25 16:31 | WMT |  | The Beanie Factory Expands Retail Presence to Over 1,200 Walmart Stores |
 | 12-25 14:01 | COIN |  | Coinbase Reports $80 Million Corporate Fund Exploit |
 | 12-25 14:01 | AVGO |  | Broadcom Stock Declines Amidst New U.S. Export Control Legislation |
 | 12-25 10:32 | ASML |  | U.S. Representative Kevin Hern Discloses Sale of ASML Holding N.V. Shares |
