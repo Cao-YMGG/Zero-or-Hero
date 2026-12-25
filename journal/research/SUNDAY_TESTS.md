@@ -1144,6 +1144,42 @@ in EVOLUTION.md.
    many runs a day end cancelled or skipped. Monday 12-21 is the first real morning for the `wait` job: look at 07:57
    and again at 08:31.
 
+98. **The verdict at the end of January (2026-12-24; owner, after the full review in EVOLUTION.md: "同意 1 月底定论").**
+   At the weekly review of Sunday 2027-01-31 Claude reports one of three: continue, change the shape, or stop. The
+   lines are written now, before the data, and are not changed before the verdict (a study's own bar is still written
+   before its run). A result that changes sign inside its cost bracket counts as not passed.
+   **A. Continue** (same-day or nearest-expiry options bought from $500 ledgers) needs one variant in config for which
+   all three hold. A1: on the stored real option prices of its study (2024-02 on, refreshed through 2026-12), with its
+   live exit and the cost that fits its contract (a cent a leg for SPY and QQQ same-day contracts, 10% a side for
+   single-stock weeklies), the average a trade is above zero without its best three in rising months and in falling
+   months separately (split on SPY's one-month return as in MONTHTYPE.md); a side with fewer than 12 trades counts as
+   not shown. A2: its live shadow record (journal/trades.csv, the rows the leaderboard counts) has 20 or more trades
+   and an average above zero without its best two. A3: its growth-optimal fraction on the stored trades (the stake
+   that maximises the average log growth, candidate C4 of LEARNING.md), without its best three, is above zero, and
+   one contract at its median price is no more than twice that fraction of a $500 ledger.
+   **B. Change the shape** (a proposal to the owner, each with its own item and bar; the premises are the owner's) if A
+   fails and one of these holds. B1: a variant meets A1 and A2 but not A3; the proposal then names the ledger at which
+   one contract is at most half its growth-optimal stake, which is also the smallest real account the rule could ever
+   be traded on. B2: a study of another structure run before 01-31 passes the bar written before its run (C1, C2 or
+   another; none is promised). B3: a forecast horizon with 40 or more scored direction claims has a Brier score lower
+   than that of always saying the sample's own share of up closes (skill beyond drift); the forecast ledger of
+   CLAUDE.md's Forecasts section is then proposed in shadow.
+   **C. Stop** if none of A, B1, B2, B3 holds. Claude's proposal then: no more real paper orders and no more daily
+   judgment files (bias, sniper, ideas, check-in, forecasts, exchange, study); the bot's shadow variants may keep
+   running on GitHub's schedule, which costs no usage, read once a week; the repository stays as the record. The
+   owner decides, and nothing stops before the owner says so.
+   Reported with the verdict whatever it is: real P&L and the ledgers; every variant's live shadow record; S1's and
+   S2's counts against their bars; the forecast scores by kind and horizon, and the size question once 40 days are
+   scored; item 97; how many sessions the bot ran; the reading errors in the post-mortems.
+   Where it stands on 2026-12-24, for the record: no variant meets A1 (spy_open_drive paid in falling months only,
+   nvda_gapdown_put in rising months only, MONTHTYPE.md); the nearest to A2 is meta_follow2 with 16 live trades at
+   +25% and -8% without its best two; on A3 the first reading gave spy_open_drive at a cent a leg 2.6% without its
+   best three against a contract that is 25% of a $500 ledger, and nothing for the other three sets (LEARNING.md,
+   12-24). S2: 11 sniper picks since 11-09 averaging -48%. Day forecasts: 21 scored days, direction 0.237.
+   The Sundays until then, at most two studies each: 12-27 item 95 and C4; 01-03 the report of item 97 and the
+   refresh of the stored-price tables through December (A1's input); 01-10 to 01-24 what A1 and B2 still need;
+   01-31 the verdict.
+
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,
