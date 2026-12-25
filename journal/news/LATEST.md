@@ -1,9 +1,11 @@
-# Headlines since 2026-12-24 16:00 ET (as of 2026-12-25 13:59 ET)
+# Headlines since 2026-12-24 16:00 ET (as of 2026-12-25 14:15 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-25 14:01 | COIN |  | Coinbase Reports $80 Million Corporate Fund Exploit |
+| 12-25 14:01 | AVGO |  | Broadcom Stock Declines Amidst New U.S. Export Control Legislation |
 | 12-25 10:32 | ASML |  | U.S. Representative Kevin Hern Discloses Sale of ASML Holding N.V. Shares |
 | 12-25 07:31 | META |  | Amazon in Negotiations with Meta Platforms Regarding AI Agent Integration |
 | 12-25 06:31 | NVDA |  | US President Signs Legislation Restricting AI Chip Exports to China |

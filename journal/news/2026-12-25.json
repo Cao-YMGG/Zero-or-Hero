@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-25T13:59-05:00",
+ "as_of": "2026-12-25T14:15-05:00",
  "since": "2026-12-24T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-25 14:01",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Reports $80 Million Corporate Fund Exploit",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008587347/coinbase-exploited-for-80-million-after-attacker-identifies-bug-at"
+  },
+  {
+   "time": "12-25 14:01",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Broadcom Stock Declines Amidst New U.S. Export Control Legislation",
+   "source": "fiscal.ai",
+   "url": "https://www.actuia.com/thematique/puces-infrastructures/"
+  },
   {
    "time": "12-25 10:32",
    "symbols": [
