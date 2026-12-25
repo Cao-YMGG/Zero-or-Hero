@@ -417,6 +417,12 @@ verdict) is the owner's alone, and the hard limits at the top of this file stand
    change. Verdict: "not ready", "close" or "ready" — be honest, "never" is allowed. Claude
    never connects the project to Webull or any live account and never places live trades;
    saying "ready" is a report, not an action.
+8. The verdict of 2027-01-31 (owner, 2026-12-24, after the full review in EVOLUTION.md: "同意 1 月底定论"). At that
+   weekly review Claude reports one of three: continue, change the shape, or stop, by the lines written on
+   2026-12-24 in SUNDAY_TESTS 98. Those lines are not changed before the verdict; a study's own bar is still
+   written before its run. The Sundays until then serve it first (at most two studies each). Changing a premise
+   (the $500 ledgers, instruments other than same-day or nearest-expiry options bought) or stopping is the owner's
+   decision, and until the owner says otherwise the daily routines run as written.
 
 ## Daily pre-market bias (weekday session, before 09:30 ET)
 Goal: one honest directional call for SPY today, so `claude_bias` and `claude_confirm` can be
