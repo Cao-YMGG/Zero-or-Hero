@@ -1180,6 +1180,24 @@ in EVOLUTION.md.
    refresh of the stored-price tables through December (A1's input); 01-10 to 01-24 what A1 and B2 still need;
    01-31 the verdict.
 
+99. **The ledger a one-contract rule needs (2026-12-27; candidate C4 of LEARNING.md, from Thorp on 12-24; it is A3 of item 98).**
+   On the stored trades of STAKE.md (entryminute.json at 10:00 for spy_open_drive and its put twin, at a cent a leg
+   and at 10% a side; opengate.json for stock_open_drive and gapdown.json for nvda_gapdown_put at 10% a side; each
+   rule's live exit; every stored trade, whether a $500 ledger could afford it or not), for all trades and for rising
+   and falling months (SPY's one-month return the evening before): the trades, the average, the growth-optimal
+   fraction f* (the stake that maximises the average log growth) and the fraction past which growth is negative, the
+   same without the best three, the median contract as a share of a $500 ledger and of the ledger's present size, the
+   ledger at which one contract is f* and half of f*, and the account run in date order from $500, $1,000, $2,000 and
+   $5,000 with the live rule (one contract for up to half the ledger). A first reading without the month split was
+   made on 12-24 (LEARNING.md): f* 13.7% for spy_open_drive at a cent (2.6% without its best three), zero for the
+   other three sets. Bar written now, before the run with the splits: a proposal to the owner for a larger paper
+   ledger (B1 of item 98) is made only if some set, at the cost that fits its contract (a cent a leg for SPY, 10% a
+   side for the single stocks), has f* above zero without its best three in rising months and in falling months; the
+   proposal then names the ledger at which one contract is half of that f*. If no set does, the base stays $500, no
+   variant meets A3 on these trades, and the item waits for the tables refreshed through December (01-03). Whatever
+   the result, the stake rule itself (one contract, up to half the ledger) is not changed by this item: no
+   alternative met STAKE.md's bar on 12-13.
+
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,
