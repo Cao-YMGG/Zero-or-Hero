@@ -149,6 +149,8 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   Bar to write before the run. A first reading on 12-24 (Log) gave f* = 13.7% for spy_open_drive at a cent a leg
   and nothing for the other three sets; if a Sunday run confirms that no set has f* above zero without its best
   three, the base stays $500 and the item closes.
+  2026-12-27: taken onto the list as SUNDAY_TESTS 99 with its bar and run the same day. Bar not met: no set has f*
+  above zero without its best three in rising and in falling months (KELLY.md); no larger ledger is proposed.
 
 ## Queue
 1. ~~Gao, Han, Li, Zhou, "Market intraday momentum" (JFE 2018), full text~~ 2026-12-11, main session (Log).

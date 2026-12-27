@@ -263,3 +263,15 @@ each part, one line each: the date, what happened, what it suggested, where it s
   mid-December; found by accident while writing the earnings line (fixed for January in #161). (5) Watch day 4 of
   SUNDAY_TESTS 97: the 07:22 cron had the bot running at 08:30:12; four late crons were stopped by the day gate.
   GitHub delivered 5 crons (07:22, 14:15, 14:39 twice, 14:41).
+- 2026-12-27 (weekly review). (1) Item 95: QQQ's option against the day's move at 15:30, 0.50 delta, a cent a leg:
+  +7% / +6% / +4% on 441 days and above zero without its best two in rising months, falling months and the last 3
+  months (+2%, +3%, +20%). Nothing on IWM, nothing at 5% a side, and the same idea measured from the open fails on
+  QQQ itself. One cell of eight on one fund: not a challenger. (2) Item 99: on the stored trades spy_open_drive at
+  a cent a leg ends $105 from a $500 ledger and $5,330 from $2,000, the same trades under the same rule; the small
+  ledger falls under what half of it can buy after a few losses and then watches 53 of 60 trades go by. All of its
+  edge sits in falling months (f* 21.8%, 8.9% without the best three; zero in rising months): MONTHTYPE.md again,
+  from another side. (3) The other Claude's own count on 713 days of SPY same-day prices (their reply of 12-24, not
+  run here): f* 0.40% for a 10:00 entry, zero without the best three days and zero when the cost is measured
+  another way. Their reading, that when the edge changes sign with the cost the question is whether to trade and
+  not how much, is R7's. (4) First holiday with the day gate (12-25): six crons arrived, each ended in the `wait`
+  job with "market closed today", no bot and no post.

@@ -1094,7 +1094,19 @@ in EVOLUTION.md.
    the side: the 22 days our entry fired with the price still inside the band (a gap day drifting back) were the
    worst group (36% right on the stock, -14% / -30% / -47% on the option), and our entry made its money in falling
    months (+32% / +21% / +13% on 44) and lost in rising ones (-43% on 17): item 96.
-95. **The last half hour the other way (2026-12-13, from 93's side table).** 93 found no continuation: after 0.5% from
+95. **The last half hour the other way (2026-12-13, from 93's side table).** DONE 2026-12-27, fails: no shadow
+   challenger (LASTHALF_FADE.md, zoh/research/lasthalf_fade.py). QQQ 719 and IWM 698 full sessions with same-day
+   prints, 2024-02 to 2026-12-23, each on its own move, the option against it at a cent a leg, average / without the
+   best one / two. QQQ, previous close to 15:30: 0.35 delta +4% / +2% / -0% (441); 0.50 delta +7% / +6% / +4%, and
+   without the best two rising months +2%, falling +3%, last 3 months +20%: the only pair that passes on one fund,
+   and at 5% a side it is +0% / -1% / -3%. QQQ, open to 15:30: the last 3 months and the falling months are negative
+   at both deltas. IWM: every pair negative at a cent a leg (0.35 delta -18% / -24% / -26%; the contract costs a
+   median $0.12, so a cent a leg is a sixth of it) and about zero at the trade price without its best one. 0 of 4
+   pairs pass on both funds. The funds themselves went back from 15:30 to 15:55 on 54% (QQQ) and 50% (IWM) of such
+   days. (b) SPY 2016-01 to 2024-01 (2,017 full sessions): after 0.5% from the previous close the half hour went on
+   50% of 947 days (+0.9 bp), between 47% and 55% in every year: there was no sign to change, and the 46% of
+   2024-2026 is the low end of that. An observation (QQQ at 0.50 delta: one fund of two, gone at 5% a side); R7's
+   text carries the result. The item as written: 93 found no continuation: after 0.5% from
    the previous close at 15:30 SPY went on to 15:55 on 46% of 348 days (-2.2 bp; 2024 52%, 2025 45%, 2026 43%; the
    last 3 months 28% of 40). Looked at only because of that: the option on the other side at a cent a leg made
    +9% / +6% / +3% (average / without the best one / two), without the best two +8% in falling months, -5% in rising
@@ -1181,6 +1193,17 @@ in EVOLUTION.md.
    01-31 the verdict.
 
 99. **The ledger a one-contract rule needs (2026-12-27; candidate C4 of LEARNING.md, from Thorp on 12-24; it is A3 of item 98).**
+   DONE 2026-12-27, bar not met: no proposal (KELLY.md, kelly.json, zoh/research/kelly.py). f* / without the best
+   three, for all | rising | falling months: spy_open_drive and its put twin at a cent a leg (60 trades: 17 rising,
+   43 falling) 13.7% / 2.6% | 0 / 0 | 21.8% / 8.9%; the same at 10% a side 0 / 0 | 0 / 0 | 6.4% / 0; stock_open_drive
+   at 10% a side (116) 0.9% / 0 | 0.7% / 0 | 1.2% / 0; nvda_gapdown_put at 10% a side (131) zero everywhere. One
+   median contract is 25%, 27% and 36% of a $500 ledger and 53%, 65% and 58% of the ledgers as they stood on 12-24.
+   As accounts with the live rule from $500 / $1,000 / $2,000 / $5,000: spy_open_drive at a cent ends $105 (7 trades
+   taken, 53 skipped) / $145 / $5,330 / $8,330 (all 60 taken from $2,000 up); at 10% a side $149 / $92 / $232 /
+   $6,211; stock_open_drive $51 / $29 / $66 / $6,152; nvda_gapdown_put $448 / $445 / $438 / $87. The start decides
+   whether the ledger lives to take the trades, and no set clears the bar: rising months read zero for every set at
+   the cost that fits. The base stays $500; no variant meets A3 of item 98; rerun when the tables are refreshed
+   through December (01-03). The item as written:
    On the stored trades of STAKE.md (entryminute.json at 10:00 for spy_open_drive and its put twin, at a cent a leg
    and at 10% a side; opengate.json for stock_open_drive and gapdown.json for nvda_gapdown_put at 10% a side; each
    rule's live exit; every stored trade, whether a $500 ledger could afford it or not), for all trades and for rising
