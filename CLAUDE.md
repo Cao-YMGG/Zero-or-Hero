@@ -41,6 +41,11 @@ Webull order/instruction/account tool. All trading goes through Alpaca paper onl
 - `HANDOVER.md` (2026-12-11): what a session starting somewhere else needs: how to get the repo, what to install, what
   does not travel with it (routines, keys, connectors, the long conversation's memory) and the working habits that
   were only in that conversation. `zoh/research/dayrates.py`: the base rates the evening forecast quotes, by gap bucket.
+- `zoh/research/kelly.py` (2026-12-27, KELLY.md, SUNDAY_TESTS 99): the growth-optimal stake on the stored trades.
+  One median contract is 25% to 36% of a $500 ledger. The best set (spy_open_drive at a cent a leg) reads 13.7%,
+  2.6% without its best three and nothing in rising months; the other sets read zero. From $500 its account ends at
+  $105 on the stored trades and from $2,000 at $5,330: the start decides whether the ledger lives to take the
+  trades. No larger ledger is proposed (the bar asked for both kinds of month) and the stake rule is unchanged.
 - A study on minute bars takes SPY's from `zoh/research/lasthalf.py` (`spy_minutes`, kept outside the repo in ZOH_CACHE)
   and leaves out half days with `full_session`: on the seven since 2024-02 the tape after 13:00 is after-hours prints
   (2026-12-13).
@@ -152,6 +157,10 @@ How a thing moves between shelves:
   is no such reason (LASTHALF.md, 2026-12-13; 711 sessions): after 0.5% from the previous close at 15:30 SPY went on
   to 15:55 on 46% of 348 days, and the 0.35-delta option bought there lost 22% a trade at a cent a leg (15% at the
   trade price), in rising and falling months; none of 22 signal-and-delta pairs was above zero without its best two.
+  Fading it is no reason either (LASTHALF_FADE.md, 2026-12-27; QQQ and IWM, 719 and 698 sessions, each on its own
+  move): no signal-and-delta pair passed on both funds. On IWM a cent a leg is a sixth of the contract's price; on
+  QQQ the 0.50-delta option against the move made +2% to +3% without its best two at a cent a leg and nothing at 5%
+  a side. On SPY from 2016 to 2024-01 the half hour after such a move went on 50% of 947 days.
 
 ## Switches (on only while the condition holds)
 - **S1. stock_open_drive places real orders only after an evening with SMH below its 20-day average** (`real_when` in

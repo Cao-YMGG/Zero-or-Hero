@@ -1,0 +1,257 @@
+{
+ "sets": {
+  "spy_open_drive and its put twin, 10:00, a cent a leg": {
+   "facts": {
+    "all": {
+     "n": 60,
+     "mean": 0.2013,
+     "mean_no3": 0.0315,
+     "lost90": 0.367,
+     "f": 0.137,
+     "fc": 0.28200000000000003,
+     "f_no3": 0.026000000000000002,
+     "fc_no3": 0.053,
+     "cost": 126.0
+    },
+    "rising months": {
+     "n": 17,
+     "mean": -0.1542,
+     "mean_no3": -0.5444,
+     "lost90": 0.353,
+     "f": 0.0,
+     "fc": 0.0,
+     "f_no3": 0.0,
+     "fc_no3": 0.0,
+     "cost": 99.0
+    },
+    "falling months": {
+     "n": 43,
+     "mean": 0.3419,
+     "mean_no3": 0.1104,
+     "lost90": 0.372,
+     "f": 0.218,
+     "fc": 0.445,
+     "f_no3": 0.089,
+     "fc_no3": 0.181,
+     "cost": 139.0
+    }
+   },
+   "accounts": {
+    "500": {
+     "end": 105.01,
+     "worst": -0.79,
+     "taken": 7,
+     "skipped": 53
+    },
+    "1000": {
+     "end": 145.02,
+     "worst": -0.855,
+     "taken": 11,
+     "skipped": 49
+    },
+    "2000": {
+     "end": 5330.02,
+     "worst": -0.5055,
+     "taken": 60,
+     "skipped": 0
+    },
+    "5000": {
+     "end": 8330.02,
+     "worst": -0.2022,
+     "taken": 60,
+     "skipped": 0
+    }
+   }
+  },
+  "spy_open_drive and its put twin, 10:00, 10% a side": {
+   "facts": {
+    "all": {
+     "n": 60,
+     "mean": -0.0593,
+     "mean_no3": -0.2198,
+     "lost90": 0.467,
+     "f": 0.0,
+     "fc": 0.0,
+     "f_no3": 0.0,
+     "fc_no3": 0.0,
+     "cost": 137.5
+    },
+    "rising months": {
+     "n": 17,
+     "mean": -0.4704,
+     "mean_no3": -0.775,
+     "lost90": 0.471,
+     "f": 0.0,
+     "fc": 0.0,
+     "f_no3": 0.0,
+     "fc_no3": 0.0,
+     "cost": 107.8
+    },
+    "falling months": {
+     "n": 43,
+     "mean": 0.1032,
+     "mean_no3": -0.1132,
+     "lost90": 0.465,
+     "f": 0.064,
+     "fc": 0.131,
+     "f_no3": 0.0,
+     "fc_no3": 0.0,
+     "cost": 151.8
+    }
+   },
+   "accounts": {
+    "500": {
+     "end": 148.8,
+     "worst": -0.7024,
+     "taken": 3,
+     "skipped": 57
+    },
+    "1000": {
+     "end": 92.4,
+     "worst": -0.9076,
+     "taken": 10,
+     "skipped": 50
+    },
+    "2000": {
+     "end": 232.19,
+     "worst": -0.9152,
+     "taken": 33,
+     "skipped": 27
+    },
+    "5000": {
+     "end": 6210.56,
+     "worst": -0.2961,
+     "taken": 60,
+     "skipped": 0
+    }
+   }
+  },
+  "stock_open_drive (NVDA, TSLA calls), 10% a side": {
+   "facts": {
+    "all": {
+     "n": 116,
+     "mean": 0.0365,
+     "mean_no3": -0.2129,
+     "lost90": 0.534,
+     "f": 0.009000000000000001,
+     "fc": 0.019,
+     "f_no3": 0.0,
+     "fc_no3": 0.0,
+     "cost": 136.95
+    },
+    "rising months": {
+     "n": 77,
+     "mean": 0.0261,
+     "mean_no3": -0.2801,
+     "lost90": 0.506,
+     "f": 0.007,
+     "fc": 0.015,
+     "f_no3": 0.0,
+     "fc_no3": 0.0,
+     "cost": 132.0
+    },
+    "falling months": {
+     "n": 39,
+     "mean": 0.0572,
+     "mean_no3": -0.5198,
+     "lost90": 0.59,
+     "f": 0.012,
+     "fc": 0.025,
+     "f_no3": 0.0,
+     "fc_no3": 0.0,
+     "cost": 158.4
+    }
+   },
+   "accounts": {
+    "500": {
+     "end": 51.3,
+     "worst": -0.8974,
+     "taken": 7,
+     "skipped": 109
+    },
+    "1000": {
+     "end": 29.1,
+     "worst": -0.9709,
+     "taken": 11,
+     "skipped": 105
+    },
+    "2000": {
+     "end": 65.83,
+     "worst": -0.9758,
+     "taken": 47,
+     "skipped": 69
+    },
+    "5000": {
+     "end": 6151.74,
+     "worst": -0.5845,
+     "taken": 116,
+     "skipped": 0
+    }
+   }
+  },
+  "nvda_gapdown_put, 10% a side": {
+   "facts": {
+    "all": {
+     "n": 131,
+     "mean": -0.0481,
+     "mean_no3": -0.1045,
+     "lost90": 0.122,
+     "f": 0.0,
+     "fc": 0.0,
+     "f_no3": 0.0,
+     "fc_no3": 0.0,
+     "cost": 180.4
+    },
+    "rising months": {
+     "n": 93,
+     "mean": -0.0202,
+     "mean_no3": -0.099,
+     "lost90": 0.097,
+     "f": 0.0,
+     "fc": 0.0,
+     "f_no3": 0.0,
+     "fc_no3": 0.0,
+     "cost": 189.2
+    },
+    "falling months": {
+     "n": 38,
+     "mean": -0.1163,
+     "mean_no3": -0.3127,
+     "lost90": 0.184,
+     "f": 0.0,
+     "fc": 0.0,
+     "f_no3": 0.0,
+     "fc_no3": 0.0,
+     "cost": 160.05
+    }
+   },
+   "accounts": {
+    "500": {
+     "end": 448.31,
+     "worst": -0.8928,
+     "taken": 39,
+     "skipped": 92
+    },
+    "1000": {
+     "end": 445.29,
+     "worst": -0.9498,
+     "taken": 73,
+     "skipped": 58
+    },
+    "2000": {
+     "end": 438.49,
+     "worst": -0.9646,
+     "taken": 84,
+     "skipped": 47
+    },
+    "5000": {
+     "end": 87.44,
+     "worst": -0.9825,
+     "taken": 81,
+     "skipped": 50
+    }
+   }
+  }
+ },
+ "proposal": []
+}
