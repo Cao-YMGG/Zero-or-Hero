@@ -1,10 +1,12 @@
-# Headlines since 2026-12-25 16:00 ET (as of 2026-12-28 15:16 ET)
+# Headlines since 2026-12-25 16:00 ET (as of 2026-12-28 17:58 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
 | 12-28 15:01 | PEP | downgrade | Freedom Capital Markets Downgrades PepsiCo to Hold |
+| 12-28 16:31 | WMT |  | Appellate Court Reinstates $6.2 Million Jury Award Against Walmart |
+| 12-28 16:31 | AAPL |  | Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy |
 | 12-28 15:01 | GS |  | The Goldman Sachs Group, Inc. Reduces Stake in TPG RE Finance Trust, Inc. |
 | 12-28 15:01 | MSFT |  | Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus |
 | 12-28 14:02 | WDC |  | Western Digital Shares Decline Amid Broader Semiconductor Sector Sell-Off |

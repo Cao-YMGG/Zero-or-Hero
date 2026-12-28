@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-28T15:16-05:00",
+ "as_of": "2026-12-28T17:58-05:00",
  "since": "2026-12-25T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-28 16:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Appellate Court Reinstates $6.2 Million Jury Award Against Walmart",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/965267137/walmart-verdict-upheld-on-appeal-6-2-million-jury-award-reinstated"
+  },
+  {
+   "time": "12-28 16:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008674013/apple-s-ai-spending-strategy-helped-it-win-2026-a"
+  },
   {
    "time": "12-28 15:01",
    "symbols": [
