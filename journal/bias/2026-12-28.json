@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-28",
+  "bias": "none",
+  "confidence": 0.2,
+  "p_up": 0.52,
+  "summary": "No SPY bet. Two things happened over the weekend and both are in the gap: the chip export-control bill will become law without the President's signature, and the United States struck military sites in Cuba early this morning. SPY is 735.95 at 08:34, -0.58% from Thursday's 740.23; chips are -1.82% (SMH). For a gap of -1% to -0.3% Thursday's forecast gave 0.52 for a close above the open, and news that is known before the open does not move that number. No sniper: no rating or target change on one of our names.",
+  "reasons": [
+    "Pre-market (Webull): SPY 735.95 at 08:34 (-0.58%; 735.97 at 07:57), QQQ -0.83%, SMH -1.82%, TLT +0.09%, USO +0.64%, VIXY +1.57%, UUP +0.37%, XLE +0.43%; IWM -0.44% at 08:31; at 07:57 IGV -1.0%, XLF -0.2%, XLV +0.3%. Mega caps at 08:34: SNDK -3.8%, MU -2.9%, INTC -2.4%, AMD -2.2%, NVDA -1.9%, TSLA -1.5%, GOOGL -1.4%, META -1.1%, AMZN -0.9%, AVGO -0.7%, MSFT -0.7%, JPM -0.3%; AAPL +0.1%, XOM +0.7% (at 07:58 the chip names were about half a point lower: MU -3.4%, INTC -2.9%, AMD -2.7%, NVDA -2.3%; UNH +0.3%, LLY +0.4%).",
+    "The chip export-control bill (the Export Controls Modernization Act; searched 07:58, 08:00 and 08:34; CNBC, SiliconANGLE, Reuters and others as a web search summarised them, not read in full): on Sunday the President wrote that he will not sign it and will not veto it, so it becomes law, on 1 January by those reports. On Thursday he had told NBC he would sign; the effect is the same. China's foreign ministry has promised 'resolute countermeasures'; I found no measure announced, and Reuters' report that limits on rare-earth exports are being weighed is from last week. Losers and winners: chip makers and equipment (the names above; Korea's index -2.1%, Hong Kong about -1%), against rare-earth miners, up before the open on the fear of retaliation (MP +3%, USA Rare Earth +9% in the reports).",
+    "Cuba (searched 08:00 and 08:02; AP and Reuters pieces as summarised): the President announced strikes early Monday on a military facility and a naval shipyard in the port of Havana, to 'eliminate' a drone and missile program; officials told CBS and CNN that nothing more is planned unless Cuba retaliates; the reports had no confirmation from Cuba. Losers named in the feed: airlines (an FAA notice on the airspace around Cuba; Delta, United, American) and cruise lines (Carnival, Norwegian; Royal Caribbean -4.7% in one report). Oil rose about a dollar and came back (Cuba produces little), the dollar index is up 0.2% to 0.3% in the reports, gold is down about 1%, the 10-year is about 5.02% (-1 bp), S&P futures -0.6%.",
+    "08:30 (Webull's calendar read at 08:32; the Census release itself not read, and a web search at 08:31 had only previews): the advance goods trade deficit for November was $162.7 billion against about $147 billion expected and $149.7 billion in October; wholesale inventories +0.2% (October +1.0%), retail inventories excluding autos -0.3%. A wider deficit takes from the fourth quarter's growth arithmetic; it did not move the morning: SPY was 735.97 at 07:57 and 735.95 at 08:31 and at 08:34.",
+    "Oil: a feed line at 08:31 says Houthi forces claim attacks on Saudi Aramco facilities. A search at 08:35 found no report dated today (the latest are the claims of 12-20 and 12-22; on the 22nd oil rose about 3%). The oil fund was +0.60% at 08:31 and +0.64% at 08:34: no jump so far.",
+    "Thursday's forecast for this bucket (a gap of -1% to -0.3%): close above the open 0.52, an open-to-close move under 1% 0.68. Both stand. The two stories are the reason for the gap and a gap is priced at the open (R1); after gaps of this size Mondays closed above the open 54% of the time and volatile days 48%. The size claim stays too: the volatility arithmetic reads 0.69, and my own adjustments to it have been worse than it. One claim is revised for the gap itself (the forecast file): a close above 740.23 goes from 0.53 to 0.29.",
+    "Not a put day (S4): futures are red and the dollar is up, but there is no hot data and yields are flat; what moved the open is a strike abroad and a law for one sector, both known before 09:30.",
+    "Sniper: none. No rating or target change on one of our names in journal/news/LATEST.md (07:57 and 08:33) or in the Alpaca feed since Thursday's close (500 items; its rating lines are Barclays on Pinnacle West, Wedbush on Dianthus and the like).",
+    "Company headlines on our names since Thursday's close, each read, none carrying an order, a deal or a sum: the AMD, Micron, Sandisk and second NVIDIA lines are the chip law itself; a line at 08:01 says the price of insuring the debt of Meta and other large tech companies is at new highs (no figure in the line; a search found only October's record), and Meta is -1.1% with its group; Amazon on fake reviews, AI shopping assistants and a reported flaw in its AI medical assistant; NVIDIA reorganising a chip-testing group; Tesla's 12-seat van for the Boring Company; Netflix streaming a tennis event; Microsoft's enterprise AI outlook (12-26); a Goldman voting-rights filing; a Walmart supplier. None is listed as an idea.",
+    "No idea listed. Chips read `turning` in the theme model (three flags), so no call on a bounce there (S3); a put idea needs a put day (T6); and the chip names' fall is the gap itself (R2).",
+    "Earnings window (R3): no report for our names within ten sessions (JPMorgan on 01-14 is the first in config/earnings.json). Tesla usually publishes a quarter's deliveries on the second day of the next one (2 January is a Saturday); no date found.",
+    "Theme model at the 12-24 close: chips and optical `turning` (three turn flags each), internet heating, the rest neutral. Drop lights lit: turning and diverge; they are lit on 14% to 26% of evenings and say little by themselves (R6).",
+    "The bot: by 08:30:20 ET no scheduled Trade run had been created today (the newest were the holiday's, 12-25), so this round dispatched it at 08:30:40; its wait job passed and the morning job started at 08:31:01. For the two-week watch (SUNDAY_TESTS 97) this is day 5 of 8 and the first on which GitHub's own schedule did not have the bot running at 08:30. Variants that can act today: meta_follow2 (shadow), nvda_gapdown_put (NVDA is -1.9% before the open, so a shadow signal is likely; its real orders are paused), spy_open_drive and its put twin (a 0.5% move from the open by 10:00), stock_open_drive in shadow only (SMH closed 448.65 on 12-24, above its 20-day average of about 442.5). claude_bias and the sniper stay idle."
+  ],
+  "events": [
+    "08:30 advance goods trade balance, wholesale and retail inventories (November; out, see reasons); 10:30 Dallas Fed manufacturing; 13:00 results of the 2-year and 5-year note auctions (Webull's calendar).",
+    "This week: Thursday 08:30 jobless claims (190,000 expected), 09:45 Chicago PMI (Webull's calendar). A search headline says the Fed's minutes of the December meeting come this week; the day was not checked.",
+    "The chip export-control law takes effect on 1 January by the reports; China's answer is open. Cuba: any retaliation or second strike. Thursday 12-31 is the month's last session; Friday 01-01 is a holiday."
+  ],
+  "inputs": {
+    "spy_premarket_pct": -0.58,
+    "qqq_premarket_pct": -0.83,
+    "vixy_premarket_pct": 1.57,
+    "uso_premarket_pct": 0.64,
+    "tlt_premarket_pct": 0.09,
+    "uup_premarket_pct": 0.37,
+    "overnight": "SPY's extended range 735.07-736.65 by 08:34. Asia: Korea -2.1%, Hong Kong -1.0% to -1.2%, Taiwan -0.4% (web search summaries; no Nikkei figure found). Europe not read."
+  },
+  "rotation": {
+    "heating": [
+      "internet by the model (one week +5.3%, one month +6.1%)"
+    ],
+    "cooling": [
+      "chips by the model, turning (SMH one week -4.2%; memory -10.5%)",
+      "optical by the model, turning (one week -9.9%)"
+    ],
+    "note": "One-week and one-month returns to the 12-24 close (raw closes; the month starts at 11-24): energy +6.6% / +0.8%, industrials +5.9% / +11.1%, power +5.4% / +18.1%, internet +5.3% / +6.1%, GPU (NVDA) +2.9% / -8.7%, consumer +2.6% / -5.1%, banks +2.3% / -0.8%, health +1.1% / -0.8%, CPU -3.9% / +11.6%, disk -5.0% / +27.9%, optical -9.9% / +20.8%, memory -10.5% / +16.5%. SPY +2.9% / +3.0%, QQQ +2.0% / +6.7%, IWM +1.2% / +0.3%, SMH -4.2% / +5.1%, IGV +3.6% / +10.0%, XLF +3.4% / 0.0%, XLV +2.1% / -1.8%, XLE +5.8% / +2.7%, XLY +3.2% / +1.1%, XLI +3.7% / +5.0%. This morning the same split continues: chips down 2% to 3% on the law, energy and health care a little higher. Industry events: the chip law (effective 1 January) and China's answer; the strike on Cuba.",
+    "theme_state": {
+      "chips": "turning (REL_WEAK, DIVERGE, PERIPH)",
+      "internet": "heating (AT_HIGH, BREADTH_UP, PERIPH_UP)",
+      "software": "neutral (turn BREADTH; heat BREADTH_UP)",
+      "banks": "neutral (turn RATIO_LOW)",
+      "health": "neutral",
+      "energy": "neutral (heat REL_STRONG)",
+      "consumer": "neutral (turn DIVERGE)",
+      "industrials": "neutral (heat BREADTH_UP)",
+      "power": "neutral (heat BREADTH_UP)",
+      "optical": "turning (REL_WEAK, DIVERGE, BREADTH; heat PERIPH_UP)",
+      "lights": "turning and diverge lit at the 12-24 close"
+    }
+  },
+  "sniper": null,
+  "opportunities": [],
+  "zh": {
+    "summary": "今天不下注。周末两件事：芯片出口管制法案总统不签字、也不否决，1 月 1 日自动生效，中方说要反制；美国今天凌晨打击了古巴的军事设施。标普盘前 735.95（08:34），比周四收盘低 0.58%；芯片股跌 2% 到 3%，油和美元小涨。这两件事都已经算在开盘的跳空里。低开 0.3% 到 1% 的日子，周四晚上给的「收在开盘价上方」是 0.52，今早没改，不到下注要的门槛。",
+    "sniper": "今天没有狙击：今早没有落在我们名单上的评级或目标价变动。芯片这一组模型判「转弱」，不做反弹的看涨；今天也不算看跌日（只有消息，没有数据和利率的配合），所以也不列看跌的想法。",
+    "heating": "互联网大盘股（模型判偏强，一周 +5.3%）",
+    "cooling": "芯片、光通信（模型判转弱；芯片 ETF 一周 −4.2%，今早再跌约 2%）"
+  },
+  "generated_at": "2026-12-28T08:36:50-05:00"
+}
