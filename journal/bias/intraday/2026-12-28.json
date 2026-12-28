@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-28",
+ "picks": [],
+ "check_1016": {
+  "time": "10:17",
+  "pick": null,
+  "note": "No pick, no idea. Scan by Alpaca IEX snapshots at 10:17 (140 of 141 symbols with a bar today; ROKU had none). The gap down is being bought back, led by chips: SPY gap -0.47% / +0.11% from the open (0.04% under its high), QQQ -0.69% / +0.12%, IWM -0.29% / +0.26%, SMH -1.44% / +1.14% (0.09% under its high), IGV -0.66% / +0.13%, XLE +0.40% / -0.11%, XLF -0.22% / +0.11%, XLV +0.02% / -0.16%, XLP +0.12% / +0.25%, XLY -0.68% / +0.16%, TLT +0.08% / -0.08%. Up side: LRCX gap -1.29% / +3.44% from the open, STX -2.93% / +3.36%, LITE -2.93% / +3.12%, MU -4.62% / +2.74%, INTC -1.97% / +2.51%, MRVL -2.52% / +2.50%, ARM -2.45% / +2.49%, NKE -1.17% / +2.20%. Down side: MRNA -3.89% / -4.69% (the biggest mover), RIVN -1.79% / -3.21%, SHOP -0.90% / -2.80%, TSLA -1.11% / -1.82%, F -1.10% / -1.47%. Headlines (titles and summaries, not full articles): the Alpaca feed since 09:30 held 36 items and none on the 45 biggest movers. Those on our names were AVGO (the chip export law, already in the morning file), UNH (Surgery Partners' committee says its $28-a-share offer is likely to be superior; the stock is about +0.3% from its open) and XOM (a gas project decision expected in early 2027). Since Thursday 13:00 the feed has for MRNA a positive trial result (12-24) and a BofA hold with a $254 target (12-25), neither explaining a fall; for SHOP an AI-traffic item (12-25); for TSLA the 12-seat van (12-27); nothing for RIVN, LRCX, STX, LITE or INTC. LATEST.md as of 10:02 adds nothing newer. Only Alpaca was searched, no web: 'no cause found' describes that search. Why no pick: the chip rise is a bounce with no news found behind it, on themes the morning file reads as turning (S3), and nearly all of these names stand within 0.35% of their highs (T3). MRNA has no cause found and stands 0.26% above its low. RIVN, SHOP and TSLA have no cause found for the fall, and a put needs one of its own. UNH has news from 09:31 but the price has barely answered it, so the tape does not confirm (T5). Why no idea: each candidate's why would name its own failure, a control (T6). The list is empty.",
+  "note_zh": "今天不选股，也不列观察想法。芯片股低开后反弹（泛林开盘后涨 3.4%、希捷涨 3.4%、英特尔涨 2.5%），但在 Alpaca 新闻里没查到推动反弹的新消息（没有搜网页），这一组又被模型判为转弱，多数还贴着当天最高价，不追。跌得最多的 Moderna 低开 3.9% 后又跌 4.7%，没查到下跌原因，股价也接近当天最低价，不追跌；Rivian、Shopify、特斯拉也在跌，同样没查到原因。",
+  "by": "fresh-session"
+ },
+ "opportunities": []
+}
