@@ -1,9 +1,19 @@
-# Headlines since 2026-12-25 16:00 ET (as of 2026-12-28 13:45 ET)
+# Headlines since 2026-12-25 16:00 ET (as of 2026-12-28 14:15 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-28 14:02 | WDC |  | Western Digital Shares Decline Amid Broader Semiconductor Sector Sell-Off |
+| 12-28 14:02 | SMCI |  | Super Micro Computer Announces Plan to Increase Shares |
+| 12-28 14:02 | ARM |  | Arm Holdings plc Shares Decline Amid New U.S. Legislation on AI Chip Exports |
+| 12-28 14:01 | MU |  | Pentagon Removes Chinese Competitor CXMT from Military-Support List |
+| 12-28 14:01 | BAC |  | Bank of America Advising Yes Bank on Proposed Transaction with SMFG |
+| 12-28 14:01 | LITE |  | Potential FCC Regulatory Scrutiny of Optical Modules |
+| 12-28 14:01 | META |  | Consumer Protection Agency Issues Warning to Meta Over 'Muse' AI Assistant |
+| 12-28 14:01 | ORCL |  | Oracle Credit Default Swap Spreads Reach Record Highs |
+| 12-28 14:01 | NFLX |  | Netflix Cancels Original Series 'XO, Kitty' and 'Man on Fire' |
+| 12-28 14:01 | NFLX |  | Netflix Broadcasts Student-Created NFL Commercial |
 | 12-28 09:31 | AVGO |  | President Trump Allows Legislation Restricting AI Chip Exports to China to Become Law |
 | 12-28 09:31 | XOM |  | ExxonMobil Targets Final Investment Decision for Rovuma LNG Project in Early 2027 |
 | 12-28 09:31 | UNH |  | Surgery Partners Determines UnitedHealth Group's Unsolicited Bid Likely to Lead to Superior Proposal |

@@ -1,7 +1,107 @@
 {
- "as_of": "2026-12-28T13:45-05:00",
+ "as_of": "2026-12-28T14:15-05:00",
  "since": "2026-12-25T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-28 14:02",
+   "symbols": [
+    "WDC"
+   ],
+   "rating": "",
+   "headline": "Western Digital Shares Decline Amid Broader Semiconductor Sector Sell-Off",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9454796/stocks-fall-on-chipmaker-weakness-and-geopolitical-risks"
+  },
+  {
+   "time": "12-28 14:02",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Super Micro Computer Announces Plan to Increase Shares",
+   "source": "fiscal.ai",
+   "url": "https://finviz.com/screener/stocks?v=320&s=n_majornews"
+  },
+  {
+   "time": "12-28 14:02",
+   "symbols": [
+    "ARM"
+   ],
+   "rating": "",
+   "headline": "Arm Holdings plc Shares Decline Amid New U.S. Legislation on AI Chip Exports",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9453889/stocks-retreat-on-china-chip-curbs-and-cuba-airstrike"
+  },
+  {
+   "time": "12-28 14:01",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Pentagon Removes Chinese Competitor CXMT from Military-Support List",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9456597/what-to-know-about-the-pentagon-changes-sending-micron-stock-falling-today"
+  },
+  {
+   "time": "12-28 14:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Advising Yes Bank on Proposed Transaction with SMFG",
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/29/business/foreign-business/japans-smfg-to-double-stake-in-indias-yes-bank-to-51-percent/2498173"
+  },
+  {
+   "time": "12-28 14:01",
+   "symbols": [
+    "LITE"
+   ],
+   "rating": "",
+   "headline": "Potential FCC Regulatory Scrutiny of Optical Modules",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008666886/us-stock-market-movement-optical-communication-stocks-fall-broadly-in"
+  },
+  {
+   "time": "12-28 14:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Consumer Protection Agency Issues Warning to Meta Over 'Muse' AI Assistant",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-1036854708"
+  },
+  {
+   "time": "12-28 14:01",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Credit Default Swap Spreads Reach Record Highs",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008671471/us-stock-market-moves-oracle-orclus-drops-over-3-as"
+  },
+  {
+   "time": "12-28 14:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Cancels Original Series 'XO, Kitty' and 'Man on Fire'",
+   "source": "fiscal.ai",
+   "url": "https://wjno.iheart.com/content/2026-12-28-netflix-quietly-cancels-two-popular-shows-in-a-surprise-holiday-move/"
+  },
+  {
+   "time": "12-28 14:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Broadcasts Student-Created NFL Commercial",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261228ny27040/from-student-pitch-to-christmas-day-nfl-spot-born-in-aaf-competition-airs-worldwide-on-netflix"
+  },
   {
    "time": "12-28 09:31",
    "symbols": [
