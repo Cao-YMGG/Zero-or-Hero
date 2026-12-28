@@ -1,9 +1,12 @@
-# Headlines since 2026-12-25 16:00 ET (as of 2026-12-28 08:33 ET)
+# Headlines since 2026-12-25 16:00 ET (as of 2026-12-28 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-28 09:31 | AVGO |  | President Trump Allows Legislation Restricting AI Chip Exports to China to Become Law |
+| 12-28 09:31 | XOM |  | ExxonMobil Targets Final Investment Decision for Rovuma LNG Project in Early 2027 |
+| 12-28 09:31 | UNH |  | Surgery Partners Determines UnitedHealth Group's Unsolicited Bid Likely to Lead to Superior Proposal |
 | 12-28 08:01 | SNDK |  | Sandisk Corporation Shares Decline Following New U.S. Chip Export Legislation |
 | 12-28 08:01 | NVDA |  | US Policy Developments Regarding AI Chip Export Controls |
 | 12-28 08:01 | META |  | Credit Default Swap Prices for Meta Platforms and Other Tech Giants Reach New Highs |

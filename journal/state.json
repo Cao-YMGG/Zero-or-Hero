@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "done": true,
+  "date": "2026-12-28",
+  "done": false,
   "variants": {
     "claude_bias": {},
     "meta_follow2": {},

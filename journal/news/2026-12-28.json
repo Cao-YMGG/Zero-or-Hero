@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-28T08:33-05:00",
+ "as_of": "2026-12-28T10:02-05:00",
  "since": "2026-12-25T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-28 09:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "President Trump Allows Legislation Restricting AI Chip Exports to China to Become Law",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9451252/u-s-futures-slip-as-looming-chip-curbs-cuba-strike-sour-sentiment"
+  },
+  {
+   "time": "12-28 09:31",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "ExxonMobil Targets Final Investment Decision for Rovuma LNG Project in Early 2027",
+   "source": "fiscal.ai",
+   "url": "https://africa.com/apo/five-projects-that-will-define-african-energy-in-2027"
+  },
+  {
+   "time": "12-28 09:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Surgery Partners Determines UnitedHealth Group's Unsolicited Bid Likely to Lead to Superior Proposal",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008662057/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-update"
+  },
   {
    "time": "12-28 08:01",
    "symbols": [
