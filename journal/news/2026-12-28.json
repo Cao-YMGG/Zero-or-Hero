@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-28T14:46-05:00",
+ "as_of": "2026-12-28T15:16-05:00",
  "since": "2026-12-25T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-28 15:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Reduces Stake in TPG RE Finance Trust, Inc.",
+   "source": "fiscal.ai",
+   "url": "https://insurancenewsnet.com/oarticle/tpg-re-finance-trust-inc-trtx-stock-goldman-sachs-group-inc-lowers-stake"
+  },
+  {
+   "time": "12-28 15:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008665590/who-owns-the-golden-age-of-ai-microsoft-ceo-urges"
+  },
+  {
+   "time": "12-28 15:01",
+   "symbols": [
+    "PEP"
+   ],
+   "rating": "downgrade",
+   "headline": "Freedom Capital Markets Downgrades PepsiCo to Hold",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008671333/freedom-capital-markets-downgrades-pepsico-pepus-to-hold-rating-maintains"
+  },
   {
    "time": "12-28 14:02",
    "symbols": [
