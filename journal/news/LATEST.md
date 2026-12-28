@@ -1,9 +1,12 @@
-# Headlines since 2026-12-25 16:00 ET (as of 2026-12-28 07:57 ET)
+# Headlines since 2026-12-25 16:00 ET (as of 2026-12-28 08:33 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
+| 12-28 08:01 | SNDK |  | Sandisk Corporation Shares Decline Following New U.S. Chip Export Legislation |
+| 12-28 08:01 | NVDA |  | US Policy Developments Regarding AI Chip Export Controls |
+| 12-28 08:01 | META |  | Credit Default Swap Prices for Meta Platforms and Other Tech Giants Reach New Highs |
 | 12-28 07:31 | AMD |  | AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions |
 | 12-28 07:31 | MU |  | U.S. Legislation on Advanced AI Chip Export Controls to Proceed |
 | 12-28 07:31 | AMZN |  | Amazon Reports Progress in Combating Fake Reviews |

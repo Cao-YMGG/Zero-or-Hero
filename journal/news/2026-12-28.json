@@ -1,7 +1,37 @@
 {
- "as_of": "2026-12-28T07:57-05:00",
+ "as_of": "2026-12-28T08:33-05:00",
  "since": "2026-12-25T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-28 08:01",
+   "symbols": [
+    "SNDK"
+   ],
+   "rating": "",
+   "headline": "Sandisk Corporation Shares Decline Following New U.S. Chip Export Legislation",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9451252/u-s-futures-slip-as-looming-chip-curbs-cuba-strike-sour-sentiment"
+  },
+  {
+   "time": "12-28 08:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "US Policy Developments Regarding AI Chip Export Controls",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-von-nvidia-infineon-und-asml-schwacher-trump-lasst-umstrittenes-chip-exportgesetz-ohne-unterschrift-passieren-1036853655"
+  },
+  {
+   "time": "12-28 08:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Credit Default Swap Prices for Meta Platforms and Other Tech Giants Reach New Highs",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008652997/market-chatter-prices-of-credit-default-swaps-tied-to-bonds"
+  },
   {
    "time": "12-28 07:31",
    "symbols": [
