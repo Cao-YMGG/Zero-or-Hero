@@ -179,7 +179,21 @@
       "low": 728.0,
       "high": 752.0,
       "written": "2026-12-24T16:40:47-05:00"
+    },
+    {
+      "id": "above_prev_gap",
+      "horizon": "day",
+      "p": 0.29,
+      "kind": "close_above",
+      "date": "2026-12-28",
+      "level": 740.23,
+      "revises": "above_prev",
+      "written": "2026-12-28T08:34:35-05:00"
     }
   ],
-  "zh": "周一（12-28，圣诞后第一个交易日）：今天半日市，标普因中美休战延期高开 0.3%，一路走到 740.23 收盘，开到收 +0.49%，连续第二天收在 200 日均线上方。中午 12:30 前后总统对 NBC 说会签芯片出口管制法案，芯片 ETF 从 452 掉到 448（全天 −0.7%），大盘只晃了一下。到周一开盘隔着三天半，签字和中方的回应都可能在这期间出来，那会体现在开盘的跳空里。按开盘跳空分档，周一收在开盘价上方：低开超过 1% 0.54；低开 0.3%–1% 0.52；平开 0.56；高开 0.3%–1% 0.56；高开超过 1% 0.57（所有周一约 56%，圣诞后第一天 10 次里 8 次，但只有 10 次）。开到收在 1% 以内：0.50、0.68、0.80、0.74、0.60。收在 740.23 上方 0.53；80% 区间 728–752。不下注，周末不留方向单。"
+  "zh": "周一（12-28，圣诞后第一个交易日）：今天半日市，标普因中美休战延期高开 0.3%，一路走到 740.23 收盘，开到收 +0.49%，连续第二天收在 200 日均线上方。中午 12:30 前后总统对 NBC 说会签芯片出口管制法案，芯片 ETF 从 452 掉到 448（全天 −0.7%），大盘只晃了一下。到周一开盘隔着三天半，签字和中方的回应都可能在这期间出来，那会体现在开盘的跳空里。按开盘跳空分档，周一收在开盘价上方：低开超过 1% 0.54；低开 0.3%–1% 0.52；平开 0.56；高开 0.3%–1% 0.56；高开超过 1% 0.57（所有周一约 56%，圣诞后第一天 10 次里 8 次，但只有 10 次）。开到收在 1% 以内：0.50、0.68、0.80、0.74、0.60。收在 740.23 上方 0.53；80% 区间 728–752。不下注，周末不留方向单。",
+  "morning_update": {
+    "time": "2026-12-28T08:34:35-05:00",
+    "why": "SPY is 735.95 at 08:34, -0.58% from 740.23 (Webull; 735.97 at 07:57). Two things came in the three and a half days since the close: on Sunday the President wrote that he will neither sign nor veto the chip export-control bill, so it becomes law (on 1 January by the reports), and early Monday the United States struck military sites in the port of Havana. The open is heading for the -1% to -0.3% bucket: a close above the open 0.52 and a move under 1% 0.68, both as written on Thursday, and the bias p_up is 0.52: both stories are known before 09:30 and a gap is priced at the open (R1). Thursday's `wrong_if` named a Chinese export measure and an open more than 1% lower: I found no measure, only the foreign ministry's words, and the gap is about half that. The 08:30 release (Webull's calendar; the Census release itself not read): the advance goods trade deficit for November was $162.7 billion against about $147 billion expected and $149.7 billion in October, wholesale inventories +0.2%; SPY was 735.97 at 07:57 and 735.95 at 08:31 and at 08:34, so the print moved nothing. One claim changes with the gap itself: a close above 740.23 was 0.53 without knowing the open. From an open 0.58% lower SPY has to gain about 0.58% open to close: the volatility arithmetic reads 0.28 for that (0.30 at -0.5%, 0.15 at -1.0%), and with the bucket's 0.52 in place of the arithmetic's even split, 0.29. The 80% range 728 to 752 stands."
+  }
 }
