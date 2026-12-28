@@ -140,6 +140,13 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   (24), all other days 19% (657); in 2016-2023 CPI days 19% (94) against 25% for other days and FOMC days 33% (64);
   no jobs dates before 2024, and PCE or GDP days are not in it. Wider in both periods on FOMC days only. It is
   close to close, so it holds the 08:30 jump; C3 asks about open to close and still has to be run on our bars.
+  2026-12-28, a second half from Londono and Samadi (Log): the price side of the same days. On SPY's same-day
+  options at 10:00, 2024-02 on: what the two options nearest 0.30 delta cost as a share of the index on CPI, jobs
+  and FOMC days against all other days, beside the move from 10:00 to the close on the same days. It says whether
+  a data day's option is dearer by more or by less than the day is bigger, which neither paper measures.
+  Descriptive, for R7's wording and for the event-day skip, which rests on 4, 5 and 21 trades. To check first:
+  whether sellside.json keeps the day's prices or only results (a fresh pull of option bars if not), and the
+  release dates before 2026, which config/macro_events.json does not hold.
 
 - **C4. The ledger a one-contract rule needs** (from Thorp, 12-24). For each ledger variant, on its stored trades
   on real option prices at both costs and in rising and falling months: the growth-optimal fraction f* (the stake
@@ -184,6 +191,9 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
     discussion paper (number 1376 in their note; which series is not said) on how much dearer S&P options expiring on data days are (FOMC days
     1.34 points of at-the-money implied volatility), and Knox et al., "Equity Premium Events", table 6 (2010-2024:
     FOMC +6.9 bp, jobs +5.2, CPI/PPI -10.4, none significant). Titles and numbers are theirs, not checked here.
+    2026-12-28, main session: the first of the two was read (Log): Londono and Samadi, International Finance
+    Discussion Papers 1376; the 1.34 is right and is for options one to three weeks out, not for same-day ones.
+    Knox et al. is still to read.
 
 ## Log
 
@@ -621,3 +631,46 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
 - **Verdict:** `test` (candidate C4 below). Nothing changes now: the stake rule stays as STAKE.md left it, and the
   numbers above come from 60 to 131 stored trades whose means are near zero or below it without their best
   three.
+
+### 2026-12-28 (Mon, 12:15 ET) — Londono, Samadi, "The Price of Macroeconomic Uncertainty: Evidence from Daily Options" (main session)
+- **Source and how read:** Federal Reserve Board, International Finance Discussion Papers 1376, June 2023
+  (federalreserve.gov/econres/ifdp/files/ifdp1376.pdf). The fetch tool could not read the file's text; the saved
+  copy was turned into text and read as `paper`: the whole main text (20 pages) and tables 1 to 4, table 5 in part.
+  The appendix tables (A1 to A17) and the three figures were not read. Queue item 11, the first of its two papers:
+  this is the one the other Claude gave by number, and the series is now known.
+- **The claim:** S&P 500 options whose life holds a CPI, jobs, GDP or FOMC release cost more than the neighbouring
+  expiries that end just before it. The extra is largest for FOMC, and it grew from 2022.
+- **The source's own evidence:** January 2017 to May 2023, OptionMetrics quotes on the index options, 1,119
+  expirations, and only options with 7 to 21 calendar days left: shorter ones are left out on purpose, because
+  implied volatility is "inaccurate at these horizons". 75 CPI releases, 51 FOMC decisions, 26 advance GDP, 74
+  payrolls. Holding the release date fixed, the at-the-money implied volatility of the expiry that spans the
+  release is above the control's by 1.34 points for FOMC (t 6.08), 0.89 for payrolls (t 3.81), 0.71 for CPI
+  (t 4.40) and 0.44 for GDP (t 2.16), on an average level of 20.5: 2.5% to 7.5% more. The far put gains on the far
+  call as well (the 10-delta put's implied volatility minus the call's: +0.23 to +0.58 points), and implied
+  variance minus trailing realized variance is 0.20 to 0.63 points higher (for FOMC 44% above the control's).
+  Volume is higher in the spanning expiries for CPI, payrolls and GDP, not for FOMC. The extra rose "substantially
+  starting in 2022 without a commensurate increase in market volatility": for CPI the premium the options imply
+  went from 0.54% a year (May 2017) to 12.2% (12 January 2023). Of 27 other releases most are not priced (ADP,
+  jobless claims, ISM and the Markit PMI marginally). What it does not have: no return to buying or to selling any
+  of these options, no costs (mid-quotes after filters), nothing on same-day options, and no comparison with what
+  the index then did on the release day. Its variance premium sets implied variance against the variance of the
+  days before, which do not hold the release, so a release day that simply moves more would read as a premium.
+  The authors are economists at the Federal Reserve Board and sell nothing.
+- **What our records say:** (1) The number the other Claude passed on is right, and it is narrower than the
+  queue's line had it: 1.34 points is for an option one to three weeks from expiry whose life holds the FOMC day,
+  not for an option that expires on the day. On an option with two weeks left it is about 7% more premium; what
+  the same release adds to a same-day option the paper does not say. (2) Our open-drive ledgers skip CPI, jobs and
+  FOMC days on our own counts: on stored real prices the SPY calls on event days were 4 of 4 at zero, the puts 5
+  at -40%, the stock calls 21 with one winner (GATES.md, SUNDAY_TESTS 92). The paper gives a reason that agrees in
+  sign (a buyer pays more for those days) and no number for our contracts. The skip stands where it stood, on 4, 5
+  and 21 trades. (3) R7 says SPY's same-day options are priced about right at 10:00 over 705 sessions;
+  SELLSIDE.md took every session and did not set data days apart. If a seller has an edge anywhere, the paper
+  points at the days whose options are dearest; if the day is bigger by as much as the option is dearer, there is
+  none. Savor and Wilson (12-21) had the day only 4% to 6% wider on fifty years of daily returns; the other
+  Claude's count since 2024 has a close-to-close move over 1% on 41% of jobs days, 31% of CPI days and 29% of FOMC
+  days against 19% of the rest, which holds the 08:30 jump. Neither source, and nothing of ours, measures the
+  price and the move on the same options. (4) Today is no case for it: no release in the config, and the 08:30
+  trade number did not move SPY.
+- **Verdict:** `context` for the rules: R7 and the event-day skip stand as written. The `test` part goes to the
+  candidates as a second half of C3, not as a new candidate: the price of a data day's same-day option beside the
+  size of the day.
