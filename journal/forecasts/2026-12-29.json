@@ -1,0 +1,185 @@
+{
+  "target_date": "2026-12-29",
+  "written": "2026-12-28T16:40:57-05:00",
+  "by": "claude-b (evening round)",
+  "note": "Day forecast for Tuesday 2026-12-29. Written before the window opens, never edited after 09:30. Claims by opening gap (CLAUDE.md Forecasts). For the morning round, two lines that came after the close (Alpaca feed, 16:31, headlines only): Morgan Stanley 'issues buy recommendation for Eli Lilly' (tagged to Morgan Stanley, so it may not show among our names' rating lines; whether it is an upgrade, an initiation or a repeat the headline does not say), and an Apollo subsidiary finalising a $51.3 billion GPU leasing agreement with SpaceX.",
+  "environment": {
+    "as_of": "2026-12-28 close (journal/environment/2026-12-28.json; base rates from 2016)",
+    "label": "Rising by the reading's own line for a third day: SPY 738.58, 0.7% above its 200-day average (adjusted closes), 2.4% above its 20-day, 0.4% above its 50-day, +3.4% on the month, -4.9% from its one-year high; realized volatility 20% over 20 days against 16% over a year (20% over the last 10), 7 days of 1%+ in the last 20; 72% of large caps above their 20-day average, 48.5% above the 50-day (back under a half after one day above it), 52% above the 200-day; AI names move together (0.77); stocks and long bonds against each other (-0.66). Days like today since 2016 (44 days in 10 stretches): higher six sessions later on half of them, 80% of the outcomes between -4.0% and +3.9%.",
+    "next_to_watch": "Beijing's answer to the chip law, which takes effect on 1 January, and whether the index still holds its line on a day chips do not lead it."
+  },
+  "movement": {
+    "seen": "SPY opened 736.55 (-0.50%) on the weekend's two stories (the chip export law will take effect without the President's signature; US strikes on military sites in Havana), made its low at 09:43 (734.78), rose from there to 739.12 at 15:23 and closed 738.58: +0.28% open to close, -0.22% on the day, the high-low range 0.59%. Chips took the whole gap back: SMH opened 1.37% lower and closed 451.88, +2.12% from its open and +0.72% on the day; NVDA opened 2.24% lower and closed flat (141.85); INTC +4.4%, MU +2.8%, AMD +2.3% from their opens. No cause was found for it (the Alpaca feed, a web search at 10:27, another after the close): the law was known before the open and the buying began in the first quarter hour. The rest was quiet: QQQ +0.37% from its open, IWM -0.01%, long bonds flat, the oil fund -0.4%, the dollar fund +0.3%, gold -1.0%, the volatility fund -3.5%. From the open by sector: technology +0.8%, staples +0.2%, financials +0.1%, energy 0.0%, health care -0.1%, utilities -0.4%. TSLA -1.95% on the day and Moderna -6.4% with no headline found; UNH +1.4% after Surgery Partners' committee spoke of its bid. The 08:30 number (goods trade deficit $162.7bn against about $147bn expected) moved nothing. After hours at 16:39 (Webull): SPY +0.04%, QQQ +0.04%, SMH -0.12%.",
+    "changed": "The chip law is no longer a question, and on the day it became certain the names it hits were bought from the open. Fewer than half of the large caps are above their 50-day averages again (48.5%, after 51% on Thursday). The last five sessions moved 0.02%, 0.03%, 0.81%, 0.49% and 0.28% open to close. Open: Beijing's answer (none found today), whether the strike on Cuba has a second act, and three sessions that are the last of the year.",
+    "would_confirm_a_turn": "Not asked tonight: the index is above its averages. What would speak against it is the same line as on Thursday, SPY back under about 733 (the adjusted 200-day average) on a day chips lead it down; today chips led it up."
+  },
+  "forecast": {
+    "expected_gap": "About flat as of 16:39 (SPY +0.04% after hours). No 08:30 release on Tuesday. Case-Shiller at 09:00, Dallas Fed services at 10:30, the 7-year note auction at 13:00 (Webull's calendar); the Conference Board's consumer confidence at 10:00 by the other Claude's note, which Webull's list does not show.",
+    "by_gap": "Four ways to draw 'days like Tuesday', by gap bucket where the sample allows. Every Tuesday since 2016 (523): 44%, 50%, 51%, 51%, 59% closed above the open. Volatile days (20-day volatility of 22% or more, 388 days; today's 20% to 21%, by our two measures, is under that line): 57%, 48%, 56%, 56%, 59%. Volatile Tuesdays (77, so 3 to 22 a bucket): 67%, 44%, 37%, 47%, 45%. The sessions between Christmas and the year's end, 2016 to 2025 (41): 44% closed above the open, and the second session after Christmas did so in 3 of 10 years. On Thursday the same kind of count for the first session read 8 of 10, and today did close above its open; two samples of ten that point opposite ways on neighbouring days say how little each carries. For a flat open the two large tables read 51% and 56% and the two small ones 37% and 44%: -> 0.52, 0.49, 0.51, 0.52, 0.55. None is a call.",
+    "size": "Open to close under 1%: every Tuesday 72%, 89%, 94%, 81%, 47% by bucket; volatile days 38%, 61%, 74%, 63%, 55%; volatile Tuesdays 33%, 81%, 74%, 76%, 36%; the year-end sessions 88% (36 of 41, any gap); the volatility arithmetic 0.69 whatever the gap. Between the Tuesday table and the volatile one, and for a flat open within about ten points of the arithmetic, which has beaten my judgment on size: -> 0.52, 0.72, 0.79, 0.72, 0.52.",
+    "above_prev": "Close above 738.58: 0.51 before the gap is known (Tuesdays 51%, volatile days 53%). The morning revises it when the open is seen.",
+    "range": "80% for the close: 727 to 750 (about 1.6% either side).",
+    "why": "Nothing one-sided. The weekend's news was in the open and the day after it was small; the calendar is thin; the year-end counts lean a little under a half and are small. The direction stays at a coin's width from 0.50 in every bucket.",
+    "wrong_if": "News that lands inside the session and is not in the open: a Chinese measure against the chip law (rare earths were named in last week's reports) or a second act around Cuba. Then the size claims in the middle buckets are the ones at risk, not the direction."
+  },
+  "overnight": "Nothing directional is held (R1), real or shadow: no position was opened today.",
+  "scoring": "python -m zoh.research.forecasts --score after Tuesday's close; the bucket that matches the official open is scored, the others are void.",
+  "vol_model": {
+    "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-28 as a normal spread (not a claim; set beside the size claims)",
+    "p_quiet_under_1pct": 0.69,
+    "p_above_prev_by_gap": {
+      "-1.0": 0.15,
+      "-0.5": 0.3,
+      "0.0": 0.5,
+      "+0.5": 0.7,
+      "+1.0": 0.85
+    }
+  },
+  "claims": [
+    {
+      "id": "oc_up_gap_dn_big",
+      "horizon": "day",
+      "p": 0.52,
+      "kind": "close_above_open",
+      "date": "2026-12-29",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "oc_up_gap_dn",
+      "horizon": "day",
+      "p": 0.49,
+      "kind": "close_above_open",
+      "date": "2026-12-29",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "oc_up_gap_flat",
+      "horizon": "day",
+      "p": 0.51,
+      "kind": "close_above_open",
+      "date": "2026-12-29",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "oc_up_gap_up",
+      "horizon": "day",
+      "p": 0.52,
+      "kind": "close_above_open",
+      "date": "2026-12-29",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "oc_up_gap_up_big",
+      "horizon": "day",
+      "p": 0.55,
+      "kind": "close_above_open",
+      "date": "2026-12-29",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "quiet_gap_dn_big",
+      "horizon": "day",
+      "p": 0.52,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-29",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "quiet_gap_dn",
+      "horizon": "day",
+      "p": 0.72,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-29",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "quiet_gap_flat",
+      "horizon": "day",
+      "p": 0.79,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-29",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "quiet_gap_up",
+      "horizon": "day",
+      "p": 0.72,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-29",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "quiet_gap_up_big",
+      "horizon": "day",
+      "p": 0.52,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-29",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "above_prev",
+      "horizon": "day",
+      "p": 0.51,
+      "kind": "close_above",
+      "date": "2026-12-29",
+      "level": 738.58,
+      "written": "2026-12-28T16:40:57-05:00"
+    },
+    {
+      "id": "range80",
+      "horizon": "day",
+      "p": 0.8,
+      "kind": "close_between",
+      "date": "2026-12-29",
+      "low": 727.0,
+      "high": 750.0,
+      "written": "2026-12-28T16:40:57-05:00"
+    }
+  ],
+  "zh": "周二（12-29）：今天标普低开 0.50%（周末两件事：芯片出口管制法案 1 月 1 日自动生效、美国打击古巴军事设施），09:43 见低点后一路回升，收 738.58，开到收 +0.28%，全天 −0.22%。芯片股把低开全部涨了回来（芯片 ETF 低开 1.4%，收盘反而比周四高 0.7%），没有查到新消息。明天 8:30 没有数据，日历很空；盘后基本持平。按开盘跳空分档，收在开盘价上方：低开超过 1% 0.52；低开 0.3%–1% 0.49；平开 0.51；高开 0.3%–1% 0.52；高开超过 1% 0.55（所有周二约 51%；圣诞到年底的 41 个交易日里只有 44% 收在开盘价上方，样本小）。开到收在 1% 以内：0.52、0.72、0.79、0.72、0.52。收在 738.58 上方 0.51；80% 区间 727–750。不下注，不留过夜的方向单。"
+}
