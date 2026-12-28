@@ -1,7 +1,17 @@
 {
- "as_of": "2026-12-28T17:58-05:00",
+ "as_of": "2026-12-28T18:17-05:00",
  "since": "2026-12-25T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-28 18:02",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Super Micro Computer Linked to Singapore Criminal Proceedings Against Megaspeed",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/news/la-diretta-da-wall-street-futures-usa-in-calo-nasdaq-0-9-male-i-chip-dopo-la-stretta-sulle-202612281445335101"
+  },
   {
    "time": "12-28 16:31",
    "symbols": [
