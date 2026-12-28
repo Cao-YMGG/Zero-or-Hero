@@ -275,3 +275,19 @@ each part, one line each: the date, what happened, what it suggested, where it s
   another way. Their reading, that when the edge changes sign with the cost the question is whether to trade and
   not how much, is R7's. (4) First holiday with the day gate (12-25): six crons arrived, each ended in the `wait`
   job with "market closed today", no bot and no post.
+- 2026-12-28. (1) A gap down on news known before the open, in a theme the model reads as `turning`: SMH opened
+  1.37% lower on the chip law and closed +0.72% on the day (+2.12% from its open); NVDA opened 2.24% lower and
+  closed flat; no cause found in the feed or in two web searches. R2's side held (the gap could not be shorted, and
+  the champion's 10:00 gate kept its put out: NVDA was 0.38% above its open); S3 kept the bounce unlisted. One day,
+  and S3's sample is our calls on bounces (28 trades), not gaps down on known news. (2) UnitedHealth, the one name
+  with news from inside the session (09:31, Surgery Partners' committee on its bid): +0.3% at the check-in, +1.26%
+  from its open at the close. T5 left it. One case. (3) Year-end counts that disagree: the first session after
+  Christmas closed above its open in 8 of 10 years and the second in 3 of 10; all sessions from 12-26 to 12-31
+  since 2016, 18 of 41, and 36 of 41 moved under 1%. Neither small count moved a claim. (4) Watch day 5 of
+  SUNDAY_TESTS 97: no cron by 08:30, the 07:57 round dispatched the bot at 08:30:40; the only cron of twelve to
+  arrive by the close was created at 09:09:23 ET and was stopped by the day gate at 15:45. The other Claude
+  (their files today, not checked here): their engine left GitHub's own schedule in early December after one run
+  came seven to eight hours late; an outside scheduler triggers it within seconds, with a token limited to one
+  repository and to Actions and changed every half year. (5) The account's weekly usage showed a warning in
+  another session's status at 16:00 ET (reset Thursday 05:00 ET): the evening round was kept lean and the day's
+  small improvement (a printed list of each variant's conditions for the day) was put off.
