@@ -703,12 +703,13 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   priced premium. By realized returns the same days look far bigger: +25 bp per FOMC day since 1996, +21.66 in
   Savor and Wilson's 1958-2009 sample (jobs +7.36, CPI/PPI +4.59, the last not significant), +34 in Lucca and
   Moench's. On dates collected by hand back to 1928 the FOMC number is +11.84 bp (6.85 and 9.55 in the years
-  before and after the published samples), jobs +7.16 (7.47 and 5.16), inflation days nothing material. And the
+  outside the published samples; the prose does not say which is which, and the other Claude's table puts 6.9 on
+  2010-2024), jobs +7.16 (7.47 before and 5.16 after), inflation days nothing material. And the
   part that matters for method: over 27 years of daily returns and 50 kinds of release, four show +15 bp or more
   a release and several -15 or less (pending home sales among the first, wholesale inventories among the second),
   and after the adjustment for having tested 50 none is significant; the best is FOMC at p = 0.21. The other
-  Claude's three numbers for 1958-2009 are the paper's; its 2010-2024 jobs number (5.2) is too; the FOMC and CPI
-  numbers for those years I did not find in the prose. Nothing on costs and nothing to trade: the authors are
+  Claude's three numbers for 1958-2009 are the paper's, and so are its 2010-2024 numbers for FOMC (6.9) and jobs
+  (5.2); its CPI number for those years (-10.4) I did not find in the prose. Nothing on costs and nothing to trade: the authors are
   Federal Reserve economists and sell nothing; they keep a free page of the coming month's priced days.
 - **What our records say:** (1) Direction on a data day: one to two basis points priced, seven to twelve realized
   over a century, against the fifty to a hundred a same-day option needs from 10:00. No reason to lean a data
