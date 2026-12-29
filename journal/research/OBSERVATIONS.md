@@ -291,3 +291,17 @@ each part, one line each: the date, what happened, what it suggested, where it s
   repository and to Actions and changed every half year. (5) The account's weekly usage showed a warning in
   another session's status at 16:00 ET (reset Thursday 05:00 ET): the evening round was kept lean and the day's
   small improvement (a printed list of each variant's conditions for the day) was put off.
+- 2026-12-29. (1) Bonds led the day: three note auctions in two days sold badly (the 7-year by the widest miss
+  since December 2023 and the thinnest bidding since 2021, by the reports), the 10-year touched 5.10%, and SPY's low
+  came forty minutes after the 13:00 result; the index lost 0.3% on the day. A day's cause, kept for the
+  forecasts' `next_to_watch`; no rule. (2) Monday's chip bounce was given back the next day (SMH +0.72%, then
+  -1.74%; Micron -4.5% on a competition story the feed did not carry). S3 kept Monday's bounce unlisted and the
+  model had chips back at neutral by Tuesday morning: the map was a day behind both times (R6). (3) The feed's
+  rating lines carried two false items in two days: a Navy contract "for software upgrades" tagged `upgrade`, and
+  a "buy recommendation" on Eli Lilly that quoted a target the broker had left two weeks earlier. A careless read
+  of the second would have named a shadow sniper; what caught it was Webull's own news list for the symbol. The
+  tag is a small fix in zoh/news.py for after Thursday. (4) Moderna: +3.2% from its open at the check-in with no
+  news in the feed, +6.9% at the close, and no cause found by the evening either. (5) Watch day 6 of SUNDAY_TESTS
+  97: a cron created at 08:28:05 ET had the bot running at 08:30:13; four more arrived between 15:28 and 15:58 and
+  were stopped by the day gate. Five of twelve arrived on the day; on Monday one, at 09:09, with four more after
+  the close.
