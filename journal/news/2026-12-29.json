@@ -1,0 +1,176 @@
+{
+ "as_of": "2026-12-29T07:57-05:00",
+ "since": "2026-12-28T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-29 07:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "target down",
+   "headline": "BTIG Lowers Coinbase Global Price Target to $170",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/btig-adjusts-price-target-on-coinbase-global-to-170-from-240-ce7959d8db8afe27"
+  },
+  {
+   "time": "12-29 06:32",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Kingdom Holding Sells Stakes in Meta Platforms, Inc. and Other Global Companies for $2.07 Billion",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/kingdom-holding-sells-stakes-in-citigroup-meta-others-for-2-07-billion-ce7959d8d88ef525"
+  },
+  {
+   "time": "12-29 06:32",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "NHTSA Opens Engineering Analysis into Tesla Door Handles",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/tesla-faces-nhtsa-engineering-probe-over-electronic-door-handle-malfunctions-ce7959d8d880f02d"
+  },
+  {
+   "time": "12-29 06:32",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Judge Closes Tesla-Musk SEC Settlement Fund",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/tesla-musk-sec-vergleichsfonds-nach-auszahlung-von-41-5-mio-usd-von-richter-geschlossen-ce7959d8d880f125"
+  },
+  {
+   "time": "12-29 06:32",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "TD Cowen Adjusts Price Target on Exxon Mobil",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-exxon-mobil-to-189-from-193-ce7959d8d880f226"
+  },
+  {
+   "time": "12-29 06:31",
+   "symbols": [
+    "AVGO"
+   ],
+   "rating": "",
+   "headline": "Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/broadcom-teams-up-with-frore-systems-to-cool-next-generation-ai-xpus-ce7959d8db8af024"
+  },
+  {
+   "time": "12-29 06:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Facilitates $747 Million Payment for Zain to Syria",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008726087/market-chatter-jpmorgan-facilitates-747-million-zain-payment-to-syria"
+  },
+  {
+   "time": "12-29 06:31",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "Chevron Sets Record for Venezuelan Oil Exports in November",
+   "source": "fiscal.ai",
+   "url": "https://energynow.com/2026/12/venezuelas-oil-exports-down-in-november-to-9-month-low-shipping-data-says/"
+  },
+  {
+   "time": "12-29 06:31",
+   "symbols": [
+    "V"
+   ],
+   "rating": "",
+   "headline": "Visa Recognizes Freedom Bank Kazakhstan with Five Awards",
+   "source": "fiscal.ai",
+   "url": "https://www.quantisnow.com/insight/freedom-holdings-bank-receives-five-visa-awards-for-card-issuance-6842004"
+  },
+  {
+   "time": "12-29 06:31",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Salesforce CEO Marc Benioff Uses AI Agent to Unfollow Accounts on X",
+   "source": "fiscal.ai",
+   "url": "https://htsyndication.com/hindustan-times/article/salesforce-ceo-marc-benioff-uses-ai-agent-to-unfollow-everyone-except-elon-musk-on-x%3A--sorry-to-anyone-who-is-upset-/107491813"
+  },
+  {
+   "time": "12-28 22:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Decreases Holdings in Liontown Resources",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/liontown-says-jpmorgan-chase-reduces-stake-shares-fall-4-ce7959d8d98df22c"
+  },
+  {
+   "time": "12-28 22:01",
+   "symbols": [
+    "CVX"
+   ],
+   "rating": "",
+   "headline": "President Trump Publicly Criticizes Chevron CEO Mike Wirth",
+   "source": "fiscal.ai",
+   "url": "https://energynow.com/2026/08/trump-demands-lower-gas-prices-from-oil-companies-chides-chevron-ceo/"
+  },
+  {
+   "time": "12-28 22:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Higgsfield Integrates Meta's 'Muse Video 2' Model",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/higgsfield-launches-meta-muse-video-2-ai-video-with-native-audio-directed-by-image-video-and-audio-references-302975414.html"
+  },
+  {
+   "time": "12-28 19:02",
+   "symbols": [
+    "LMT"
+   ],
+   "rating": "upgrade",
+   "headline": "Lockheed Martin Wins $100 Million US Navy Contract for F-35 Software Upgrades",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/lockheed-martin-wins-100-million-us-navy-contract-for-f-35-software-upgrades-ce7959d8d989f126"
+  },
+  {
+   "time": "12-28 18:02",
+   "symbols": [
+    "SMCI"
+   ],
+   "rating": "",
+   "headline": "Super Micro Computer Linked to Singapore Criminal Proceedings Against Megaspeed",
+   "source": "fiscal.ai",
+   "url": "https://www.milanofinanza.it/news/la-diretta-da-wall-street-futures-usa-in-calo-nasdaq-0-9-male-i-chip-dopo-la-stretta-sulle-202612281445335101"
+  },
+  {
+   "time": "12-28 16:31",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "Appellate Court Reinstates $6.2 Million Jury Award Against Walmart",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/965267137/walmart-verdict-upheld-on-appeal-6-2-million-jury-award-reinstated"
+  },
+  {
+   "time": "12-28 16:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008674013/apple-s-ai-spending-strategy-helped-it-win-2026-a"
+  }
+ ]
+}
