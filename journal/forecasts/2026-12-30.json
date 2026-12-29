@@ -1,0 +1,185 @@
+{
+  "target_date": "2026-12-30",
+  "written": "2026-12-29T16:39:06-05:00",
+  "by": "claude-b (evening round)",
+  "note": "Day forecast for Wednesday 2026-12-30, the second-last session of the year. Written before the window opens, never edited after 09:30. Claims by opening gap (CLAUDE.md Forecasts). Thursday evening owes the month forecast for January and the week after it, and scores the week and the month that end then.",
+  "environment": {
+    "as_of": "2026-12-29 close (journal/environment/2026-12-29.json; base rates from 2016)",
+    "label": "No clear direction by the reading's own line, after three days of `rising`: SPY 736.27, 0.4% above its 200-day average (adjusted closes), 2.0% above its 20-day, 0.1% above its 50-day, +1.4% on the month (the month's first day moved off a low), -5.2% from its one-year high; realized volatility 20% over 20 days against 16% over a year (19% over the last 10), 7 days of 1%+ in the last 20; 70% of large caps above their 20-day average, 46% above the 50-day, 51% above the 200-day; AI names move together (0.77); stocks and long bonds against each other (-0.68). Days like today since 2016 (47 days in 8 stretches): higher six sessions later on 42% of them, 80% of the outcomes between -4.2% and +3.9%.",
+    "next_to_watch": "Bonds. The 10-year passed 5.10% today and three auctions in two days sold badly; the Fed's minutes come at 14:00. The index is 0.4% above its 200-day line."
+  },
+  "movement": {
+    "seen": "SPY opened 737.67 (-0.12%), made its high at 09:38 (738.67) and slid from there; the low, 734.55, came at 13:44, forty minutes after the 7-year note auction; closed 736.27: -0.19% open to close, -0.31% on the day, the high-low range 0.56%. The auction (reports after the close, as a web search summarised them, not read in full): $44 billion sold at 4.985% against 4.708% in November, the widest miss against the pre-sale yield since December 2023 and the thinnest bidding since 2021; the 10-year touched 5.10%, a multi-week high. Chips gave Monday's bounce back: SMH -1.74% on the day (-0.79% from its open), Micron -4.5% (the reports name worry about competition from China's CXMT), NVDA -1.2%, AVGO -1.5%; Alphabet -1.6%, Meta -1.0%. Energy rose with oil falling (XLE +1.3%, the oil fund -1.75%); health care +0.2%. QQQ -0.26% from its open, IWM -0.09%; the long-bond fund -0.28% on the day and +0.09% from its open; the dollar fund +0.47%, gold -1.45%, the volatility fund +1.2%. Moderna +6.9% with no cause found. After hours at 16:37 (Webull): SPY -0.04%, QQQ -0.05%, SMH -0.06%.",
+    "changed": "The reading's label went from `rising` to no clear direction: the one-month gain fell from +3.4% to +1.4% as its first day moved, and the index sits 0.4% over its 200-day average. Fewer large caps are above their 50-day averages each day (51%, 48.5%, 46%). What pushed today was the bond market, not the two stories of the weekend: neither Beijing's answer to the chip law nor a second step around Cuba came. The last six sessions moved 0.02%, 0.03%, 0.81%, 0.49%, 0.28% and 0.19% open to close.",
+    "would_confirm_a_turn": "A close under about 733 (the adjusted 200-day average) with chips leading down and yields up again would put the index back under the line it crossed on 12-23. One such day would be a reading, not a turn."
+  },
+  "forecast": {
+    "expected_gap": "About flat as of 16:37 (SPY -0.04% after hours). No 08:30 release on Wednesday. Chicago PMI at 09:45 (56 expected, 57.4 before) by Webull's list today, which showed it on Thursday when read on Monday; oil inventories at 10:30; the Fed's minutes of the 8-9 December meeting at 14:00.",
+    "by_gap": "Three tables by gap bucket and one small count. Every Wednesday since 2016 (521): 65%, 52%, 53%, 53%, 67% closed above the open. Volatile days (20-day volatility of 22% or more, 388; today's 20% is under that line): 57%, 48%, 56%, 56%, 59%. Volatile Wednesdays (81, 9 to 30 a bucket): 58%, 50%, 57%, 56%, 89%. The sessions between Christmas and the year's end, 2016 to 2025: 18 of 41 closed above the open, and this year's two so far split one each way. The Wednesday tables hold the Fed's decision days; tomorrow has only the minutes. For a flat open: 53%, 56% and 57% against the small count's 44% -> 0.56, 0.50, 0.52, 0.53, 0.58. None is a call.",
+    "size": "Open to close under 1%: every Wednesday 43%, 73%, 89%, 86%, 79% by bucket; volatile days 38%, 61%, 74%, 63%, 55%; volatile Wednesdays 42%, 58%, 73%, 50%, 78%; the year-end sessions 36 of 41; the volatility arithmetic 0.69 whatever the gap. The minutes at 14:00 are a reason not to go above the arithmetic by more than about ten points for a flat open: -> 0.42, 0.66, 0.78, 0.72, 0.62.",
+    "above_prev": "Close above 736.27: 0.52 before the gap is known (Wednesdays 57%, volatile days 53%). The morning revises it when the open is seen.",
+    "range": "80% for the close: 724 to 748 (about 1.6% either side).",
+    "why": "Nothing one-sided for the direction. Yields are rising on poor auctions and that is the one thing with a direction to it, but today it took a third of a percent off the index and no more, and what the minutes say about more rate rises is not known tonight. The size claims lean on six quiet sessions and on the year-end count.",
+    "wrong_if": "The minutes read as a promise of an early rise and the 10-year goes through today's 5.10% in the afternoon: then the flat-open size claim is the one at risk. Or Beijing's answer arrives inside the session."
+  },
+  "overnight": "Nothing directional is held (R1), real or shadow: no position was opened today.",
+  "scoring": "python -m zoh.research.forecasts --score after Wednesday's close; the bucket that matches the official open is scored, the others are void.",
+  "vol_model": {
+    "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-29 as a normal spread (not a claim; set beside the size claims)",
+    "p_quiet_under_1pct": 0.69,
+    "p_above_prev_by_gap": {
+      "-1.0": 0.15,
+      "-0.5": 0.3,
+      "0.0": 0.5,
+      "+0.5": 0.7,
+      "+1.0": 0.85
+    }
+  },
+  "claims": [
+    {
+      "id": "oc_up_gap_dn_big",
+      "horizon": "day",
+      "p": 0.56,
+      "kind": "close_above_open",
+      "date": "2026-12-30",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "oc_up_gap_dn",
+      "horizon": "day",
+      "p": 0.5,
+      "kind": "close_above_open",
+      "date": "2026-12-30",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "oc_up_gap_flat",
+      "horizon": "day",
+      "p": 0.52,
+      "kind": "close_above_open",
+      "date": "2026-12-30",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "oc_up_gap_up",
+      "horizon": "day",
+      "p": 0.53,
+      "kind": "close_above_open",
+      "date": "2026-12-30",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "oc_up_gap_up_big",
+      "horizon": "day",
+      "p": 0.58,
+      "kind": "close_above_open",
+      "date": "2026-12-30",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "quiet_gap_dn_big",
+      "horizon": "day",
+      "p": 0.42,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-30",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "quiet_gap_dn",
+      "horizon": "day",
+      "p": 0.66,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-30",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "quiet_gap_flat",
+      "horizon": "day",
+      "p": 0.78,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-30",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "quiet_gap_up",
+      "horizon": "day",
+      "p": 0.72,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-30",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "quiet_gap_up_big",
+      "horizon": "day",
+      "p": 0.62,
+      "kind": "abs_open_close_under",
+      "date": "2026-12-30",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "above_prev",
+      "horizon": "day",
+      "p": 0.52,
+      "kind": "close_above",
+      "date": "2026-12-30",
+      "level": 736.27,
+      "written": "2026-12-29T16:39:06-05:00"
+    },
+    {
+      "id": "range80",
+      "horizon": "day",
+      "p": 0.8,
+      "kind": "close_between",
+      "date": "2026-12-30",
+      "low": 724.0,
+      "high": 748.0,
+      "written": "2026-12-29T16:39:06-05:00"
+    }
+  ],
+  "zh": "周三（12-30，今年倒数第二个交易日）：今天标普平开后一路小跌，13:44 见低点（七年期国债拍卖很差，十年期利率一度到 5.10%），收 736.27，开到收 −0.19%，全天 −0.31%。芯片把周一的反弹还了回去（芯片 ETF −1.7%，美光 −4.5%），能源涨 1.3%。环境读数从「上升中」变回「没有明显方向」，标普只比 200 日均线高 0.4%。明天 8:30 没有数据，14:00 公布美联储 12 月会议纪要。按开盘跳空分档，收在开盘价上方：低开超过 1% 0.56；低开 0.3%–1% 0.50；平开 0.52；高开 0.3%–1% 0.53；高开超过 1% 0.58。开到收在 1% 以内：0.42、0.66、0.78、0.72、0.62。收在 736.27 上方 0.52；80% 区间 724–748。不下注，不留过夜的方向单。"
+}
