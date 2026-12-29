@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-29T07:57-05:00",
+ "as_of": "2026-12-29T10:02-05:00",
  "since": "2026-12-28T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-29 09:31",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/digi-power-x-secures-21-4-million-customer-deposit-for-nvidia-gpu-deployment-ce7959d8da89f222"
+  },
+  {
+   "time": "12-29 09:01",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "ASML Reports Strong Gross Margins and Outlines Production Expansion Plans",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9461849/asml-has-more-to-lose-in-china-than-chipmaking-equipment-sales"
+  },
+  {
+   "time": "12-29 08:02",
+   "symbols": [
+    "CRM"
+   ],
+   "rating": "",
+   "headline": "Dark Matter Technologies Announces Integration Between Salesforce and Empower LOS",
+   "source": "fiscal.ai",
+   "url": "https://www.yourvalley.net/stories/dark-matter-technologies-connects-salesforce-and-empower-to-move-mortgage-leads-to-loans-without,753327"
+  },
+  {
+   "time": "12-29 08:01",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Releases Research on 2027 Outlook for Market Laggards",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/laggard-trade-warum-goldman-sachs-fuer-2027-auf-die-nachzuegler-schaut-1036854199"
+  },
   {
    "time": "12-29 07:32",
    "symbols": [

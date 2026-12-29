@@ -1,4 +1,4 @@
-# Headlines since 2026-12-28 16:00 ET (as of 2026-12-29 07:57 ET)
+# Headlines since 2026-12-28 16:00 ET (as of 2026-12-29 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -6,6 +6,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 |---|---|---|---|
 | 12-29 07:32 | COIN | target down | BTIG Lowers Coinbase Global Price Target to $170 |
 | 12-28 19:02 | LMT | upgrade | Lockheed Martin Wins $100 Million US Navy Contract for F-35 Software Upgrades |
+| 12-29 09:31 | NVDA |  | Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment |
+| 12-29 09:01 | ASML |  | ASML Reports Strong Gross Margins and Outlines Production Expansion Plans |
+| 12-29 08:02 | CRM |  | Dark Matter Technologies Announces Integration Between Salesforce and Empower LOS |
+| 12-29 08:01 | GS |  | Goldman Sachs Releases Research on 2027 Outlook for Market Laggards |
 | 12-29 06:32 | META |  | Kingdom Holding Sells Stakes in Meta Platforms, Inc. and Other Global Companies for $2.07 Billion |
 | 12-29 06:32 | TSLA |  | NHTSA Opens Engineering Analysis into Tesla Door Handles |
 | 12-29 06:32 | TSLA |  | Judge Closes Tesla-Musk SEC Settlement Fund |
