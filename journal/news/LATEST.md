@@ -1,4 +1,4 @@
-# Headlines since 2026-12-28 16:00 ET (as of 2026-12-29 13:46 ET)
+# Headlines since 2026-12-28 16:00 ET (as of 2026-12-29 14:16 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -6,6 +6,10 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 |---|---|---|---|
 | 12-29 07:32 | COIN | target down | BTIG Lowers Coinbase Global Price Target to $170 |
 | 12-28 19:02 | LMT | upgrade | Lockheed Martin Wins $100 Million US Navy Contract for F-35 Software Upgrades |
+| 12-29 14:02 | COIN |  | Federal Judge Halts Single-Stock Perpetuals Trading on Coinbase |
+| 12-29 14:02 | META |  | Meta CEO to Testify Before U.S. House Panel on AI |
+| 12-29 14:01 | WMT |  | States Reportedly Considering Fines Against Walmart and Amazon Over Low-Wage Worker Medicaid Usage |
+| 12-29 14:01 | COST |  | John Lee Hooker Legacy Spirits Launches Bourbon at Costco |
 | 12-29 11:01 | LLY |  | Eli Lilly and King Faisal Specialist Hospital (KFSH) Announce Radiopharmaceutical Manufacturing Agreement |
 | 12-29 11:01 | COST |  | TRIP Calming Drinks Launches Nationally at Costco |
 | 12-29 09:31 | NVDA |  | Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment |

@@ -1,7 +1,47 @@
 {
- "as_of": "2026-12-29T13:46-05:00",
+ "as_of": "2026-12-29T14:16-05:00",
  "since": "2026-12-28T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-29 14:02",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Federal Judge Halts Single-Stock Perpetuals Trading on Coinbase",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/federal-judge-halts-single-stock-perpetuals-trading-on-coinbase-kalshi-bitnomial-ce7959d8dd8af524"
+  },
+  {
+   "time": "12-29 14:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta CEO to Testify Before U.S. House Panel on AI",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ceos-of-ai-giants-to-testify-feb-9-before-house-panel-ce7959d8da80ff21"
+  },
+  {
+   "time": "12-29 14:01",
+   "symbols": [
+    "WMT"
+   ],
+   "rating": "",
+   "headline": "States Reportedly Considering Fines Against Walmart and Amazon Over Low-Wage Worker Medicaid Usage",
+   "source": "fiscal.ai",
+   "url": "https://insurancenewsnet.com/oarticle/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid-4"
+  },
+  {
+   "time": "12-29 14:01",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "John Lee Hooker Legacy Spirits Launches Bourbon at Costco",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/965379548/john-lee-hooker-legacy-spirits-makes-costco-debut-with-award-winning-boogie-chillen-bourbon"
+  },
   {
    "time": "12-29 11:01",
    "symbols": [
