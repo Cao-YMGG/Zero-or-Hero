@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-29",
+  "bias": "none",
+  "confidence": 0.2,
+  "p_up": 0.51,
+  "summary": "No SPY bet. SPY is 738.36 at 08:30, -0.03% from Monday's 738.58: a flat open. The night brought nothing new on Monday's two stories (no Chinese measure against the chip law found, no second step around Cuba); what moved is bonds, with the 10-year near 5.1% after two weak auctions. There is no 08:30 release. Last night's forecast for a flat open stands: 0.51 for a close above the open. No sniper: the morning's target changes on our names are cuts, and the Eli Lilly line is an old target.",
+  "reasons": [
+    "Pre-market (Webull): SPY 738.36 at 08:30 (-0.03%; 738.29 at 07:58), QQQ -0.19%, SMH -0.67% (against a close adjusted for a distribution of about 17 cents), TLT -0.31%, USO -0.51%, VIXY +0.30%, UUP +0.23%; IWM -0.20% at 07:58. Mega caps at 07:58: XOM +0.4%, MSFT +0.3%, UNH +0.2%, JPM +0.1%, NVDA 0.0%, AAPL 0.0%, LLY 0.0%, GOOGL -0.1%, TSLA -0.2%, META -0.2%, AMZN -0.3%, MU -0.5%, AVGO -0.6%, AMD -1.0%, INTC -1.4%. None moves 2%; by Webull's pre-market list the twelve largest companies are all within 0.7% of their closes.",
+    "The night's news (searched 07:58 and 08:05; Yahoo, Reuters, CNBC and others as a web search summarised them, not read in full): S&P futures about -0.1% and Nasdaq futures -0.2% to -0.3%, 'little changed as investors weigh the next move with Cuba'. Nothing new on either of Monday's stories: no Chinese measure against the chip law in the feed or in the searches, no second step around Cuba. Asia closed higher with Korea in front; London and Frankfurt were flat late in their morning.",
+    "Bonds are what moved: the 10-year yield about 5.08% to 5.10% early, from 5.04% (one report calls it a ninth daily rise in a row, not checked). Reasons the reports give: Monday's 2-year and 5-year auctions sold at higher yields than expected, attacks on shipping in the Strait of Hormuz, and the Fed's minutes on Wednesday. I did not read Monday's auction results yesterday; they are in today's reports. The 7-year auction's result comes at 13:00. Oil: Brent fell 0.7% to $87.58 on Monday and the reports say crude rose again today; the oil fund traded up to +1.2% overnight and is lower now.",
+    "Last night's forecast for a flat open (a gap inside 0.3%): close above the open 0.51, an open-to-close move under 1% 0.79, a close above 738.58 0.51. All three stand and nothing is revised: there is no 08:30 release, and the bond move comes without a data print, with the dollar fund 0.2% higher and stock futures a tenth lower. The base rates behind 0.51: Tuesdays with a flat open 51% (280), volatile days 56% (102), the sessions between Christmas and the year's end 44% (41).",
+    "Not a put day (S4): yields are up and the dollar a little, but futures are barely red and there is no data.",
+    "Sniper: none. The rating lines in journal/news/LATEST.md (07:57): BTIG lowered Coinbase's target ($240 to $170: a cut, and no put day); a Lockheed line tagged `upgrade` is a Navy contract for software upgrades, a false tag. TD Cowen lowered Exxon's target from $193 to $189 (the feed's summary): a cut. Morgan Stanley's 'buy recommendation' on Eli Lilly with a $1,596 target (16:31 Monday, tagged to Morgan Stanley) is not a change: $1,596 is the target it left on 12-15, when it went to $1,795 (Webull's news for LLY and a web search); Webull has no rating item on Lilly since. A stale line, and Lilly is flat.",
+    "Company headlines on our names since Monday's close, each read. With a figure: Kingdom Holding sold stakes in Meta and other companies for $2.07 billion together (a holder's sale, small against Meta); JPMorgan handled a $747 million payment for Zain (a service); an Apollo subsidiary finalised a lease of up to $51.3 billion of GPU pods to SpaceX over five years (the financing of the purchase reported on 12-23, and NVDA is flat before the open); a $6.2 million award against Walmart (small). Without one: NHTSA opened an engineering analysis of Tesla's door handles (a negative, and a put idea needs a put day); Chevron set a record for Venezuelan exports in November while the President criticised its chief executive in public (one each way); Broadcom's cooling work with Frore; Meta's video model at Higgsfield; Super Micro named in Singapore's Megaspeed case. None is listed as an idea.",
+    "A miss of mine on Monday, found in the other Claude's files: Meta's -1.1% had a story I did not find, the Financial Times on OpenAI missing its internal targets for the quarter (CoreWeave, Nebius and Oracle fell on it too). I had searched the credit-insurance line only and wrote Meta as moving with its group.",
+    "No idea listed (T6): nothing on our names this morning is something I would back, and the list may be empty.",
+    "Earnings window (R3): none of our names reports within ten sessions; JPMorgan (01-14) comes inside the ten on Thursday. Lilly's fourth-quarter results are expected on 3 February (a Benzinga line).",
+    "Theme model at the 12-28 close: optical `turning` (three flags); chips back to neutral with one flag (REL_WEAK) after Monday's rise; internet no longer heating; no theme reads heating. Drop lights: none lit. Monday's map was wrong on the day (chips, listed as cooling, rose 2% from the open): the map describes, it does not forecast (R6).",
+    "The bot: GitHub's own schedule started it today. A scheduled Trade run was created at 08:28:05 ET, waited for 08:30 and its morning job started at 08:30:13; this round dispatched nothing. Watch day 6 of 8 (SUNDAY_TESTS 97). Variants that can act today: spy_open_drive and its put twin (a 0.5% move from the open by 10:00; on 372 flat opens since 2024-02 that came on 5%). The champion scans a single stock only on days with a same-day expiry, which NVDA does not have on a Tuesday; stock_open_drive and meta_follow2 do not trade on Tuesdays; claude_bias and the sniper stay idle."
+  ],
+  "events": [
+    "No 08:30 release. 09:00 Case-Shiller and FHFA home prices (October); 10:30 Dallas Fed services; 13:00 the 7-year note auction (Webull's calendar). Nothing at 10:00: the Conference Board's December consumer confidence, usually the last Tuesday's, came out a week early on 12-22 (92.2 from 102.4; a web search).",
+    "Wednesday 14:00 the Fed's minutes; Thursday jobless claims and the year's last session; Friday closed. Open: China's answer to the chip law (effective 1 January), any second step around Cuba."
+  ],
+  "inputs": {
+    "spy_premarket_pct": -0.03,
+    "qqq_premarket_pct": -0.19,
+    "vixy_premarket_pct": 0.3,
+    "uso_premarket_pct": -0.51,
+    "tlt_premarket_pct": -0.31,
+    "uup_premarket_pct": 0.23,
+    "overnight": "SPY's extended range 737.43-738.90 by 07:58. Asia higher, Korea leading (a headline; no figures found for Tokyo or Hong Kong). FTSE and DAX about -0.05% late in their morning."
+  },
+  "rotation": {
+    "heating": [],
+    "cooling": [
+      "optical by the model, turning (one week -8.8%)"
+    ],
+    "note": "One-week and one-month returns to the 12-28 close (raw closes; the week starts at 12-18, the month at 11-25): energy +5.4% / +1.6%, industrials +4.3% / +10.7%, power +2.9% / +18.2%, internet +2.6% / +5.9%, health +2.3% / 0.0%, banks +1.0% / -0.4%, consumer +1.0% / -5.4%, GPU (NVDA) +0.4% / -4.8%, disk -1.4% / +30.1%, CPU -3.5% / +14.1%, memory -6.2% / +21.6%, optical -8.8% / +21.3%. SPY +1.5% / +3.4%, QQQ +0.3% / +7.2%, IWM +0.1% / -0.2%, SMH -3.7% / +7.2%, IGV -0.2% / +9.7%, XLF +2.3% / -0.6%, XLV +2.3% / -0.9%, XLE +4.4% / +3.0%, XLY +0.9% / +1.1%, XLI +2.6% / +4.5%. No theme reads heating by the model, so none is listed; the week's leaders are energy and industrials. Industry events: the chip law takes effect on 1 January; attacks on shipping in the Strait of Hormuz (energy).",
+    "theme_state": {
+      "chips": "neutral (turn REL_WEAK)",
+      "internet": "neutral (heat BREADTH_UP, PERIPH_UP)",
+      "software": "neutral (heat BREADTH_UP)",
+      "banks": "neutral (turn RATIO_LOW)",
+      "health": "neutral",
+      "energy": "neutral (heat REL_STRONG, BREADTH_UP)",
+      "consumer": "neutral",
+      "industrials": "neutral (turn PERIPH; heat BREADTH_UP)",
+      "power": "neutral (heat BREADTH_UP)",
+      "optical": "turning (REL_WEAK, DIVERGE, BREADTH; heat PERIPH_UP)",
+      "lights": "none lit at the 12-28 close"
+    }
+  },
+  "sniper": null,
+  "opportunities": [],
+  "zh": {
+    "summary": "今天不下注。标普盘前 738.36（08:30），和周一收盘几乎一样（-0.03%），算平开。昨天那两件事（芯片出口管制法案、美国打击古巴）一夜没有新进展：没查到中方的具体反制，古巴那边也没有下一步。动的是债券：周一两场国债拍卖卖得不好，十年期利率升到 5.1% 左右。今天 8:30 没有数据。昨晚给平开这一档的「收在开盘价上方」是 0.51，今早没改，不到下注要的门槛。",
+    "sniper": "今天没有狙击：今早我们名单上的目标价变动都是下调（埃克森从 $193 调到 $189，Coinbase 从 $240 调到 $170），今天又不算看跌日。礼来那条「摩根士丹利给买入、目标价 $1,596」是旧消息：$1,596 是它 12 月 15 日之前的旧目标价，现在是 $1,795。也没有列任何想法。",
+    "heating": "模型没有判任何板块偏强（近一周涨得多的是能源 +5.4%、工业 +4.3%）",
+    "cooling": "光通信（模型判转弱，一周 −8.8%）；芯片周一反弹后回到中性"
+  },
+  "generated_at": "2026-12-29T08:31:00-05:00"
+}
