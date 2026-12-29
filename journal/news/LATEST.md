@@ -1,4 +1,4 @@
-# Headlines since 2026-12-28 16:00 ET (as of 2026-12-29 10:32 ET)
+# Headlines since 2026-12-28 16:00 ET (as of 2026-12-29 11:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -6,6 +6,8 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 |---|---|---|---|
 | 12-29 07:32 | COIN | target down | BTIG Lowers Coinbase Global Price Target to $170 |
 | 12-28 19:02 | LMT | upgrade | Lockheed Martin Wins $100 Million US Navy Contract for F-35 Software Upgrades |
+| 12-29 11:01 | LLY |  | Eli Lilly and King Faisal Specialist Hospital (KFSH) Announce Radiopharmaceutical Manufacturing Agreement |
+| 12-29 11:01 | COST |  | TRIP Calming Drinks Launches Nationally at Costco |
 | 12-29 09:31 | NVDA |  | Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment |
 | 12-29 09:01 | ASML |  | ASML Reports Strong Gross Margins and Outlines Production Expansion Plans |
 | 12-29 08:02 | CRM |  | Dark Matter Technologies Announces Integration Between Salesforce and Empower LOS |
