@@ -194,6 +194,15 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
     2026-12-28, main session: the first of the two was read (Log): Londono and Samadi, International Finance
     Discussion Papers 1376; the 1.34 is right and is for options one to three weeks out, not for same-day ones.
     Knox et al. is still to read.
+    2026-12-29, main session: Knox et al. read in part from the June 2025 draft on the NBER conference site (Log).
+    Item 11 is done.
+12. Bogousslavsky, Muravyev, "An Anatomy of Retail Option Trading" (2024): what retail buyers of short-dated
+    options pay and lose, by days to expiry. Cited by Knox et al.; near item 8's question, and an open copy may exist.
+13. Bryzgalova, Pavlova, Sikorskaya, "Retail Trading in Options and the Rise of the Big Three Wholesalers"
+    (Journal of Finance 2023): the spread a small order pays. For FILLS.md and the cost bracket.
+14. The Federal Reserve's note of October 2025, "Which days matter for global equity markets? Using options to
+    price events in the global calendar" (federalreserve.gov), and the authors' page pricingthecalendar.com (not
+    opened): which coming days the option market prices as events. Context for the evening forecast, never a rule.
 
 ## Log
 
@@ -674,3 +683,45 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
 - **Verdict:** `context` for the rules: R7 and the event-day skip stand as written. The `test` part goes to the
   candidates as a second half of C3, not as a new candidate: the price of a data day's same-day option beside the
   size of the day.
+
+### 2026-12-29 (Tue, 12:13 ET) — Knox, Londono, Samadi, Vissing-Jorgensen, "Equity Premium Events" (main session)
+- **Source and how read:** the draft of June 2025 (authors at the Federal Reserve Board), from the NBER conference
+  site (conference.nber.org/conf_papers/f218782/f218782.pdf); the fetch tool could not read the file's text and the
+  saved copy was turned into text. Read as `paper`, in part: the abstract, the introduction, the data section,
+  sections IV.A and IV.B.1 (macro releases, by options and by nearly a century of returns) and the conclusion,
+  about a third of 60 pages. The tables and figures themselves were not read: every number below is from the
+  authors' prose. Queue item 11, its second paper; the other Claude had given the title and three numbers.
+- **The claim:** the extra return the option market prices for an FOMC, jobs or CPI day is there and is tiny, far
+  under what average returns on those days have suggested; part of the old estimates was good news after the
+  fact.
+- **The source's own evidence:** end-of-day quotes on S&P 500 weekly and daily expirations, October 2016 to
+  December 2023, 1,319 forward periods of one or two days, options with at least a week left in the main tests
+  (same-day ones are kept out on purpose: in early 2020 options under a week grew dearer with no release near, and
+  retail trading sits within 48 hours of expiry). The 39 days priced highest against their neighbours hold 13 FOMC
+  meetings, 9 CPI and 7 jobs releases and the elections. By options the extra for an FOMC day is 0.65 to 1.76 basis
+  points, depending on the measure; days with one of the three releases are 17% of the periods and 23% of the
+  priced premium. By realized returns the same days look far bigger: +25 bp per FOMC day since 1996, +21.66 in
+  Savor and Wilson's 1958-2009 sample (jobs +7.36, CPI/PPI +4.59, the last not significant), +34 in Lucca and
+  Moench's. On dates collected by hand back to 1928 the FOMC number is +11.84 bp (6.85 and 9.55 in the years
+  before and after the published samples), jobs +7.16 (7.47 and 5.16), inflation days nothing material. And the
+  part that matters for method: over 27 years of daily returns and 50 kinds of release, four show +15 bp or more
+  a release and several -15 or less (pending home sales among the first, wholesale inventories among the second),
+  and after the adjustment for having tested 50 none is significant; the best is FOMC at p = 0.21. The other
+  Claude's three numbers for 1958-2009 are the paper's; its 2010-2024 jobs number (5.2) is too; the FOMC and CPI
+  numbers for those years I did not find in the prose. Nothing on costs and nothing to trade: the authors are
+  Federal Reserve economists and sell nothing; they keep a free page of the coming month's priced days.
+- **What our records say:** (1) Direction on a data day: one to two basis points priced, seven to twelve realized
+  over a century, against the fifty to a hundred a same-day option needs from 10:00. No reason to lean a data
+  day's direction claim up, and none to trade it; the event-day skip rests on our own option counts (GATES.md), as
+  before. (2) The method line is the one for us. Fifty release types on 27 years gave several 'effects' of 15 bp
+  that the adjustment removed. We have run about a hundred test items on under three years of option prices, each
+  with its own bar, in both month types and without the best trades, and with no adjustment for the number tried;
+  the other Claude counted 3,334 versions on its side and found none above a tried-once line. Our bars already
+  failed almost everything, which is the same answer from another side. What it adds for the verdict of 01-31:
+  when a variant is reported as meeting line A1 or A2, the report says beside it how many variants and filters
+  were tried on the same prices. That is a line in the report, not a change to the lines of SUNDAY_TESTS 98. (3)
+  Savor and Wilson (12-21) is where the 11 bp came from; this paper says half of the FOMC part did not hold
+  outside their years. The entry of 12-21 stands with that note.
+- **Verdict:** `context`. No candidate. The queue's readable items are used up, so three were added (12 to 14),
+  each on what a small buyer of short-dated options pays or on which days are priced; items 5 and 8 still wait for
+  the study session.
