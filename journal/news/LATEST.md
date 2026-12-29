@@ -1,4 +1,4 @@
-# Headlines since 2026-12-28 16:00 ET (as of 2026-12-29 14:46 ET)
+# Headlines since 2026-12-28 16:00 ET (as of 2026-12-29 15:17 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -6,6 +6,7 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 |---|---|---|---|
 | 12-29 07:32 | COIN | target down | BTIG Lowers Coinbase Global Price Target to $170 |
 | 12-28 19:02 | LMT | upgrade | Lockheed Martin Wins $100 Million US Navy Contract for F-35 Software Upgrades |
+| 12-29 15:01 | AAPL |  | Apple Announces New Year's Promotion in Japan Featuring Limited-Edition AirTags |
 | 12-29 14:02 | COIN |  | Federal Judge Halts Single-Stock Perpetuals Trading on Coinbase |
 | 12-29 14:02 | META |  | Meta CEO to Testify Before U.S. House Panel on AI |
 | 12-29 14:01 | WMT |  | States Reportedly Considering Fines Against Walmart and Amazon Over Low-Wage Worker Medicaid Usage |
