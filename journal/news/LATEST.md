@@ -1,4 +1,4 @@
-# Headlines since 2026-12-29 16:00 ET (as of 2026-12-30 07:57 ET)
+# Headlines since 2026-12-29 16:00 ET (as of 2026-12-30 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -6,6 +6,7 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 |---|---|---|---|
 | 12-30 07:31 | PANW | downgrade | StoneX Downgrades Palo Alto Networks to Hold |
 | 12-29 20:01 | AAPL | rating | Yorkville Ives Reiterates Outperform Rating on Apple |
+| 12-30 09:31 | MSFT |  | Oracle Secures Financing for OpenAI AI Chips |
 | 12-30 07:33 | META |  | Meta Platforms to Pay Italian Data Privacy Fine After Dropping Legal Challenge |
 | 12-30 07:32 | COIN |  | Coinbase Global, Inc. Reports Trading Disruption for Tao |
 | 12-30 07:32 | CRDO |  | Credo Technology Group Holding Ltd CTO Chi Fung Cheng Sells Shares |
