@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-30T11:02-05:00",
+ "as_of": "2026-12-30T11:32-05:00",
  "since": "2026-12-29T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-30 11:03",
+   "symbols": [
+    "INTC"
+   ],
+   "rating": "",
+   "headline": "Intel CEO Hints at Potential Acquisition of Startup Chip Firm",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/intel-ceo-hints-at-acquisition-of-startup-chip-firm-the-information-reports-ce7959d8d18ff520"
+  },
+  {
+   "time": "12-30 11:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Chief AI Officer Apologizes for Remarks at Private Event",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9480319/meta-ai-chief-apologizes-for-using-a-slur-at-a-private-event"
+  },
   {
    "time": "12-30 09:31",
    "symbols": [
