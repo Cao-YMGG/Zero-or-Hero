@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-30",
+ "trend": {
+  "close": 729.61,
+  "vs_20d": 0.0116,
+  "vs_50d": -0.0069,
+  "vs_200d": -0.006,
+  "ret_1m": -0.0013,
+  "ret_3m": -0.0402,
+  "from_1y_high": -0.0605
+ },
+ "volatility": {
+  "vol_10d": 0.1819,
+  "vol_20d": 0.2003,
+  "vol_60d": 0.2242,
+  "vol_1y": 0.1582,
+  "big_days_20": 7,
+  "big_day_share_1y": 0.234
+ },
+ "breadth": {
+  "above_20d": 0.576,
+  "above_50d": 0.432,
+  "above_200d": 0.492,
+  "names": 132
+ },
+ "correlation": {
+  "ai_20d": 0.764,
+  "ai_60d_before": 0.763,
+  "etf_20d": 0.623,
+  "etf_60d_before": 0.439
+ },
+ "leadership": {
+  "etfs": {
+   "DIA": {
+    "ret_1w": 0.0034,
+    "ret_1m": -0.0147
+   },
+   "GLD": {
+    "ret_1w": -0.0226,
+    "ret_1m": -0.0299
+   },
+   "IGV": {
+    "ret_1w": 0.0203,
+    "ret_1m": 0.0693
+   },
+   "IWM": {
+    "ret_1w": -0.0118,
+    "ret_1m": -0.0368
+   },
+   "USO": {
+    "ret_1w": -0.0861,
+    "ret_1m": -0.0521
+   },
+   "VIXY": {
+    "ret_1w": -0.0468,
+    "ret_1m": -0.1345
+   },
+   "UUP": {
+    "ret_1w": 0.0094,
+    "ret_1m": 0.0285
+   },
+   "SMH": {
+    "ret_1w": -0.0147,
+    "ret_1m": -0.024
+   },
+   "TLT": {
+    "ret_1w": -0.0089,
+    "ret_1m": -0.0209
+   },
+   "QQQ": {
+    "ret_1w": 0.0007,
+    "ret_1m": 0.0192
+   },
+   "XLK": {
+    "ret_1w": 0.0031,
+    "ret_1m": 0.0226
+   },
+   "XLP": {
+    "ret_1w": 0.0016,
+    "ret_1m": -0.0244
+   },
+   "XLV": {
+    "ret_1w": 0.0121,
+    "ret_1m": -0.0102
+   },
+   "XLF": {
+    "ret_1w": 0.0033,
+    "ret_1m": -0.0215
+   },
+   "XLU": {
+    "ret_1w": -0.0021,
+    "ret_1m": -0.0049
+   },
+   "XLI": {
+    "ret_1w": 0.0087,
+    "ret_1m": 0.009
+   },
+   "XLY": {
+    "ret_1w": -0.0034,
+    "ret_1m": -0.0194
+   },
+   "XLE": {
+    "ret_1w": 0.0199,
+    "ret_1m": 0.0139
+   },
+   "SPY": {
+    "ret_1w": 0.0012,
+    "ret_1m": -0.0013
+   }
+  },
+  "defensive_1w": 0.0039,
+  "defensive_1m": -0.0132,
+  "tech_1w": 0.0029,
+  "tech_1m": 0.0226,
+  "best_1m": [
+   [
+    "CSCO",
+    0.4
+   ],
+   [
+    "RBLX",
+    0.3944
+   ],
+   [
+    "PANW",
+    0.2945
+   ],
+   [
+    "SHOP",
+    0.2864
+   ],
+   [
+    "ANET",
+    0.2806
+   ]
+  ],
+  "worst_1m": [
+   [
+    "CRDO",
+    -0.2674
+   ],
+   [
+    "MSTR",
+    -0.2153
+   ],
+   [
+    "CRM",
+    -0.2076
+   ],
+   [
+    "NIO",
+    -0.1349
+   ],
+   [
+    "MDB",
+    -0.1297
+   ]
+  ]
+ },
+ "cross_asset": {
+  "spy_tlt_20d": -0.688,
+  "spy_tlt_60d_before": -0.088
+ },
+ "gaps": {
+  "sessions": 10,
+  "gaps": 2,
+  "closed_against": 0
+ },
+ "base_rates": {
+  "state": "within 3 points of today's distance from the 200-day and one-month return, 20-day volatility from 0.75x to 1.33x today's, within 4 points of today's distance from the one-year high",
+  "from": "2016-01-04",
+  "days": 47,
+  "episodes": 12,
+  "first": "2018-04-03",
+  "last": "2026-12-29",
+  "h6": {
+   "n": 44,
+   "up": 0.341,
+   "median": -0.0204,
+   "p10": -0.0536,
+   "p90": 0.0386,
+   "episodes_up": 0.417
+  },
+  "h24": {
+   "n": 43,
+   "up": 0.349,
+   "median": -0.0366,
+   "p10": -0.1104,
+   "p90": 0.0579,
+   "episodes_up": 0.455
+  },
+  "close_3pct_under_within_6": 0.545
+ },
+ "label_zh": "没有明显方向，颠簸正常，AI 股一起涨一起跌，股债反着走。",
+ "changes_zh": [
+  "不再：标普在 200 日均线上方"
+ ]
+}
