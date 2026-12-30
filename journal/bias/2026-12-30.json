@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "bias": "none",
+  "confidence": 0.2,
+  "p_up": 0.52,
+  "summary": "No SPY bet. SPY is 737.20 at 08:30, +0.13% from Tuesday's 736.27, with chips about 1% higher on a report that TSMC plans to raise next year's capital spending by a quarter. The 10-year is still above 5% and the Fed's minutes come at 14:00; oil is down 2% to 3% with no cause found. There is no 08:30 release. Last night's forecast for a flat open (a gap inside 0.3%) stands: 0.52 for a close above the open and 0.78 for an open-to-close move under 1%. No sniper: the morning's target changes on our names are cuts.",
+  "reasons": [
+    "Pre-market (Webull): SPY 737.20 at 08:30 (+0.13%; 737.84 at 07:58, +0.21%), QQQ +0.51%, SMH +1.09%, TLT -0.43%, USO -2.11%, VIXY -0.41%, UUP +0.16%; IWM +0.26% at 07:58. Large caps at 07:58 (Webull's pre-market list): TSM +2.3%, AVGO +1.4%, AMD +1.1%, MU +1.0%, TSLA +0.7%, NVDA +0.5%, AMZN +0.3%, MSFT +0.2%, JPM +0.1%, GOOGL +0.1%, META -0.1%, LLY -0.2%, AAPL -0.2%, WMT -0.2%.",
+    "Why chips are up (journal/news/LATEST.md, 07:57, headlines and the feed's summaries): TSMC is 'reportedly planning a 25% increase' in 2027 capital spending (04:31), and SK Hynix will buy lithography equipment from ASML for 9.31 trillion won (05:02). TSMC is the one large company moving 2% before the open and this is its headline. For our names it is a read-through, and chips read `turning` again in the theme model after Tuesday's fall (three flags): no call on sympathy there (S3).",
+    "Broadcom (+1.4%): Oracle arranged a delayed-draw loan of up to $15.7 billion from Broadcom to pay for AI chips designed by OpenAI (06:31). It has a figure and it is Broadcom's own news, so S3 would allow it; I do not list it. The seller is lending the buyer the money, in a week when the reports are about OpenAI missing its targets and credit insurance on these names at its dearest, and the stock has already moved by the open: the cause table's first line for company news is 'already in the price'.",
+    "The night otherwise (searched 07:58, 07:59 and 08:00; CNBC, Seeking Alpha, Investing.com and others as a web search summarised them, not read in full): S&P futures flat to a few hundredths higher, Nasdaq futures +0.2%; the 10-year above 5.06% after Tuesday's poor 7-year auction; the minutes of the 8-9 December meeting, at which the Fed raised its rate, at 14:00. No Chinese measure against the chip law and no second step around Cuba, in the feed (266 items since Tuesday 16:00) or in the searches; one report has defence stocks lower as the Cuba tension eases. Asia and Europe: not found this morning.",
+    "Oil: the oil fund is lower by 2% to 3% before the open after -1.75% on Tuesday. No cause found: nothing in the feed, and two web searches returned only older reports about talks on the Strait of Hormuz. 'Not found' describes the search. Exxon and Chevron were +0.9% each on Tuesday with oil falling.",
+    "Last night's forecast: Last night's forecast for a flat open (a gap inside 0.3%) stands: 0.52 for a close above the open and 0.78 for an open-to-close move under 1%. A close above 736.27 stays at 0.52 as written: the gap, +0.13%, moves the volatility arithmetic by about three points, too little to revise, so the forecast file is left as it is. The base rates behind 0.52: Wednesdays with a flat open 53% (290), volatile days 56% (102), the sessions between Christmas and the year's end 18 of 41.",
+    "Not a put day (S4): yields are high but lower stock futures, a hot print and a rising dollar are all missing; futures are a little higher.",
+    "Sniper: none. Rating lines in LATEST.md: StoneX downgraded Palo Alto Networks to Hold (a downgrade, not one of our names); an Apple 'reiterates' line is no change. Target changes found in the feed's summaries: Itau BBA lowered NVIDIA from $256 to $168 and Citigroup lowered Bank of America from $60 to $57: both cuts, and a put sniper needs a put day.",
+    "Company headlines on our names since Tuesday's close, each read. With a figure: Meta will pay a 25 million euro fine in Italy (small); the Broadcom loan above. Without one: states are reported to be weighing fines on Amazon and Walmart over workers on Medicaid (a negative, vague, and no put day); Exxon started production at a field in Guyana; Microsoft is on a magazine's list for 2027; a court injunction on perpetual stock contracts that names Costco; Bank of America's survey and stake filings; JPMorgan reduced a small stake. None is listed as an idea.",
+    "Two causes from Tuesday that I did not have last night, from the other Claude's close file (not checked here): Alphabet's -1.6% followed its filing about an intrusion into a cloud test environment in which copies of model code were taken; Micron's -4.5% followed a TrendForce note on first-quarter memory contract prices and the Pentagon taking CXMT off a list. My evening file had Alphabet without a cause.",
+    "No idea listed (T6).",
+    "Earnings window (R3): none of our names reports within ten sessions today; JPMorgan (01-14) comes inside the ten tomorrow, Bank of America and UnitedHealth (01-15) on Monday. TSMC reports on 14 January (a search line), a read-through date for chips.",
+    "Theme model at the 12-29 close: chips and optical `turning` (three flags each); energy, industrials and power neutral with heat flags; nothing reads heating. Drop lights lit: turning and diverge (R6: they are lit on 14% to 26% of evenings and say little alone).",
+    "The bot: GitHub's own schedule started it for the second day running. A scheduled Trade run created at 07:45:56 ET waited for 08:30 and its morning job started at 08:30:13; this round dispatched nothing. Watch day 7 of 8 (SUNDAY_TESTS 97). Variants that can act today: spy_open_drive and its put twin (0.5% from the open by 10:00); nvda_gapdown_put scans (NVDA has a same-day expiry on Wednesdays; it needs a gap down of 1% and NVDA under its open at 10:00, and NVDA is higher before the open; its real orders are paused); stock_open_drive (NVDA or TSLA 0.8% above the open at 10:00) in shadow only, since SMH closed at 444.03 against a 20-day average of about 442.8; meta_follow2 in shadow (META 2% from its open). claude_bias and the sniper stay idle."
+  ],
+  "events": [
+    "No 08:30 release. 09:45 Chicago PMI (56 expected, 57.4 before), 10:30 oil inventories, 14:00 the Fed's minutes of the 8-9 December meeting (Webull's calendar).",
+    "Thursday: jobless claims at 08:30 and the year's last session; Friday closed. The chip law takes effect on 1 January; China's answer is still open."
+  ],
+  "inputs": {
+    "spy_premarket_pct": 0.13,
+    "qqq_premarket_pct": 0.51,
+    "vixy_premarket_pct": -0.41,
+    "uso_premarket_pct": -2.11,
+    "tlt_premarket_pct": -0.43,
+    "uup_premarket_pct": 0.16,
+    "overnight": "SPY's extended range 736.09-738.03 by 07:58. Asia and Europe not found this morning."
+  },
+  "rotation": {
+    "heating": [],
+    "cooling": [
+      "chips by the model, turning again (SMH one week -4.7%; memory -8.4%)",
+      "optical by the model, turning (one week -9.4%)"
+    ],
+    "note": "One-week and one-month returns to the 12-29 close (raw closes; the week starts at 12-21, the month at 11-27): energy +4.9% / +1.5%, health +2.1% / -1.2%, consumer +1.9% / -6.3%, industrials +1.0% / +6.7%, banks +0.5% / -2.5%, internet +0.2% / +3.2%, GPU (NVDA) -0.9% / -6.9%, power -1.5% / +14.9%, disk -2.9% / +19.2%, CPU -5.7% / +5.8%, memory -8.4% / +5.7%, optical -9.4% / +12.5%. SPY +0.7% / +1.1%, QQQ -0.5% / +3.6%, IWM -0.4% / -2.6%, SMH -4.7% / +0.9%, IGV 0.0% / +7.3%, XLF +1.9% / -2.1%, XLV +2.0% / -1.4%, XLE +4.2% / +2.3%, XLY +0.7% / -1.3%, XLI +1.4% / +2.2%. The month's numbers fell by half from yesterday's table because the month's first day moved past a strong session. No theme reads heating by the model; energy leads the week, with the oil fund lower before the open today. This morning chips are the ones rising, as on Monday, when the map was wrong for the day. Industry events: TSMC's reported 2027 spending; the chip law on 1 January.",
+    "theme_state": {
+      "chips": "turning (REL_WEAK, DIVERGE, PERIPH)",
+      "internet": "neutral (heat PERIPH_UP)",
+      "software": "neutral",
+      "banks": "neutral (turn RATIO_LOW)",
+      "health": "neutral",
+      "energy": "neutral (heat REL_STRONG, BREADTH_UP)",
+      "consumer": "neutral",
+      "industrials": "neutral (heat BREADTH_UP)",
+      "power": "neutral (heat BREADTH_UP)",
+      "optical": "turning (REL_WEAK, DIVERGE, BREADTH; heat PERIPH_UP)",
+      "lights": "turning and diverge lit at the 12-29 close"
+    }
+  },
+  "sniper": null,
+  "opportunities": [],
+  "zh": {
+    "summary": "今天不下注。标普盘前 737.20（08:30），比周二收盘高 0.13%。芯片股盘前涨约 1%，原因是有报道说台积电明年的资本开支要增加 25%。十年期利率还在 5% 以上，下午两点公布美联储 12 月会议纪要；油跌了 2% 到 3%，没查到原因。今天 8:30 没有数据。昨晚给这一档的「收在开盘价上方」今早没改，不到下注要的门槛。",
+    "sniper": "今天没有狙击：今早我们名单上的目标价变动都是下调（英伟达从 $256 调到 $168，美国银行从 $60 调到 $57），今天又不算看跌日。博通借给甲骨文最多 $157 亿买芯片这条消息我看了，没有列：卖方借钱给买方，股价盘前已经涨了 1.4%。",
+    "heating": "模型没有判任何板块偏强（近一周涨得多的是能源 +4.9%，但今早油在跌）",
+    "cooling": "芯片、光通信（模型判转弱；芯片 ETF 一周 −4.7%，今早反弹约 1%）"
+  },
+  "generated_at": "2026-12-30T08:30:42-05:00"
+}
