@@ -3,7 +3,20 @@
   "done": false,
   "variants": {
     "claude_bias": {},
-    "meta_follow2": {},
+    "meta_follow2": {
+      "attempts": 1,
+      "entered": true,
+      "shadow": {
+        "contract": "META261230P00702500",
+        "direction": "put",
+        "entry_time": "2026-12-30T12:04:22-05:00",
+        "entry_price": 0.71,
+        "peak": 0.83,
+        "qty": 1,
+        "last": 0.41,
+        "last_time": "2026-12-30T12:33:16-05:00"
+      }
+    },
     "nvda_gapdown_put": {},
     "catalyst_open": {},
     "catalyst_open_hero": {},
