@@ -305,3 +305,27 @@ each part, one line each: the date, what happened, what it suggested, where it s
   97: a cron created at 08:28:05 ET had the bot running at 08:30:13; four more arrived between 15:28 and 15:58 and
   were stopped by the day gate. Five of twelve arrived on the day; on Monday one, at 09:09, with four more after
   the close.
+- 2026-12-30. (1) A fall with no cause found: SPY opened flat, fell from 10:00 and was 1.05% under its open at
+  14:00, before the Fed's minutes; after them it lost another 0.24% and closed above its 14:00 price (-0.92% open
+  to close, range 1.38%). No headline from inside the session was found in the feed or in three web searches; the
+  wraps named the wait for the minutes. Chips led (SMH -2.19% from its open after a gap up on a report of TSMC's
+  spending), software rose. The morning had no evidence pointing down and the grade is `missed` by the rubric;
+  there is nothing to learn about reading from a day whose cause is not known. (2) meta_follow2's trail: the shadow
+  put bought at 0.71 peaked at 3.45; the trail line was 2.07 and the recorded exit 1.71, the bid at the first
+  30-second look under the line; META closed above the strike, so the contract held to the close was worth
+  nothing. On the 29 shadow exits by trail in journal/exits.csv the recorded exit is a median 4% under its line
+  and more than 10% under on 17% of them. A number for the next exits study (how the backtest prices the same
+  exit); no rule. (3) The 200-day average by two measures: 738.07 on raw closes, about 734.0 on dividend-adjusted
+  ones (the environment reading's and the other Claude's). By the first SPY has closed under it since Tuesday, by
+  the second since today. A reading that turns on a line says which closes it uses; Thursday's forecast file
+  does. After a close under the line following four or more closes above it (16 times since late 2016, raw
+  closes) the next session closed above its open on 8 and stayed under 1% on 7: small, one count among six in
+  Thursday's size claim. (4) The other Claude's two same-day SPY put ledgers bought at 09:40 and 10:00 with no
+  threshold (their file, not checked here) on a day our two open-drive ledgers, which look once at 10:00 for 0.5%,
+  had no signal (SPY -0.03%). One day. (5) Moderna, Tuesday's rise with "no cause found": the cause was in the
+  Alpaca feed at 14:02 that day (an appeals court's patent ruling); I had searched the web and not the feed for
+  the symbol. The fresh session found it on Wednesday; the stock added 3.5%. The habit is already written (the
+  news endpoint takes any symbol); it was not followed. (6) Watch day 7 of SUNDAY_TESTS 97: a cron created at
+  07:45:56 ET had the bot running at 08:30:13, the second day in a row without a dispatch; four more arrived
+  between 14:55 and 15:27 (three cancelled in the queue, one stopped by the day gate). Five of twelve on the day
+  by 16:47.
