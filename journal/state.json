@@ -11,10 +11,10 @@
         "direction": "put",
         "entry_time": "2026-12-30T12:04:22-05:00",
         "entry_price": 0.71,
-        "peak": 0.83,
+        "peak": 1.44,
         "qty": 1,
-        "last": 0.75,
-        "last_time": "2026-12-30T12:45:03-05:00"
+        "last": 1.31,
+        "last_time": "2026-12-30T13:15:28-05:00"
       }
     },
     "nvda_gapdown_put": {},
