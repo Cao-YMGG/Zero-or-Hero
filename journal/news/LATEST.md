@@ -1,4 +1,4 @@
-# Headlines since 2026-12-29 16:00 ET (as of 2026-12-30 14:53 ET)
+# Headlines since 2026-12-29 16:00 ET (as of 2026-12-30 15:09 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
@@ -6,6 +6,9 @@ Alpaca news (Benzinga). Rating changes first, then everything else, newest first
 |---|---|---|---|
 | 12-30 07:31 | PANW | downgrade | StoneX Downgrades Palo Alto Networks to Hold |
 | 12-29 20:01 | AAPL | rating | Yorkville Ives Reiterates Outperform Rating on Apple |
+| 12-30 15:01 | META |  | New Details Emerge Regarding Meta's 'Project Vellum' AI Training Initiative |
+| 12-30 15:01 | TSLA |  | Tesla Reports Near-Sellout of Megapack Energy Storage for 2027 |
+| 12-30 15:01 | AMZN |  | Quantum X Labs Validates Encryption Technology via Amazon Braket |
 | 12-30 14:01 | XOM |  | ExxonMobil Executive Comments on Papua LNG Project Strategy |
 | 12-30 14:01 | GS |  | Goldman Sachs Acts as Exclusive Financial Advisor for Sharon AI Financing |
 | 12-30 11:03 | INTC |  | Intel CEO Hints at Potential Acquisition of Startup Chip Firm |
