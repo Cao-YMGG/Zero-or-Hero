@@ -6,16 +6,7 @@
     "meta_follow2": {
       "attempts": 1,
       "entered": true,
-      "shadow": {
-        "contract": "META261230P00702500",
-        "direction": "put",
-        "entry_time": "2026-12-30T12:04:22-05:00",
-        "entry_price": 0.71,
-        "peak": 3.45,
-        "qty": 1,
-        "last": 2.53,
-        "last_time": "2026-12-30T14:46:06-05:00"
-      }
+      "closed": true
     },
     "nvda_gapdown_put": {},
     "catalyst_open": {},
