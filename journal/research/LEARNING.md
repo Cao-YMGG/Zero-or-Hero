@@ -159,6 +159,16 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   2026-12-27: taken onto the list as SUNDAY_TESTS 99 with its bar and run the same day. Bar not met: no set has f*
   above zero without its best three in rising and in falling months (KELLY.md); no larger ledger is proposed.
 
+- **C5. The other side of our own single-stock signals** (from Bryzgalova, Pavlova and Sikorskaya, 12-30). The
+  paper finds retail buyers of short-term options losing and retail sellers of the same contracts making money
+  after costs (2019-11 to 2021-06, mostly single stocks). On our stored real prices, for every stored signal of
+  stock_open_drive and nvda_gapdown_put: sell the option the rule would buy and buy the next strike out as a wing
+  (one contract a leg), with each rule's own exit time, at the trade price and at 10% a side, in rising and falling
+  months, without the best and the worst three, and as an account beside SPY. It is the kind of study line B2 of
+  SUNDAY_TESTS 98 asks for (another structure with its own bar). Bar to write before the run. What speaks against
+  it before any run: R7 found nothing for the seller on SPY, where the quote is cheapest, and a spread pays the
+  quote on two legs; a $500 ledger can carry a defined-risk spread but not a bare short option.
+
 ## Queue
 1. ~~Gao, Han, Li, Zhou, "Market intraday momentum" (JFE 2018), full text~~ 2026-12-11, main session (Log).
 2. ~~Vilkov, "0DTE Trading Rules", full text or the author's data page~~ 2026-12-11, computer (Log; from the replication package).
@@ -198,8 +208,13 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
     Item 11 is done.
 12. Bogousslavsky, Muravyev, "An Anatomy of Retail Option Trading" (2024): what retail buyers of short-dated
     options pay and lose, by days to expiry. Cited by Knox et al.; near item 8's question, and an open copy may exist.
-13. Bryzgalova, Pavlova, Sikorskaya, "Retail Trading in Options and the Rise of the Big Three Wholesalers"
-    (Journal of Finance 2023): the spread a small order pays. For FILLS.md and the cost bracket.
+    2026-12-30: one search found no open copy, only seminar pages with the abstract (about $20 billion of retail
+    trades, 2020 to 2022; option trades nearly half of retail trades by 2022; losses on options "minimal" in the
+    abstract's word, which is not what item 13 finds). Stays in the queue until a copy is found.
+13. ~~Bryzgalova, Pavlova, Sikorskaya, "Retail Trading in Options and the Rise of the Big Three Wholesalers"
+    (Journal of Finance 2023): the spread a small order pays. For FILLS.md and the cost bracket.~~
+    2026-12-30, main session: the published article from London Business School's repository, read in part (Log);
+    candidate C5.
 14. The Federal Reserve's note of October 2025, "Which days matter for global equity markets? Using options to
     price events in the global calendar" (federalreserve.gov), and the authors' page pricingthecalendar.com (not
     opened): which coming days the option market prices as events. Context for the evening forecast, never a rule.
@@ -726,3 +741,39 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
 - **Verdict:** `context`. No candidate. The queue's readable items are used up, so three were added (12 to 14),
   each on what a small buyer of short-dated options pays or on which days are priced; items 5 and 8 still wait for
   the study session.
+
+### 2026-12-30 (Wed, 12:13 ET) — Bryzgalova, Pavlova, Sikorskaya, "Retail Trading in Options and the Rise of the Big Three Wholesalers" (main session)
+- **Source and how read:** Journal of Finance 78(6), 2023, pp. 3465-3514, open access, from London Business
+  School's repository (lbsresearch.london.edu/id/eprint/2827/); the fetch tool could not read the file's text and
+  the saved copy was turned into text. Read as `paper`, in part: the abstract and the introduction (the first
+  five of fifty pages). Sections, tables and the internet appendix not read: every number below is from the
+  introduction's prose. Queue item 13. Item 12 came first in the queue and no open copy was found for it.
+- **The claim:** most option volume in the United States is now retail; half of retail trades are in options
+  with under a week to run, bought through wholesalers who pay the broker for the orders; these traders lose
+  money, and most of what they lose is the spread.
+- **The source's own evidence:** transaction-level reports from November 2019 to June 2021, with a flag for
+  trades done in price-improvement auctions as the mark of a retail order. Retail is put at 62% of all option
+  volume; brokers took $2.4 billion in payment for option orders in 2021 against $1.3 billion for stock orders,
+  nearly 90% of it from three firms. Of retail trades, 50% are in options under a week from expiry, with an
+  average quoted bid-ask spread of 12.6%; 69% of volume is calls; 72% of trades are at the money and 23%
+  slightly out of it, where the quoted spread averages 29%; 42% of trades are of $250 or less, with a quoted
+  spread of 23.5%; the leverage inside a weekly option often passes 50. Held ten days, the whole retail book
+  lost $2.1 billion over the period; the distance between trade prices and mid-quotes adds up to $6.4 billion,
+  against about $0.9 billion of commissions. The losses sit in short-term contracts, and by direction there are
+  two kinds of retail trader: those who buy short-term options and lose, and those who sell them and "make
+  significant profits, even after transaction costs". A third of first-time investors in 2020 had under $500 in
+  the account. The years are the meme-stock years; the contracts are mostly on single stocks; nothing is said
+  on same-day index options. The authors are academics and report no conflicts; the data came from Nasdaq.
+- **What our records say:** (1) The paper describes our seat: a $500 ledger buying one weekly contract of $100
+  to $180 is the "micro" trade with a 23.5% quoted spread. Our own fills on single-stock weeklies were 3% to 20%
+  from the nearest print (FILLS.md) and the studies charge 10% a side: half of 12.6% to 29% is 6% to 15% a
+  side, so the bracket's top is about right for at-the-money contracts and kind to the far ones, which the
+  ledgers stopped buying on 11-09. (2) Our record has the same sign as the buyers': 43 real trades, 13 winners,
+  and 160 shadow trades averaging -20% with the spread paid in full. (3) The line that is new is the sellers'.
+  R7 says the seller has no edge on SPY's same-day options once a cent a leg is paid, at 10:00, with a wing;
+  it does not cover single-stock weeklies, where the buyer overpays most. Whether the other side of our own
+  losing single-stock signals makes anything after its own costs is a question our stored prices can answer;
+  what speaks against it is in the candidate's last sentence.
+- **Verdict:** `context` for the rules and the cost bracket, which stand. One `test` candidate, C5 in the list
+  above. It waits for a Sunday and competes with C1 and C2 for the studies that line B2 of the verdict leaves
+  room for.
