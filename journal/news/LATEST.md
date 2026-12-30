@@ -1,34 +1,25 @@
-# Headlines since 2026-12-28 16:00 ET (as of 2026-12-29 15:42 ET)
+# Headlines since 2026-12-29 16:00 ET (as of 2026-12-30 07:57 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
-| 12-29 07:32 | COIN | target down | BTIG Lowers Coinbase Global Price Target to $170 |
-| 12-28 19:02 | LMT | upgrade | Lockheed Martin Wins $100 Million US Navy Contract for F-35 Software Upgrades |
-| 12-29 15:01 | AAPL |  | Apple Announces New Year's Promotion in Japan Featuring Limited-Edition AirTags |
-| 12-29 14:02 | COIN |  | Federal Judge Halts Single-Stock Perpetuals Trading on Coinbase |
-| 12-29 14:02 | META |  | Meta CEO to Testify Before U.S. House Panel on AI |
-| 12-29 14:01 | WMT |  | States Reportedly Considering Fines Against Walmart and Amazon Over Low-Wage Worker Medicaid Usage |
-| 12-29 14:01 | COST |  | John Lee Hooker Legacy Spirits Launches Bourbon at Costco |
-| 12-29 11:01 | LLY |  | Eli Lilly and King Faisal Specialist Hospital (KFSH) Announce Radiopharmaceutical Manufacturing Agreement |
-| 12-29 11:01 | COST |  | TRIP Calming Drinks Launches Nationally at Costco |
-| 12-29 09:31 | NVDA |  | Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment |
-| 12-29 09:01 | ASML |  | ASML Reports Strong Gross Margins and Outlines Production Expansion Plans |
-| 12-29 08:02 | CRM |  | Dark Matter Technologies Announces Integration Between Salesforce and Empower LOS |
-| 12-29 08:01 | GS |  | Goldman Sachs Releases Research on 2027 Outlook for Market Laggards |
-| 12-29 06:32 | META |  | Kingdom Holding Sells Stakes in Meta Platforms, Inc. and Other Global Companies for $2.07 Billion |
-| 12-29 06:32 | TSLA |  | NHTSA Opens Engineering Analysis into Tesla Door Handles |
-| 12-29 06:32 | TSLA |  | Judge Closes Tesla-Musk SEC Settlement Fund |
-| 12-29 06:32 | XOM |  | TD Cowen Adjusts Price Target on Exxon Mobil |
-| 12-29 06:31 | AVGO |  | Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs |
-| 12-29 06:31 | JPM |  | JPMorgan Chase Facilitates $747 Million Payment for Zain to Syria |
-| 12-29 06:31 | CVX |  | Chevron Sets Record for Venezuelan Oil Exports in November |
-| 12-29 06:31 | V |  | Visa Recognizes Freedom Bank Kazakhstan with Five Awards |
-| 12-29 06:31 | CRM |  | Salesforce CEO Marc Benioff Uses AI Agent to Unfollow Accounts on X |
-| 12-28 22:02 | JPM |  | JPMorgan Chase Decreases Holdings in Liontown Resources |
-| 12-28 22:01 | CVX |  | President Trump Publicly Criticizes Chevron CEO Mike Wirth |
-| 12-28 22:01 | META |  | Higgsfield Integrates Meta's 'Muse Video 2' Model |
-| 12-28 18:02 | SMCI |  | Super Micro Computer Linked to Singapore Criminal Proceedings Against Megaspeed |
-| 12-28 16:31 | WMT |  | Appellate Court Reinstates $6.2 Million Jury Award Against Walmart |
-| 12-28 16:31 | AAPL |  | Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy |
+| 12-30 07:31 | PANW | downgrade | StoneX Downgrades Palo Alto Networks to Hold |
+| 12-29 20:01 | AAPL | rating | Yorkville Ives Reiterates Outperform Rating on Apple |
+| 12-30 07:33 | META |  | Meta Platforms to Pay Italian Data Privacy Fine After Dropping Legal Challenge |
+| 12-30 07:32 | COIN |  | Coinbase Global, Inc. Reports Trading Disruption for Tao |
+| 12-30 07:32 | CRDO |  | Credo Technology Group Holding Ltd CTO Chi Fung Cheng Sells Shares |
+| 12-30 06:32 | BAC |  | Bank of America Survey on Hedge Fund Holdings |
+| 12-30 06:32 | BAC |  | Citigroup Adjusts Price Target on Bank of America |
+| 12-30 06:32 | NVDA |  | Itau BBA Adjusts Price Target on NVIDIA Corporation |
+| 12-30 06:31 | ORCL |  | Oracle Arranges Up to $15.7 Billion Loan From Broadcom for OpenAI AI Chips |
+| 12-30 06:31 | AMZN |  | States Reportedly Considering Fines for Amazon and Walmart Over Low-Wage Workers on Medicaid |
+| 12-30 05:02 | ASML |  | SK Hynix to Purchase DUV Lithography Equipment from ASML for 9.31 Trillion KRW |
+| 12-30 04:31 | TSM |  | Taiwan Semiconductor Manufacturing Plans 25% Boost in 2027 Capital Outlays |
+| 12-29 22:01 | XOM |  | ExxonMobil Commences Oil Production at Liza Field in Guyana |
+| 12-29 22:01 | COST |  | Federal Court Injunction Impacts Perpetual Stock Contracts Including Costco |
+| 12-29 22:01 | MSFT |  | Microsoft Included in Barron's 'Forgotten Forty' List for 2027 |
+| 12-29 20:02 | JPM |  | JPMorgan Chase Reduces Stake in Elsight |
+| 12-29 19:01 | BAC |  | Bank of America Accelerates Post-Quantum Encryption Transition |
+| 12-29 17:31 | PLTR |  | Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Powered by Palantir |
+| 12-29 16:31 | BAC |  | Bank of America Corporation Increases Stake in Vistry Group PLC |

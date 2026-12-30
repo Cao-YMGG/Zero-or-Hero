@@ -1,0 +1,196 @@
+{
+ "as_of": "2026-12-30T07:57-05:00",
+ "since": "2026-12-29T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-30 07:33",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Platforms to Pay Italian Data Privacy Fine After Dropping Legal Challenge",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-platforms-to-pay-italian-data-privacy-fine-after-dropping-legal-challenge-ce7959d8de81f423"
+  },
+  {
+   "time": "12-30 07:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Coinbase Global, Inc. Reports Trading Disruption for Tao",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/flash/1008827006/coinbase-global-inc-trading-is-disabled-sends-receives-are-delayed"
+  },
+  {
+   "time": "12-30 07:32",
+   "symbols": [
+    "CRDO"
+   ],
+   "rating": "",
+   "headline": "Credo Technology Group Holding Ltd CTO Chi Fung Cheng Sells Shares",
+   "source": "fiscal.ai",
+   "url": "https://news.futunn.com/hk/post/1008573253/credo-technology-group-holding-insider-sold-shares-worth-2474011-according"
+  },
+  {
+   "time": "12-30 07:31",
+   "symbols": [
+    "PANW"
+   ],
+   "rating": "downgrade",
+   "headline": "StoneX Downgrades Palo Alto Networks to Hold",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/flash/1008855325/palo-alto-networks-inc-stonex-cuts-to-hold-from-buy"
+  },
+  {
+   "time": "12-30 06:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Survey on Hedge Fund Holdings",
+   "source": "fiscal.ai",
+   "url": "https://europeanbusinessmagazine.com/hedge-funds-pull-in-124bn-as-giants-squeeze-rivals/"
+  },
+  {
+   "time": "12-30 06:32",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Citigroup Adjusts Price Target on Bank of America",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-bank-of-america-to-57-from-60-ce7959d8de8bf322"
+  },
+  {
+   "time": "12-30 06:32",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Itau BBA Adjusts Price Target on NVIDIA Corporation",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/itau-bba-adjusts-price-target-on-nvidia-to-168-from-256-ce7959d8de88ff2d"
+  },
+  {
+   "time": "12-30 06:31",
+   "symbols": [
+    "ORCL"
+   ],
+   "rating": "",
+   "headline": "Oracle Arranges Up to $15.7 Billion Loan From Broadcom for OpenAI AI Chips",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008841930/market-chatter-oracle-arranges-up-to-15-7-billion-loan"
+  },
+  {
+   "time": "12-30 06:31",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "States Reportedly Considering Fines for Amazon and Walmart Over Low-Wage Workers on Medicaid",
+   "source": "fiscal.ai",
+   "url": "https://insurancenewsnet.com/oarticle/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid-5"
+  },
+  {
+   "time": "12-30 05:02",
+   "symbols": [
+    "ASML"
+   ],
+   "rating": "",
+   "headline": "SK Hynix to Purchase DUV Lithography Equipment from ASML for 9.31 Trillion KRW",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/sk-hynix-to-buy-asml-deep-ultraviolet-scanners-for-eur6-5-billion-ce7959d8df8ef520"
+  },
+  {
+   "time": "12-30 04:31",
+   "symbols": [
+    "TSM"
+   ],
+   "rating": "",
+   "headline": "Taiwan Semiconductor Manufacturing Plans 25% Boost in 2027 Capital Outlays",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/taiwan-semiconductor-manufacturing-plans-25-boost-in-2027-capital-outlays-ce7959d8df8efe20"
+  },
+  {
+   "time": "12-29 22:01",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "ExxonMobil Commences Oil Production at Liza Field in Guyana",
+   "source": "fiscal.ai",
+   "url": "https://caribbeannewsglobal.com/category/news/caribbean-news/page/749/?filter_by=popular7"
+  },
+  {
+   "time": "12-29 22:01",
+   "symbols": [
+    "COST"
+   ],
+   "rating": "",
+   "headline": "Federal Court Injunction Impacts Perpetual Stock Contracts Including Costco",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008797078/us-judge-freezes-cftc-authorization-perpetual-stock-contracts-on-coinbase"
+  },
+  {
+   "time": "12-29 22:01",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft Included in Barron's 'Forgotten Forty' List for 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008733779/microsoft-joins-the-forgotten-forty-and-what-else-to-buy"
+  },
+  {
+   "time": "12-29 20:02",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase Reduces Stake in Elsight",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/elsight-says-jpmorgan-chase-ceases-to-be-a-substantial-shareholder-ce7959d8dd81f122"
+  },
+  {
+   "time": "12-29 20:01",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "rating",
+   "headline": "Yorkville Ives Reiterates Outperform Rating on Apple",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9470445/why-yorkville-ives-is-still-bullish-on-apple-stock-for-2027"
+  },
+  {
+   "time": "12-29 19:01",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Accelerates Post-Quantum Encryption Transition",
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-openai-put-banks-on-the-encryption-clock/"
+  },
+  {
+   "time": "12-29 17:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Powered by Palantir",
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/surf-air-mobility-acquire-tuvoli-deal-valued-307-mln"
+  },
+  {
+   "time": "12-29 16:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Corporation Increases Stake in Vistry Group PLC",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9947218"
+  }
+ ]
+}
