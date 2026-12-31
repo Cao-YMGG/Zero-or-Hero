@@ -1221,6 +1221,36 @@ in EVOLUTION.md.
    the result, the stake rule itself (one contract, up to half the ledger) is not changed by this item: no
    alternative met STAKE.md's bar on 12-13.
 
+100. **The expiry clock on a week whose Friday is a holiday (2026-12-31).** A calendar fix, not a study.
+   `same_day_expiry` (zoh/strategy.py) gives the ten Monday-Wednesday-Friday names a same-day expiry on weekdays 0, 2
+   and 4 and every other name on Fridays; on a week whose Friday is an NYSE holiday the Friday expiry falls on
+   Thursday, and the bot does not know. On Thursday 2026-12-31 the broker listed NVDA, META and XOM contracts expiring
+   that day (checked 08:34 ET) and the champion did not scan. It cost no signal: NVDA opened 0.89% lower, under the
+   rule's 1%; meta_follow2's `weekdays` kept it out too, and META was never 2% from its open. To do, through a PR
+   with tests and the replay: a helper that maps a holiday Friday's expiry to the session before it, used by
+   `same_day_expiry`, by the `weekdays` filter of the variants that follow those expiries (meta_follow2) and by
+   realopt's `has_same_day_expiry`. The stored studies are not re-run for it (about ten such days in three years).
+   Next such days: Thursday 2027-03-25 (Good Friday) and Thursday 2027-12-23. Not urgent before March; after the
+   verdict of 01-31 if the bot goes on.
+
+101. **A put day by three opens: oil up, bonds down, stocks down (2026-12-31, from the morning's count).** Found on
+   the morning of 12-31 on that morning's own shape after several cuts: an observation until it holds where it was
+   not found. The count (Alpaca raw daily bars, 2016 to 2026-12-30): USO opening 2% or more above its close with SPY
+   opening 0.2% or more below its own, 75 days, SPY closed above its open on 37; with TLT also opening 0.5% or more
+   lower, 26 days, 7 (27%; mean -0.29%; 2022 one of 7, 2025 two of 4, 2026 three of 13); with TLT flat or higher,
+   41 days, 26. The other Claude recomputed it on Yahoo's bars: 76 / 37 and 26 / 7. On 12-31 itself SPY opened
+   0.18% lower, short of the count's own line, and closed 0.67% under its open. S4 defines a put day by judgment
+   ("aligned macro evidence") on two days of evidence; this would be a measurable form of it. Bar written now,
+   before any run: (a) the same three conditions with QQQ, IWM and DIA each in SPY's place (its own gap, its own
+   open to close): below the open on 60% or more of the days for at least two of the three, with 20 or more days
+   each; (b) SPY's days outside 2026 and inside it separately: 60% or more on both; (c) at option prices: the SPY
+   put nearest 0.35 delta bought at 09:35 on those days since 2024-02 (a cent a leg and 5% a side), out at 15:45:
+   an average above zero without its best two at a cent a leg, with the number of days stated (it will be under
+   20, so a pass is a candidate at most); (d) the mirror (oil 2% lower, bonds higher, stocks higher at the open)
+   reported beside it whatever it shows. If (a) and (b) pass: S4's wording gains this as one named form of aligned
+   evidence for the SPY call, still under the 0.40 bar and still shadow money. If either fails it stays in
+   OBSERVATIONS. It is not one of the studies item 98 waits for; it runs on a Sunday with room.
+
 ## Done
 - **Items 25, 29, 34 (2026-11-01), SNIPERS_REAL.md / snipers.json:** every pre-market sniper (13 with a
   live entry) and intraday pick (10) since 10-01 on real option minute bars, 10% costs each way. Snipers,

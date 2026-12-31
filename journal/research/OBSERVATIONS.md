@@ -329,3 +329,26 @@ each part, one line each: the date, what happened, what it suggested, where it s
   07:45:56 ET had the bot running at 08:30:13, the second day in a row without a dispatch; four more arrived
   between 14:55 and 15:27 (three cancelled in the queue, one stopped by the day gate). Five of twelve on the day
   by 16:47.
+- 2026-12-31. (1) Three opens that pointed one way: the oil fund +4.5%, the long-bond fund -1.14% and SPY -0.18% at
+  the open after a report that strikes on Iran are being weighed; SPY fell to 12:54 (-1.32% from its open) and
+  closed -0.67%, bonds ended -1.74%, their largest fall since 1 December. A count made that morning (the oil fund
+  opening 2% higher, SPY 0.2% lower, TLT 0.5% lower: SPY closed above its open on 7 of 26 days since 2016; with
+  bonds flat or higher, 26 of 41) moved `p_up` from 0.51 to 0.45 and no further. It was drawn on the morning's own
+  shape after several cuts, and by its own line the day is not one of its days (the gap was 0.18%). SUNDAY_TESTS
+  101 holds the bar. (2) A second day on which the fall came after the open-drive ledgers' one look: SPY -0.14% at
+  10:00, -1.32% at 12:54 (Wednesday: -0.03% and -1.29%). Two days; the look at 10:00 is ENTRYMINUTE.md's and item
+  94's question, both answered on years of data. (3) A reading miss: a tariff on refined copper signed overnight
+  had Freeport 11.6% higher before the open; the morning's scan read the forty largest companies and its searches
+  asked about oil. Freeport is on none of our lists and added 0.9% from its open. A habit line went into CLAUDE.md
+  (a search for the morning's list of the biggest pre-market movers, and one for what else was signed or announced). (4) The energy gap that was not listed:
+  the fund opened 1.03% higher on oil's 5% and closed 0.91% under its open while Exxon and Chevron held theirs;
+  oil itself added nothing after the open (+0.06%). One day; the sector-move record stands at 23 ideas, 43% right.
+  (5) The expiry clock does not know a holiday Friday: on Thursday 12-31 the ten Monday-Wednesday-Friday names had
+  a same-day expiry and the champion did not scan (no signal lost: NVDA's gap was 0.89%). SUNDAY_TESTS 100. (6) The
+  option market's own price for each coming day is published daily (pricingthecalendar.com, LEARNING.md): at
+  Wednesday's close it had 12-31 above the 80th percentile before the Times report was out. From tonight the
+  evening forecast writes the next session's row down beside its arithmetic. (7) Watch day 8 of SUNDAY_TESTS 97,
+  the last: a cron created at 08:01:25 ET had the bot running at 08:30:13, the third morning in a row without a
+  dispatch; four more arrived between 15:14 and 15:43 (three cancelled, one stopped by the day gate). Of the
+  eight days only 12-28 needed the dispatch. (8) The year: SPY +6.1% on raw closes, -1.3% in December, -5.1% in
+  the fourth quarter; the December month forecast (0.58 up from 716.70) was right by 0.9%, the first month scored.
