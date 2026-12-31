@@ -232,6 +232,11 @@ software or at 0.35 delta. rating_open is retired (R4). The numbers stay where t
   is searched once before the open for what was said since the close. 12-23: "SpaceX to Acquire $250 Billion in
   NVIDIA Chips in 2027" stood in the file at 06:31 and the bias did not mention it (NVDA +5.1% from its open); the
   President's remarks on the chip bill had been reported overnight and the file said the feed had no word.
+- Beside the search on the day's main story, two more before the bias: one for the morning's list of the biggest
+  pre-market movers (CNBC, Yahoo and others publish one), and one for what else was signed, ruled or announced
+  since the close. Webull's list by market value shows the forty largest companies and nothing below them. 12-31: a
+  tariff on refined copper signed overnight had Freeport 11.6% higher before the open; the scan read forty names,
+  the searches asked about oil, and the bias did not have it (the other Claude did).
 - A mega cap moving >= 2% pre-market with no visible headline is a question, not a non-event: search its own news and
   its peers' overnight results (SK Hynix/Samsung/TSMC for memory and chips, ASML for equipment).
   When the feed, Webull and a first web search show nothing, search once more in the thorough mode for the company's
