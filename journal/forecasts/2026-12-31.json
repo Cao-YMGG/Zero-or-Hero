@@ -179,7 +179,47 @@
       "low": 718.0,
       "high": 741.0,
       "written": "2026-12-30T16:44:57-05:00"
+    },
+    {
+      "id": "oc_up_gap_dn_rev",
+      "horizon": "day",
+      "p": 0.45,
+      "kind": "close_above_open",
+      "date": "2026-12-31",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "revises": "oc_up_gap_dn",
+      "written": "2026-12-31T08:33:05-05:00"
+    },
+    {
+      "id": "oc_up_gap_flat_rev",
+      "horizon": "day",
+      "p": 0.45,
+      "kind": "close_above_open",
+      "date": "2026-12-31",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "revises": "oc_up_gap_flat",
+      "written": "2026-12-31T08:33:05-05:00"
+    },
+    {
+      "id": "above_prev_gap",
+      "horizon": "day",
+      "p": 0.3,
+      "kind": "close_above",
+      "date": "2026-12-31",
+      "level": 729.61,
+      "revises": "above_prev",
+      "written": "2026-12-31T08:33:05-05:00"
     }
   ],
-  "zh": "周四（12-31，今年最后一个交易日，周五元旦休市）：今天标普平开，10 点以后一路跌，14:00 美联储纪要公布前已经比开盘低 1%，14:42 见低点，收 729.61，开到收 −0.92%，全天 −0.90%，高低差 1.38%。芯片领跌（芯片 ETF 开到收 −2.2%，英伟达 −2.6%），软件和微软是涨的。这段下跌没有查到一条 10 点以后才出来的消息；纪要按报道是「多数官员支持继续加息」。环境读数第二天是「没有明显方向」，标普收到 200 日均线下方 0.6%，是 12-22 以来第一次。明天 8:30 有初请失业金，9:45 有芝加哥 PMI，下午没有安排。按开盘跳空分档，收在开盘价上方：低开超过 1% 0.54；低开 0.3%–1% 0.54；平开 0.51；高开 0.3%–1% 0.56；高开超过 1% 0.56。开到收在 1% 以内：0.40、0.62、0.74、0.70、0.60（过去十年的年末最后一天十次都在 1% 以内，但今天刚跌破均线，这类日子的第二天波动偏大）。收在 729.61 上方 0.52；80% 区间 718–741。不下注，不留过夜的方向单。"
+  "zh": "周四（12-31，今年最后一个交易日，周五元旦休市）：今天标普平开，10 点以后一路跌，14:00 美联储纪要公布前已经比开盘低 1%，14:42 见低点，收 729.61，开到收 −0.92%，全天 −0.90%，高低差 1.38%。芯片领跌（芯片 ETF 开到收 −2.2%，英伟达 −2.6%），软件和微软是涨的。这段下跌没有查到一条 10 点以后才出来的消息；纪要按报道是「多数官员支持继续加息」。环境读数第二天是「没有明显方向」，标普收到 200 日均线下方 0.6%，是 12-22 以来第一次。明天 8:30 有初请失业金，9:45 有芝加哥 PMI，下午没有安排。按开盘跳空分档，收在开盘价上方：低开超过 1% 0.54；低开 0.3%–1% 0.54；平开 0.51；高开 0.3%–1% 0.56；高开超过 1% 0.56。开到收在 1% 以内：0.40、0.62、0.74、0.70、0.60（过去十年的年末最后一天十次都在 1% 以内，但今天刚跌破均线，这类日子的第二天波动偏大）。收在 729.61 上方 0.52；80% 区间 718–741。不下注，不留过夜的方向单。",
+  "morning_update": {
+    "time": "2026-12-31T08:33:05-05:00",
+    "why": "SPY is 726.93 at 08:32, -0.37% from 729.61 (Webull; 726.81 at 07:58). After Wednesday's close The New York Times reported that the President is seriously considering a return to large strikes on Iran, with no decision taken: WTI is up 5% to 6% near $80.7, the long-bond fund TLT is 0.99% lower before the open, the dollar fund is above its one-year high and gold is higher. Jobless claims at 08:30 were 188 thousand against 190 expected (Webull's calendar): no surprise. The open is heading for the -1% to -0.3% bucket or the edge of the flat one. A count made this morning on Alpaca daily bars from 2016: the oil fund opening 2% or more higher with SPY opening 0.2% or more lower, 75 days, 49% closed above the open; with TLT also opening 0.5% or more lower, 26 days, 7 (27%; 11 of 34 at 0.3%, 6 of 19 at 0.7%, 22 of 52 with oil at 1%); with bonds flat or higher, 26 of 41. It was found on the morning's own shape after several cuts, so it moves the claim only part of the way: a close above the open goes from 0.54 to 0.45 for the -1% to -0.3% bucket and from 0.51 to 0.45 for the flat one, and the bias p_up is 0.45, no call. The size claims stay as written (0.62 and 0.74; the count's 26 days stayed under 1% on 20). Close above 729.61: 0.52 before the gap was known, 0.30 now (the arithmetic gives about 0.35 for an open 0.4% lower; the tables 27% to 29%; the day leans down). The 80% range for the close stays 718 to 741. Wednesday's `wrong_if` named a fall that goes on without news, a claims number that moves yields and Beijing's answer; what came instead is a war headline, and yields are moving on oil."
+  }
 }
