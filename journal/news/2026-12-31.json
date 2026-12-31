@@ -1,7 +1,17 @@
 {
- "as_of": "2026-12-31T14:46-05:00",
+ "as_of": "2026-12-31T15:12-05:00",
  "since": "2026-12-30T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-31 15:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Cybercab Order Agreement Includes Resale and Buyback Restrictions",
+   "source": "fiscal.ai",
+   "url": "https://www.nottesla.com/reported-cybercab-order-deal-bars-resale-without-written-approval/"
+  },
   {
    "time": "12-31 14:01",
    "symbols": [

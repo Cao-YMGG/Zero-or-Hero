@@ -1,10 +1,11 @@
-# Headlines since 2026-12-30 16:00 ET (as of 2026-12-31 14:46 ET)
+# Headlines since 2026-12-30 16:00 ET (as of 2026-12-31 15:12 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
 | 12-30 18:01 | PINS | downgrade | Wells Fargo Downgrades Pinterest Rating to 'Hold' |
+| 12-31 15:01 | TSLA |  | Tesla Cybercab Order Agreement Includes Resale and Buyback Restrictions |
 | 12-31 14:01 | AMZN |  | Amazon Schedules Next Project Kuiper Mission for January 7 |
 | 12-31 14:01 | META |  | Federal Judge Denies Meta's Bid to Block California Child Safety Law |
 | 12-31 11:01 | JPM |  | J.P. Morgan Asset Management Announces Final December 2026 Distributions for JPMorgan ETFs |
