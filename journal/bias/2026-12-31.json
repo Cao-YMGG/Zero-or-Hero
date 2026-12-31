@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-31",
+  "bias": "none",
+  "confidence": 0.3,
+  "p_up": 0.45,
+  "summary": "No SPY bet, leaning down: p_up 0.45. SPY is 726.93 at 08:32, -0.37% from Wednesday's 729.61, after a report late on Wednesday that the President is weighing new strikes on Iran: oil is up about 5%, the long-bond fund is down about 1% and the dollar is at a one-year high. Jobless claims at 08:30 were in line. Last night's claim for an open 0.3% to 1% lower was 0.54 for a close above the open, and 0.51 for a flat open; this morning both are 0.45, and the size claims stay as written (0.62 and 0.74 for a move under 1%). No sniper: the morning's four target changes on our names are cuts and the estimate is not at the 0.40 a put day needs.",
+  "reasons": [
+    "Pre-market (Webull): SPY 726.93 at 08:32 (-0.37%; 726.81 at 07:58), QQQ -0.59%, SMH -1.01%, TLT -0.99%, USO +4.60%, VIXY +1.60%, UUP +0.23%; IWM -0.46%, the gold fund +0.97%, XLE +1.70% at 08:30. Large caps at 08:30: XOM +1.9%, CVX +1.8%, TSM +0.2%, AAPL -0.3%, JPM -0.3%, AMZN -0.5%, MSFT -0.6%, META -0.7%, TSLA -0.7%, GS -0.8%, GOOGL -1.0%, AVGO -1.2%, NVDA -1.4%, AMD -1.6%, MU -2.1%. Airlines -2% to -3% (UAL, DAL); defence flat (LMT +0.1%, RTX -0.3%). Micron's move has Wednesday evening's headline on its competitors (CXMT off a US list, SK Hynix's equipment order); no other of the forty largest companies moves 2%. Coinbase +3.6% and Robinhood +1.7% rise against their target cuts; not searched.",
+    "The night's story (searched 07:59, 08:00 and 08:03; Yahoo Finance, CNBC, Axios, TipRanks and others as a web search summarised them, not read in full; one Benzinga item on Webull read in summary): The New York Times reported late on Wednesday, citing US and Israeli officials, that the President is seriously considering a return to large strikes on Iran, with no final decision; Axios had him meeting his national security team; Iran is reported to have refused talks before sanctions and the naval blockade are lifted; a prediction market's odds that the ceasefire holds to 8 January went from 75% to 38%. One summary added a Houthi claim of attacks on Saudi energy sites; the next search did not find it: unconfirmed. WTI $80.6 to $80.9 (+5% to +6%; it settled at $76.36), Brent near $88.8; S&P futures -0.4% and Nasdaq futures -0.5% in the reports. The report came after 16:42 on Wednesday by our own after-hours reading then (SPY +0.01%, the oil fund +0.4%). A headline of this kind has both sides: oil producers and gold up; airlines, rate-sensitive groups and long bonds down.",
+    "Yields and the dollar: the long-bond fund -0.99% before the open, its largest pre-market move of the week; the 10-year closed at 5.056% on Wednesday by the other Claude's file (not checked here) and no figure for this morning was found in two searches. The dollar fund +0.23%, above its one-year high. Europe and Asia: most markets are closed or on half days for the year's end; not found.",
+    "08:30: Initial jobless claims were 188 thousand (190 expected, 181 before) and continuing claims 1.637 million (1.679 expected) by Webull's calendar: no surprise.",
+    "Days like this one, counted this morning on Alpaca daily bars from 2016: the oil fund opening 2% or more higher with SPY opening 0.2% or more lower, 75 days: SPY closed above its open on 37 (49%). What separates them is the bond fund. With TLT also opening 0.5% or more lower (today about 1%), 26 days: 7 (27%), mean -0.29%; at 0.3%, 11 of 34; at 0.7%, 6 of 19; with oil at 3%, 5 of 13; with oil at 1%, 22 of 52 (42%). With bonds flat or higher, 41 days: 26 (63%). By year for the 26: 2022 one of 7, 2025 two of 4, 2026 three of 13. The move stayed under 1% on 20 of the 26, the usual share. This is a count made this morning on the morning's own shape after looking at several cuts: it goes to OBSERVATIONS and the Sunday list, and by the rule it does not carry the estimate across a bar.",
+    "The estimate, 0.45: futures, oil, yields and the dollar point the same way, the index closed under its 200-day average (adjusted closes) on Wednesday, and the one count that fits the morning reads about one in three. Against that: a gap is priced at the open (R1), and after a gap of 0.3% to 1% down SPY closed above its open on 58% of Thursdays (89), 48% of volatile days (84) and 62% of volatile Thursdays (21); the year's last session, 4 of 10; and my record on direction shows no skill. So below one half and above the 0.40 a put needs.",
+    "Last night's forecast: Last night's claim for an open 0.3% to 1% lower was 0.54 for a close above the open, and 0.51 for a flat open; this morning both are 0.45, and the size claims stay as written (0.62 and 0.74 for a move under 1%). Close above 729.61: 0.52 last night before the gap was known, 0.30 now. The revised claims were added to journal/forecasts/2026-12-31.json beside the originals at 08:33; the 80% range for the close stays 718 to 741.",
+    "Not a put day (S4): futures are red and yields, oil and the dollar are up, but the estimate is above 0.40 and the 08:30 print was not hot.",
+    "Sniper: none. Rating lines in LATEST.md (07:58): Wells Fargo downgraded Pinterest to Hold (a downgrade, not one of our names). Target changes in the feed's summaries, all cuts: Citigroup on JPMorgan ($350 to $332) and on Goldman Sachs ($1,000 to $850), Bernstein on Coinbase ($250 to $200) and on Robinhood ($160 to $125). A put sniper needs a put day.",
+    "Company headlines on our names since Wednesday's close, each read. With a figure: General Electric's $169.9 million Army contract modification (small for a company of $360 billion); Exxon's $400 million payment to Guyana for flaring (small); a Texas court kept a $315 million contract dispute between MD Anderson and UnitedHealthcare before it (procedural); Musk's statement that Tesla's $10.1 billion solar factory in Texas reaches volume production within twelve months (a timeline for a known project); Goldman advised on financings of $330 million and $280 million (small); an Apple officer's $0.85 million share sale. Without one: Tesla and SpaceX are reported to have lost access to Anthropic's models; Tesla extended its China purchase incentives through January and is expected to post its first annual delivery growth in three years (the count itself comes after the year's end); TSMC said equipment shortages limit wafer output at its Arizona plant; Micron and its competitors; Lilly's savings offer on Zepbound for self-pay patients; Apple's free repairs; Microsoft's AI chief on risks in 2027; Palantir at a record close on projections for its defence platform; Goldman's 2027 forecasts; Bank of America's card data. In the feed between 07:58 and 08:33: Meta settled with Michigan's attorney general on child-safety changes (no figure in the summary); a Meta insider's $1.06 million sale; Baird's list of Tesla's 2027 milestones (no rating change). None is listed as an idea.",
+    "Energy (Exxon +1.9%, Chevron +1.8% before the open on oil's 5%) is not listed either: the cause is a report of a decision not yet taken, and the gap is all that is known of it. Our own record for sector-move ideas: 23 listed, 43% right, 9% paid, -0.51% on average (OPPORTUNITY_SCORES.md).",
+    "No idea listed (T6): no morning put idea without a put day, and no call I would back on this tape.",
+    "Earnings window (R3): JPMorgan (01-14, still the date on Webull's calendar this morning) is inside ten sessions from today; Bank of America and UnitedHealth (01-15) from Monday (as read on 12-24, not rechecked). TSMC reports on 14 January, a read-through date for chips.",
+    "Theme model at the 12-30 close: every theme neutral. Chips and optical carry two turn flags each (DIVERGE, BREADTH) and banks two (DIVERGE, RATIO_LOW), one short of `turning`; energy and industrials have a heat flag (BREADTH_UP). Drop lights lit: diverge (R6: lit on 14% to 26% of evenings).",
+    "Wednesday's fall still has no cause. The other Claude's close file (not checked here) agrees that most of it came before the minutes and found nothing between 10:00 and 12:00; it adds two items I did not have: SpaceX fell about 2% on a report that it trained a model on Claude's output, and the official oil inventories at 10:30 rose 5.0 million barrels against an expected draw.",
+    "Rules that can trade today, a Thursday: the two SPY open-drive ledgers only (one look at 10:00, 0.5% from the open; on the 109 days since 2024-02 with a gap of 0.3% to 1% down, 8 put signals and 6 call signals). The champion does not scan although NVIDIA is 1.4% lower before the open: the bot's expiry clock gives NVIDIA same-day expiries on Monday, Wednesday and Friday and does not know that this week's Friday expiry falls today because of the holiday. A calendar gap, noted for the weekly review; nothing is changed this morning.",
+    "Bot: a GitHub cron created at 08:01:25 ET waited for 08:30 and its morning job started at 08:30:13; no dispatch from this round, the third morning in a row."
+  ],
+  "events": [
+    "08:30 jobless claims: 188 thousand initial (190 expected), 1.637 million continuing. 09:45 Chicago PMI (57.4 before); 10:30 natural gas stocks; 11:30 a four-week bill auction (Webull's calendar). The bond market usually closes early on the year's last day (not checked).",
+    "Friday: New Year's Day, markets closed; the chip law takes effect. Monday 01-04: construction spending and the final manufacturing PMI; Tuesday: ISM manufacturing and job openings; Friday 01-08: the jobs report."
+  ],
+  "inputs": {
+    "spy_premarket_pct": -0.37,
+    "qqq_premarket_pct": -0.59,
+    "vixy_premarket_pct": 1.6,
+    "uso_premarket_pct": 4.6,
+    "tlt_premarket_pct": -0.99,
+    "uup_premarket_pct": 0.23,
+    "overnight": "SPY's extended range 726.16-728.28 by 08:30. Asia and Europe not found this morning."
+  },
+  "rotation": {
+    "heating": [
+      "energy (XOM, CVX +2.1% in a week; heat flag BREADTH_UP; oil +5% this morning)"
+    ],
+    "cooling": [
+      "memory (MU, SNDK -5.3% in a week)",
+      "optical (LITE, CIEN -3.0%; two turn flags)",
+      "CPU (AMD, INTC, ARM -2.4%)"
+    ],
+    "note": "One-week and one-month returns to the 12-30 close (raw closes; the week starts at 12-22, the month at 11-30): energy +2.1% / +0.4%, disk +1.7% / +8.7%, health +1.4% / -2.8%, GPU (NVDA) +1.3% / -10.4%, industrials +0.5% / +3.1%, banks -0.1% / -3.9%, consumer -0.3% / -5.4%, internet -1.3% / +0.6%, power -1.4% / +8.1%, CPU -2.4% / +2.8%, optical -3.0% / +3.6%, memory -5.3% / -1.8%. SPY +0.1% / -0.5%, QQQ +0.1% / +1.7%, IWM -1.2% / -4.1%, SMH -1.5% / -2.7%, IGV +2.0% / +6.9%, XLF +0.3% / -2.5%, XLV +1.2% / -1.4%, XLE +2.0% / +0.7%, XLY -0.3% / -2.2%, XLI +0.9% / +0.6%. By the model no theme is heating or turning; the lists go by the week's returns. On Wednesday every basket but disk fell. This morning the tape agrees with the lists: energy is the one group higher before the open (XLE +1.7%), memory, optical and CPU names are 1.3% to 2.1% lower. Industry events: oil's jump on the Iran report; TSMC's remark on equipment shortages in Arizona; the chip law on 1 January.",
+    "theme_state": {
+      "chips": "neutral (turn DIVERGE, BREADTH)",
+      "internet": "neutral",
+      "software": "neutral",
+      "banks": "neutral (turn DIVERGE, RATIO_LOW)",
+      "health": "neutral",
+      "energy": "neutral (heat BREADTH_UP)",
+      "consumer": "neutral",
+      "industrials": "neutral (heat BREADTH_UP)",
+      "power": "neutral",
+      "optical": "neutral (turn DIVERGE, BREADTH; heat PERIPH_UP)",
+      "lights": "diverge lit at the 12-30 close"
+    }
+  },
+  "sniper": null,
+  "opportunities": [],
+  "zh": {
+    "summary": "今天不下注，但偏向下跌：上涨概率给 0.45（看跌要 0.40 以下才下注）。标普盘前 726.93（08:32），比周三收盘低 0.37%。昨晚有报道说总统在考虑再次大规模打击伊朗（还没有决定），油价涨了约 5%，长期国债跌了约 1%，美元在一年高位。8:30 的初请失业金 18.8 万（预期 19 万），没有意外。我今早数了 2016 年以来「油价跳涨、股指低开、国债也跌」的 26 天，标普只有 7 天收在开盘价上方；这个数是今早才数的、样本小，按规矩不能单靠它下注，所以只是把概率往下调。周五元旦休市，这是今年最后一个交易日。",
+    "sniper": "今天没有狙击：今早我们名单上的四条目标价变动全是下调（花旗下调摩根大通和高盛，伯恩斯坦下调 Coinbase 和 Robinhood），而今天还不算看跌日。油价带着埃克森、雪佛龙盘前涨 1.8% 左右，我没有列：原因只是一条「在考虑」的报道，而且我们过去列过的 23 条「板块异动」想法只有 43% 方向对。",
+    "heating": "能源（近一周 +2.1%，今早油价涨 5%）",
+    "cooling": "存储芯片（近一周 −5.3%）、光通信（−3.0%）、CPU（−2.4%）"
+  },
+  "generated_at": "2026-12-31T08:33:39-05:00"
+}
