@@ -1,0 +1,326 @@
+{
+ "as_of": "2026-12-31T07:58-05:00",
+ "since": "2026-12-30T16:00-05:00",
+ "headlines": [
+  {
+   "time": "12-31 07:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Bernstein Adjusts Price Target on Coinbase Global",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-coinbase-global-to-200-from-250-ce7959d9db88f027"
+  },
+  {
+   "time": "12-31 07:32",
+   "symbols": [
+    "COIN"
+   ],
+   "rating": "",
+   "headline": "Rosen Law Firm Announces Investigation into Coinbase Single-Stock Perpetual Future Contracts",
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom"
+  },
+  {
+   "time": "12-31 07:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Releases 2027 Economic Forecasts",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008938597/global-research-daily-digest-1231-goldman-sachs-cooling-ai-investment"
+  },
+  {
+   "time": "12-31 07:31",
+   "symbols": [
+    "LLY"
+   ],
+   "rating": "",
+   "headline": "Eli Lilly Announces Savings Program for Zepbound",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/this-new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer-to-support-healthy-weight-resolutions-302976750.html"
+  },
+  {
+   "time": "12-31 07:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple to Offer Free Repairs for iOS 18 Green Screen Issues",
+   "source": "fiscal.ai",
+   "url": "https://htsyndication.com/hindustan-delhi/article/iphone-%E0%A4%AF%E0%A5%82%E0%A4%9C%E0%A4%B0%E0%A5%8D%E0%A4%B8-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A5%80-%E0%A4%96%E0%A4%AC%E0%A4%B0--ios-18-%E0%A4%85%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F-%E0%A4%95%E0%A5%87-%E0%A4%AC%E0%A4%BE%E0%A4%A6-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8-%E0%A4%B9%E0%A5%81%E0%A4%88-%E0%A4%A4%E0%A5%8B-apple-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A5%80-%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A5%8D%E0%A4%A4-%E0%A4%B0%E0%A4%BF%E0%A4%AA%E0%A5%87%E0%A4%AF%E0%A4%B0-/107566669"
+  },
+  {
+   "time": "12-31 06:32",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Citigroup Adjusts Price Target on The Goldman Sachs Group, Inc.",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-goldman-sachs-to-850-from-1-000-ce7959d9db89f222"
+  },
+  {
+   "time": "12-31 06:32",
+   "symbols": [
+    "HOOD"
+   ],
+   "rating": "",
+   "headline": "Bernstein Adjusts Price Target on Robinhood Markets to $125 From $160",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-robinhood-markets-to-125-from-160-ce7959d9db88f025"
+  },
+  {
+   "time": "12-31 06:31",
+   "symbols": [
+    "AAPL"
+   ],
+   "rating": "",
+   "headline": "Apple General Counsel Jennifer Newstead Sells Shares Worth $853,715",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-insider-sold-shares-worth-853-715-according-to-a-recent-sec-filing-ce7959d9d88ffe23"
+  },
+  {
+   "time": "12-31 06:31",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Premieres Sci-Fi Drama 'We Live in Nanjing'",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/multimedia/multimedia-list/?page=2&pagesize=25"
+  },
+  {
+   "time": "12-31 06:31",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "Citigroup Adjusts Price Target on JPMorgan Chase & Co. to $332 from $350",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-jpmorgan-to-332-from-350-ce7959d9db89f225"
+  },
+  {
+   "time": "12-31 06:31",
+   "symbols": [
+    "MSFT"
+   ],
+   "rating": "",
+   "headline": "Microsoft AI Chief Warns of Potential AI Loss-of-Control Incident in 2027",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/microsoft-s-suleyman-warns-of-potential-ai-loss-of-control-incident-in-2027-ce7959d9d881f623"
+  },
+  {
+   "time": "12-31 06:31",
+   "symbols": [
+    "PLTR"
+   ],
+   "rating": "",
+   "headline": "Palantir Technologies Stock Hits Record High Amid Strong Maven Contract Projections",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008931031/palantir-pltrus-shares-have-doubled-from-their-june-lows-to"
+  },
+  {
+   "time": "12-31 06:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Releases Proprietary Data on Holiday Spending Trends",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1008947682/stop-calling-it-a-k-shaped-economy-the-data-tell"
+  },
+  {
+   "time": "12-31 06:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla and SpaceX Lose Access to Anthropic AI Models",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/spacex-tesla-lose-anthropic-ai-access-for-allegedly-using-its-models-to-build-rival-products"
+  },
+  {
+   "time": "12-31 04:31",
+   "symbols": [
+    "TSM"
+   ],
+   "rating": "",
+   "headline": "TSMC Reports Equipment Shortages Impacting Wafer Production Capacity",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008938597/global-research-daily-digest-1231-goldman-sachs-cooling-ai-investment"
+  },
+  {
+   "time": "12-31 03:02",
+   "symbols": [
+    "GEV"
+   ],
+   "rating": "",
+   "headline": "GEVORKYAN, a.s. Launches Share Buyback Program",
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428381/0/sk/turbulentnos%C5%A5-trhu-premie%C5%88ame-na-pr%C3%ADle%C5%BEitosti.html"
+  },
+  {
+   "time": "12-30 22:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase & Co. Discloses Change in Shareholding in Vistry Group",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9949335"
+  },
+  {
+   "time": "12-30 22:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase & Co. Discloses Change in Shareholding in Burberry Group",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9948500"
+  },
+  {
+   "time": "12-30 20:01",
+   "symbols": [
+    "NFLX"
+   ],
+   "rating": "",
+   "headline": "Netflix Draws Record Christmas NFL Audience",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/netflix-draws-record-christmas-nfl-audience-ce7959d9d98cf725"
+  },
+  {
+   "time": "12-30 20:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Extends China Purchase Incentives",
+   "source": "fiscal.ai",
+   "url": "https://longbridge.com/en/news/310074756"
+  },
+  {
+   "time": "12-30 19:02",
+   "symbols": [
+    "GE"
+   ],
+   "rating": "",
+   "headline": "General Electric Awarded $169.9 Million US Army Contract Modification",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/general-electric-awarded-169-9-million-army-contract-modification-ce7959d9d98af625"
+  },
+  {
+   "time": "12-30 19:02",
+   "symbols": [
+    "MU"
+   ],
+   "rating": "",
+   "headline": "Competitive Landscape Shifts Impacting Micron Technology",
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/story/news/9482175/micron-stock-737-earnings-growth-and-still-selling-off-wall-street-sees-solid-upside"
+  },
+  {
+   "time": "12-30 19:02",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Reduces Stake in Ingenia Communities Group",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ingenia-communities-group-says-goldman-sachs-reduces-stake-ce7959d9d988f124"
+  },
+  {
+   "time": "12-30 19:01",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "Guyana Receives $400 Million Payment from ExxonMobil for Flaring",
+   "source": "fiscal.ai",
+   "url": "https://caribbeannewsglobal.com/category/tie-business/eco-energy/page/38/"
+  },
+  {
+   "time": "12-30 18:01",
+   "symbols": [
+    "PINS"
+   ],
+   "rating": "downgrade",
+   "headline": "Wells Fargo Downgrades Pinterest Rating to 'Hold'",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/options/PINS261231P33000-US/news"
+  },
+  {
+   "time": "12-30 17:31",
+   "symbols": [
+    "BAC"
+   ],
+   "rating": "",
+   "headline": "Bank of America Increases Economic Interest in Vistry Group",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9949336"
+  },
+  {
+   "time": "12-30 17:31",
+   "symbols": [
+    "UNH"
+   ],
+   "rating": "",
+   "headline": "Texas Business Court Rules in MD Anderson Cancer Center v. UnitedHealthcare of Texas, Inc.",
+   "source": "fiscal.ai",
+   "url": "https://natlawreview.com/article/texas-business-court-rules-it-has-jurisdiction-over-disputes-involving-state"
+  },
+  {
+   "time": "12-30 17:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Poised for First Annual Delivery Growth in Three Years",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008857652/tesla-tslaus-is-poised-to-record-its-first-annual-increase"
+  },
+  {
+   "time": "12-30 16:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "Goldman Sachs Acts as Financial Advisor for Sharon AI and Barry AI Financing Transactions",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261230cn27749/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park"
+  },
+  {
+   "time": "12-30 16:31",
+   "symbols": [
+    "GS"
+   ],
+   "rating": "",
+   "headline": "The Goldman Sachs Group, Inc. Discloses Change in Voting Rights in Nagarro SE",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-nagarro-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036856887"
+  },
+  {
+   "time": "12-30 16:31",
+   "symbols": [
+    "HD"
+   ],
+   "rating": "",
+   "headline": "Ecosense Expands Retail Availability of Radon Detectors at The Home Depot Canada",
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/965737431/ecosense-celebrates-global-expansion-radon-awareness-and-consumer-access-milestones-in-2026"
+  },
+  {
+   "time": "12-30 16:31",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Tesla Texas Solar Factory Expected to Reach Volume Production Within 12 Months",
+   "source": "fiscal.ai",
+   "url": "https://teslanewswire.com/section/energy"
+  }
+ ]
+}

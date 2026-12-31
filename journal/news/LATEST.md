@@ -1,33 +1,38 @@
-# Headlines since 2026-12-29 16:00 ET (as of 2026-12-30 15:16 ET)
+# Headlines since 2026-12-30 16:00 ET (as of 2026-12-31 07:58 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
-| 12-30 07:31 | PANW | downgrade | StoneX Downgrades Palo Alto Networks to Hold |
-| 12-29 20:01 | AAPL | rating | Yorkville Ives Reiterates Outperform Rating on Apple |
-| 12-30 15:01 | META |  | New Details Emerge Regarding Meta's 'Project Vellum' AI Training Initiative |
-| 12-30 15:01 | TSLA |  | Tesla Reports Near-Sellout of Megapack Energy Storage for 2027 |
-| 12-30 15:01 | AMZN |  | Quantum X Labs Validates Encryption Technology via Amazon Braket |
-| 12-30 14:01 | XOM |  | ExxonMobil Executive Comments on Papua LNG Project Strategy |
-| 12-30 14:01 | GS |  | Goldman Sachs Acts as Exclusive Financial Advisor for Sharon AI Financing |
-| 12-30 11:03 | INTC |  | Intel CEO Hints at Potential Acquisition of Startup Chip Firm |
-| 12-30 11:02 | META |  | Meta Chief AI Officer Apologizes for Remarks at Private Event |
-| 12-30 09:31 | MSFT |  | Oracle Secures Financing for OpenAI AI Chips |
-| 12-30 07:33 | META |  | Meta Platforms to Pay Italian Data Privacy Fine After Dropping Legal Challenge |
-| 12-30 07:32 | COIN |  | Coinbase Global, Inc. Reports Trading Disruption for Tao |
-| 12-30 07:32 | CRDO |  | Credo Technology Group Holding Ltd CTO Chi Fung Cheng Sells Shares |
-| 12-30 06:32 | BAC |  | Bank of America Survey on Hedge Fund Holdings |
-| 12-30 06:32 | BAC |  | Citigroup Adjusts Price Target on Bank of America |
-| 12-30 06:32 | NVDA |  | Itau BBA Adjusts Price Target on NVIDIA Corporation |
-| 12-30 06:31 | ORCL |  | Oracle Arranges Up to $15.7 Billion Loan From Broadcom for OpenAI AI Chips |
-| 12-30 06:31 | AMZN |  | States Reportedly Considering Fines for Amazon and Walmart Over Low-Wage Workers on Medicaid |
-| 12-30 05:02 | ASML |  | SK Hynix to Purchase DUV Lithography Equipment from ASML for 9.31 Trillion KRW |
-| 12-30 04:31 | TSM |  | Taiwan Semiconductor Manufacturing Plans 25% Boost in 2027 Capital Outlays |
-| 12-29 22:01 | XOM |  | ExxonMobil Commences Oil Production at Liza Field in Guyana |
-| 12-29 22:01 | COST |  | Federal Court Injunction Impacts Perpetual Stock Contracts Including Costco |
-| 12-29 22:01 | MSFT |  | Microsoft Included in Barron's 'Forgotten Forty' List for 2027 |
-| 12-29 20:02 | JPM |  | JPMorgan Chase Reduces Stake in Elsight |
-| 12-29 19:01 | BAC |  | Bank of America Accelerates Post-Quantum Encryption Transition |
-| 12-29 17:31 | PLTR |  | Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Powered by Palantir |
-| 12-29 16:31 | BAC |  | Bank of America Corporation Increases Stake in Vistry Group PLC |
+| 12-30 18:01 | PINS | downgrade | Wells Fargo Downgrades Pinterest Rating to 'Hold' |
+| 12-31 07:32 | COIN |  | Bernstein Adjusts Price Target on Coinbase Global |
+| 12-31 07:32 | COIN |  | Rosen Law Firm Announces Investigation into Coinbase Single-Stock Perpetual Future Contracts |
+| 12-31 07:31 | GS |  | Goldman Sachs Releases 2027 Economic Forecasts |
+| 12-31 07:31 | LLY |  | Eli Lilly Announces Savings Program for Zepbound |
+| 12-31 07:31 | AAPL |  | Apple to Offer Free Repairs for iOS 18 Green Screen Issues |
+| 12-31 06:32 | GS |  | Citigroup Adjusts Price Target on The Goldman Sachs Group, Inc. |
+| 12-31 06:32 | HOOD |  | Bernstein Adjusts Price Target on Robinhood Markets to $125 From $160 |
+| 12-31 06:31 | AAPL |  | Apple General Counsel Jennifer Newstead Sells Shares Worth $853,715 |
+| 12-31 06:31 | NFLX |  | Netflix Premieres Sci-Fi Drama 'We Live in Nanjing' |
+| 12-31 06:31 | JPM |  | Citigroup Adjusts Price Target on JPMorgan Chase & Co. to $332 from $350 |
+| 12-31 06:31 | MSFT |  | Microsoft AI Chief Warns of Potential AI Loss-of-Control Incident in 2027 |
+| 12-31 06:31 | PLTR |  | Palantir Technologies Stock Hits Record High Amid Strong Maven Contract Projections |
+| 12-31 06:31 | BAC |  | Bank of America Releases Proprietary Data on Holiday Spending Trends |
+| 12-31 06:31 | TSLA |  | Tesla and SpaceX Lose Access to Anthropic AI Models |
+| 12-31 04:31 | TSM |  | TSMC Reports Equipment Shortages Impacting Wafer Production Capacity |
+| 12-31 03:02 | GEV |  | GEVORKYAN, a.s. Launches Share Buyback Program |
+| 12-30 22:01 | JPM |  | JPMorgan Chase & Co. Discloses Change in Shareholding in Vistry Group |
+| 12-30 22:01 | JPM |  | JPMorgan Chase & Co. Discloses Change in Shareholding in Burberry Group |
+| 12-30 20:01 | NFLX |  | Netflix Draws Record Christmas NFL Audience |
+| 12-30 20:01 | TSLA |  | Tesla Extends China Purchase Incentives |
+| 12-30 19:02 | GE |  | General Electric Awarded $169.9 Million US Army Contract Modification |
+| 12-30 19:02 | MU |  | Competitive Landscape Shifts Impacting Micron Technology |
+| 12-30 19:02 | GS |  | Goldman Sachs Reduces Stake in Ingenia Communities Group |
+| 12-30 19:01 | XOM |  | Guyana Receives $400 Million Payment from ExxonMobil for Flaring |
+| 12-30 17:31 | BAC |  | Bank of America Increases Economic Interest in Vistry Group |
+| 12-30 17:31 | UNH |  | Texas Business Court Rules in MD Anderson Cancer Center v. UnitedHealthcare of Texas, Inc. |
+| 12-30 17:31 | TSLA |  | Tesla Poised for First Annual Delivery Growth in Three Years |
+| 12-30 16:31 | GS |  | Goldman Sachs Acts as Financial Advisor for Sharon AI and Barry AI Financing Transactions |
+| 12-30 16:31 | GS |  | The Goldman Sachs Group, Inc. Discloses Change in Voting Rights in Nagarro SE |
+| 12-30 16:31 | HD |  | Ecosense Expands Retail Availability of Radon Detectors at The Home Depot Canada |
+| 12-30 16:31 | TSLA |  | Tesla Texas Solar Factory Expected to Reach Volume Production Within 12 Months |
