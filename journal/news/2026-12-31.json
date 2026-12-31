@@ -1,7 +1,67 @@
 {
- "as_of": "2026-12-31T07:58-05:00",
+ "as_of": "2026-12-31T10:02-05:00",
  "since": "2026-12-30T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-31 09:31",
+   "symbols": [
+    "XOM"
+   ],
+   "rating": "",
+   "headline": "ExxonMobil Shares Rise Premarket Amid Reports of Potential U.S. Strikes Against Iran",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008947028/stocks-to-watch-freeport-mcmoran-strategy-exxonmobil-wsj"
+  },
+  {
+   "time": "12-31 08:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Platforms Reaches Settlement with Michigan Attorney General Regarding Child-Safety Reforms",
+   "source": "fiscal.ai",
+   "url": "https://www.michigan.gov/ag/news/press-releases/2026/12/31/ag-nessel-touts-key-accomplishments-during-her-tenure"
+  },
+  {
+   "time": "12-31 08:02",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Meta Platforms Insider Executes Stock Sale",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/meta-platforms-insider-sold-shares-worth-1-063-979-according-to-a-recent-sec-filing-ce7959d9d88ef72d"
+  },
+  {
+   "time": "12-31 08:01",
+   "symbols": [
+    "JPM"
+   ],
+   "rating": "",
+   "headline": "JPMorgan Chase & Co. Issues Buy Rating for Southwest Airlines Co.",
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/southwest-airlines-co-jpmorgan-chase-gibt-eine-kauf-bewertung-ab-ce7959d9db88ff2d"
+  },
+  {
+   "time": "12-31 08:01",
+   "symbols": [
+    "TSLA"
+   ],
+   "rating": "",
+   "headline": "Baird Analysts Outline 2027 Catalysts for Tesla",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008940717/auto-transport-roundup-market-talk"
+  },
+  {
+   "time": "12-31 08:01",
+   "symbols": [
+    "NVDA"
+   ],
+   "rating": "",
+   "headline": "Hyperscale Data Subsidiary Completes Installation of NVIDIA B300 Servers",
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-announces-existing-neocloud-customer-has-completed-first-installation-of-nvidia-b300-servers-at-michigan-data-center-302976784.html"
+  },
   {
    "time": "12-31 07:32",
    "symbols": [

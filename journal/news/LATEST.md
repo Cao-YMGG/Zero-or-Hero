@@ -1,10 +1,16 @@
-# Headlines since 2026-12-30 16:00 ET (as of 2026-12-31 07:58 ET)
+# Headlines since 2026-12-30 16:00 ET (as of 2026-12-31 10:02 ET)
 
 Alpaca news (Benzinga). Rating changes first, then everything else, newest first.
 
 | time | symbols | rating | headline |
 |---|---|---|---|
 | 12-30 18:01 | PINS | downgrade | Wells Fargo Downgrades Pinterest Rating to 'Hold' |
+| 12-31 09:31 | XOM |  | ExxonMobil Shares Rise Premarket Amid Reports of Potential U.S. Strikes Against Iran |
+| 12-31 08:02 | META |  | Meta Platforms Reaches Settlement with Michigan Attorney General Regarding Child-Safety Reforms |
+| 12-31 08:02 | META |  | Meta Platforms Insider Executes Stock Sale |
+| 12-31 08:01 | JPM |  | JPMorgan Chase & Co. Issues Buy Rating for Southwest Airlines Co. |
+| 12-31 08:01 | TSLA |  | Baird Analysts Outline 2027 Catalysts for Tesla |
+| 12-31 08:01 | NVDA |  | Hyperscale Data Subsidiary Completes Installation of NVIDIA B300 Servers |
 | 12-31 07:32 | COIN |  | Bernstein Adjusts Price Target on Coinbase Global |
 | 12-31 07:32 | COIN |  | Rosen Law Firm Announces Investigation into Coinbase Single-Stock Perpetual Future Contracts |
 | 12-31 07:31 | GS |  | Goldman Sachs Releases 2027 Economic Forecasts |
