@@ -147,6 +147,12 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
   Descriptive, for R7's wording and for the event-day skip, which rests on 4, 5 and 21 trades. To check first:
   whether sellside.json keeps the day's prices or only results (a fresh pull of option bars if not), and the
   release dates before 2026, which config/macro_events.json does not hold.
+  2026-12-31, a ready-made reading (Log): pricingthecalendar.com, kept by one of the two authors, shows each
+  evening what the option market charges for each of the next eighteen sessions (forward SVIX in basis points a
+  day, and its distance from a curve fitted through the month). It is the price side of C3 already computed, for
+  the S&P index and close to close. The evening forecast can carry the next session's row from tonight; set
+  beside the day's move after 40 scored days it answers C3's second half for the days it covers, without a pull
+  of our own. The page keeps no history: the count starts with what we write down.
 
 - **C4. The ledger a one-contract rule needs** (from Thorp, 12-24). For each ledger variant, on its stored trades
   on real option prices at both costs and in rising and falling months: the growth-optimal fraction f* (the stake
@@ -215,9 +221,20 @@ Owner, 2026-12-11: "你也可以去youtube 学习 每天都学习下 比较好" 
     (Journal of Finance 2023): the spread a small order pays. For FILLS.md and the cost bracket.~~
     2026-12-30, main session: the published article from London Business School's repository, read in part (Log);
     candidate C5.
-14. The Federal Reserve's note of October 2025, "Which days matter for global equity markets? Using options to
-    price events in the global calendar" (federalreserve.gov), and the authors' page pricingthecalendar.com (not
-    opened): which coming days the option market prices as events. Context for the evening forecast, never a rule.
+14. ~~The Federal Reserve's note of October 2025, "Which days matter for global equity markets? Using options to
+    price events in the global calendar" (federalreserve.gov), and the authors' page pricingthecalendar.com:
+    which coming days the option market prices as events. Context for the evening forecast, never a rule.~~
+    2026-12-31, main session: the note through the fetch tool (tables in full, prose in paraphrase) and the page
+    on screen in this machine's browser, with its method note in full (Log). `context`; a source for C3.
+15. Oil, bonds and stocks on the same day: Kilian and Park, "The Impact of Oil Price Shocks on the U.S. Stock
+    Market" (International Economic Review 2009), or a later open paper that splits oil news by its kind and by
+    what bonds do that day. For the count made on the morning of 12-31 (the oil fund opening 2% higher, SPY
+    lower and the long-bond fund 0.5% lower: SPY closed above its open on 7 of 26 days; with bonds flat or
+    higher on 26 of 41), which is an observation found on the morning's own shape.
+16. Kaminski and Lo, "When Do Stop-Loss Rules Stop Losses?" (Journal of Financial Markets 2014; open drafts
+    exist): what a rule that sells on a give-back can and cannot add. For the trail exits of 12-30 (the
+    recorded exit a median 4% under its line on 29 shadow exits; one contract worth nothing at the close and
+    +141% by the trail).
 
 ## Log
 
@@ -777,3 +794,51 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
 - **Verdict:** `context` for the rules and the cost bracket, which stand. One `test` candidate, C5 in the list
   above. It waits for a Sunday and competes with C1 and C2 for the studies that line B2 of the verdict leaves
   room for.
+
+### 2026-12-31 (Thu, 12:25 ET) — Londono, Samadi, "Which Days Matter for Global Equity Markets? Using Options to Price Events in the Global Calendar", and the authors' page (main session)
+- **Source and how read:** FEDS Notes, 3 October 2025
+  (federalreserve.gov/econres/notes/feds-notes/which-days-matter-for-global-equity-markets-using-options-to-price-events-in-the-global-calendar-20251003.html).
+  Read through the fetch tool, which returned the two tables in full and the body in close paraphrase (it would not
+  quote long passages): `secondary` for the prose, the tables' numbers as given. The figure's values are on neither
+  the page nor its accessible-data page. Then the page the queue named, pricingthecalendar.com: it draws its table
+  by script and the fetch tool saw nothing, so it was opened once in this machine's own browser and read as
+  `screen` (one table, as of the 12-30 close), with its three-page method note in full as text. Queue item 14.
+- **The claim:** from options that expire on neighbouring days one can read, ahead of time, what the market charges
+  for each coming day. The days it charges for are inflation releases, the jobs report, rate decisions and
+  elections, and not output releases.
+- **The source's own evidence:** S&P 500 and Euro Stoxx 50 options with daily expirations, September 2023 to July
+  2025 (the authors call the sample short); April and May 2025 are left out as noise after the tariff
+  announcements. The measure is a forward lower bound on the expected return over one day, from the prices of
+  out-of-the-money puts and calls on the expirations either side of it, averaged over the week before the event.
+  Table 1 for the United States (1,716 forward periods; basis points annualized, t-statistic): the jobs report 53
+  (8.8), the Fed's decision 49 (4.7), CPI 45 (10.4), the euro area's CPI 18 (2.8); GDP 4 (0.5); the euro area's
+  rate decision 5 (1.5), its jobs and output releases nothing. For the Euro Stoxx: the Fed 39, US jobs 35, the euro
+  area's own CPI 31 and rate decision 28, US CPI 24. Elections carry the largest premiums (the French first round
+  of July 2024 at the 99th percentile for the Euro Stoxx and unremarkable for the S&P). The note's text and its
+  table disagree in two places (the text gives 53 to the Fed's decision and reverses the two policy-rate numbers
+  in the euro block), and its two pages disagree on whether foreign rate decisions are priced; the table is what
+  is quoted here. Nothing on costs or on trading it: a measurement, not a rule. The authors are Federal Reserve
+  Board economists. The website is Samadi's own, says it is not affiliated with the Board and sells nothing ("for
+  personal entertainment and non-commercial informational purposes").
+- **The page, as of the 12-30 close:** one row for each of the next eighteen sessions: the forward price of the day
+  (SVIX, basis points a day) and its distance from a curve fitted through the month (abnormal SVIX), highlighted
+  when above the 80th percentile of the history since September 2022. Ordinary days read 0.72 to 1.09.
+  Highlighted: 12-31 itself (0.87, abnormal +0.18); 01-08 with the jobs report (1.18, +0.30); 01-13 with CPI (1.21,
+  +0.25); 01-19, the first session after a three-day weekend, no event listed (1.33, +0.15); 01-27 with the Fed's
+  decision (1.36, +0.38, the darkest). The days with ISM, the minutes, PPI and retail sales carry nothing (0.00 to
+  -0.10). Read as a variance, 0.87 basis points a day is a standard deviation of about 0.93% and 1.36 about 1.17%
+  (my arithmetic, not the page's; it is a price, so it holds a premium over what is realized on average).
+- **What our records say:** (1) The three kinds of day our calendar holds and the open-drive ledgers skip (CPI, the
+  jobs report, the Fed's decision; config/macro_events.json) are the three the option market charges for, and the
+  ones we do not hold (GDP, PPI, retail sales, ISM, the minutes, jobless claims) are the ones it does not. The
+  calendar is drawn where the price is. (2) Today: at Wednesday's close, before the Times report on Iran, the page
+  already had 12-31 above the 80th percentile. My evening file put a move under 1% at 0.74 for a flat open, above
+  the arithmetic's 0.69, leaning on ten quiet year-ends; the option market's price for the day reads about 0.72 on
+  the same arithmetic (close to close; the claim is open to close). At noon SPY was 1.0% under its open. One day,
+  and the page was not read last night. (3) Knox et al. (12-29) put the extra return priced for a Fed day at 0.65
+  to 1.76 basis points; the page's +0.38 for 01-27 is another measure and the same order: fractions of a basis
+  point to under two.
+- **Verdict:** `context`, and a source for C3 rather than a new candidate. From tonight the evening forecast can
+  carry the next session's row beside its `vol_model` line (an addition to the record, neither a claim nor a
+  rule), and the week and month forecasts name the highlighted days. Whether that number beats the arithmetic on
+  the size of the day is C3's question and needs the 40 scored days the Forecasts section already asks for.
