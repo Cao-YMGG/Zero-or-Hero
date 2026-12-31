@@ -1,7 +1,27 @@
 {
- "as_of": "2026-12-31T13:45-05:00",
+ "as_of": "2026-12-31T14:16-05:00",
  "since": "2026-12-30T16:00-05:00",
  "headlines": [
+  {
+   "time": "12-31 14:01",
+   "symbols": [
+    "AMZN"
+   ],
+   "rating": "",
+   "headline": "Amazon Schedules Next Project Kuiper Mission for January 7",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/amazon-says-next-leo-mission-to-launch-jan-7-ce7959d9da8cff23"
+  },
+  {
+   "time": "12-31 14:01",
+   "symbols": [
+    "META"
+   ],
+   "rating": "",
+   "headline": "Federal Judge Denies Meta's Bid to Block California Child Safety Law",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/quote/stock/META-PLATFORMS-INC-10547141/news/Meta-Google-TikTok-Lose-Bid-to-Block-California-s-Child-Social-Media-Law-55033555/?utm_medium=RSS&utm_source=googlenews&utm_content=20261231"
+  },
   {
    "time": "12-31 11:01",
    "symbols": [
