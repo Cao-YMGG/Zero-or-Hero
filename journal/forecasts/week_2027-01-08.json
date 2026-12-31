@@ -1,0 +1,46 @@
+{
+  "target": "SPY close on 2027-01-08 against the 2026-12-31 close 723.41 (5 sessions: 01-04 to 01-08)",
+  "written": "2026-12-31T16:42:06-05:00",
+  "by": "claude-b (evening round; written on Thursday because Friday 01-01 is a holiday)",
+  "p_up": 0.54,
+  "range_80pct": [
+    697.0,
+    751.0
+  ],
+  "p_close_3pct_under_723_41_at_some_close": 0.22,
+  "base_rates": "Computed tonight from SPY's raw daily closes since 2016 (overlapping days, so the counts overstate independent cases). The next five sessions were up 61% of all days (2,540; median +0.4%; 80% between -2.4% and +2.6%; a close 3% under the start 10% of the time); 58% with 20-day volatility between 17% and 26% (472 days; -3.3% to +3.8%; 19%); 63% after a four-session fall of 2% or more (279; -3.5% to +5.1%; 19%) and 60% for the same inside that volatility band (105; -3.4% to +4.7%; 25%); 68% after four lower closes in a row (90; -2.1% to +3.9%; 16%); 57% with the index 0% to 3% under its 200-day average (188; -3.8% to +3.8%; 23%). The year's first five sessions, 2017 to 2026: up 8 of 10 (2022 -1.9% and 2024 -0.2% the two down). The environment's own near-days read the other way: higher six sessions later on 36% of 60 days in 11 stretches (2 of the 10 stretches that have run their six sessions), a close 3% under the start within six sessions on 52%. So 36% to 68% by where the line is drawn, and 10% to 52% for the 3% fall.",
+  "why": "The week just ended went from 740.23 to 723.41 (-2.3%) on four lower closes, the last two with bonds falling too: the 10-year is at its highest in decades by the reports, oil jumped 5% on a report that strikes on Iran are being weighed, and the index closed 1.5% under its 200-day average. None of that is a forecast: after falls like this one the next five sessions were up about three times in five, a little more often than on any day. Against a plain bounce: the decision on Iran is open across a three-day closure and can land either way; the Fed raised its rate in December and its minutes pointed to more; the nearest days in the environment's own count were followed by further falls more often than not, on eleven stretches. In the window: ISM manufacturing (Monday or Tuesday; calendars disagree) and job openings on Tuesday, the jobs report on Friday 01-08, which is the one day of the week the option market prices as an event (forward SVIX 1.18 basis points against 0.72 to 0.92 for the other four, pricingthecalendar.com's table of 12-30). The chip law and the copper tariff take effect on 1 January. The week forecasts so far: 12 scored direction and level claims, Brier 0.199; the direction call of last week (0.55 up) was wrong. 0.54: a little over half, and not a reason to hold anything.",
+  "wrong_if": "A close under 701.71 (3% down) at any point would say the slide of the year's last week was the start of something larger; the environment's near-days say that is not rare. A close over 751 by Friday would put the index back above every average it lost in a week that holds a jobs report.",
+  "claims": [
+    {
+      "id": "up",
+      "horizon": "week",
+      "p": 0.54,
+      "kind": "close_above",
+      "date": "2027-01-08",
+      "level": 723.41,
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "range80",
+      "horizon": "week",
+      "p": 0.8,
+      "kind": "close_between",
+      "date": "2027-01-08",
+      "low": 697.0,
+      "high": 751.0,
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "below_702",
+      "horizon": "week",
+      "p": 0.22,
+      "kind": "any_close_below",
+      "start": "2027-01-04",
+      "end": "2027-01-08",
+      "level": 701.71,
+      "written": "2026-12-31T16:42:06-05:00"
+    }
+  ],
+  "zh": "下周（1 月 4 日到 8 日，五个交易日）：标普收在 723.41 上方，我给 0.54。这一周从 740 跌到 723（−2.3%），连跌四天，后两天债券也一起跌；十年期利率在多年高位，油价因为伊朗的消息涨了 5%，标普在 200 日均线下方 1.5%。这些都不等于还会跌：2016 年以来这样跌过之后的五个交易日，大约五次里涨三次。往下拉的理由：伊朗那件事三天假期里随时可能有结果，美联储还在加息，环境读数里最像现在的那些日子后面多数是继续跌的（只有 11 段）。不同算法给出 36% 到 68%，所以只比一半多一点。八成落在 697 到 751；期间某天收盘比 723.41 低 3% 以上（702 以下）的可能性约两成二。这周的大事是周五的就业报告。不据此下注。"
+}

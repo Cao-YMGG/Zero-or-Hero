@@ -279,3 +279,24 @@ scored_on,file,claim,horizon,kind,p,outcome,brier,detail
 2026-12-30,2026-12-30.json,quiet_gap_up_big,day,abs_open_close_under,0.62,void,,gap +0.02% outside 1.0..9.0
 2026-12-30,2026-12-30.json,above_prev,day,close_above,0.52,0,0.2704,close 729.61 against 736.27
 2026-12-30,2026-12-30.json,range80,day,close_between,0.8,1,0.04,close 729.61 against 724.0-748.0
+2026-12-31,2026-12-31.json,oc_up_gap_dn_big,day,close_above_open,0.54,void,,gap -0.18% outside -9.0..-1.0
+2026-12-31,2026-12-31.json,oc_up_gap_dn,day,close_above_open,0.54,void,,gap -0.18% outside -1.0..-0.3
+2026-12-31,2026-12-31.json,oc_up_gap_flat,day,close_above_open,0.51,0,0.2601,open 728.30 close 723.41
+2026-12-31,2026-12-31.json,oc_up_gap_up,day,close_above_open,0.56,void,,gap -0.18% outside 0.3..1.0
+2026-12-31,2026-12-31.json,oc_up_gap_up_big,day,close_above_open,0.56,void,,gap -0.18% outside 1.0..9.0
+2026-12-31,2026-12-31.json,quiet_gap_dn_big,day,abs_open_close_under,0.4,void,,gap -0.18% outside -9.0..-1.0
+2026-12-31,2026-12-31.json,quiet_gap_dn,day,abs_open_close_under,0.62,void,,gap -0.18% outside -1.0..-0.3
+2026-12-31,2026-12-31.json,quiet_gap_flat,day,abs_open_close_under,0.74,1,0.0676,open to close -0.67%
+2026-12-31,2026-12-31.json,quiet_gap_up,day,abs_open_close_under,0.7,void,,gap -0.18% outside 0.3..1.0
+2026-12-31,2026-12-31.json,quiet_gap_up_big,day,abs_open_close_under,0.6,void,,gap -0.18% outside 1.0..9.0
+2026-12-31,2026-12-31.json,above_prev,day,close_above,0.52,0,0.2704,close 723.41 against 729.61
+2026-12-31,2026-12-31.json,range80,day,close_between,0.8,1,0.04,close 723.41 against 718.0-741.0
+2026-12-31,2026-12-31.json,oc_up_gap_dn_rev,day,close_above_open,0.45,void,,gap -0.18% outside -1.0..-0.3
+2026-12-31,2026-12-31.json,oc_up_gap_flat_rev,day,close_above_open,0.45,0,0.2025,open 728.30 close 723.41
+2026-12-31,2026-12-31.json,above_prev_gap,day,close_above,0.3,0,0.09,close 723.41 against 729.61
+2026-12-31,month_2026-12-31.json,up,month,close_above,0.58,1,0.1764,close 723.41 against 716.7
+2026-12-31,month_2026-12-31.json,range80,month,close_between,0.8,1,0.04,close 723.41 against 674.0-767.0
+2026-12-31,month_2026-12-31.json,up_rev,month,close_above,0.55,1,0.2025,close 723.41 against 716.7
+2026-12-31,week_2026-12-31.json,up,week,close_above,0.55,0,0.3025,close 723.41 against 740.23
+2026-12-31,week_2026-12-31.json,range80,week,close_between,0.8,1,0.04,close 723.41 against 720.0-760.0
+2026-12-31,week_2026-12-31.json,below_718,week,any_close_below,0.12,0,0.0144,"lowest close 723.41, level 718.02"

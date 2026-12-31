@@ -1,0 +1,195 @@
+{
+  "target_date": "2027-01-04",
+  "written": "2026-12-31T16:42:06-05:00",
+  "by": "claude-b (evening round)",
+  "note": "Day forecast for Monday 2027-01-04, the first session of the year, written on Thursday 12-31 because Friday 01-01 is a holiday: three days without a session lie between this file and its window. Written before the window opens, never edited after 09:30. Claims by opening gap (CLAUDE.md Forecasts). The week forecast (week_2027-01-08.json) and the month forecast (month_2027-01-29.json) were written the same evening.",
+  "environment": {
+    "as_of": "2026-12-31 close (journal/environment/2026-12-31.json; base rates from 2016)",
+    "label": "No clear direction, the third day, by the reading's own line. SPY 723.41: 1.5% under its 200-day average on adjusted closes (2.0% under on raw closes), 0.4% above its 20-day, 1.4% under its 50-day, -1.8% on the month, -5.0% on three months, -6.8% from its one-year high; realized volatility 20% over 20 days against 16% over a year (19% over the last 10), 7 days of 1%+ in the last 20; 51% of large caps above their 20-day average (58% on Wednesday, 70% on Tuesday), 41% above the 50-day, 46% above the 200-day; AI names move together (0.77); stocks against long bonds -0.47 over 20 days, from -0.69: on Thursday both fell. Days like today since 2016 (60 days in 11 stretches): higher six sessions later on 36% of them, 80% of the outcomes between -6.2% and +4.0%; 24 sessions later on 39% (-10.8% to +6.6%). Wednesday's draw gave 34% on 47 days in 12 stretches.",
+    "next_to_watch": "The decision on Iran over a three-day closure, and oil with it. The 10-year yield, which the reports put near 5.18%, the highest in decades (not checked at a primary source). Whether the index, 1.5% under its 200-day line, loses Thursday's low (718.71). Friday 01-08 has the jobs report, the one day of the week the option market prices as an event."
+  },
+  "movement": {
+    "seen": "SPY opened 728.30 (-0.18%), made its high in the first minute (729.18) and fell to 12:54 (718.71, -1.32% from the open), then recovered half: closed 723.41, -0.67% open to close, -0.85% on the day, the high-low range 1.44%; the fourth lower close in a row. The night's story was a New York Times report that the President is weighing new strikes on Iran, no decision taken: the oil fund +4.56% on the day (+0.06% from its open; Brent about +7% in the reports), the long-bond fund -1.74%, its largest fall since 1 December (a 1.14% gap, then -0.61%), the dollar fund +0.53%, gold +1.44%, the volatility fund +2.28%. Jobless claims were in line (188 thousand against 190 expected). No headline from inside the session was found for the fall after 10:00; the wraps name Iran, oil, yields and a tariff on refined copper signed overnight, which I had not read in the morning. QQQ -0.87% from its open, IWM -0.67%, SMH -0.93% (-1.40% on the day), software -1.11%, industrials -1.05%, financials -0.80%; the energy fund gave back its gap (+1.03% at the open, -0.91% from it, +0.11% on the day) while Exxon and Chevron held theirs (+0.09%, +0.38%); airlines -3% to -4%; Freeport +12.5% on the tariff. SPY ends 2026 at +6.1% on raw closes (681.92 to 723.41), -1.3% in December and -5.1% in the fourth quarter. After hours at 16:40 (Webull): SPY -0.21%, QQQ -0.13%, SMH -0.10%, the long-bond fund +0.12%, the oil fund -0.07%.",
+    "changed": "Four lower closes in a row took the index from 0.4% above its 200-day average (adjusted) to 1.5% under it. Breadth went from 70% of large caps above their 20-day averages to 51% in two sessions. Bonds made the day's largest move and stocks fell with them, which the last weeks had not shown. The week's forecast (a close above 740.23, 0.55) missed by 2.3%; December's (a close above 716.70, 0.58) held by 0.9%.",
+    "would_confirm_a_turn": "A close under 718.7 (Thursday's low) in the first sessions of January with yields still rising would make it five lower closes and a broken low. A close back above about 734 (the adjusted 200-day average) would say this was a year-end slide. One day either way is a reading, not a turn."
+  },
+  "forecast": {
+    "expected_gap": "Less known than on other evenings: three days without a session and a decision on Iran that can come inside them. After hours at 16:40 SPY is 0.21% lower. Monday has the final manufacturing PMI at 09:45 and construction spending at 10:00; ISM manufacturing is on Tuesday with job openings by Webull's list and on Monday by another calendar. The chip law and the copper tariff both take effect on 1 January.",
+    "by_gap": "Three tables by gap bucket and four counts. Every Monday since 2016 (510): 55%, 54%, 56%, 57%, 67% closed above the open (22, 87, 247, 136 and 18 days). Volatile days (20-day volatility of 22% or more, 388; Thursday's 20% to 21% is under that line): 57%, 48%, 56%, 56%, 59%. Volatile Mondays (81; 11 to 24 a bucket): 55%, 47%, 75%, 39%, 69%. After four lower closes in a row (90 days, every gap together): 53%, and the open was higher on 60%; after a four-session fall of 2% or more (279): 56%; with the index 0% to 3% under its 200-day average (190): 56%. The year's first session, 2017 to 2026: 6 of 10, the gap up in 8. For a flat open 56%, 56% and 75% on 24 days -> 0.54, 0.50, 0.55, 0.54, 0.58. None is a call. Thursday morning's count (the oil fund opening 2% higher, SPY 0.2% lower, bonds 0.5% lower: 7 of 26 closed above the open) is an observation about one kind of morning. By its own line Thursday does not belong to it: the official open was 0.18% lower, not 0.2%; the day closed below its open all the same. Monday's morning is not known.",
+    "size": "Open to close under 1%: every Monday 73%, 78%, 86%, 82%, 67% by bucket; volatile days 38%, 61%, 74%, 63%, 55%; volatile Mondays 45%, 47%, 62%, 56%, 54%; after four lower closes 68% (50% of the 40 with volatility of 17% or more); after a four-session fall of 2% or more 58%; under the 200-day average 67%; the year's first session 8 of 10; the volatility arithmetic 0.68 whatever the gap; the option market's price for the day (below) about 0.70 close to close. -> 0.45, 0.62, 0.72, 0.68, 0.58.",
+    "above_prev": "Close above 723.41: 0.53 before the gap is known (Mondays 55%, volatile days 53%, after four lower closes 60%, under the 200-day average 51%). The morning revises it when the open is seen.",
+    "range": "80% for the close: 710 to 737 (about 1.8% either side, a little wider than the arithmetic's 1.6% for the three-day closure).",
+    "why": "Nothing one-sided for the direction of a session three days away. What points down is known tonight and is in the close: yields at their highs, oil on a war report, four lower closes, the index under its long average. What the counts say after such stretches is a little over one half, not under it. The size claims sit near the arithmetic and the option market's price, below the weekday table.",
+    "wrong_if": "Strikes on Iran, or a clear step back from them, before Monday's open: either would more likely show as a gap of 1% or more than as a move after the open, and then the big-gap buckets are the ones scored. Or the 10-year goes on rising on Monday with no news, as stocks fell on Wednesday and Thursday."
+  },
+  "overnight": "Nothing directional is held (R1), real or shadow: no position was opened on Thursday, and three days with a pending decision are a reason not to hold one.",
+  "scoring": "python -m zoh.research.forecasts --score after Monday's close; the bucket that matches the official open is scored, the others are void.",
+  "vol_model": {
+    "source": "python -m zoh.blind vol: SPY's last 20 open-to-close moves through 2026-12-31 as a normal spread (not a claim; set beside the size claims)",
+    "p_quiet_under_1pct": 0.68,
+    "p_above_prev_by_gap": {
+      "-1.0": 0.16,
+      "-0.5": 0.31,
+      "0.0": 0.5,
+      "+0.5": 0.69,
+      "+1.0": 0.84
+    }
+  },
+  "option_market": {
+    "source": "pricingthecalendar.com (kept by M. Samadi; not affiliated with the Federal Reserve), rendered in a browser at 16:44 ET on 2026-12-31; the table shown was still dated 2026-12-30. Forward SVIX for the session in basis points a day and its distance from a curve fitted through the month. Not a claim: written down beside the size claims from tonight (LEARNING.md 2026-12-31, candidate C3).",
+    "table_as_of": "2026-12-30",
+    "session": "2027-01-04",
+    "forward_svix_bp": 0.92,
+    "abnormal_svix_bp": 0.0,
+    "implied_daily_sd_pct": 0.96,
+    "p_under_1pct_close_to_close": 0.7,
+    "note": "The last two numbers are my arithmetic from the page's 0.92 (a variance of 0.92 basis points a day read as a normal spread). It is a price, so it sits above what is realized on average, and the forward period for a Monday holds the days without a session. Highlighted on the same table (above the 80th percentile since September 2022): 01-08 with the jobs report (+0.30), 01-13 with CPI (+0.25), 01-19 after the long weekend (+0.15), 01-27 with the Fed's decision (+0.38)."
+  },
+  "claims": [
+    {
+      "id": "oc_up_gap_dn_big",
+      "horizon": "day",
+      "p": 0.54,
+      "kind": "close_above_open",
+      "date": "2027-01-04",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "oc_up_gap_dn",
+      "horizon": "day",
+      "p": 0.5,
+      "kind": "close_above_open",
+      "date": "2027-01-04",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "oc_up_gap_flat",
+      "horizon": "day",
+      "p": 0.55,
+      "kind": "close_above_open",
+      "date": "2027-01-04",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "oc_up_gap_up",
+      "horizon": "day",
+      "p": 0.54,
+      "kind": "close_above_open",
+      "date": "2027-01-04",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "oc_up_gap_up_big",
+      "horizon": "day",
+      "p": 0.58,
+      "kind": "close_above_open",
+      "date": "2027-01-04",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "quiet_gap_dn_big",
+      "horizon": "day",
+      "p": 0.45,
+      "kind": "abs_open_close_under",
+      "date": "2027-01-04",
+      "if_gap": [
+        -9.0,
+        -1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "quiet_gap_dn",
+      "horizon": "day",
+      "p": 0.62,
+      "kind": "abs_open_close_under",
+      "date": "2027-01-04",
+      "if_gap": [
+        -1.0,
+        -0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "quiet_gap_flat",
+      "horizon": "day",
+      "p": 0.72,
+      "kind": "abs_open_close_under",
+      "date": "2027-01-04",
+      "if_gap": [
+        -0.3,
+        0.3
+      ],
+      "pct": 1.0,
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "quiet_gap_up",
+      "horizon": "day",
+      "p": 0.68,
+      "kind": "abs_open_close_under",
+      "date": "2027-01-04",
+      "if_gap": [
+        0.3,
+        1.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "quiet_gap_up_big",
+      "horizon": "day",
+      "p": 0.58,
+      "kind": "abs_open_close_under",
+      "date": "2027-01-04",
+      "if_gap": [
+        1.0,
+        9.0
+      ],
+      "pct": 1.0,
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "above_prev",
+      "horizon": "day",
+      "p": 0.53,
+      "kind": "close_above",
+      "date": "2027-01-04",
+      "level": 723.41,
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "range80",
+      "horizon": "day",
+      "p": 0.8,
+      "kind": "close_between",
+      "date": "2027-01-04",
+      "low": 710.0,
+      "high": 737.0,
+      "written": "2026-12-31T16:42:06-05:00"
+    }
+  ],
+  "zh": "下周一（1 月 4 日，新年第一个交易日；周五元旦休市，中间隔三天）：今天标普小幅低开后一路跌到 12:54（比开盘低 1.3%），下午收回一半，收 723.41，开到收 −0.67%，全天 −0.85%，连续第四天收低。原因是盘前就有的：报道说总统在考虑再次打击伊朗，油价涨约 5%，长期国债跌 1.7%（12 月 1 日以来最大的一天）。标普全年 +6.1%，12 月 −1.3%，四季度 −5.1%。环境读数第三天是「没有明显方向」，标普在 200 日均线下方 1.5%，在 20 日均线上方的大盘股两天里从 70% 掉到 51%。周一的方向今晚看不出来：三天里伊朗那件事随时可能有结果，更可能体现在开盘跳空上。按开盘跳空分档，收在开盘价上方：低开超过 1% 0.54；低开 0.3%–1% 0.50；平开 0.55；高开 0.3%–1% 0.54；高开超过 1% 0.58。开到收在 1% 以内：0.45、0.62、0.72、0.68、0.58。收在 723.41 上方 0.53；80% 区间 710–737。不下注，不留过夜的方向单。"
+}

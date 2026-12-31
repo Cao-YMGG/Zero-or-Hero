@@ -1,0 +1,51 @@
+{
+  "target": "SPY close on 2027-01-29 against the 2026-12-31 close 723.41 (19 sessions: 01-04 to 01-29; Monday 01-18 is a holiday)",
+  "written": "2026-12-31T16:42:06-05:00",
+  "by": "claude-b (evening round, the month's last trading day)",
+  "p_up": 0.53,
+  "range_80pct": [
+    662.0,
+    775.0
+  ],
+  "p_close_5pct_under_723_41_at_some_close": 0.3,
+  "base_rates": "Computed tonight from SPY's raw daily closes since 2016 (overlapping days). Nineteen sessions ahead the index was higher on 68% of all days (2,526; median +1.6%; 80% between -4.4% and +5.3%; some close 5% under the start 16% of the time); 61% with 20-day volatility between 17% and 26% (467; -7.1% to +6.3%; 31%); 63% after a four-session fall of 2% or more (274; -6.1% to +9.2%) and 52% for the same inside that volatility band (105; -9.0% to +8.1%; 45%); 66% after four lower closes in a row (90); 53% with the index 0% to 3% under its 200-day average (179; -9.0% to +7.3%; 32%) and 55% when it is also down on the month (100). January itself, 2017 to 2026 (the last December close to the last January close): up 7 of 10, median +1.7%, the worst 2022 (-5.3%), the best 2019 (+7.9%) after a December of -9%. The environment's own near-days: higher 24 sessions later on 39% of 60 days in 11 stretches (2 of the 9 stretches that have run their 24 sessions; 80% between -10.8% and +6.6%). So 39% to 68% by where the line is drawn; in November the same spread of definitions was fifteen to twenty points and the conditional count said little beyond the usual drift.",
+  "why": [
+    "The usual drift says two in three; the state the index is in (under its 200-day average, down on the month, volatility near 20%) says a little over one half with a fat left side; the environment's near-days say less than half on eleven stretches. 0.53 sits with the middle one.",
+    "What the month holds, by the option market's own prices (pricingthecalendar.com's table of 12-30, forward SVIX above the 80th percentile): the jobs report on 01-08, CPI on 01-13, the first session after the long weekend on 01-19, and the Fed's decision on 01-27, the dearest day of the four. The Fed raised its rate in December and its minutes pointed to more; the 10-year is at its highest in decades by the reports.",
+    "Not on any calendar: the decision on Iran and what oil does with it; Beijing's answer to the chip law in force from 1 January; the copper tariff. Reports begin with the banks (JPMorgan 01-14, Bank of America 01-15, Goldman 01-19) and TSMC on 01-14; the largest companies have no dates on file yet.",
+    "The record so far is one month: December's claim (0.58 up, revised to 0.55) was right by 0.9% after a month that was up 3% at one point and down on the month at its end. One scored month says nothing about skill."
+  ],
+  "wrong_if": "A close under 687 (5% down) before the Fed's day would say the fourth quarter's fall has a second leg; a close back above about 740 with breadth over 60% and the 10-year lower would say December's end was a year-end slide and the drift is back.",
+  "zh": "1 月（到 1 月 29 日收盘，19 个交易日）：标普收在 723.41 上方，我给 0.53。平常任意一个月上涨的比例约三分之二；但像现在这样（在 200 日均线下方、近一个月是跌的、波动 20% 上下）的日子，一个月后上涨的只有一半多一点，而且往下的尾巴更长；环境读数里最像现在的那些日子更低（39%，只有 11 段）。所以只比一半多一点。期权市场给 1 月定了高价的四天：1 月 8 日就业报告、13 日通胀数据、19 日（长周末后第一天）、27 日美联储议息（最贵的一天）。日历之外的事：伊朗、中方对芯片法案的回应、铜关税。八成落在 662 到 775；期间某天收盘比 723.41 低 5% 以上（687 以下）的可能性约三成。12 月的月预测（上涨 0.58）对了，但只对了一次，说明不了什么。不据此下注。",
+  "claims": [
+    {
+      "id": "up",
+      "horizon": "month",
+      "p": 0.53,
+      "kind": "close_above",
+      "date": "2027-01-29",
+      "level": 723.41,
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "range80",
+      "horizon": "month",
+      "p": 0.8,
+      "kind": "close_between",
+      "date": "2027-01-29",
+      "low": 662.0,
+      "high": 775.0,
+      "written": "2026-12-31T16:42:06-05:00"
+    },
+    {
+      "id": "below_687",
+      "horizon": "month",
+      "p": 0.3,
+      "kind": "any_close_below",
+      "start": "2027-01-04",
+      "end": "2027-01-29",
+      "level": 687.24,
+      "written": "2026-12-31T16:42:06-05:00"
+    }
+  ]
+}
