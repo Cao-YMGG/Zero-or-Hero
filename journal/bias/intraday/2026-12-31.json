@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-31",
+ "picks": [],
+ "check_1016": {
+  "time": "10:17",
+  "pick": null,
+  "note": "No pick, no idea. Scan by Alpaca IEX snapshots at 10:16-10:17 (140 of 141 symbols with a bar today; ROKU had none). A quiet, slightly weak tape: nine of the eleven funds are below their open, none by more than 0.5%. SPY gap -0.18% / -0.26% from the open, QQQ -0.18% / -0.38%, IWM -0.28% / -0.49%, SMH -0.63% / +0.06%, IGV +0.24% / -0.38%, XLF -0.11% / -0.38%, XLE +1.05% / -0.30%, XLV -0.18% / -0.20%, XLP -0.05% / -0.30%, XLY -0.35% / -0.49%, TLT -1.16% / +0.04%; USO +4.44% / +0.93%. No stock is 2% from its open. Down side: SHOP gap -0.75% / -1.74% from the open (the biggest mover), SNAP -1.10% / -1.46%, MRNA +0.28% / -1.40%, PYPL -0.21% / -1.27%, CIEN -0.08% / -1.26%. Up side: DELL -0.41% / +1.32%, MU -1.80% / +1.29%, SNOW +1.18% / +0.99%, NVDA -0.85% / +0.66%. The largest gap is MSTR, +6.16%, and only +0.64% since the open. Headlines: since 09:30 the Alpaca feed has five items on our names (MCD insider sale, a BlackRock gold comment, NKE Hold kept, DIS January programming, and XOM's pre-market rise on the Iran report); none is a new cause. No headline since Wednesday's close was found on SHOP, SNAP, MRNA, PYPL, CIEN, DELL or MSTR; SNOW has executive share sales, and MU's one item (competitors, Wednesday 19:02) is negative while the stock rises. Only Alpaca and LATEST.md (as of 10:02) were searched, no web: 'no cause found' describes that search. Why no pick: the one story still unfolding is Iran and oil. Oil has gone on rising since the open, but the energy fund and OXY (-0.80%) and SLB (-0.83%) are below their opens; CVX is +0.30% and 0.04% from its high (T3). The group does not agree with an energy call (T5), and the cause is still a report of a decision not taken, known before the open. The chip bounce (MU, NVDA) recovers part of the gap down with no news behind it. SHOP's fall has no cause found, and a put needs one of its own. Why no idea: each candidate's why would name its own failure (T6). Not read here: the 09:45 Chicago PMI.",
+  "note_zh": "今天不选股，也不列观察想法。大盘很平静、略微偏弱，没有一只股票离开盘价超过 2%；动得最多的是 Shopify，开盘后跌了 1.7%，但没查到原因（只查了 Alpaca 新闻，没有搜网页），所以不追跌。唯一还在发展的消息是伊朗局势，油价开盘后还在涨，可是能源股整体反而低于开盘价，走势不配合，也不买。",
+  "by": "fresh-session"
+ },
+ "opportunities": []
+}
