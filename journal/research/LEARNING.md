@@ -795,7 +795,7 @@ is logged `transcript` only when its screens were not checked. No rule, switch o
   above. It waits for a Sunday and competes with C1 and C2 for the studies that line B2 of the verdict leaves
   room for.
 
-### 2026-12-31 (Thu, 12:25 ET) — Londono, Samadi, "Which Days Matter for Global Equity Markets? Using Options to Price Events in the Global Calendar", and the authors' page (main session)
+### 2026-12-31 (Thu, 12:16 ET) — Londono, Samadi, "Which Days Matter for Global Equity Markets? Using Options to Price Events in the Global Calendar", and the authors' page (main session)
 - **Source and how read:** FEDS Notes, 3 October 2025
   (federalreserve.gov/econres/notes/feds-notes/which-days-matter-for-global-equity-markets-using-options-to-price-events-in-the-global-calendar-20251003.html).
   Read through the fetch tool, which returned the two tables in full and the body in close paraphrase (it would not
